@@ -8,11 +8,31 @@
   "season": 1,
   "episode": 5,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Seigyoku] Punirunes Puni4 - 05 (WEB 1080p) [4A29E462]",
+      "magnet": "magnet:?xt=urn:btih:82c2dc9d00df6252e1a90a43eeebb15c5e0761f1&dn=%5BSeigyoku%5D%20Punirunes%20Puni4%20-%2005%20%28WEB%201080p%29%20%5B4A29E462%5D",
+      "infohash": "82c2dc9d00df6252e1a90a43eeebb15c5e0761f1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 01 Nov 2026 02:18:34 -0000",
+      "page_url": "https://nyaa.si/download/2181114.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Seigyoku"
+      },
+      "episode": 5
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "nyaa"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

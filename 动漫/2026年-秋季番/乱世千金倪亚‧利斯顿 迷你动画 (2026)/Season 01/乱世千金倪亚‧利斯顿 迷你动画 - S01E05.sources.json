@@ -8,11 +8,31 @@
   "season": 1,
   "episode": 5,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[CenturyZeta] Kyouran Reijou Nia Liston Mini Anime - 05 (1080p)",
+      "magnet": "magnet:?xt=urn:btih:b241b3d737c566ed43ab6c17cc828a037dec9ccd&dn=%5BCenturyZeta%5D%20Kyouran%20Reijou%20Nia%20Liston%20Mini%20Anime%20-%2005%20%281080p%29",
+      "infohash": "b241b3d737c566ed43ab6c17cc828a037dec9ccd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Dec 2026 10:34:46 -0000",
+      "page_url": "https://nyaa.si/download/2195720.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "CenturyZeta"
+      },
+      "episode": 5
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "nyaa"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

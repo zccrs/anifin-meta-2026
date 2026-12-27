@@ -8,11 +8,33 @@
   "season": 1,
   "episode": 5,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] GelPiyo - S01E15 (ゲルぴよ) [TVER.WEB-DL 1080P AVC, AAC][9F74D79A]",
+      "magnet": "magnet:?xt=urn:btih:77216476639eb41f51c70af52d9beac99919fcd0&dn=%5BGecko%5D%20GelPiyo%20-%20S01E15%20%28%E3%82%B2%E3%83%AB%E3%81%B4%E3%82%88%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5B9F74D79A%5D",
+      "infohash": "77216476639eb41f51c70af52d9beac99919fcd0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 18 Nov 2026 13:02:21 -0000",
+      "page_url": "https://nyaa.si/download/2187527.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 5
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "nyaa"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

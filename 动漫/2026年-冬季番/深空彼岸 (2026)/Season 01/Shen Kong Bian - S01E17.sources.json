@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "work_id": "067f477bc3e5",
+  "title": "深空彼岸",
+  "year": "2026",
+  "tmdb": "283119",
+  "path": "动漫/2026年-冬季番/深空彼岸 (2026)",
+  "season": 1,
+  "episode": 17,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 深空彼岸 / The Other Side of Deep Space - 17 (B-Global Donghua 1920x816 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260426/899a0b3bc84f31deaf1c7797561276961b7bda15.torrent",
+      "size": 447322528,
+      "pub": "",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 17
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 深空彼岸 / The Other Side of Deep Space - 17 (B-Global Donghua 1920x816 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/352786.torrent",
+      "size": 0,
+      "pub": "Sat, 25 Apr 2026 20:00:42 -0700",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 17
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Other Side of Deep Space S01E17 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f8232399bec860748879db5ab37b2966287590ec&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E17%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
+      "infohash": "f8232399bec860748879db5ab37b2966287590ec",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Apr 2026 03:00:44 -0000",
+      "page_url": "https://nyaa.si/download/2102941.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 17
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

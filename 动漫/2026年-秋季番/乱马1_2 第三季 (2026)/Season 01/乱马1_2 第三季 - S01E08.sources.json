@@ -8,11 +8,69 @@
   "season": 1,
   "episode": 8,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ranma 1/2 (2024) 3rd Season - 08 [1080p NF WEBRip HEVC AAC][MultiSub][775D382D]",
+      "magnet": "magnet:?xt=urn:btih:68a46cb26b4b75afa9b2a9e32d34ba87e3c18fbe&dn=%5BErai-raws%5D%20Ranma%201/2%20%282024%29%203rd%20Season%20-%2008%20%5B1080p%20NF%20WEBRip%20HEVC%20AAC%5D%5BMultiSub",
+      "infohash": "68a46cb26b4b75afa9b2a9e32d34ba87e3c18fbe",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Nov 2026 19:53:51 -0000",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 8,
+      "page_url": ""
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ranma 1-2 2024 S03E08 Tsubasa Kurenai Busts Loose 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (Ranma 1/2 (2024) 3rd Season, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f98092386a995aecc9a1fc116d3da5185e9a3219&dn=Ranma%201-2%202024%20S03E08%20Tsubasa%20Kurenai%20Busts%20Loose%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0%20H",
+      "infohash": "f98092386a995aecc9a1fc116d3da5185e9a3219",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Nov 2026 17:03:42 -0000",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 8,
+      "page_url": ""
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ranma 1-2 2024 S03E08 Tsubasa Kurenai Busts Loose 1080p NF WEB-DL DUAL AAC2.0 H.264-VARYG (Ranma 1/2 (2024) 3rd Season, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:6c2fdd2ae51b05c4d6beb9e823c3c76d5384f655&dn=Ranma%201-2%202024%20S03E08%20Tsubasa%20Kurenai%20Busts%20Loose%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20H.",
+      "infohash": "6c2fdd2ae51b05c4d6beb9e823c3c76d5384f655",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Nov 2026 17:01:40 -0000",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 8,
+      "page_url": ""
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "nyaa"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

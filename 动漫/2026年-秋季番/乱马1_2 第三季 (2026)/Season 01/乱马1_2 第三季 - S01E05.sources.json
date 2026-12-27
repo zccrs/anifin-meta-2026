@@ -8,11 +8,69 @@
   "season": 1,
   "episode": 5,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ranma 1/2 (2024) 3rd Season - 05 [1080p NF WEBRip HEVC AAC][MultiSub][5B65B1D2]",
+      "magnet": "magnet:?xt=urn:btih:4c3a502aa20a93fc38c45b45311768bae652e829&dn=%5BErai-raws%5D%20Ranma%201/2%20%282024%29%203rd%20Season%20-%2005%20%5B1080p%20NF%20WEBRip%20HEVC%20AAC%5D%5BMultiSub",
+      "infohash": "4c3a502aa20a93fc38c45b45311768bae652e829",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 01 Nov 2026 00:00:23 -0000",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5,
+      "page_url": ""
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ranma 1-2 2024 S03E05 The Way the Cookie Crumbles 1080p NF WEB-DL DUAL AAC2.0 H.264-VARYG (Ranma 1/2 (2024) 3rd Season, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:cd18f8da9ccc434867edeb8d7a74c21ed18e27b2&dn=Ranma%201-2%202024%20S03E05%20The%20Way%20the%20Cookie%20Crumbles%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20H.",
+      "infohash": "cd18f8da9ccc434867edeb8d7a74c21ed18e27b2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 31 Oct 2026 17:38:51 -0000",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 5,
+      "page_url": ""
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ranma 1-2 2024 S03E05 The Way the Cookie Crumbles 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (Ranma 1/2 (2024) 3rd Season, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3f8452f68d5bfe9ebbe1ce7f7662227cdb131491&dn=Ranma%201-2%202024%20S03E05%20The%20Way%20the%20Cookie%20Crumbles%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0%20H",
+      "infohash": "3f8452f68d5bfe9ebbe1ce7f7662227cdb131491",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 31 Oct 2026 17:38:36 -0000",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 5,
+      "page_url": ""
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "nyaa"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

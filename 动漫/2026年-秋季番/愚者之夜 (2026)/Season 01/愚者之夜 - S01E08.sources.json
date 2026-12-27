@@ -8,11 +8,79 @@
   "season": 1,
   "episode": 8,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NEST] 愚者之夜 / フールナイト / Fool Night [01-12Fin][NF WEB-DL 1080p AVC AAC][简繁日内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanani.me/Download/20261129/e09f9f8dd135eae415fd3eb3b88d7c57af5ad459.torrent",
+      "size": 12562779136,
+      "pub": "2026-11-29T16:31:39.797513",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "NEST"
+      },
+      "batch": true,
+      "episode_range": [
+        1,
+        12
+      ],
+      "page_url": ""
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "愚者之夜「フールナイト」Fool Night S01E01~12 1080p 日英双语-多国字幕",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanani.me/Download/20261126/8439c552bbd3969ab8b697802bb5f51422857083.torrent",
+      "size": 13958643712,
+      "pub": "2026-11-26T17:56:00",
+      "score": 520,
+      "quality": {
+        "resolution": "1080p"
+      },
+      "batch": true,
+      "episode_range": [
+        1,
+        12
+      ],
+      "page_url": ""
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "愚者之夜「フールナイト」Fool Night S01E01~12 1080p 日英雙語-多國字幕",
+      "magnet": "magnet:?xt=urn:btih:QQ44KUV32OLJVOFWS6ACXNPVCQRIK4ED&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "8439c552bbd3969ab8b697802bb5f51422857083",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 26 Nov 2026 17:56:58 +0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p"
+      },
+      "batch": true,
+      "episode_range": [
+        1,
+        12
+      ],
+      "page_url": ""
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "dmhy",
+      "mikan_cn"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

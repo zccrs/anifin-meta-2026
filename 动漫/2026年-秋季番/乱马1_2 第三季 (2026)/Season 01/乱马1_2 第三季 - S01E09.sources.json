@@ -8,11 +8,69 @@
   "season": 1,
   "episode": 9,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ranma 1/2 (2024) 3rd Season - 09 [1080p NF WEBRip HEVC AAC][MultiSub][BA462606]",
+      "magnet": "magnet:?xt=urn:btih:620fb90ea55b544b84555bc56b794b4c3670d20c&dn=%5BErai-raws%5D%20Ranma%201/2%20%282024%29%203rd%20Season%20-%2009%20%5B1080p%20NF%20WEBRip%20HEVC%20AAC%5D%5BMultiSub",
+      "infohash": "620fb90ea55b544b84555bc56b794b4c3670d20c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Nov 2026 18:39:00 -0000",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 9,
+      "page_url": ""
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ranma 1-2 2024 S03E09 Ryoga Come Home 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (Ranma 1/2 (2024) 3rd Season, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a3c565988786c2c6c19a41bea9ee75f8005271ca&dn=Ranma%201-2%202024%20S03E09%20Ryoga%20Come%20Home%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0%20H.264-VARYG%20%28",
+      "infohash": "a3c565988786c2c6c19a41bea9ee75f8005271ca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Nov 2026 17:06:08 -0000",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 9,
+      "page_url": ""
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ranma 1-2 2024 S03E09 Ryoga Come Home 1080p NF WEB-DL DUAL AAC2.0 H.264-VARYG (Ranma 1/2 (2024) 3rd Season, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2654e435fd45c7a004bd5c85f6a8c6c632bfc47a&dn=Ranma%201-2%202024%20S03E09%20Ryoga%20Come%20Home%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20H.264-VARYG%20%28R",
+      "infohash": "2654e435fd45c7a004bd5c85f6a8c6c632bfc47a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Nov 2026 17:04:14 -0000",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 9,
+      "page_url": ""
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "nyaa"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

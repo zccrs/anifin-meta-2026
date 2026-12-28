@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "work_id": "57d8a118bfa3",
-  "title": "黑色五叶草",
+  "title": "黑色五叶草 第一季",
   "year": "2026",
   "tmdb": "",
   "path": "动漫/2026年-秋季番/黑色五叶草 第二季 (2026)",
@@ -18,6 +18,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Wed, 25 Oct 2017 19:02:08 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/473486_10_Black_Clover_03_1080P_GB_MP4.html",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -34,6 +35,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Fri, 20 Oct 2017 20:38:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/473047_Black_Clover_03_720p.html",
       "score": 220,
       "quality": {
         "resolution": "720p",
@@ -51,6 +53,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Wed, 25 Oct 2017 19:01:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/473485_10_Black_Clover_03_720P_GB_MP4.html",
       "score": 200,
       "quality": {
         "resolution": "720p",
@@ -67,11 +70,21 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Tue, 17 Oct 2017 22:06:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/472815_BLACK_CLOVER_03_HDTVrip_1280X720_mp4.html",
       "score": 20,
       "quality": {
         "group": "追新番字幕组"
       },
       "episode": 3
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

@@ -10,54 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 龙珠超 比鲁斯 / Dragon Ball Super: Beerus - 11 [CR][1080P][CHT&EN][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370475.torrent",
-      "size": 0,
-      "pub": "Sun, 20 Dec 2026 08:02:16 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 龙珠超 比鲁斯 / Dragon Ball Super: Beerus - 11 [iQ][1080P][CHS&CHT&EN][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370469.torrent",
-      "size": 0,
-      "pub": "Sun, 20 Dec 2026 07:49:53 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 龙珠超 比鲁斯 / Dragon Ball Super: Beerus - 11 [AMZN][1080P][JP][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370459.torrent",
-      "size": 0,
-      "pub": "Sun, 20 Dec 2026 07:21:31 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 龙珠超：比鲁斯 / Dragon Ball Super: Beerus - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -83,7 +35,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

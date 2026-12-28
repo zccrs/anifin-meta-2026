@@ -10,34 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 魔法★探险家 / Magical Explorer - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261004/522d4945af3ee92d98c32c1926b32d0cdb07e861.torrent",
-      "size": 419220672,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 1
-    },
-    {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[LoliHouse] 魔法★探险家 / Magical Explorer - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:KIWUSRNPH3US3GGDFQMSNMZNBTNQP2DB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "magnet": "magnet:?xt=urn:btih:KIWUSRNPH3US3GGDFQMSNMZNBTNQP2DB",
       "infohash": "",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 04 Oct 2026 20:58:23 +0800",
+      "size": 419220480,
+      "pub": "2026-10-04T12:58:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728262_LoliHouse_Magical_Explorer_-_01_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -46,25 +27,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
-      },
-      "episode": 1
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 魔法★探险家 / MagicalExplorer Eroge no Yuujin Chara ni Tensei Shitakedo S01E01 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261004/941a1fbd06eab1a0e2967671b56586e872920865.torrent",
-      "size": 721420288,
-      "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
       },
       "episode": 1
     },
@@ -90,22 +52,23 @@
       "episode": 1
     },
     {
-      "source": "anibt",
+      "source": "dmhy",
       "season": 1,
-      "release_title": "[Nix-Raws] 魔法★探险家 / MagicalExplorer Eroge no Yuujin Chara ni Tensei Shitakedo S01E01 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:941a1fbd06eab1a0e2967671b56586e872920865&dn=%5BNix-Raws%5D%20MagicalExplorer%20Eroge%20no%20Yuujin%20Chara%20ni%20Tensei%20Shitakedo%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=721410519&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "release_title": "[LoliHouse] 魔法★探险家 / Magical Explorer - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:KIWUSRNPH3US3GGDFQMSNMZNBTNQP2DB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 721410519,
-      "pub": "1791123292240",
-      "page_url": "",
-      "score": 640,
+      "size": 1,
+      "pub": "Sun, 04 Oct 2026 20:58:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/728262_LoliHouse_Magical_Explorer_-_01_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "AVC",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
         "media": "WEB-DL",
         "subtitles": "中文",
-        "group": "Nix-Raws"
+        "group": "LoliHouse"
       },
       "episode": 1
     },
@@ -125,6 +88,26 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 魔法★探险家 / MagicalExplorer Eroge no Yuujin Chara ni Tensei Shitakedo S01E01 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:941a1fbd06eab1a0e2967671b56586e872920865",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 721420288,
+      "pub": "2026-10-04T14:14:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/941a1fbd06eab1a0e2967671b56586e872920865",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
       },
       "episode": 1
     },
@@ -163,6 +146,24 @@
         "group": "geckyzz"
       },
       "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔法★探險家 / Magical★Explorer - 01 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:343b52008db6990e9e28c710b70d9c1225ee57f4",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 756316160,
+      "pub": "2026-10-03T16:31:55.618Z",
+      "page_url": "https://bangumi.moe/torrent/6ac12dfb992853e4c9766cf5",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -170,8 +171,8 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "dmhy",
-      "mikan_cn"
+      "anime_garden",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

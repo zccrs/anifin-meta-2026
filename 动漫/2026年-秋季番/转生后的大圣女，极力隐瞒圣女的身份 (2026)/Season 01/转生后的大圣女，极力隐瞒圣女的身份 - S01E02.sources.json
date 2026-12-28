@@ -10,26 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 转生后的大圣女，极力隐瞒圣女的身份 / 转生了的大圣女，拼死隐瞒自己身为圣女的身份 / Daiseijo - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261005/6b5905ace89b04432db73244f294cf696c978153.torrent",
-      "size": 435893056,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 转生后的大圣女，极力隐瞒圣女的身份 / 转生了的大圣女，拼死隐瞒自己身为圣女的身份 / Daiseijo - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -38,26 +18,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Mon, 05 Oct 2026 21:23:59 +0800",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[LoliHouse] 转生后的大圣女，极力隐瞒圣女的身份 / 转生了的大圣女，拼死隐瞒自己身为圣女的身份 / Daiseijo - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/364546.torrent",
-      "size": 0,
-      "pub": "Mon, 05 Oct 2026 06:23:59 -0700",
+      "page_url": "http://share.dmhy.org/topics/view/728352_LoliHouse_Daiseijo_-_02_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -69,5 +30,14 @@
       },
       "episode": 2
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

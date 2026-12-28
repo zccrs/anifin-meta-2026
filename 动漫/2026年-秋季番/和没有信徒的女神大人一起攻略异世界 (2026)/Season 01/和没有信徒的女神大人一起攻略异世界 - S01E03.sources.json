@@ -10,26 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261026/cc5cd54bef87a83a1833bafcce55383feaa40977.torrent",
-      "size": 555850112,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 3
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -38,6 +18,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Mon, 26 Oct 2026 00:22:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/729696_LoliHouse_Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -48,24 +29,15 @@
         "group": "LoliHouse"
       },
       "episode": 3
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  和没有信徒的女神大人一起攻略异世界 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261025/9ede536dc90834f86750f72102c366491d9a88c2.torrent",
-      "size": 449314816,
-      "pub": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 3
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

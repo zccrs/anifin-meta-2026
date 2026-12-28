@@ -29,6 +29,25 @@
       "episode": 1
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 小狸貓和小狐狸 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:CPE7TEOTAJFHOPTZPJG6SQOUY5OTSER7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 16777216,
+      "pub": "2026-10-04T00:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728223_ANi_-_01_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Gecko] Tanuki and Kitsune - S01E01 (タヌキとキツネ; Tanuki to Kitsune (TV)) [YTB.WEB-DL 1080P AVC, Opus][427ABB35]",
@@ -81,48 +100,12 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 小狸猫与小狐狸 / Tanuki to Kitsune - 01 [YT][1080P][EN][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/364761.torrent",
-      "size": 0,
-      "pub": "Thu, 08 Oct 2026 17:54:38 -0700",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 1
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] 小狸貓和小狐狸 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:CPE7TEOTAJFHOPTZPJG6SQOUY5OTSER7",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 16777216,
-      "pub": "2026-10-04T00:30:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/728223_ANi_-_01_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden"
     ],

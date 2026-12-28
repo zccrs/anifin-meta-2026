@@ -10,61 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 萤火虫的出嫁 / 萤火虫的出嫁 / ホタルの嫁入り / Hotaru no Yomeiri S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261219/ea148d77b6c45a84bf5302ef99ab55059f5f40ac.torrent",
-      "size": 933861760,
-      "pub": "2026-12-19T00:06:24.228761",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Hotaru no Yomeiri /  萤火虫的出嫁 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261219/b3069f7b78d52c2ad6fbcb7ee924d1704abf4fa6.torrent",
-      "size": 325373120,
-      "pub": "2026-12-19T00:01:04.52547",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ANi] Hotaru no Yomeiri /  螢火蟲的出嫁 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370301.torrent",
-      "size": 325324800,
-      "pub": "Fri, 18 Dec 2026 08:00:56 -0800",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 萤火虫的出嫁 / Hotaru no Yomeiri - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -90,9 +35,7 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
-      "dmhy",
-      "mikan_cn"
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

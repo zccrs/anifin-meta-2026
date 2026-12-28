@@ -10,6 +10,46 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 战斗之魂［Re］绝界之空 / バトルスピリッツ［Re］绝界の空 / Battle Spirits Re Zekkai no Sora S01E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:1e0b4333866227ee7e6101efa2bf2c3f12bdf9c6",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 920019968,
+      "pub": "2026-12-25T04:35:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/1e0b4333866227ee7e6101efa2bf2c3f12bdf9c6",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 战斗之魂［Re］绝界之空 / バトルスピリッツ［Re］絶界の空 / Battle Spirits Re Zekkai no Sora S01E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:1e0b4333866227ee7e6101efa2bf2c3f12bdf9c6&dn=%5BNix-Raws%5D%20Battle%20Spirits%20Re%20Zekkai%20no%20Sora%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=920001277&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 920001277,
+      "pub": "1798173309162",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ANi] Battle Spirits 絕界之空 [9] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -48,24 +88,6 @@
       "episode": 9
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E09 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re] Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][B76BDA3C]",
-      "magnet": "magnet:?xt=urn:btih:afa6ca4cf2a885ffa08b5c157900fa9eaabdd998&dn=%5BGecko%5D%20Battle%20Spirits%20%5BRe%5D%20ZEKKAI%20NO%20KU%20-%20S01E09%20%28Battle%20Spirits%20%5BRe%5D%20%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA%3B%20Bat",
-      "infohash": "afa6ca4cf2a885ffa08b5c157900fa9eaabdd998",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 02 Dec 2026 03:59:17 -0000",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
-      },
-      "episode": 9
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[黒ネズミたち] Battle Spirits [Re] 絕界之空 / Battle Spirits [Re]: Zekkai no Kuu - 09 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -82,43 +104,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] Battle Spirits [Re] 絕界之空 / Battle Spirits [Re]: Zekkai no Kuu - 09 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "magnet:?xt=urn:btih:50879433c3856505061cfafa847ad594f766e9a3&dn=%5BDynamis+One%5D+Battle+Spirits+%5BRe%5D%3A+Zekkai+no+Kuu+-+09+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B923EDAEE%5D.mp4&xl=620561133&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 620561133,
-      "pub": "1796135465295",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] Battle Spirits 絕界之空 [9] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:TBEOOP5GQYUU4D4XO5CQZAIBBKSEZJAZ",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 620547072,
-      "pub": "2026-12-01T14:31:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/731949_ANi_Battle_Spirits_9_-_Re_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 9
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -126,8 +111,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "anime_garden",
-      "nyaa"
+      "anime_garden"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

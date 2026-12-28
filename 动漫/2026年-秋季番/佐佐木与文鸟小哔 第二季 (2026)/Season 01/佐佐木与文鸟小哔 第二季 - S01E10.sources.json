@@ -30,6 +30,26 @@
       "episode": 10
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 佐佐木与文鸟小哔 Season 2 / 佐佐木与文鸟小哔 Season 2 / 佐々木とピーちゃん シーズン２ / Sasaki to Pii chan S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:dd9d7540f005da47bf83cf46499f7f3bfa1d2ac5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 943822848,
+      "pub": "2026-12-09T13:04:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/dd9d7540f005da47bf83cf46499f7f3bfa1d2ac5",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Nix-Raws] 佐佐木与文鸟小哔 Season 2 / 佐佐木與文鳥小嗶 Season 2 / 佐々木とピーちゃん シーズン２ / Sasaki to Pii chan S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -55,6 +75,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "anime_garden",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

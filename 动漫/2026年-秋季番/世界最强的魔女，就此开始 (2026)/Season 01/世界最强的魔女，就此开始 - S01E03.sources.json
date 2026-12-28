@@ -10,26 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[三明治摆烂组&LoliHouse] 世界最强的魔女，就此开始 / 世界最强魔女，始动 / Sekai Saikyou no Majo, Hajimemashita - 03 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261027/893e3c55abe968a8ef51ac34966a218c44bb7de5.torrent",
-      "size": 498702752,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "三明治摆烂组&LoliHouse"
-      },
-      "episode": 3
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[三明治摆烂组&LoliHouse] 世界最强的魔女，就此开始 / 世界最强魔女，始动 / Sekai Saikyou no Majo, Hajimemashita - 03 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -38,6 +18,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Tue, 27 Oct 2026 20:06:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/729819_LoliHouse_Sekai_Saikyou_no_Majo_Hajimemashita_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -48,25 +29,15 @@
         "group": "三明治摆烂组&LoliHouse"
       },
       "episode": 3
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 世界最强的魔女，就此开始 / 世界最强の魔女、始めました / Sekai Saikyou no Majo Hajimemashita S01E03 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261021/33b290b157754e11d3a845b027a52ec6a7f92714.torrent",
-      "size": 950953600,
-      "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 3
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

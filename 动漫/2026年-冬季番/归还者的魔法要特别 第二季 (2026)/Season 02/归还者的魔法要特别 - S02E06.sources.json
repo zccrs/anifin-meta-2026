@@ -10,6 +10,26 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[Nix-Raws] 重生者的魔法一定要特别 第二季 / 帰還者の魔法は特別です 第2期 / Kikansha no Mahou wa Tokubetsu desu S02E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:6448c132780503bd39a008a8145538e142df786c&dn=%5BNix-Raws%5D%20Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1234023947&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1234023947,
+      "pub": "1794417467879",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
+    },
+    {
       "source": "mikan_cn",
       "season": 2,
       "release_title": "[Nix-Raws] 重生者的魔法一定要特别 第二季 / 帰还者の魔法は特别です 第2期 / Kikansha no Mahou wa Tokubetsu desu S02E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -28,12 +48,34 @@
         "group": "Nix-Raws"
       },
       "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[Nix-Raws] 重生者的魔法一定要特别 第二季 / 帰还者の魔法は特别です 第2期 / Kikansha no Mahou wa Tokubetsu desu S02E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:6448c132780503bd39a008a8145538e142df786c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1181115392,
+      "pub": "2026-11-11T17:17:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/6448c132780503bd39a008a8145538e142df786c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

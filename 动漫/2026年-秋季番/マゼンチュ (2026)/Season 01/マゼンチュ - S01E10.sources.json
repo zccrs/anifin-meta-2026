@@ -10,14 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
+      "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] マゼンチュ / Mazenchu - 10 [AMZN][1080P][RAW][MKV]",
-      "magnet": "",
+      "magnet": "magnet:?xt=urn:btih:9d6fa6da6451040f3adcf5e17c255adf0a104430&dn=Mazenchu.S01E10.1080p.AMZN.WEB-DL.JPN.DDP2.0.H.264-ToonsHub.mkv&xl=41106794&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2F0F4BF4DD_17969148994.mkv",
       "infohash": "",
-      "torrent_url": "https://acg.rip/t/369686.torrent",
-      "size": 0,
-      "pub": "Thu, 10 Dec 2026 07:01:50 -0800",
+      "torrent_url": "",
+      "size": 41106794,
+      "pub": "1796914908521",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -30,7 +31,7 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip"
+      "anibt"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

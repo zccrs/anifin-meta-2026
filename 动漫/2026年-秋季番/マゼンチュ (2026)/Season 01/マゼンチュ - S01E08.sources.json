@@ -10,14 +10,34 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Gecko] Mazenchu - S01E08 (マゼンチュ) [TVER.WEB-DL 1080P AVC, AAC][332C4017]",
+      "magnet": "magnet:?xt=urn:btih:0be636727f64352843ac57c3382bfc0d35a29d17&dn=%5BGecko%5D+Mazenchu+-+S01E08+%5BTVER.WEB-DL+1080P+AVC%2C+AAC%5D%5B332C4017%5D.mkv&xl=37885033&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=https%3A%2F%2Ftracker.anirena.com%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.anirena.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=wss%3A%2F%2Ftracker.btorrent.xyz%3A443&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Ff%2FbXfQ9uaEmt-hwbae2vJpjU6fTEPIfL0j6df8a6nUXYdUdql0CGpzQjcYY3gNHK8gcW2h0soe6YnLXyvrCG39OoOxwkRz_5q58Ifer-q7lAX-m2WwPgwrKDcslm16CgDFFi3zi4tJF-bQXz34yl1twl53Dk6PqReKJ64mpPFwsznBFkyP3GQ&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fd%2FQHn-a5fBcHUxIu8iTI-ImQS5zZjVhSnii12KAZjDip37r4cj&ws=https%3A%2F%2Ftmpfiles.org%2Fdl%2F1795573566.f193b411a0790ce5%2FwqA3aKHwvQ7A%2Fgeckomazenchu-s01e08tver.web-dl1080pavcaac332c4017.mkv&ws=http%3A%2F%2Ftmpfiles.org%2Fdl%2F1795573566.f193b411a0790ce5%2FwqA3aKHwvQ7A%2Fgeckomazenchu-s01e08tver.web-dl1080pavcaac332c4017.mkv",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 37885033,
+      "pub": "1795573283025",
+      "page_url": "",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] マゼンチュ / Mazenchu - 08 [AMZN][1080P][RAW][MKV]",
-      "magnet": "",
+      "magnet": "magnet:?xt=urn:btih:e5d57447349e43940c8b96f9807e9d088cd71899&dn=Mazenchu.S01E08.1080p.AMZN.WEB-DL.JPN.DDP2.0.H.264-ToonsHub.mkv&xl=35719503&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2F02B5DB1A_17957052922.mkv",
       "infohash": "",
-      "torrent_url": "https://acg.rip/t/368558.torrent",
-      "size": 0,
-      "pub": "Thu, 26 Nov 2026 07:02:04 -0800",
+      "torrent_url": "",
+      "size": 35719503,
+      "pub": "1795705298985",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -25,5 +45,14 @@
       },
       "episode": 8
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

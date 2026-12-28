@@ -29,25 +29,6 @@
       "episode": 6
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[GM-Team][国漫][一斩苍穹][GuAn][2026][06][GB][4K HEVC 10Bit]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/361990.torrent",
-      "size": 0,
-      "pub": "Sat, 29 Aug 2026 18:46:09 +0000",
-      "page_url": "https://acg.rip/t/361990",
-      "score": 1185,
-      "quality": {
-        "resolution": "2160p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "GM-Team"
-      },
-      "episode": 6
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Shridhuu][4K] GuAn - 一斩苍穹 (Yi Zhan Cangqiong) - EP06",
@@ -63,13 +44,29 @@
         "group": "Shridhuu"
       },
       "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Shridhuu][4K HBR] GuAn - 一斩苍穹 (Yi Zhan Cangqiong) - EP06",
+      "magnet": "magnet:?xt=urn:btih:79a3a7f921863469711f256b6d54ef4809e554cd&dn=%5BShridhuu%5D%5B4K%20HBR%5D%20GuAn%20-%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20%28Yi%20Zhan%20Cangqiong%29%20-%20EP06",
+      "infohash": "79a3a7f921863469711f256b6d54ef4809e554cd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 27 Aug 2026 11:43:20 -0000",
+      "page_url": "https://nyaa.si/download/2152081.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Shridhuu"
+      },
+      "episode": 6
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "dmhy",
       "nyaa"
     ],

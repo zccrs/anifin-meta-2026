@@ -28,24 +28,6 @@
       "episode": 24
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[GM-Team][国漫][择日飞升][A Good Day to Ascend][2026][24][HEVC][GB][4K]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/369821.torrent",
-      "size": 0,
-      "pub": "Sat, 12 Dec 2026 03:32:31 +0000",
-      "page_url": "https://acg.rip/t/369821",
-      "score": 1025,
-      "quality": {
-        "resolution": "2160p",
-        "video_codec": "HEVC",
-        "group": "GM-Team"
-      },
-      "episode": 24
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Shridhuu][1080p] A Good Day to Ascend / 择日飞升 / Zeri Feisheng - S01E24",
@@ -67,7 +49,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "dmhy",
       "nyaa"
     ],

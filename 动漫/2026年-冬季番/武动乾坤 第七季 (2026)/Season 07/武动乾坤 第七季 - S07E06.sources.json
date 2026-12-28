@@ -28,24 +28,6 @@
       "episode": 6
     },
     {
-      "source": "acg_rip",
-      "season": 7,
-      "release_title": "[GM-Team][国漫][武动乾坤 第7季][Martial Universe 7th Season][2026][06][HEVC][GB][4K]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370538.torrent",
-      "size": 0,
-      "pub": "Mon, 21 Dec 2026 16:49:33 +0000",
-      "page_url": "https://acg.rip/t/370538",
-      "score": 1025,
-      "quality": {
-        "resolution": "2160p",
-        "video_codec": "HEVC",
-        "group": "GM-Team"
-      },
-      "episode": 6
-    },
-    {
       "source": "dmhy",
       "season": 7,
       "release_title": "[GM-Team][国漫][武动乾坤 第7季][Martial Universe 7th Season][2026][06][AVC][GB][1080P]",
@@ -68,7 +50,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

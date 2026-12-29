@@ -90,25 +90,6 @@
       "episode": 8
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 08 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261123/1ade7c8f48def7f854de42d513219c3c5564bd6c.torrent",
-      "size": 494193856,
-      "pub": "2026-11-23T20:51:43.988931",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "NEST"
-      },
-      "episode": 8
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 08 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
@@ -149,25 +130,6 @@
       "episode": 8
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 08 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/368369.torrent",
-      "size": 494182400,
-      "pub": "Mon, 23 Nov 2026 04:51:44 -0800",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "NEST"
-      },
-      "episode": 8
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[TV版&完全无修版] 与暗黑召唤师秘密恋爱中 - 08 [简／繁] (1080p H.264 AAC SRTx2) {ダークサモナーとデキている | I'm Dating a Dark Summoner | 黑暗召唤师在地下恋爱中}",
@@ -177,24 +139,6 @@
       "size": 928692305,
       "pub": "2026/11/26 02:06",
       "page_url": "https://mikanani.me/Home/Episode/a1096b82b4b25dda0100ca9d4c783f8fecef6321",
-      "score": 570,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "subtitles": "中文",
-        "group": "TV版&完全无修版"
-      },
-      "episode": 8
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[TV版&完全无修版] 与暗黑召唤师秘密恋爱中 - 08 [简／繁] (1080p H.264 AAC SRTx2) {ダークサモナーとデキている | I'm Dating a Dark Summoner | 黑暗召唤师在地下恋爱中}",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261126/a1096b82b4b25dda0100ca9d4c783f8fecef6321.torrent",
-      "size": 928692288,
-      "pub": "2026-11-26T02:06:04.921",
       "score": 570,
       "quality": {
         "resolution": "1080p",
@@ -346,8 +290,9 @@
       "quality": {
         "subtitles": "中文",
         "platform": "bilibili",
+        "group": "B站",
         "up": "夏日幻听MCE",
-        "play": 22517,
+        "play": 22523,
         "duration_ms": 1065000
       },
       "episode": 8,
@@ -362,7 +307,7 @@
         "long_title": "",
         "duration_ms": 1065000,
         "author": "夏日幻听MCE",
-        "play": 22517
+        "play": 22523
       }
     }
   ],
@@ -370,7 +315,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "bilibili",

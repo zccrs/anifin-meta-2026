@@ -181,24 +181,6 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  魔法少女育成计划 restart - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261222/5273d206123bf461e1606c9516a6f503c4e2abd4.torrent",
-      "size": 411461216,
-      "pub": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 12
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[ANi] 魔法少女育成計畫 restart - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -347,23 +329,6 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 魔法少女育成计划 restart / Mahou Shoujo Ikusei Keikaku: Restart - 12 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261222/985b8203c894dc3817e6a02bc96292467a52466b.torrent",
-      "size": 411251520,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 魔法少女育成计划 restart / Mahou Shoujo Ikusei Keikaku: Restart - 12 (Baha 1920x1080 AVC AAC MP4)",
       "magnet": "magnet:?xt=urn:btih:985b8203c894dc3817e6a02bc96292467a52466b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -375,22 +340,6 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
-      },
-      "episode": 12
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 魔法少女育成计划 restart / Magical Girl Raising Project Restart - 12 [AMZN][1080P][CHS&CHT&EN][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370548.torrent",
-      "size": 0,
-      "pub": "Mon, 21 Dec 2026 10:04:38 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
       },
       "episode": 12
     },
@@ -407,10 +356,10 @@
       "score": 70,
       "quality": {
         "subtitles": "中文",
-        "group": "最终回",
+        "group": "B站",
         "platform": "bilibili",
         "up": "夏日幻听MCE",
-        "play": 36634,
+        "play": 36664,
         "duration_ms": 1431000
       },
       "episode": 12,
@@ -425,7 +374,7 @@
         "long_title": "",
         "duration_ms": 1431000,
         "author": "夏日幻听MCE",
-        "play": 36634
+        "play": 36664
       }
     }
   ],
@@ -433,7 +382,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "bilibili",

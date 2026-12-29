@@ -10,41 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K简中】暗机 DARK MACHINE 第4话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1ACxm6zE5R",
-      "score": 1070,
-      "quality": {
-        "resolution": "2160p",
-        "subtitles": "中文",
-        "group": "4K简中",
-        "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 238,
-        "duration_ms": 2278000
-      },
-      "episode": 4,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 4,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1ACxm6zE5R",
-        "title": "【4K简中】暗机 DARK MACHINE 第4话",
-        "long_title": "",
-        "duration_ms": 2278000,
-        "author": "樱眠未醒",
-        "play": 238
-      }
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -54,26 +19,6 @@
       "size": 738620793,
       "pub": "1793793248981",
       "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 4
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261104/2823e8acc35545d6a636ae80a6b3f517bb6c1fa2.torrent",
-      "size": 738616960,
-      "pub": "",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -136,26 +81,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Wed, 04 Nov 2026 19:53:16 +0800",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 4
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/366899.torrent",
-      "size": 0,
-      "pub": "Wed, 04 Nov 2026 03:53:16 -0800",
+      "page_url": "http://share.dmhy.org/topics/view/730279_LoliHouse_DARK_MACHINE_DARK_MACHINE_THE_ANIMATION_-_04_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -323,10 +249,8 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
-      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

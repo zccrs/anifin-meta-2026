@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K超清/第10话】乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1xsCFzME9a",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "4K超清/第10话",
-        "platform": "bilibili",
-        "up": "晓月の诗",
-        "play": 24697,
-        "duration_ms": 1868000
-      },
-      "episode": 10,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 10,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1xsCFzME9a",
-        "title": "【4K超清/第10话】乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
-        "long_title": "",
-        "duration_ms": 1868000,
-        "author": "晓月の诗",
-        "play": 24697
-      }
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[三明治摆烂组&LoliHouse] 乱世千金倪亚·利斯顿转生为娇弱千金的弑神武人华丽无双录 / Kyouran Reijou Nia Liston - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -95,26 +61,6 @@
       "size": 525746614,
       "pub": "1796962182119",
       "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "三明治摆烂组&LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[三明治摆烂组&LoliHouse] 乱世千金倪亚·利斯顿转生为娇弱千金的弑神武人华丽无双录 / Kyouran Reijou Nia Liston - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:RT4FFLLML4OY3QWN25MNS65CLE3K32DX&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
-      "infohash": "8cf852ad6c5f1d8dc2cdd758d97ba25936ade877",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Fri, 11 Dec 2026 11:38:05 +0800",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -190,26 +136,6 @@
       "episode": 10
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia Liston - 10 [B-Intl WEB-DL 1080P AVC 8Bit AAC MKV][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/369655.torrent",
-      "size": 279363584,
-      "pub": "Wed, 09 Dec 2026 10:08:15 -0800",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 8,
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Prejudice-Studio"
-      },
-      "episode": 10
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia Liston - 10 [B-Intl WEB-DL 1080P AVC 8Bit AAC MKV][简繁内封]",
@@ -219,26 +145,6 @@
       "size": 279340646,
       "pub": "2026/12/10 02:08",
       "page_url": "https://mikanani.me/Home/Episode/c1e0631ddc8029423053af3778919a5cd56500d3",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 8,
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Prejudice-Studio"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Prejudice-Studio] 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录 Kyouran Reijou Nia Liston - 10 [B-Intl WEB-DL 1080P AVC 8Bit AAC MKV][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261210/c1e0631ddc8029423053af3778919a5cd56500d3.torrent",
-      "size": 279340640,
-      "pub": "2026-12-10T02:08:14.989482",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -564,13 +470,46 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K超清/第10话】乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1xsCFzME9a",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 24701,
+        "duration_ms": 1868000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1xsCFzME9a",
+        "title": "【4K超清/第10话】乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
+        "long_title": "",
+        "duration_ms": 1868000,
+        "author": "晓月の诗",
+        "play": 24701
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "bilibili",

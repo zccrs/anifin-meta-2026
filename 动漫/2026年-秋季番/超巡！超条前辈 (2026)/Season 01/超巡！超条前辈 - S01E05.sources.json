@@ -10,14 +10,14 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E05 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:e6f0bf914aab80894a72aa1412e9a646c0371752",
+      "magnet": "magnet:?xt=urn:btih:e6f0bf914aab80894a72aa1412e9a646c0371752&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 905969664,
-      "pub": "2026-12-23T13:28:00.000Z",
+      "pub": "2026/12/23 21:28",
       "page_url": "https://mikanani.me/Home/Episode/e6f0bf914aab80894a72aa1412e9a646c0371752",
       "score": 640,
       "quality": {
@@ -30,14 +30,14 @@
       "episode": 5
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E05 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:e6f0bf914aab80894a72aa1412e9a646c0371752&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:e6f0bf914aab80894a72aa1412e9a646c0371752",
       "infohash": "",
       "torrent_url": "",
       "size": 905969664,
-      "pub": "2026/12/23 21:28",
+      "pub": "2026-12-23T13:28:00.000Z",
       "page_url": "https://mikanani.me/Home/Episode/e6f0bf914aab80894a72aa1412e9a646c0371752",
       "score": 640,
       "quality": {
@@ -89,42 +89,6 @@
       "episode": 5
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超條前輩 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/366855.torrent",
-      "size": 397032448,
-      "pub": "Tue, 03 Nov 2026 06:31:46 -0800",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 5
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261103/07bae01b040017a5157fe50e1d6115c11df148d7.torrent",
-      "size": 396990880,
-      "pub": "2026-11-03T22:31:51.082745",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 5
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -153,24 +117,6 @@
       "size": 396990464,
       "pub": "2026-11-03T14:31:00.000Z",
       "page_url": "https://share.dmhy.org/topics/view/730247_ANi_Super_Psychic_Policeman_Chojo_-_05_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 5
-    },
-    {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超條前輩 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:A65OAGYEAAL2KFL74UHB2YIVYEO7CSGX&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
-      "infohash": "07bae01b040017a5157fe50e1d6115c11df148d7",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Tue, 03 Nov 2026 22:31:44 +0800",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -366,10 +312,8 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
-      "dmhy",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

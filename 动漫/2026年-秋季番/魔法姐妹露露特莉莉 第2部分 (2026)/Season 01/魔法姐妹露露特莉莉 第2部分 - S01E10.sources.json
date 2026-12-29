@@ -55,24 +55,6 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Billion Meta Lab] 魔法姐妹露露莉莉 Mahou no Shimai Rurutto Riryi [10][1080P][HEVC-10bit][CHS&CHT&JP][检索：魔法姐妹露露特莉莉]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260609/8a1714257bf84c38b7bfd7a885b82f6cf14f17b8.torrent",
-      "size": 445225376,
-      "pub": "",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "Billion Meta Lab"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Billion Meta Lab] 魔法姐妹露露莉莉 Mahou no Shimai Rurutto Riryi [10][1080P][HEVC-10bit][CHS&CHT&JP][检索：魔法姐妹露露特莉莉]",
       "magnet": "magnet:?xt=urn:btih:8a1714257bf84c38b7bfd7a885b82f6cf14f17b8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -97,6 +79,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Tue, 09 Jun 2026 22:24:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/720613_Billion_Meta_Lab_Mahou_no_Shimai_Rurutto_Riryi_10_1080P_HEVC-10bit_CHS_CHT_JP.html",
       "score": 685,
       "quality": {
         "resolution": "1080p",
@@ -215,22 +198,6 @@
       "episode": 10
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Billion Meta Lab] 魔法姐妹露露莉莉 Mahou no Shimai Rurutto Riryi [10][1080P][CHS&JPN][检索：魔法姐妹露露特莉莉]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260609/5d9f1bff9139affa3e14165a62a28603e93f839c.torrent",
-      "size": 527853152,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Billion Meta Lab"
-      },
-      "episode": 10
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Billion Meta Lab] 魔法姊妹露露莉莉 Mahou no Shimai Rurutto Riryi [10][1080P][CHT&JPN][檢索：魔法姊妹露露特莉莉]",
@@ -310,44 +277,13 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Tue, 09 Jun 2026 22:23:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/720611_Billion_Meta_Lab_Mahou_no_Shimai_Rurutto_Riryi_10_1080P_CHS_JPN.html",
       "score": 500,
       "quality": {
         "resolution": "1080p",
         "group": "Billion Meta Lab"
       },
       "episode": 10
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "魔法姐妹露露特莉莉 第2部分 第10话 镜子的对面",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1vxCgz7E4P",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "up": "草莓大福不吐皮",
-        "play": 459,
-        "duration_ms": 1903000
-      },
-      "episode": 10,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 10,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1vxCgz7E4P",
-        "title": "魔法姐妹露露特莉莉 第2部分 第10话 镜子的对面",
-        "long_title": "",
-        "duration_ms": 1903000,
-        "author": "草莓大福不吐皮",
-        "play": 459
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -356,7 +292,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

@@ -30,25 +30,6 @@
       "episode": 11
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 来自远方 / 来自远方 / 彼方から / From Far Away S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261214/18dcfc3ca94f848a042a327bb37a5f45731841eb.torrent",
-      "size": 922012864,
-      "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 来自远方 / 来自远方 / 彼方から / From Far Away S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -98,24 +79,6 @@
       "size": 415389493,
       "pub": "1797177650554",
       "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Kanata Kara /  来自远方 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261214/ba1a294fed2a033a6e67be1d9e3563fea19c1b2e.torrent",
-      "size": 415340960,
-      "pub": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -227,23 +190,6 @@
       "size": 921955958,
       "pub": "1797177737645",
       "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 11 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261214/94d2ebd1a2d16d6e4c370dbabaa06ae38a1eb382.torrent",
-      "size": 921908032,
-      "pub": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -391,6 +337,7 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "KAYGEZ",
         "play": 5904,
         "duration_ms": 1663000

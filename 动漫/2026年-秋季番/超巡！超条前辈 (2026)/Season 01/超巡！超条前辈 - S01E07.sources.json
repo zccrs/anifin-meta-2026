@@ -50,25 +50,6 @@
       "episode": 7
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E07 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261117/6c3b4f4346a4998714c5b683a28602334e67c31e.torrent",
-      "size": 930191744,
-      "pub": "2026-11-17T22:33:31.870614",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 7
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E07 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -108,24 +89,6 @@
       "episode": 7
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超條前輩 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/367931.torrent",
-      "size": 372582400,
-      "pub": "Tue, 17 Nov 2026 06:31:36 -0800",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -135,24 +98,6 @@
       "size": 372559052,
       "pub": "2026/11/17 22:31",
       "page_url": "https://mikanani.me/Home/Episode/ab1088a67a2f17f5854ea1cfaebeb70f43339ad6",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261117/ab1088a67a2f17f5854ea1cfaebeb70f43339ad6.torrent",
-      "size": 372559040,
-      "pub": "2026-11-17T22:31:41.264665",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -361,15 +306,48 @@
         "group": "黒ネズミたち"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『超巡 超条前辈』第7话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1dYs66uE1k",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "KAYGEZ",
+        "play": 19668,
+        "duration_ms": 1653000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1dYs66uE1k",
+        "title": "『超巡 超条前辈』第7话",
+        "long_title": "",
+        "duration_ms": 1653000,
+        "author": "KAYGEZ",
+        "play": 19668
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

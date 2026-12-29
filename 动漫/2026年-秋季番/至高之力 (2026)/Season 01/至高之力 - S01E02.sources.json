@@ -31,26 +31,6 @@
       "episode": 2
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 至高之力 / VERTEX FORCE - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261011/8ef8eb3a9a14f877717cb96b3ad1025b1143d2fa.torrent",
-      "size": 991218880,
-      "pub": "2026-10-11T02:07:00",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] 至高之力 / VERTEX FORCE - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -102,25 +82,6 @@
       "size": 1395864371,
       "pub": "2026/10/11 00:04",
       "page_url": "https://mikanani.me/Home/Episode/fd19a1186452206b84682695f356220561588899",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 至高之力 / 至高之力 / バーテックスフォース / VERTEX FORCE S01E02 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261011/fd19a1186452206b84682695f356220561588899.torrent",
-      "size": 1395864320,
-      "pub": "2026-10-11T00:04:31.376759",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -191,43 +152,6 @@
       "episode": 2
     },
     {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] VERTEX FORCE / 至高之力 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:EOE64BE27QL7OTFVAVXI7LZV6BBD2PZU",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 678428672,
-      "pub": "2026-10-12T18:23:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/728773_ANi_VERTEX_FORCE_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] VERTEX FORCE /  至高之力 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261011/2389ee049afc17f74cb5056e8faf35f0423d3f34.torrent",
-      "size": 678428672,
-      "pub": "2026-10-11T00:01:06.256558",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 2
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] VERTEX FORCE /  至高之力 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -237,6 +161,25 @@
       "size": 678428672,
       "pub": "2026/10/11 00:01",
       "page_url": "https://mikanani.me/Home/Episode/2389ee049afc17f74cb5056e8faf35f0423d3f34",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] VERTEX FORCE / 至高之力 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:EOE64BE27QL7OTFVAVXI7LZV6BBD2PZU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 678428672,
+      "pub": "2026-10-12T18:23:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728773_ANi_VERTEX_FORCE_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",

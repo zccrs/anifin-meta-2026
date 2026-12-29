@@ -90,25 +90,6 @@
       "episode": 7
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 07 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/367866.torrent",
-      "size": 494761984,
-      "pub": "Mon, 16 Nov 2026 04:51:03 -0800",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "NEST"
-      },
-      "episode": 7
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 07 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
@@ -118,25 +99,6 @@
       "size": 494718156,
       "pub": "2026/11/16 20:51",
       "page_url": "https://mikanani.me/Home/Episode/7b86c14b857d09ba938c8eb0b4583d21bac988dd",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "NEST"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 07 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261116/7b86c14b857d09ba938c8eb0b4583d21bac988dd.torrent",
-      "size": 494718144,
-      "pub": "2026-11-16T20:51:03.115499",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -177,24 +139,6 @@
       "size": 720350740,
       "pub": "2026/11/16 05:24",
       "page_url": "https://mikanani.me/Home/Episode/cc65bd699ae1cb9f63858ec67aadfa578de97af0",
-      "score": 570,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "subtitles": "中文",
-        "group": "完全无修版"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[完全无修版] 与暗黑召唤师秘密恋爱中 - 07 [简／繁] (1080p H.264 AAC2.0+DDP2.0 SRTx2) {ダークサモナーとデキている | I'm Dating a Dark Summoner | 黑暗召唤师在地下恋爱中}",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261116/cc65bd699ae1cb9f63858ec67aadfa578de97af0.torrent",
-      "size": 720350720,
-      "pub": "2026-11-16T05:24:52.41",
       "score": 570,
       "quality": {
         "resolution": "1080p",
@@ -331,15 +275,49 @@
         "group": "黒ネズミたち"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『黑暗召唤师在地下恋爱中』第7话【中文字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1QGsW6UEpi",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "夏日幻听MCE",
+        "play": 31262,
+        "duration_ms": 787000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1QGsW6UEpi",
+        "title": "『黑暗召唤师在地下恋爱中』第7话【中文字幕】",
+        "long_title": "",
+        "duration_ms": 787000,
+        "author": "夏日幻听MCE",
+        "play": 31262
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -52,26 +52,6 @@
       "episode": 8
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 罗梅莉亚战记 / Romelia Senki - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261122/c90aa8547c8ee7a4b5e408901376c14d3bc47d52.torrent",
-      "size": 489580128,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 8
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 罗梅莉亚战记 / Romelia Senki - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -101,26 +81,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Sun, 22 Nov 2026 00:29:54 +0800",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 8
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[LoliHouse] 罗梅莉亚战记 / Romelia Senki - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/368216.torrent",
-      "size": 0,
-      "pub": "Sat, 21 Nov 2026 08:29:54 -0800",
+      "page_url": "http://share.dmhy.org/topics/view/731326_LoliHouse_Romelia_Senki_-_08_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -283,15 +244,48 @@
         "group": "ToonsHub"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『罗梅莉亚战记』第8话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1LiyezQEWc",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "KAYGEZ",
+        "play": 52962,
+        "duration_ms": 1665000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1LiyezQEWc",
+        "title": "『罗梅莉亚战记』第8话",
+        "long_title": "",
+        "duration_ms": 1665000,
+        "author": "KAYGEZ",
+        "play": 52962
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

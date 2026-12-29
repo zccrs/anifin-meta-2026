@@ -46,45 +46,12 @@
         "group": "GM-Team"
       },
       "episode": 22
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "一斩苍穹第22集剧情解析，剧情反转，雷帝的真实目的到底是什么？",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1qBCXzuEYw",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "up": "国漫社三金",
-        "play": 12599,
-        "duration_ms": 153000
-      },
-      "episode": 22,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 22,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1qBCXzuEYw",
-        "title": "一斩苍穹第22集剧情解析，剧情反转，雷帝的真实目的到底是什么？",
-        "long_title": "",
-        "duration_ms": 153000,
-        "author": "国漫社三金",
-        "play": 12599
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili",
       "dmhy",
       "nyaa"
     ],

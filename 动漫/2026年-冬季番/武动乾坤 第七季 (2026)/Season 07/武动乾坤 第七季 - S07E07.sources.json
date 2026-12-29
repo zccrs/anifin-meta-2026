@@ -30,6 +30,24 @@
     {
       "source": "nyaa",
       "season": 7,
+      "release_title": "[GM-Team][国漫][武动乾坤 第7季][Martial Universe 7th Season][2026][07][HEVC][GB][4K]",
+      "magnet": "magnet:?xt=urn:btih:07c239161bb24cbacd990b6a6d1437f4cef516d2&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%20%E7%AC%AC7%E5%AD%A3%5D%5BMartial%20Universe%207th%20Season%5D%5B2026%5D%5B07%5D%5BHEVC%5D%5BGB%5D%5B4K%5D",
+      "infohash": "07c239161bb24cbacd990b6a6d1437f4cef516d2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 27 Dec 2026 02:50:27 -0000",
+      "page_url": "https://nyaa.si/download/2201492.torrent",
+      "score": 1025,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "group": "GM-Team"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 7,
       "release_title": "[DONGHUA CENTRAL] Martial Universe - 武动乾坤 (Wu Dong Qian Kun) - 07 [4K HEVC 8bit AAC]",
       "magnet": "magnet:?xt=urn:btih:57b9e4d7ee1b89b49a6b7d5b3ebdc4a1a37040d9&dn=%5BDONGHUA%20CENTRAL%5D%20Martial%20Universe%20-%20%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%20%28Wu%20Dong%20Qian%20Kun%29%20-%2007%20%5B4K%20HEVC%208bit%20",
       "infohash": "57b9e4d7ee1b89b49a6b7d5b3ebdc4a1a37040d9",
@@ -43,24 +61,6 @@
         "bit_depth": 8,
         "video_codec": "HEVC",
         "group": "DONGHUA CENTRAL"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 7,
-      "release_title": "[GM-Team][国漫][武动乾坤 第7季][Martial Universe 7th Season][2026][07][HEVC][GB][4K]",
-      "magnet": "magnet:?xt=urn:btih:07c239161bb24cbacd990b6a6d1437f4cef516d2&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%20%E7%AC%AC7%E5%AD%A3%5D%5BMartial%20Universe%207th%20Season%5D%5B2026%5D%5B07%5D%5BHEVC%5D%5BGB%5D%5B4K%5D",
-      "infohash": "07c239161bb24cbacd990b6a6d1437f4cef516d2",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 27 Dec 2026 02:50:27 -0000",
-      "page_url": "https://nyaa.si/download/2201492.torrent",
-      "score": 1025,
-      "quality": {
-        "resolution": "2160p",
-        "video_codec": "HEVC",
-        "group": "GM-Team"
       },
       "episode": 7
     },
@@ -167,8 +167,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "荒芜妖眼变",
-        "play": 1166,
+        "play": 1169,
         "duration_ms": 960000
       },
       "episode": 7,
@@ -183,7 +184,7 @@
         "long_title": "",
         "duration_ms": 960000,
         "author": "荒芜妖眼变",
-        "play": 1166
+        "play": 1169
       }
     }
   ],

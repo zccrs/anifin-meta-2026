@@ -46,39 +46,6 @@
         "group": "Gecko"
       },
       "episode": 11
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "和独角仙正面单挑？《欢迎光临游之家！from Yu-hachi》第11话“虫子对战”限时公开",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1oJWx6ZEFN",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "Somnium_Limen梦阈限",
-        "play": 40,
-        "duration_ms": 78000
-      },
-      "episode": 11,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 11,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1oJWx6ZEFN",
-        "title": "和独角仙正面单挑？《欢迎光临游之家！from Yu-hachi》第11话“虫子对战”限时公开",
-        "long_title": "",
-        "duration_ms": 78000,
-        "author": "Somnium_Limen梦阈限",
-        "play": 40
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -86,7 +53,6 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

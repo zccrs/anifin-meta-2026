@@ -58,8 +58,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "我爱看动漫的Up",
-        "play": 786,
+        "play": 868,
         "duration_ms": 614000
       },
       "episode": 8,
@@ -74,7 +75,7 @@
         "long_title": "",
         "duration_ms": 614000,
         "author": "我爱看动漫的Up",
-        "play": 786
+        "play": 868
       }
     }
   ],

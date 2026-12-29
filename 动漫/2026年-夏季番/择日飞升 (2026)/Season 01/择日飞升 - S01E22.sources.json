@@ -25,45 +25,12 @@
         "group": "Shridhuu"
       },
       "episode": 22
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "择日飞升 第22集",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV16HW5etEn3",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "up": "留逝_尚可儿",
-        "play": 1930,
-        "duration_ms": 1221000
-      },
-      "episode": 22,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 22,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV16HW5etEn3",
-        "title": "择日飞升 第22集",
-        "long_title": "",
-        "duration_ms": 1221000,
-        "author": "留逝_尚可儿",
-        "play": 1930
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

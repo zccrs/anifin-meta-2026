@@ -12,13 +12,13 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Shridhuu] GuAn - 一斩苍穹 - E01 [4K HEVC HBR HQ 10Bits EAC3 2.0 + AAC 2.0]",
-      "magnet": "magnet:?xt=urn:btih:c3d819a01f6d4bf0b47ab07762e122571adfcf33&dn=%5BShridhuu%5D%20GuAn%20-%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20-%20E01%20%5B4K%20HEVC%20HBR%20HQ%2010Bits%20EAC3%202.0%20%2B%20AAC%202.0%5D",
-      "infohash": "c3d819a01f6d4bf0b47ab07762e122571adfcf33",
+      "release_title": "[Shridhuu] GuAn - 一斩苍穹 - E01 [4K HEVC SDR 10Bits EAC3 2.0 + AAC 2.0]",
+      "magnet": "magnet:?xt=urn:btih:18eedaba2e1bfaf6f24db3c67da8d8373be7d3cd&dn=%5BShridhuu%5D%20GuAn%20-%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20-%20E01%20%5B4K%20HEVC%20SDR%2010Bits%20EAC3%202.0%20%2B%20AAC%202.0%5D",
+      "infohash": "18eedaba2e1bfaf6f24db3c67da8d8373be7d3cd",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 29 Jul 2026 11:52:52 -0000",
-      "page_url": "https://nyaa.si/download/2138864.torrent",
+      "pub": "Wed, 29 Jul 2026 11:54:10 -0000",
+      "page_url": "https://nyaa.si/download/2138865.torrent",
       "score": 1235,
       "quality": {
         "resolution": "2160p",
@@ -31,13 +31,13 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Shridhuu] GuAn - 一斩苍穹 - E01 [4K HEVC SDR 10Bits EAC3 2.0 + AAC 2.0]",
-      "magnet": "magnet:?xt=urn:btih:18eedaba2e1bfaf6f24db3c67da8d8373be7d3cd&dn=%5BShridhuu%5D%20GuAn%20-%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20-%20E01%20%5B4K%20HEVC%20SDR%2010Bits%20EAC3%202.0%20%2B%20AAC%202.0%5D",
-      "infohash": "18eedaba2e1bfaf6f24db3c67da8d8373be7d3cd",
+      "release_title": "[Shridhuu] GuAn - 一斩苍穹 - E01 [4K HEVC HBR HQ 10Bits EAC3 2.0 + AAC 2.0]",
+      "magnet": "magnet:?xt=urn:btih:c3d819a01f6d4bf0b47ab07762e122571adfcf33&dn=%5BShridhuu%5D%20GuAn%20-%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20-%20E01%20%5B4K%20HEVC%20HBR%20HQ%2010Bits%20EAC3%202.0%20%2B%20AAC%202.0%5D",
+      "infohash": "c3d819a01f6d4bf0b47ab07762e122571adfcf33",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 29 Jul 2026 11:54:10 -0000",
-      "page_url": "https://nyaa.si/download/2138865.torrent",
+      "pub": "Wed, 29 Jul 2026 11:52:52 -0000",
+      "page_url": "https://nyaa.si/download/2138864.torrent",
       "score": 1235,
       "quality": {
         "resolution": "2160p",
@@ -65,12 +65,46 @@
         "group": "Shridhuu"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《一斩苍穹》第1集__断臂残废被扔落悬崖，意外被古神选中",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1eUCXzaENG",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "小尤动漫",
+        "play": 1638,
+        "duration_ms": 151000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1eUCXzaENG",
+        "title": "《一斩苍穹》第1集__断臂残废被扔落悬崖，意外被古神选中",
+        "long_title": "",
+        "duration_ms": 151000,
+        "author": "小尤动漫",
+        "play": 1638
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

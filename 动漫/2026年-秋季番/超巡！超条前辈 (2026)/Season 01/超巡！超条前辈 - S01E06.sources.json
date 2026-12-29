@@ -30,25 +30,6 @@
       "episode": 6
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261110/b9f5eb8a9196a4ffb22bce84f2f218f0dd9f797f.torrent",
-      "size": 932813184,
-      "pub": "2026-11-10T23:04:34.306991",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 6
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -108,24 +89,6 @@
       "episode": 6
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261110/0cc784bca2ba19785e1ffbc415aead11226c4a70.torrent",
-      "size": 397305440,
-      "pub": "2026-11-10T22:31:32.802603",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 6
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[ANi] Super Psychic Policeman Chojo / 超巡！超條前輩 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -154,24 +117,6 @@
       "size": 397268081,
       "pub": "1794321086380",
       "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 6
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超條前輩 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/367374.torrent",
-      "size": 397267968,
-      "pub": "Tue, 10 Nov 2026 06:31:27 -0800",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -367,7 +312,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "mikan_cn"

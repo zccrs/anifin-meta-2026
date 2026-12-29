@@ -10,24 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "【猪猪字幕组】[火影忍者疾风传(Naruto Shippuuden)]第28章「木叶秘传 祝言日和」第7话「贺词」  [499(720)][1080p/720p][mkv][简/繁]（附网盘）完结！",
-      "magnet": "magnet:?xt=urn:btih:b042c26e93f149ae51d621eccb7718a5dbff93d8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 892128460,
-      "pub": "2017/03/23 23:02",
-      "page_url": "https://mikanani.me/Home/Episode/b042c26e93f149ae51d621eccb7718a5dbff93d8",
-      "score": 570,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "猪猪字幕组"
-      },
-      "episode": 7
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] Dreamland - 07 (CR 1920x1080 AVC AAC MKV)",
@@ -175,8 +157,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "anime_garden",
-      "mikan_cn"
+      "anime_garden"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

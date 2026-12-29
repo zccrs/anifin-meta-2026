@@ -32,24 +32,6 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Kanata Kara /  来自远方 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261221/8383d7db95c1f32346e4067e9847a9db59dda82c.torrent",
-      "size": 530160032,
-      "pub": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Kanata Kara /  来自远方 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
       "magnet": "magnet:?xt=urn:btih:8383d7db95c1f32346e4067e9847a9db59dda82c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -196,23 +178,6 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 12 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261221/785280e90cea7b2586c1614064ebc1a5151e73b6.torrent",
-      "size": 530055168,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 12 (Baha 1920x1080 AVC AAC MP4)",
       "magnet": "magnet:?xt=urn:btih:785280e90cea7b2586c1614064ebc1a5151e73b6&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -246,22 +211,6 @@
       "episode": 12
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 来自远方 / From Far Away - 12 [CR][1080P][CHS&CHT&EN][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370472.torrent",
-      "size": 0,
-      "pub": "Sun, 20 Dec 2026 08:01:12 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "『来自远方』第12话",
@@ -274,8 +223,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "KAYGEZ",
-        "play": 5650,
+        "play": 5654,
         "duration_ms": 1663000
       },
       "episode": 12,
@@ -290,7 +240,7 @@
         "long_title": "",
         "duration_ms": 1663000,
         "author": "KAYGEZ",
-        "play": 5650
+        "play": 5654
       }
     }
   ],
@@ -298,7 +248,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "bilibili",

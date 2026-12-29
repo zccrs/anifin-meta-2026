@@ -10,41 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K简中】罗梅莉亚战记 第12话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1ptU7zZEQu",
-      "score": 1070,
-      "quality": {
-        "resolution": "2160p",
-        "subtitles": "中文",
-        "group": "4K简中",
-        "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 1825,
-        "duration_ms": 2327000
-      },
-      "episode": 12,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 12,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1ptU7zZEQu",
-        "title": "【4K简中】罗梅莉亚战记 第12话",
-        "long_title": "",
-        "duration_ms": 2327000,
-        "author": "樱眠未醒",
-        "play": 1825
-      }
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 罗梅莉亚战记 / Romelia Senki - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -54,26 +19,6 @@
       "size": 515689676,
       "pub": "2026/12/20 01:52",
       "page_url": "https://mikanani.me/Home/Episode/e911841b819864e4e60a8be6547393098afc8a72",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 罗梅莉亚战记 / Romelia Senki - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261220/e911841b819864e4e60a8be6547393098afc8a72.torrent",
-      "size": 515689664,
-      "pub": "",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -136,26 +81,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Sun, 20 Dec 2026 01:52:11 +0800",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[LoliHouse] 罗梅莉亚战记 / Romelia Senki - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370391.torrent",
-      "size": 0,
-      "pub": "Sat, 19 Dec 2026 09:52:11 -0800",
+      "page_url": "http://share.dmhy.org/topics/view/733054_LoliHouse_Romelia_Senki_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -264,13 +190,47 @@
         "group": "ToonsHub"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K简中】罗梅莉亚战记 第12话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ptU7zZEQu",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 1825,
+        "duration_ms": 2327000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ptU7zZEQu",
+        "title": "【4K简中】罗梅莉亚战记 第12话",
+        "long_title": "",
+        "duration_ms": 2327000,
+        "author": "樱眠未醒",
+        "play": 1825
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "bilibili",

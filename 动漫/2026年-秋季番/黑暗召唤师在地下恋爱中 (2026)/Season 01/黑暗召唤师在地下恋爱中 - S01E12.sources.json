@@ -90,45 +90,6 @@
       "episode": 12
     },
     {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 12 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:d386820e5e3f39eecb8a037395f0daaa2d81129e",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 494403584,
-      "pub": "2026-12-21T14:53:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/d386820e5e3f39eecb8a037395f0daaa2d81129e",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "NEST"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 12 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261221/d386820e5e3f39eecb8a037395f0daaa2d81129e.torrent",
-      "size": 494403584,
-      "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "NEST"
-      },
-      "episode": 12
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 12 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
@@ -149,14 +110,15 @@
       "episode": 12
     },
     {
-      "source": "acg_rip",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[NEST] 黑暗召唤师在地下恋爱中 / ダークサモナーとデキている / I'm Dating a Dark Summoner! - 12 [HIDIVE WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "",
+      "magnet": "magnet:?xt=urn:btih:d386820e5e3f39eecb8a037395f0daaa2d81129e",
       "infohash": "",
-      "torrent_url": "https://acg.rip/t/370520.torrent",
-      "size": 0,
-      "pub": "Mon, 21 Dec 2026 06:53:36 -0800",
+      "torrent_url": "",
+      "size": 494403584,
+      "pub": "2026-12-21T14:53:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/d386820e5e3f39eecb8a037395f0daaa2d81129e",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -239,22 +201,6 @@
       "episode": 12
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 黑暗召唤师在地下恋爱中 / I'm Dating a Dark Summoner - 12 [UNCENSORED HIDIVE][1080P][EN][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370482.torrent",
-      "size": 0,
-      "pub": "Sun, 20 Dec 2026 08:22:42 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "十月新番：【黑暗召唤师在地下恋爱中】第12集（完结）高清中字",
@@ -268,8 +214,9 @@
       "quality": {
         "subtitles": "中文",
         "platform": "bilibili",
+        "group": "B站",
         "up": "無限の超電磁砲",
-        "play": 1895,
+        "play": 1898,
         "duration_ms": 946000
       },
       "episode": 12,
@@ -284,7 +231,7 @@
         "long_title": "",
         "duration_ms": 946000,
         "author": "無限の超電磁砲",
-        "play": 1895
+        "play": 1898
       }
     }
   ],
@@ -292,7 +239,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "bilibili",

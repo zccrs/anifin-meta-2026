@@ -681,6 +681,40 @@
         "author": "KAYGEZ",
         "play": 84808
       }
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "【4K超清】冰之城墙 第二季 第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV15pk1zVEni",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 34102,
+        "duration_ms": 1810000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV15pk1zVEni",
+        "title": "【4K超清】冰之城墙 第二季 第10话",
+        "long_title": "",
+        "duration_ms": 1810000,
+        "author": "晓月の诗",
+        "play": 34102
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

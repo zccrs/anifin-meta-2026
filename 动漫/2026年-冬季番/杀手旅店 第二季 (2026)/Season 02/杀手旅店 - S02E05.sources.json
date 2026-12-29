@@ -310,6 +310,39 @@
         "group": "ANi"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "『杀手旅店 第二季』第5话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1HMxb6DEE5",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "KAYGEZ",
+        "play": 5603,
+        "duration_ms": 1658000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1HMxb6DEE5",
+        "title": "『杀手旅店 第二季』第5话",
+        "long_title": "",
+        "duration_ms": 1658000,
+        "author": "KAYGEZ",
+        "play": 5603
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -318,6 +351,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -808,6 +808,39 @@
         "group": "Doomdos"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "弹珠汽水瓶里的千岁同学 第9话 一 招 制 敌",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1YG67BzE8g",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "番剧资讯机",
+        "play": 1963461,
+        "duration_ms": 60000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1YG67BzE8g",
+        "title": "弹珠汽水瓶里的千岁同学 第9话 一 招 制 敌",
+        "long_title": "",
+        "duration_ms": 60000,
+        "author": "番剧资讯机",
+        "play": 1963461
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

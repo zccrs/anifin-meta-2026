@@ -331,6 +331,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "十月新番：【黑暗召唤师在地下恋爱中】第6集 高清中字",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1SSWs6EEin",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "無限の超電磁砲",
+        "play": 6055,
+        "duration_ms": 992000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1SSWs6EEin",
+        "title": "十月新番：【黑暗召唤师在地下恋爱中】第6集 高清中字",
+        "long_title": "",
+        "duration_ms": 992000,
+        "author": "無限の超電磁砲",
+        "play": 6055
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -340,6 +374,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

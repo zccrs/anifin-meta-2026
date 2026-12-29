@@ -353,6 +353,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『新 魔法骑士雷阿斯』第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1s5Cqz6EWP",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "KAYGEZ",
+        "play": 12828,
+        "duration_ms": 1632000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1s5Cqz6EWP",
+        "title": "『新 魔法骑士雷阿斯』第10话",
+        "long_title": "",
+        "duration_ms": 1632000,
+        "author": "KAYGEZ",
+        "play": 12828
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

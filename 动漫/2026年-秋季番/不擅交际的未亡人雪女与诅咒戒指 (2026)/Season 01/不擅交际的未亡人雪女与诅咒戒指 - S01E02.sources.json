@@ -431,6 +431,39 @@
         "group": "桜都字幕组"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "不擅交际的未亡人雪女与诅咒戒指第2集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Fipp64Ekf",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "卑微打锅人",
+        "play": 31420,
+        "duration_ms": 398000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Fipp64Ekf",
+        "title": "不擅交际的未亡人雪女与诅咒戒指第2集",
+        "long_title": "",
+        "duration_ms": 398000,
+        "author": "卑微打锅人",
+        "play": 31420
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -439,6 +472,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

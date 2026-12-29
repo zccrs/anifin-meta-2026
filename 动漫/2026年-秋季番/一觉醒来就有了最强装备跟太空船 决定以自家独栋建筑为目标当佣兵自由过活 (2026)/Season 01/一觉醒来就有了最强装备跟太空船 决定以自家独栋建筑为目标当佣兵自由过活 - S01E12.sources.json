@@ -10,15 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活 / Saikyou Soubi - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:4J5X3AZM3BPNCIZG2Y7TSHXLJ3RS6H6P",
+      "magnet": "magnet:?xt=urn:btih:e27b7d832cd85ed12326d63f391eeb4ee32f1fcf&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 566755328,
-      "pub": "2026-12-20T16:41:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733112_LoliHouse_Saikyou_Soubi_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
+      "pub": "2026/12/21 00:41",
+      "page_url": "https://mikanani.me/Home/Episode/e27b7d832cd85ed12326d63f391eeb4ee32f1fcf",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -31,15 +31,15 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活 / Saikyou Soubi - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:e27b7d832cd85ed12326d63f391eeb4ee32f1fcf&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:4J5X3AZM3BPNCIZG2Y7TSHXLJ3RS6H6P",
       "infohash": "",
       "torrent_url": "",
       "size": 566755328,
-      "pub": "2026/12/21 00:41",
-      "page_url": "https://mikanani.me/Home/Episode/e27b7d832cd85ed12326d63f391eeb4ee32f1fcf",
+      "pub": "2026-12-20T16:41:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733112_LoliHouse_Saikyou_Soubi_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -315,8 +315,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "言叶品番",
-        "play": 1374,
+        "play": 1375,
         "duration_ms": 2318000
       },
       "episode": 12,
@@ -331,7 +332,7 @@
         "long_title": "",
         "duration_ms": 2318000,
         "author": "言叶品番",
-        "play": 1374
+        "play": 1375
       }
     }
   ],

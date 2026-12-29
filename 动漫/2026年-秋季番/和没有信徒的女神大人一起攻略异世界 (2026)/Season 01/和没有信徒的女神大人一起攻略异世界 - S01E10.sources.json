@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K超清/第10话】和没有信徒的女神大人一起攻略异世界",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1ScC2zgE6i",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "4K超清/第10话",
-        "platform": "bilibili",
-        "up": "晓月の诗",
-        "play": 11917,
-        "duration_ms": 1848000
-      },
-      "episode": 10,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 10,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1ScC2zgE6i",
-        "title": "【4K超清/第10话】和没有信徒的女神大人一起攻略异世界",
-        "long_title": "",
-        "duration_ms": 1848000,
-        "author": "晓月の诗",
-        "play": 11917
-      }
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -65,15 +31,15 @@
       "episode": 10
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:5P2KDECQYXPUAMQSIJYV7TCS3HLMNYWL",
+      "magnet": "magnet:?xt=urn:btih:ebf4a19050c5df40321242715fcc52d9d6c6e2cb&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 501743616,
-      "pub": "2026-12-13T15:52:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/732747_LoliHouse_Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "pub": "2026/12/13 23:52",
+      "page_url": "https://mikanani.me/Home/Episode/ebf4a19050c5df40321242715fcc52d9d6c6e2cb",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -86,15 +52,15 @@
       "episode": 10
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:ebf4a19050c5df40321242715fcc52d9d6c6e2cb&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:5P2KDECQYXPUAMQSIJYV7TCS3HLMNYWL",
       "infohash": "",
       "torrent_url": "",
       "size": 501743616,
-      "pub": "2026/12/13 23:52",
-      "page_url": "https://mikanani.me/Home/Episode/ebf4a19050c5df40321242715fcc52d9d6c6e2cb",
+      "pub": "2026-12-13T15:52:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732747_LoliHouse_Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -383,6 +349,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K超清/第10话】和没有信徒的女神大人一起攻略异世界",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ScC2zgE6i",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 11977,
+        "duration_ms": 1848000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ScC2zgE6i",
+        "title": "【4K超清/第10话】和没有信徒的女神大人一起攻略异世界",
+        "long_title": "",
+        "duration_ms": 1848000,
+        "author": "晓月の诗",
+        "play": 11977
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

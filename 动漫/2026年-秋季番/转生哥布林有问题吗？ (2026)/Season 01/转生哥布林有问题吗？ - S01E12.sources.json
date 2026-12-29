@@ -10,15 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 转生哥布林有问题吗？ / Tensei Goblin dakedo Shitsumon Aru? - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:JHMJZYO6VW3CFZAFZV3JT4RQU5ULUCUP",
+      "magnet": "magnet:?xt=urn:btih:49d89ce1deadb622e405cd7699f230a768ba0a8f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 450887680,
-      "pub": "2026-12-22T00:35:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733176_LoliHouse_Tensei_Goblin_dakedo_Shitsumon_Aru_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "pub": "2026/12/22 08:35",
+      "page_url": "https://mikanani.me/Home/Episode/49d89ce1deadb622e405cd7699f230a768ba0a8f",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -31,15 +31,15 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 转生哥布林有问题吗？ / Tensei Goblin dakedo Shitsumon Aru? - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:49d89ce1deadb622e405cd7699f230a768ba0a8f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:JHMJZYO6VW3CFZAFZV3JT4RQU5ULUCUP",
       "infohash": "",
       "torrent_url": "",
       "size": 450887680,
-      "pub": "2026/12/22 08:35",
-      "page_url": "https://mikanani.me/Home/Episode/49d89ce1deadb622e405cd7699f230a768ba0a8f",
+      "pub": "2026-12-22T00:35:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733176_LoliHouse_Tensei_Goblin_dakedo_Shitsumon_Aru_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -459,6 +459,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『转生哥布林有问题吗？』第12话【简中字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Bp1fzhECy",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "番薯动漫酱",
+        "play": 6,
+        "duration_ms": 1967000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Bp1fzhECy",
+        "title": "『转生哥布林有问题吗？』第12话【简中字幕】",
+        "long_title": "",
+        "duration_ms": 1967000,
+        "author": "番薯动漫酱",
+        "play": 6
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -467,6 +501,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

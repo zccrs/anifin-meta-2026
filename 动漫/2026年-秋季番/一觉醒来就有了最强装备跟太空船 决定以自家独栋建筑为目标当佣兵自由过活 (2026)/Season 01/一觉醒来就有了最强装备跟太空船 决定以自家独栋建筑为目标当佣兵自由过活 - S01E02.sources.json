@@ -52,26 +52,6 @@
       "episode": 2
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活 / Saikyou Soubi - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261011/eea2d94a36a29deffe42e82e87430f0c736f6bae.torrent",
-      "size": 422366400,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[LoliHouse] 一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活 / Saikyou Soubi - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -162,24 +142,6 @@
       "size": 345820364,
       "pub": "2026/10/11 22:01",
       "page_url": "https://mikanani.me/Home/Episode/9a852f6be52d618d38091389bc29dac40774a3d8",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261011/9a852f6be52d618d38091389bc29dac40774a3d8.torrent",
-      "size": 345820352,
-      "pub": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -299,23 +261,6 @@
       "episode": 2
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活 / Saikyou Soubi - 02 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261011/65974d1028694657b0b6b0420d48699fd5496b8f.torrent",
-      "size": 934386048,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 2
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活 / Saikyou Soubi - 02 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -404,38 +349,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活 - 02",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1M7pp6zERz",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "up": "结城玲奈Official",
-        "play": 7648,
-        "duration_ms": 1975000
-      },
-      "episode": 2,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 2,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1M7pp6zERz",
-        "title": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活 - 02",
-        "long_title": "",
-        "duration_ms": 1975000,
-        "author": "结城玲奈Official",
-        "play": 7648
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -444,7 +357,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

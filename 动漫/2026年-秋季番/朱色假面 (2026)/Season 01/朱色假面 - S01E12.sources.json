@@ -10,41 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K简中】朱色假面 第12话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1U4SEz3EbR",
-      "score": 1070,
-      "quality": {
-        "resolution": "2160p",
-        "subtitles": "中文",
-        "group": "4K简中",
-        "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 524,
-        "duration_ms": 2301000
-      },
-      "episode": 12,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 12,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1U4SEz3EbR",
-        "title": "【4K简中】朱色假面 第12话",
-        "long_title": "",
-        "duration_ms": 2301000,
-        "author": "樱眠未醒",
-        "play": 524
-      }
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 朱色假面 / Shuiro no Kamen - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -170,14 +135,14 @@
       "episode": 12
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 朱色假面 / 朱色假面 / 朱色の仮面 / Shuiro no Kamen S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:88e388c4641996e9d13414b2a066a32f16e42b3e",
+      "magnet": "magnet:?xt=urn:btih:88e388c4641996e9d13414b2a066a32f16e42b3e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 1073741824,
-      "pub": "2026-12-26T09:32:00.000Z",
+      "pub": "2026/12/26 17:32",
       "page_url": "https://mikanani.me/Home/Episode/88e388c4641996e9d13414b2a066a32f16e42b3e",
       "score": 640,
       "quality": {
@@ -190,14 +155,14 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 朱色假面 / 朱色假面 / 朱色の仮面 / Shuiro no Kamen S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:88e388c4641996e9d13414b2a066a32f16e42b3e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:88e388c4641996e9d13414b2a066a32f16e42b3e",
       "infohash": "",
       "torrent_url": "",
       "size": 1073741824,
-      "pub": "2026/12/26 17:32",
+      "pub": "2026-12-26T09:32:00.000Z",
       "page_url": "https://mikanani.me/Home/Episode/88e388c4641996e9d13414b2a066a32f16e42b3e",
       "score": 640,
       "quality": {
@@ -229,15 +194,15 @@
       "episode": 12
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[ANi] Shuiro no Kamen / 朱色假面 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:VPH6UFYZT6LO5227TVFO27FOKXDYV62N",
+      "release_title": "[ANi] Shuiro no Kamen /  朱色假面 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:abcfea17199f96eeeb5f9d4aed7cae55c78afb4d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 482344960,
-      "pub": "2026-12-26T09:31:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733435_ANi_Shuiro_no_Kamen_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "pub": "2026/12/26 17:31",
+      "page_url": "https://mikanani.me/Home/Episode/abcfea17199f96eeeb5f9d4aed7cae55c78afb4d",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -248,15 +213,15 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "[ANi] Shuiro no Kamen /  朱色假面 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:abcfea17199f96eeeb5f9d4aed7cae55c78afb4d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "release_title": "[ANi] Shuiro no Kamen / 朱色假面 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:VPH6UFYZT6LO5227TVFO27FOKXDYV62N",
       "infohash": "",
       "torrent_url": "",
       "size": 482344960,
-      "pub": "2026/12/26 17:31",
-      "page_url": "https://mikanani.me/Home/Episode/abcfea17199f96eeeb5f9d4aed7cae55c78afb4d",
+      "pub": "2026-12-26T09:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733435_ANi_Shuiro_no_Kamen_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -305,15 +270,15 @@
       "episode": 12
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[Skymoon-Raws] 朱色假面 / The Vermilion Mask - 12 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
-      "magnet": "magnet:?xt=urn:btih:AKVSOWPVJJOGU5YFTNS36LDXCVPGN7JV",
+      "magnet": "magnet:?xt=urn:btih:02ab2759f54a5c6a77059b65bf2c77155e66fd35&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 445120512,
-      "pub": "2026-12-26T17:40:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733460_Skymoon-Raws_The_Vermilion_Mask_-_12_ViuTV_WEB-DL_CHT_1080p_AVC_AAC.html",
+      "pub": "2026/12/27 01:40",
+      "page_url": "https://mikanani.me/Home/Episode/02ab2759f54a5c6a77059b65bf2c77155e66fd35",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -324,15 +289,15 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[Skymoon-Raws] 朱色假面 / The Vermilion Mask - 12 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
-      "magnet": "magnet:?xt=urn:btih:02ab2759f54a5c6a77059b65bf2c77155e66fd35&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:AKVSOWPVJJOGU5YFTNS36LDXCVPGN7JV",
       "infohash": "",
       "torrent_url": "",
       "size": 445120512,
-      "pub": "2026/12/27 01:40",
-      "page_url": "https://mikanani.me/Home/Episode/02ab2759f54a5c6a77059b65bf2c77155e66fd35",
+      "pub": "2026-12-26T17:40:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733460_Skymoon-Raws_The_Vermilion_Mask_-_12_ViuTV_WEB-DL_CHT_1080p_AVC_AAC.html",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -468,6 +433,41 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K简中】朱色假面 第12话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1U4SEz3EbR",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 534,
+        "duration_ms": 2301000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1U4SEz3EbR",
+        "title": "【4K简中】朱色假面 第12话",
+        "long_title": "",
+        "duration_ms": 2301000,
+        "author": "樱眠未醒",
+        "play": 534
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -62,23 +62,6 @@
       "episode": 8
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 开拍啦！怪兽大电影 - 第8话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:d270d26e8043a38a0d948219e5567971fcd8f188&dn=%5BDoomdos%5D%20-%20%E5%BC%80%E6%8B%8D%E5%95%A6%EF%BC%81%E6%80%AA%E5%85%BD%E5%A4%A7%E7%94%B5%E5%BD%B1%20-%20%E7%AC%AC8%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "d270d26e8043a38a0d948219e5567971fcd8f188",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 05 Jun 2026 04:02:27 -0000",
-      "page_url": "https://nyaa.si/download/2118071.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 8
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "开拍啦！怪兽大电影 第8话 原来恋爱这么复杂",
@@ -108,6 +91,23 @@
         "long_title": "原来恋爱这么复杂",
         "duration_ms": 1181000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 开拍啦！怪兽大电影 - 第8话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:d270d26e8043a38a0d948219e5567971fcd8f188&dn=%5BDoomdos%5D%20-%20%E5%BC%80%E6%8B%8D%E5%95%A6%EF%BC%81%E6%80%AA%E5%85%BD%E5%A4%A7%E7%94%B5%E5%BD%B1%20-%20%E7%AC%AC8%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "d270d26e8043a38a0d948219e5567971fcd8f188",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 05 Jun 2026 04:02:27 -0000",
+      "page_url": "https://nyaa.si/download/2118071.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

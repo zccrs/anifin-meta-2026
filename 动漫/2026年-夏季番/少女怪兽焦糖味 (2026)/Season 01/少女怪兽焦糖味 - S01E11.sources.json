@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[三明治摆烂组&LoliHouse] 少女怪兽焦糖味 / 少女怪兽焦糖恋心 / Otome Kaijuu Carameliser - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:291f348eb7a58eeab235909404e4030a9e68eb07&dn=%5Bsmzase%26LoliHouse%5D%20Otome%20Kaijuu%20Carameliser%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20ASSx2%5D.mkv&xl=702765366&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 702765366,
+      "pub": "1789556455729",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "三明治摆烂组&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[三明治摆烂组&LoliHouse] 少女怪兽焦糖味 / 少女怪兽焦糖恋心 / Otome Kaijuu Carameliser - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -38,6 +59,48 @@
       "torrent_url": "https://mikanime.tv/Download/20260916/291f348eb7a58eeab235909404e4030a9e68eb07.torrent",
       "size": 702755648,
       "pub": "2026-09-16T18:58:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "三明治摆烂组&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[三明治摆烂组&LoliHouse] 少女怪兽焦糖味 / 少女怪兽焦糖恋心 / Otome Kaijuu Carameliser - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:291f348eb7a58eeab235909404e4030a9e68eb07&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 702755635,
+      "pub": "2026/09/16 18:58",
+      "page_url": "https://mikanani.me/Home/Episode/291f348eb7a58eeab235909404e4030a9e68eb07",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "三明治摆烂组&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[三明治摆烂组&LoliHouse] 少女怪兽焦糖味 / 少女怪兽焦糖恋心 / Otome Kaijuu Carameliser - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:FEPTJDVXUWHOVMRVSCKAJZADBKPGR2YH",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 702754816,
+      "pub": "2026-09-16T10:58:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727167_LoliHouse_Otome_Kaijuu_Carameliser_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -93,292 +156,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[DKB] Otome Kaijuu Caraméliser - S01E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
-      "magnet": "magnet:?xt=urn:btih:87de36881b1ea02173d136f1e2148c2f8c89aacc&dn=%5BDKB%5D%20Otome%20Kaijuu%20Caram%C3%A9liser%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bwee",
-      "infohash": "87de36881b1ea02173d136f1e2148c2f8c89aacc",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 10 Sep 2026 23:26:54 -0000",
-      "page_url": "https://nyaa.si/download/2159344.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "DKB"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] KAIJU GIRL CARAMELISE S01E11 1080p BILI WEB-DL AAC2.0 H.265 (Otome Kaijuu Caraméliser, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:cbb7e2c52fd78f323533ae4ca22e69740b47dd72&dn=%5BToonsHub%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Otome%20Ka",
-      "infohash": "cbb7e2c52fd78f323533ae4ca22e69740b47dd72",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 10 Sep 2026 17:28:58 -0000",
-      "page_url": "https://nyaa.si/download/2159262.torrent",
-      "score": 575,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "KAIJU GIRL CARAMELISE S01E11 Kuroe vs Akae 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Otome Kaijuu Caraméliser, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:0f44299470e93f8bf54d05a4fe6476d63a59f21b&dn=KAIJU%20GIRL%20CARAMELISE%20S01E11%20Kuroe%20vs%20Akae%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264-VA",
-      "infohash": "0f44299470e93f8bf54d05a4fe6476d63a59f21b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 01 Oct 2026 18:03:49 -0000",
-      "page_url": "https://nyaa.si/download/2168255.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL MULTi AAC2.0 H.264 (Otome Kaijuu Caraméliser, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:390ec3f6266d1010d006ed2796090dd0519ae4d7&dn=%5BToonsHub%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Otom",
-      "infohash": "390ec3f6266d1010d006ed2796090dd0519ae4d7",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 01 Oct 2026 17:54:38 -0000",
-      "page_url": "https://nyaa.si/download/2168251.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "KAIJU GIRL CARAMELISE S01E11 Kuroe vs Akae 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Otome Kaijuu Caraméliser, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:50553a9f6001f20b5e9ec6172346f60657a20616&dn=KAIJU%20GIRL%20CARAMELISE%20S01E11%20Kuroe%20vs%20Akae%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264-VAR",
-      "infohash": "50553a9f6001f20b5e9ec6172346f60657a20616",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 24 Sep 2026 17:42:22 -0000",
-      "page_url": "https://nyaa.si/download/2165788.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL DUAL AAC2.0 H.264 (Otome Kaijuu Caraméliser, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:ed5f57ac48bdd9aa240711ce7333c54c744a1a5e&dn=%5BToonsHub%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Otome",
-      "infohash": "ed5f57ac48bdd9aa240711ce7333c54c744a1a5e",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 24 Sep 2026 17:37:26 -0000",
-      "page_url": "https://nyaa.si/download/2165784.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[AnoZu] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Otome Kaijuu Caraméliser",
-      "magnet": "magnet:?xt=urn:btih:1ce116ce58d2eb3a26af063a9ee242078a5c8e07&dn=%5BAnoZu%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20H.264%20%7C%20",
-      "infohash": "1ce116ce58d2eb3a26af063a9ee242078a5c8e07",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 24 Sep 2026 17:36:45 -0000",
-      "page_url": "https://nyaa.si/download/2165783.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "AnoZu"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "KAIJU GIRL CARAMELISE S01E11 1080p BILI WEB-DL AAC2.0 H.264-VARYG (Otome Kaijuu Caraméliser, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:0d3aaa53844b87bb6a31dc34da8d4953ec020150&dn=KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20BILI%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28Otome%20Kaijuu%20",
-      "infohash": "0d3aaa53844b87bb6a31dc34da8d4953ec020150",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 17 Sep 2026 19:33:11 -0000",
-      "page_url": "https://nyaa.si/download/2162717.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL AAC2.0 H.264 (Otome Kaijuu Caraméliser, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:58763ee3a57cea78419d5ecff060bf00416fe5a5&dn=%5BToonsHub%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Otome%20Kaij",
-      "infohash": "58763ee3a57cea78419d5ecff060bf00416fe5a5",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 10 Sep 2026 17:37:33 -0000",
-      "page_url": "https://nyaa.si/download/2159279.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "KAIJU GIRL CARAMELISE S01E11 Kuroe vs Akae 1080p CR WEB-DL AAC2.0 H.264-VARYG (Otome Kaijuu Caraméliser, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:a9b1111a5c04ecb704c67c360dde777d3b204d4a&dn=KAIJU%20GIRL%20CARAMELISE%20S01E11%20Kuroe%20vs%20Akae%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28O",
-      "infohash": "a9b1111a5c04ecb704c67c360dde777d3b204d4a",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 10 Sep 2026 17:36:57 -0000",
-      "page_url": "https://nyaa.si/download/2159277.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[AnoZu] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL AAC 2.0 H.264 | Otome Kaijuu Caraméliser",
-      "magnet": "magnet:?xt=urn:btih:d30570d109360e221251be79ccec7875e1cc80d3&dn=%5BAnoZu%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Otome%20Kaiju",
-      "infohash": "d30570d109360e221251be79ccec7875e1cc80d3",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 10 Sep 2026 17:35:06 -0000",
-      "page_url": "https://nyaa.si/download/2159276.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "AnoZu"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Cattleya] KAIJU GIRL CARAMELISE - S01E11 - Kuroe vs Akae (CR WEB-DL 1080p AAC H264) [1ABBC50E] | Otome Kaijuu Caraméliser",
-      "magnet": "magnet:?xt=urn:btih:83331069440c7509e1ca64d12f02572871550448&dn=%5BCattleya%5D%20KAIJU%20GIRL%20CARAMELISE%20-%20S01E11%20-%20Kuroe%20vs%20Akae%20%28CR%20WEB-DL%201080p%20AAC%20H",
-      "infohash": "83331069440c7509e1ca64d12f02572871550448",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 10 Sep 2026 17:34:45 -0000",
-      "page_url": "https://nyaa.si/download/2159275.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Cattleya"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[三明治摆烂组&LoliHouse] 少女怪兽焦糖味 / 少女怪兽焦糖恋心 / Otome Kaijuu Carameliser - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:291f348eb7a58eeab235909404e4030a9e68eb07&dn=%5Bsmzase%26LoliHouse%5D%20Otome%20Kaijuu%20Carameliser%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20ASSx2%5D.mkv&xl=702765366&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 702765366,
-      "pub": "1789556455729",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "三明治摆烂组&LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[三明治摆烂组&LoliHouse] 少女怪兽焦糖味 / 少女怪兽焦糖恋心 / Otome Kaijuu Carameliser - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:291f348eb7a58eeab235909404e4030a9e68eb07&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 702755635,
-      "pub": "2026/09/16 18:58",
-      "page_url": "https://mikanani.me/Home/Episode/291f348eb7a58eeab235909404e4030a9e68eb07",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "三明治摆烂组&LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[三明治摆烂组&LoliHouse] 少女怪兽焦糖味 / 少女怪兽焦糖恋心 / Otome Kaijuu Carameliser - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:FEPTJDVXUWHOVMRVSCKAJZADBKPGR2YH",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 702754816,
-      "pub": "2026-09-16T10:58:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/727167_LoliHouse_Otome_Kaijuu_Carameliser_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "三明治摆烂组&LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "[三明治摆烂组&LoliHouse] 少女怪兽焦糖味 / 少女怪兽焦糖恋心 / Otome Kaijuu Carameliser - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
       "magnet": "magnet:?xt=urn:btih:291f348eb7a58eeab235909404e4030a9e68eb07&dn=%5B%E4%B8%89%E6%98%8E%E6%B2%BB%E6%91%86%E7%83%82%E7%BB%84%26LoliHouse%5D%20%E5%B0%91%E5%A5%B3%E6%80%AA%E5%85%BD%E7%84%A6%E7%B3%96%E5%91%B3%20/%20%E5%B0%91%E5%A5%B3%E6%80%AA%E5%85%BD%E7%84%A6%E7%B3%96%E6%81%8B%E5%BF%83%20/%20Otome%20Kaijuu%20Carameliser%20-%2011%20%5BWebRip%2010",
       "infohash": "291f348eb7a58eeab235909404e4030a9e68eb07",
@@ -398,6 +175,25 @@
       "episode": 11
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Otome Kaijuu Caraméliser - S01E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:87de36881b1ea02173d136f1e2148c2f8c89aacc&dn=%5BDKB%5D%20Otome%20Kaijuu%20Caram%C3%A9liser%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bwee",
+      "infohash": "87de36881b1ea02173d136f1e2148c2f8c89aacc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 23:26:54 -0000",
+      "page_url": "https://nyaa.si/download/2159344.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 11
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 少女怪兽焦糖味 / 乙女怪獣キャラメリゼ / Otome Kaijuu Caramelise S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -407,6 +203,106 @@
       "size": 1503238553,
       "pub": "2026/09/11 01:34",
       "page_url": "https://mikanani.me/Home/Episode/b1ca676467d9ca6cbf27cdeac80241b6666ec5c9",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 少女怪兽焦糖味 / 乙女怪獣キャラメリゼ / Otome Kaijuu Caramelise S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:b1ca676467d9ca6cbf27cdeac80241b6666ec5c9",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-09-10T17:34:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/b1ca676467d9ca6cbf27cdeac80241b6666ec5c9",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 少女怪兽焦糖味 / 乙女怪獣キャラメリゼ / Otome Kaijuu Caramelise S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:b1ca676467d9ca6cbf27cdeac80241b6666ec5c9&dn=%5BNix-Raws%5D%20Otome%20Kaijuu%20Caramelise%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1493385332&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1493385332,
+      "pub": "1789061642121",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 少女怪兽焦糖味 / 乙女怪獣キャラメリゼ / Kaiju Girl Caramelise S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:24ede6c66b2cdb4afe69447650537f4a229a21d1&dn=%5BNix-Raws%5D%20Kaiju%20Girl%20Caramelise%20S01%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=753213057&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 753213057,
+      "pub": "1789092575316",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 少女怪兽焦糖味 / 乙女怪獣キャラメリゼ / Kaiju Girl Caramelise S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:24ede6c66b2cdb4afe69447650537f4a229a21d1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 753192140,
+      "pub": "2026/09/11 10:09",
+      "page_url": "https://mikanani.me/Home/Episode/24ede6c66b2cdb4afe69447650537f4a229a21d1",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 少女怪兽焦糖味 / 乙女怪獣キャラメリゼ / Kaiju Girl Caramelise S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:24ede6c66b2cdb4afe69447650537f4a229a21d1",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 753191936,
+      "pub": "2026-09-11T02:09:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/24ede6c66b2cdb4afe69447650537f4a229a21d1",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -439,6 +335,248 @@
     {
       "source": "anime_garden",
       "season": 1,
+      "release_title": "[ANi] Otome Kaijuu Carameliser / 少女怪獸焦糖戀心 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:BYOKS6MTJUSPHQH3M5OHJRJNAKO2D4AD",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 647495680,
+      "pub": "2026-09-10T17:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726733_ANi_Otome_Kaijuu_Carameliser_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Otome Kaijuu Carameliser /  少女怪兽焦糖恋心 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:0e1ca979934d24f3c0fb675c74c52d029da1f003&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 647495680,
+      "pub": "2026/09/11 01:30",
+      "page_url": "https://mikanani.me/Home/Episode/0e1ca979934d24f3c0fb675c74c52d029da1f003",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KAIJU GIRL CARAMELISE S01E11 1080p BILI WEB-DL AAC2.0 H.265 (Otome Kaijuu Caraméliser, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:cbb7e2c52fd78f323533ae4ca22e69740b47dd72&dn=%5BToonsHub%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Otome%20Ka",
+      "infohash": "cbb7e2c52fd78f323533ae4ca22e69740b47dd72",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 17:28:58 -0000",
+      "page_url": "https://nyaa.si/download/2159262.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KAIJU GIRL CARAMELISE S01E11 1080p BILI WEB-DL AAC2.0 H.264-VARYG (Otome Kaijuu Caraméliser, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:0d3aaa53844b87bb6a31dc34da8d4953ec020150&dn=KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20BILI%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28Otome%20Kaijuu%20",
+      "infohash": "0d3aaa53844b87bb6a31dc34da8d4953ec020150",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 17 Sep 2026 19:33:11 -0000",
+      "page_url": "https://nyaa.si/download/2162717.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KAIJU GIRL CARAMELISE S01E11 Kuroe vs Akae 1080p CR WEB-DL AAC2.0 H.264-VARYG (Otome Kaijuu Caraméliser, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a9b1111a5c04ecb704c67c360dde777d3b204d4a&dn=KAIJU%20GIRL%20CARAMELISE%20S01E11%20Kuroe%20vs%20Akae%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28O",
+      "infohash": "a9b1111a5c04ecb704c67c360dde777d3b204d4a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 17:36:57 -0000",
+      "page_url": "https://nyaa.si/download/2159277.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KAIJU GIRL CARAMELISE S01E11 Kuroe vs Akae 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Otome Kaijuu Caraméliser, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:50553a9f6001f20b5e9ec6172346f60657a20616&dn=KAIJU%20GIRL%20CARAMELISE%20S01E11%20Kuroe%20vs%20Akae%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264-VAR",
+      "infohash": "50553a9f6001f20b5e9ec6172346f60657a20616",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 24 Sep 2026 17:42:22 -0000",
+      "page_url": "https://nyaa.si/download/2165788.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KAIJU GIRL CARAMELISE S01E11 Kuroe vs Akae 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Otome Kaijuu Caraméliser, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:0f44299470e93f8bf54d05a4fe6476d63a59f21b&dn=KAIJU%20GIRL%20CARAMELISE%20S01E11%20Kuroe%20vs%20Akae%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264-VA",
+      "infohash": "0f44299470e93f8bf54d05a4fe6476d63a59f21b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 01 Oct 2026 18:03:49 -0000",
+      "page_url": "https://nyaa.si/download/2168255.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL AAC 2.0 H.264 | Otome Kaijuu Caraméliser",
+      "magnet": "magnet:?xt=urn:btih:d30570d109360e221251be79ccec7875e1cc80d3&dn=%5BAnoZu%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Otome%20Kaiju",
+      "infohash": "d30570d109360e221251be79ccec7875e1cc80d3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 17:35:06 -0000",
+      "page_url": "https://nyaa.si/download/2159276.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Otome Kaijuu Caraméliser",
+      "magnet": "magnet:?xt=urn:btih:1ce116ce58d2eb3a26af063a9ee242078a5c8e07&dn=%5BAnoZu%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20H.264%20%7C%20",
+      "infohash": "1ce116ce58d2eb3a26af063a9ee242078a5c8e07",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 24 Sep 2026 17:36:45 -0000",
+      "page_url": "https://nyaa.si/download/2165783.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Cattleya] KAIJU GIRL CARAMELISE - S01E11 - Kuroe vs Akae (CR WEB-DL 1080p AAC H264) [1ABBC50E] | Otome Kaijuu Caraméliser",
+      "magnet": "magnet:?xt=urn:btih:83331069440c7509e1ca64d12f02572871550448&dn=%5BCattleya%5D%20KAIJU%20GIRL%20CARAMELISE%20-%20S01E11%20-%20Kuroe%20vs%20Akae%20%28CR%20WEB-DL%201080p%20AAC%20H",
+      "infohash": "83331069440c7509e1ca64d12f02572871550448",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 17:34:45 -0000",
+      "page_url": "https://nyaa.si/download/2159275.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Cattleya"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL AAC2.0 H.264 (Otome Kaijuu Caraméliser, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:58763ee3a57cea78419d5ecff060bf00416fe5a5&dn=%5BToonsHub%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Otome%20Kaij",
+      "infohash": "58763ee3a57cea78419d5ecff060bf00416fe5a5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 17:37:33 -0000",
+      "page_url": "https://nyaa.si/download/2159279.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL DUAL AAC2.0 H.264 (Otome Kaijuu Caraméliser, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ed5f57ac48bdd9aa240711ce7333c54c744a1a5e&dn=%5BToonsHub%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Otome",
+      "infohash": "ed5f57ac48bdd9aa240711ce7333c54c744a1a5e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 24 Sep 2026 17:37:26 -0000",
+      "page_url": "https://nyaa.si/download/2165784.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KAIJU GIRL CARAMELISE S01E11 1080p CR WEB-DL MULTi AAC2.0 H.264 (Otome Kaijuu Caraméliser, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:390ec3f6266d1010d006ed2796090dd0519ae4d7&dn=%5BToonsHub%5D%20KAIJU%20GIRL%20CARAMELISE%20S01E11%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Otom",
+      "infohash": "390ec3f6266d1010d006ed2796090dd0519ae4d7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 01 Oct 2026 17:54:38 -0000",
+      "page_url": "https://nyaa.si/download/2168251.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
       "release_title": "[黒ネズミたち] 少女怪兽焦糖味 / Otome Kaijuu Caraméliser - 11 (B-Global 1920x1080 HEVC AAC MKV)",
       "magnet": "magnet:?xt=urn:btih:195cec2cfca56a77d80248290dcf0a4892e6a19b",
       "infohash": "",
@@ -450,6 +588,204 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪兽焦糖味 / Otome Kaijuu Caraméliser - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:195cec2cfca56a77d80248290dcf0a4892e6a19b&dn=%5BDynamis+One%5D+Otome+Kaijuu+Caram%C3%A9liser+-+11+%28B-Global+1920x1080+HEVC+AAC+MKV%29+%5B9E2AA939%5D.mkv&xl=374248597&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 374248597,
+      "pub": "1789061322687",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪兽焦糖味 / Otome Kaijuu Caraméliser - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:195cec2cfca56a77d80248290dcf0a4892e6a19b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 374236774,
+      "pub": "2026/09/11 01:28",
+      "page_url": "https://mikanani.me/Home/Episode/195cec2cfca56a77d80248290dcf0a4892e6a19b",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪獸焦糖戀心 / Otome Kaijuu Caraméliser - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:4e9615d2c7f5609126f4bdd280ee6292b611e25c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1599875072,
+      "pub": "2026-09-10T17:31:55.986Z",
+      "page_url": "https://bangumi.moe/torrent/6aa2e98b9605d5c690f203ae",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪兽焦糖恋心 / Otome Kaijuu Caraméliser - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:4e9615d2c7f5609126f4bdd280ee6292b611e25c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/09/11 01:31",
+      "page_url": "https://mikanani.me/Home/Episode/4e9615d2c7f5609126f4bdd280ee6292b611e25c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪獸焦糖戀心 / Otome Kaijuu Caraméliser - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:4e9615d2c7f5609126f4bdd280ee6292b611e25c&dn=%5BDynamis+One%5D+Otome+Kaijuu+Caram%C3%A9liser+-+11+%28CR+1920x1080+AVC+AAC+MKV%29+%5B76F78DB8%5D.mkv&xl=1493139739&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1493139739,
+      "pub": "1789061517066",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪獸焦糖戀心 / Otome Kaijuu Caraméliser - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:33107f2b4178eeef5c649d1e94f7043a6b363dbc",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 800608256,
+      "pub": "2026-09-13T17:31:00.572Z",
+      "page_url": "https://bangumi.moe/torrent/6aa6ddd49605d5c6906099de",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪兽焦糖恋心 / Otome Kaijuu Caraméliser - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:33107f2b4178eeef5c649d1e94f7043a6b363dbc&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 763573043,
+      "pub": "2026/09/14 01:30",
+      "page_url": "https://mikanani.me/Home/Episode/33107f2b4178eeef5c649d1e94f7043a6b363dbc",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪獸焦糖戀心 / Otome Kaijuu Caraméliser - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:33107f2b4178eeef5c649d1e94f7043a6b363dbc&dn=%5BDynamis+One%5D+Otome+Kaijuu+Caram%C3%A9liser+-+11+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BE3AA04B7%5D.mkv&xl=763521128&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 763521128,
+      "pub": "1789320662246",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪獸焦糖戀心 / Otome Kaijuu Caraméliser - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:6a222cb1eb04bb536eac7c9dfe337aec0f4e13e4",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 678931456,
+      "pub": "2026-09-10T17:29:02.739Z",
+      "page_url": "https://bangumi.moe/torrent/6aa2e8de9605d5c690f1f031",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪兽焦糖恋心 / Otome Kaijuu Caraméliser - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:6a222cb1eb04bb536eac7c9dfe337aec0f4e13e4&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 647495680,
+      "pub": "2026/09/11 01:29",
+      "page_url": "https://mikanani.me/Home/Episode/6a222cb1eb04bb536eac7c9dfe337aec0f4e13e4",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 少女怪獸焦糖戀心 / Otome Kaijuu Caraméliser - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:6a222cb1eb04bb536eac7c9dfe337aec0f4e13e4&dn=%5BDynamis+One%5D+%E5%B0%91%E5%A5%B3%E6%80%AA%E7%8D%B8%E7%84%A6%E7%B3%96%E6%88%80%E5%BF%83+-+11+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BD7280921%5D.mp4&xl=647477373&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 647477373,
+      "pub": "1789061343727",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 11

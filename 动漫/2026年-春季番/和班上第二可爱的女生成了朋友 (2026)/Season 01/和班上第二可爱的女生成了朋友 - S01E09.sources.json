@@ -10,21 +10,44 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "[DKB] Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta - S01E09 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
-      "magnet": "magnet:?xt=urn:btih:2ba92a34b25951b03a5244969462361273df8a05&dn=%5BDKB%5D%20Class%20de%202-banme%20ni%20Kawaii%20Onnanoko%20to%20Tomodachi%20ni%20Natta%20-%20S01E09%20%5B1080p%5D",
-      "infohash": "2ba92a34b25951b03a5244969462361273df8a05",
+      "release_title": "[LoliHouse] 和班上第二可爱的女孩子成了朋友 / 我和班上第二可愛的女生成為朋友 / クラスで２番目に可愛い女の子と友だちになった / Kuranika - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:HDQWCOZTNEVER3IQJEJDXER2GW6ZDHSC",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 02 Jun 2026 18:35:27 -0000",
-      "page_url": "https://nyaa.si/download/2117234.torrent",
-      "score": 685,
+      "size": 317403136,
+      "pub": "2026-06-03T12:21:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/720210_LoliHouse_Kuranika_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
       "quality": {
         "resolution": "1080p",
         "bit_depth": 10,
         "video_codec": "HEVC",
-        "group": "DKB"
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 和班上第二可爱的女孩子成了朋友 / 我和班上第二可愛的女生成為朋友 / クラスで２番目に可愛い女の子と友だちになった / Kuranika - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:38e1613b33692a48ed1049123b923a35bd919e42&dn=%5BLoliHouse%5D%20Class%20de%202-banme%20ni%20Kawaii%20Onnanoko%20to%20Tomodachi%20ni%20Natta%20-%2009%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=317374867&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 317374867,
+      "pub": "1784223806980",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
       },
       "episode": 9
     },
@@ -44,6 +67,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta - S01E09 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:2ba92a34b25951b03a5244969462361273df8a05&dn=%5BDKB%5D%20Class%20de%202-banme%20ni%20Kawaii%20Onnanoko%20to%20Tomodachi%20ni%20Natta%20-%20S01E09%20%5B1080p%5D",
+      "infohash": "2ba92a34b25951b03a5244969462361273df8a05",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 02 Jun 2026 18:35:27 -0000",
+      "page_url": "https://nyaa.si/download/2117234.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
       },
       "episode": 9
     },
@@ -86,6 +128,25 @@
       "episode": 9
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] 我和班上第二可愛的女生成為朋友 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:06dca76ae46001fda79616de5ebb2e1128a6288d&dn=%5BANi%5D%20%E6%88%91%E5%92%8C%E7%8F%AD%E4%B8%8A%E7%AC%AC%E4%BA%8C%E5%8F%AF%E6%84%9B%E7%9A%84%E5%A5%B3%E7%94%9F%E6%88%90%E7%82%BA%E6%9C%8B%E5%8F%8B%20-%2009%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=267269092&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 267269092,
+      "pub": "1780412720657",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta - 09 [1080p CR WEB-DL AVC AAC][MultiSub][A6DB78AF]",
@@ -101,6 +162,40 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "I Made Friends with the Second Prettiest Girl in My Class S01E09 Family Sights Part Two 1080p CR WEB-DL AAC2.0 H 264-VARYG (Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:692eb23a4f8d25bb63695e7dd9cc39bb7efbe71f&dn=I%20Made%20Friends%20with%20the%20Second%20Prettiest%20Girl%20in%20My%20Class%20S01E09%20Family%20Sights%20P",
+      "infohash": "692eb23a4f8d25bb63695e7dd9cc39bb7efbe71f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 02 Jun 2026 15:04:24 -0000",
+      "page_url": "https://nyaa.si/download/2117143.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta - 09 (1080p) [91B5AFCA].mkv",
+      "magnet": "magnet:?xt=urn:btih:21f191f1d22c76cae24e6d026426e39bb74fc562&dn=%5BSubsPlease%5D%20Class%20de%202-banme%20ni%20Kawaii%20Onnanoko%20to%20Tomodachi%20ni%20Natta%20-%2009%20%28108",
+      "infohash": "21f191f1d22c76cae24e6d026426e39bb74fc562",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 02 Jun 2026 15:02:36 -0000",
+      "page_url": "https://nyaa.si/download/2117141.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
       },
       "episode": 9
     },
@@ -143,36 +238,38 @@
       "episode": 9
     },
     {
-      "source": "nyaa",
+      "source": "anibt",
       "season": 1,
-      "release_title": "I Made Friends with the Second Prettiest Girl in My Class S01E09 Family Sights Part Two 1080p CR WEB-DL AAC2.0 H 264-VARYG (Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:692eb23a4f8d25bb63695e7dd9cc39bb7efbe71f&dn=I%20Made%20Friends%20with%20the%20Second%20Prettiest%20Girl%20in%20My%20Class%20S01E09%20Family%20Sights%20P",
-      "infohash": "692eb23a4f8d25bb63695e7dd9cc39bb7efbe71f",
+      "release_title": "[黒ネズミたち] 我和班上第二可愛的女生成為朋友 / Kuranika - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:eaf4822644191ea3a5fe9a480d71287581913403&dn=%5BDynamis%20One%5D%20Kuranika%20-%2009%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B223FD1BA%5D.mkv&xl=605445805&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 02 Jun 2026 15:04:24 -0000",
-      "page_url": "https://nyaa.si/download/2117143.torrent",
-      "score": 550,
+      "size": 605445805,
+      "pub": "1780412460343",
+      "page_url": "",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL"
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 9
     },
     {
-      "source": "nyaa",
+      "source": "anibt",
       "season": 1,
-      "release_title": "[SubsPlease] Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta - 09 (1080p) [91B5AFCA].mkv",
-      "magnet": "magnet:?xt=urn:btih:21f191f1d22c76cae24e6d026426e39bb74fc562&dn=%5BSubsPlease%5D%20Class%20de%202-banme%20ni%20Kawaii%20Onnanoko%20to%20Tomodachi%20ni%20Natta%20-%2009%20%28108",
-      "infohash": "21f191f1d22c76cae24e6d026426e39bb74fc562",
+      "release_title": "[黒ネズミたち] 我和班上第二可愛的女生成為朋友 / Kuranika - 09 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:6aef3f8cfe222f632ed7ead4c04640b2eaff0f1f&dn=%5BDynamis%20One%5D%20%E6%88%91%E5%92%8C%E7%8F%AD%E4%B8%8A%E7%AC%AC%E4%BA%8C%E5%8F%AF%E6%84%9B%E7%9A%84%E5%A5%B3%E7%94%9F%E6%88%90%E7%82%BA%E6%9C%8B%E5%8F%8B%20-%2009%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5BAFEB4D7B%5D.mp4&xl=267017840&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 02 Jun 2026 15:02:36 -0000",
-      "page_url": "https://nyaa.si/download/2117141.torrent",
-      "score": 550,
+      "size": 267017840,
+      "pub": "1780412442046",
+      "page_url": "",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "group": "SubsPlease"
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 9
     },
@@ -245,85 +342,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 和班上第二可爱的女孩子成了朋友 / 我和班上第二可愛的女生成為朋友 / クラスで２番目に可愛い女の子と友だちになった / Kuranika - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:HDQWCOZTNEVER3IQJEJDXER2GW6ZDHSC",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 317403136,
-      "pub": "2026-06-03T12:21:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/720210_LoliHouse_Kuranika_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 和班上第二可爱的女孩子成了朋友 / 我和班上第二可愛的女生成為朋友 / クラスで２番目に可愛い女の子と友だちになった / Kuranika - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:38e1613b33692a48ed1049123b923a35bd919e42&dn=%5BLoliHouse%5D%20Class%20de%202-banme%20ni%20Kawaii%20Onnanoko%20to%20Tomodachi%20ni%20Natta%20-%2009%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=317374867&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 317374867,
-      "pub": "1784223806980",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] 我和班上第二可愛的女生成為朋友 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
-      "magnet": "magnet:?xt=urn:btih:06dca76ae46001fda79616de5ebb2e1128a6288d&dn=%5BANi%5D%20%E6%88%91%E5%92%8C%E7%8F%AD%E4%B8%8A%E7%AC%AC%E4%BA%8C%E5%8F%AF%E6%84%9B%E7%9A%84%E5%A5%B3%E7%94%9F%E6%88%90%E7%82%BA%E6%9C%8B%E5%8F%8B%20-%2009%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=267269092&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 267269092,
-      "pub": "1780412720657",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 我和班上第二可愛的女生成為朋友 / Kuranika - 09 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:eaf4822644191ea3a5fe9a480d71287581913403&dn=%5BDynamis%20One%5D%20Kuranika%20-%2009%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B223FD1BA%5D.mkv&xl=605445805&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 605445805,
-      "pub": "1780412460343",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
       },
       "episode": 9
     }

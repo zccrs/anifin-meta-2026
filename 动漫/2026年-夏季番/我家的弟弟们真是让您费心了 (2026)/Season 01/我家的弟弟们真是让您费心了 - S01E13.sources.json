@@ -10,6 +10,26 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:1aeb05d5f9217a3377696ecc63065b99d0508ed6&dn=%5BNix-Raws%5D%20Uchi%20no%20Otouto-domo%20ga%20Sumimasen%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=945217815&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 945217815,
+      "pub": "1791734128381",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 13
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -37,45 +57,6 @@
       "torrent_url": "https://mikanime.tv/Download/20261011/695a7baa64036d81b257cb4eeabc3c73133b7906.torrent",
       "size": 945186432,
       "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 13
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261003/9c3777dd6bae2929a24fce3064fa2d689214ab7c.torrent",
-      "size": 850185408,
-      "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 13
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:1aeb05d5f9217a3377696ecc63065b99d0508ed6&dn=%5BNix-Raws%5D%20Uchi%20no%20Otouto-domo%20ga%20Sumimasen%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=945217815&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 945217815,
-      "pub": "1791734128381",
-      "page_url": "",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -147,6 +128,145 @@
       "episode": 13
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:695a7baa64036d81b257cb4eeabc3c73133b7906",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 945185792,
+      "pub": "2026-10-11T15:47:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/695a7baa64036d81b257cb4eeabc3c73133b7906",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9c3777dd6bae2929a24fce3064fa2d689214ab7c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 850185420,
+      "pub": "2026/10/03 00:35",
+      "page_url": "https://mikanani.me/Home/Episode/9c3777dd6bae2929a24fce3064fa2d689214ab7c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261003/9c3777dd6bae2929a24fce3064fa2d689214ab7c.torrent",
+      "size": 850185408,
+      "pub": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9c3777dd6bae2929a24fce3064fa2d689214ab7c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 850185216,
+      "pub": "2026-10-02T16:35:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/9c3777dd6bae2929a24fce3064fa2d689214ab7c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:cf7fae197e474939892d46968efdf1568eb9a5ef&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 732535193,
+      "pub": "2026/10/03 10:12",
+      "page_url": "https://mikanani.me/Home/Episode/cf7fae197e474939892d46968efdf1568eb9a5ef",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:cf7fae197e474939892d46968efdf1568eb9a5ef",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 732534784,
+      "pub": "2026-10-03T02:12:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/cf7fae197e474939892d46968efdf1568eb9a5ef",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E13 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:cf7fae197e474939892d46968efdf1568eb9a5ef&dn=%5BNix-Raws%5D%20Uchi%20no%20Otouto-domo%20ga%20Sumimasen%20S01%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=732528689&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 732528689,
+      "pub": "1790993564887",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 13
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ANi] Uchi no Otōtodomo ga Sumimasen / 我家的弟弟們真是讓您費心了 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -156,6 +276,44 @@
       "size": 387683726,
       "pub": "1790958642481",
       "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Uchi no Otōtodomo ga Sumimasen /  我家的弟弟们真是让您费心了 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:398fa6cebb3c1153864f7ef0cc1819c4ff1f459b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 387658547,
+      "pub": "2026/10/03 00:30",
+      "page_url": "https://mikanani.me/Home/Episode/398fa6cebb3c1153864f7ef0cc1819c4ff1f459b",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Uchi no Otōtodomo ga Sumimasen / 我家的弟弟們真是讓您費心了 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:HGH2NTV3HQIVHBSPP3YMYGAZYT7R6RM3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 387657728,
+      "pub": "2026-10-02T16:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728138_ANi_Uchi_no_Ot_todomo_ga_Sumimasen_-_13_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -178,6 +336,94 @@
       "score": 500,
       "quality": {
         "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 我家的弟弟们真是让您费心了 / Uchi no Otouto-domo ga Sumimasen - 13 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fae4141df6efe9a65471f1e933d14687be713040&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 921069158,
+      "pub": "2026/10/03 00:30",
+      "page_url": "https://mikanani.me/Home/Episode/fae4141df6efe9a65471f1e933d14687be713040",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 我家的弟弟們真是讓您費心了 / Uchi no Otouto-domo ga Sumimasen - 13 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:93b64002e6cf1f8a6698ec88f39ef9501a3166be",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 406479872,
+      "pub": "2026-10-02T16:30:40.501Z",
+      "page_url": "https://bangumi.moe/torrent/6abfdc30992853e4c950e780",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 我家的弟弟们真是让您费心了 / Uchi no Otouto-domo ga Sumimasen - 13 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:93b64002e6cf1f8a6698ec88f39ef9501a3166be&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 387658547,
+      "pub": "2026/10/03 00:30",
+      "page_url": "https://mikanani.me/Home/Episode/93b64002e6cf1f8a6698ec88f39ef9501a3166be",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 我家的弟弟們真是讓您費心了 / Uchi no Otouto-domo ga Sumimasen - 13 (ABEMA 1280x720 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7ac2f6be03214b0e123b7babf70116044eab2ab0",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 405903360,
+      "pub": "2026-10-02T15:30:44.858Z",
+      "page_url": "https://bangumi.moe/torrent/6abfce24992853e4c94f5916",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 我家的弟弟们真是让您费心了 / Uchi no Otouto-domo ga Sumimasen - 13 (ABEMA 1280x720 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7ac2f6be03214b0e123b7babf70116044eab2ab0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 387134259,
+      "pub": "2026/10/02 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/7ac2f6be03214b0e123b7babf70116044eab2ab0",
+      "score": 0,
+      "quality": {
         "video_codec": "AVC",
         "group": "黒ネズミたち"
       },

@@ -12,25 +12,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Judas] Kore Kaite Shine (Draw This, Then Die!) - S01E11 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:86525474ff52d16ff56d2068a66a49439f5d0a93&dn=%5BJudas%5D%20Kore%20Kaite%20Shine%20%28Draw%20This%2C%20Then%20Die%21%29%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit",
-      "infohash": "86525474ff52d16ff56d2068a66a49439f5d0a93",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 18 Sep 2026 16:59:21 -0000",
-      "page_url": "https://nyaa.si/download/2163125.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "Judas"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "[ASW] Kore Kaite Shine - 11 [1080p HEVC x265 10Bit][AAC]",
       "magnet": "magnet:?xt=urn:btih:08b2222ceca7661ec0c0922acca638806b7d3627&dn=%5BASW%5D%20Kore%20Kaite%20Shine%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
       "infohash": "08b2222ceca7661ec0c0922acca638806b7d3627",
@@ -48,6 +29,25 @@
       "episode": 11
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Kore Kaite Shine (Draw This, Then Die!) - S01E11 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:86525474ff52d16ff56d2068a66a49439f5d0a93&dn=%5BJudas%5D%20Kore%20Kaite%20Shine%20%28Draw%20This%2C%20Then%20Die%21%29%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit",
+      "infohash": "86525474ff52d16ff56d2068a66a49439f5d0a93",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 16:59:21 -0000",
+      "page_url": "https://nyaa.si/download/2163125.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 11
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -56,6 +56,126 @@
       "torrent_url": "https://mikanime.tv/Download/20260919/54bb544d1b34cd776f2435ae7eed0420371960b9.torrent",
       "size": 928933504,
       "pub": "2026-09-19T23:33:11.146432",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:54bb544d1b34cd776f2435ae7eed0420371960b9&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 928933478,
+      "pub": "2026/09/19 23:33",
+      "page_url": "https://mikanani.me/Home/Episode/54bb544d1b34cd776f2435ae7eed0420371960b9",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:54bb544d1b34cd776f2435ae7eed0420371960b9&dn=%5BNix-Raws%5D%20Kore%20Kaite%20Shine%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=928932888&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 928932888,
+      "pub": "1789831988771",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:54bb544d1b34cd776f2435ae7eed0420371960b9",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 928932864,
+      "pub": "2026-09-19T15:33:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/54bb544d1b34cd776f2435ae7eed0420371960b9",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:72df9890e8d616b6e0fd081453ccc3b2163706c3&dn=%5BNix-Raws%5D%20Kore%20Kaite%20Shine%20S01%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=712408562&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 712408562,
+      "pub": "1789783842750",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:72df9890e8d616b6e0fd081453ccc3b2163706c3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 712402534,
+      "pub": "2026/09/19 10:10",
+      "page_url": "https://mikanani.me/Home/Episode/72df9890e8d616b6e0fd081453ccc3b2163706c3",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:72df9890e8d616b6e0fd081453ccc3b2163706c3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 712401920,
+      "pub": "2026-09-19T02:10:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/72df9890e8d616b6e0fd081453ccc3b2163706c3",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -86,6 +206,25 @@
       "episode": 11
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Kore Kaite Shine / 畫完這個再去死 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:c07a387471186d712c486eace0df9584478e142d&dn=%5BANi%5D%20%E7%95%AB%E5%AE%8C%E9%80%99%E5%80%8B%E5%86%8D%E5%8E%BB%E6%AD%BB%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=447433178&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 447433178,
+      "pub": "1789745473016",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Kore Kaite Shine /  画完这个再去死 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -94,6 +233,44 @@
       "torrent_url": "https://mikanime.tv/Download/20260918/c07a387471186d712c486eace0df9584478e142d.torrent",
       "size": 447427392,
       "pub": "2026-09-18T23:31:10.972529",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kore Kaite Shine /  画完这个再去死 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:c07a387471186d712c486eace0df9584478e142d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 447427379,
+      "pub": "2026/09/18 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/c07a387471186d712c486eace0df9584478e142d",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Kore Kaite Shine / 畫完這個再去死 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:YB5DQ5DRDBWXCLCIN2WOBX4VQRDY4FBN",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 447426560,
+      "pub": "2026-09-18T15:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727308_ANi_Kore_Kaite_Shine_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -142,6 +319,186 @@
       "episode": 11
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[MingY] 畫完這個就去死 / Kore Kaite Shine [11][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:b7e72f974564107ab2623f05a0e9fb61a650772f&dn=%5BMingY%5D%20Kore%20Kaite%20Shine%20%5B11%5D%5BWebRip%5D%5BJPTC%5D.mp4&xl=463816677&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 463816677,
+      "pub": "1791184232828",
+      "page_url": "",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / Kore Kaite Shine [11][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:b7e72f974564107ab2623f05a0e9fb61a650772f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 463785164,
+      "pub": "2026/10/05 15:10",
+      "page_url": "https://mikanani.me/Home/Episode/b7e72f974564107ab2623f05a0e9fb61a650772f",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[MingY] 畫完這個就去死 / Kore Kaite Shine [11][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:W7TS7F2FMQIHVMTCH4C2B2P3MGTFA5ZP",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 463784960,
+      "pub": "2026-10-05T07:10:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728303_MingY_Kore_Kaite_Shine_11_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / Kore Kaite Shine [11][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:b17299daabc402afa416877f9411becbc2c9509f&dn=%5BMingY%5D%20Kore%20Kaite%20Shine%20%5B11%5D%5BWebRip%5D%5BJPSC%5D.mp4&xl=463262718&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 463262718,
+      "pub": "1791184228977",
+      "page_url": "",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / Kore Kaite Shine [11][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:b17299daabc402afa416877f9411becbc2c9509f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 463260876,
+      "pub": "2026/10/05 15:10",
+      "page_url": "https://mikanani.me/Home/Episode/b17299daabc402afa416877f9411becbc2c9509f",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / Kore Kaite Shine [11][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:WFZJTWVLYQBK7JAWQ57ZIEN6ZPBMSUE7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 463260672,
+      "pub": "2026-10-05T07:10:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728302_MingY_Kore_Kaite_Shine_11_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / 畫完這個就去死 / Kore Kaite Shine [11][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:a71e808dbc7cb86c93b4f36550a07c0668239e66&dn=%5BMingY%5D%20Kore%20Kaite%20Shine%20%5B11%5D%5BWebRip%5D%5BJPCN%5D.mkv&xl=407299341&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 407299341,
+      "pub": "1791184412503",
+      "page_url": "",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / 画完这个就去死 / Kore Kaite Shine [11][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:a71e808dbc7cb86c93b4f36550a07c0668239e66&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 407266918,
+      "pub": "2026/10/05 15:13",
+      "page_url": "https://mikanani.me/Home/Episode/a71e808dbc7cb86c93b4f36550a07c0668239e66",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / 畫完這個就去死 / Kore Kaite Shine [11][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:U4PIBDN4PS4GZE5U6NSVBID4AZUCHHTG",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 407266304,
+      "pub": "2026-10-05T07:13:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728304_MingY_Kore_Kaite_Shine_11_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / Kore Kaite Shine [11][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:WFZJTWVLYQBK7JAWQ57ZIEN6ZPBMSUE7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 05 Oct 2026 15:10:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/728302_MingY_Kore_Kaite_Shine_11_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 11
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[MingY] 画完这个就去死 / 畫完這個就去死 / Kore Kaite Shine [11][1080p][简繁日内封]",
@@ -178,43 +535,6 @@
       "episode": 11
     },
     {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[MingY] 画完这个就去死 / Kore Kaite Shine [11][1080p][简日内嵌]",
-      "magnet": "magnet:?xt=urn:btih:WFZJTWVLYQBK7JAWQ57ZIEN6ZPBMSUE7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Mon, 05 Oct 2026 15:10:37 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/728302_MingY_Kore_Kaite_Shine_11_1080p.html",
-      "score": 590,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "MingY"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Cattleya] Draw This, Then Die! - S01E11 v2 - The Two of Us Partners Who Complement Each Other Are Precious (CR WEB-DL 1080p AAC x264) [1D467227] | Kore Kaite Shine",
-      "magnet": "magnet:?xt=urn:btih:d309ddc1006de494f2674571e947574eaedbbe44&dn=%5BCattleya%5D%20Draw%20This%2C%20Then%20Die%21%20-%20S01E11%20v2%20-%20The%20Two%20of%20Us%20Partners%20Who%20Complem",
-      "infohash": "d309ddc1006de494f2674571e947574eaedbbe44",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 18 Sep 2026 18:12:51 -0000",
-      "page_url": "https://nyaa.si/download/2163150.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Cattleya"
-      },
-      "episode": 11
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "Draw This Then Die S01E11 1080p NF WEB-DL DUAL AAC2.0 H.264-VARYG (Kore Kaite Shine, Dual-Audio, Multi-Subs)",
@@ -229,42 +549,6 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] Draw This Then Die S01E11 1080p CR WEB-DL MULTi AAC2.0 H.264 (Kore Kaite Shine, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:3857baee5f82243afc2b18d931774299557d2be3&dn=%5BToonsHub%5D%20Draw%20This%20Then%20Die%20S01E11%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Kore%20Ka",
-      "infohash": "3857baee5f82243afc2b18d931774299557d2be3",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 18 Sep 2026 15:39:19 -0000",
-      "page_url": "https://nyaa.si/download/2163031.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[SubsPlease] Kore Kaite Shine - 11 (1080p) [1E1676C6].mkv",
-      "magnet": "magnet:?xt=urn:btih:7a4031537d053bf902bd5e85d28fe319ef2a397b&dn=%5BSubsPlease%5D%20Kore%20Kaite%20Shine%20-%2011%20%281080p%29%20%5B1E1676C6%5D.mkv",
-      "infohash": "7a4031537d053bf902bd5e85d28fe319ef2a397b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 18 Sep 2026 15:37:10 -0000",
-      "page_url": "https://nyaa.si/download/2163030.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "group": "SubsPlease"
       },
       "episode": 11
     },
@@ -289,19 +573,18 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] Draw This Then Die S01E11 1080p CR WEB-DL DUAL AAC2.0 H.264 (Kore Kaite Shine, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:c6d9f122343265c68881480d567b5af8206ee28b&dn=%5BToonsHub%5D%20Draw%20This%20Then%20Die%20S01E11%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Kore%20Kai",
-      "infohash": "c6d9f122343265c68881480d567b5af8206ee28b",
+      "release_title": "Draw This Then Die S01E11 The Two of Us Partners Who Complement Each Other Are Precious 1080p CR WEB-DL AAC2.0 H.264-VARYG (Kore Kaite Shine, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:04d084fb78b8466afc4ffadbec10a777aa32ba01&dn=Draw%20This%20Then%20Die%20S01E11%20The%20Two%20of%20Us%20Partners%20Who%20Complement%20Each%20Other%20Are%20P",
+      "infohash": "04d084fb78b8466afc4ffadbec10a777aa32ba01",
       "torrent_url": "",
       "size": 0,
-      "pub": "Fri, 18 Sep 2026 15:36:01 -0000",
-      "page_url": "https://nyaa.si/download/2163022.torrent",
+      "pub": "Fri, 18 Sep 2026 15:34:18 -0000",
+      "page_url": "https://nyaa.si/download/2163019.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "media": "WEB-DL"
       },
       "episode": 11
     },
@@ -327,18 +610,74 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "Draw This Then Die S01E11 The Two of Us Partners Who Complement Each Other Are Precious 1080p CR WEB-DL AAC2.0 H.264-VARYG (Kore Kaite Shine, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:04d084fb78b8466afc4ffadbec10a777aa32ba01&dn=Draw%20This%20Then%20Die%20S01E11%20The%20Two%20of%20Us%20Partners%20Who%20Complement%20Each%20Other%20Are%20P",
-      "infohash": "04d084fb78b8466afc4ffadbec10a777aa32ba01",
+      "release_title": "[Cattleya] Draw This, Then Die! - S01E11 v2 - The Two of Us Partners Who Complement Each Other Are Precious (CR WEB-DL 1080p AAC x264) [1D467227] | Kore Kaite Shine",
+      "magnet": "magnet:?xt=urn:btih:d309ddc1006de494f2674571e947574eaedbbe44&dn=%5BCattleya%5D%20Draw%20This%2C%20Then%20Die%21%20-%20S01E11%20v2%20-%20The%20Two%20of%20Us%20Partners%20Who%20Complem",
+      "infohash": "d309ddc1006de494f2674571e947574eaedbbe44",
       "torrent_url": "",
       "size": 0,
-      "pub": "Fri, 18 Sep 2026 15:34:18 -0000",
-      "page_url": "https://nyaa.si/download/2163019.torrent",
+      "pub": "Fri, 18 Sep 2026 18:12:51 -0000",
+      "page_url": "https://nyaa.si/download/2163150.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL"
+        "media": "WEB-DL",
+        "group": "Cattleya"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kore Kaite Shine - 11 (1080p) [1E1676C6].mkv",
+      "magnet": "magnet:?xt=urn:btih:7a4031537d053bf902bd5e85d28fe319ef2a397b&dn=%5BSubsPlease%5D%20Kore%20Kaite%20Shine%20-%2011%20%281080p%29%20%5B1E1676C6%5D.mkv",
+      "infohash": "7a4031537d053bf902bd5e85d28fe319ef2a397b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:37:10 -0000",
+      "page_url": "https://nyaa.si/download/2163030.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Draw This Then Die S01E11 1080p CR WEB-DL DUAL AAC2.0 H.264 (Kore Kaite Shine, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c6d9f122343265c68881480d567b5af8206ee28b&dn=%5BToonsHub%5D%20Draw%20This%20Then%20Die%20S01E11%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Kore%20Kai",
+      "infohash": "c6d9f122343265c68881480d567b5af8206ee28b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:36:01 -0000",
+      "page_url": "https://nyaa.si/download/2163022.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Draw This Then Die S01E11 1080p CR WEB-DL MULTi AAC2.0 H.264 (Kore Kaite Shine, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3857baee5f82243afc2b18d931774299557d2be3&dn=%5BToonsHub%5D%20Draw%20This%20Then%20Die%20S01E11%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Kore%20Ka",
+      "infohash": "3857baee5f82243afc2b18d931774299557d2be3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:39:19 -0000",
+      "page_url": "https://nyaa.si/download/2163031.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
       },
       "episode": 11
     },
@@ -362,6 +701,60 @@
       "episode": 11
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 畫完這個再去死 / Kore Kaite Shine - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fee6ecd3354bc743101c30acedec740d6fe18890",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 973989888,
+      "pub": "2026-09-18T15:32:23.860Z",
+      "page_url": "https://bangumi.moe/torrent/6aad59879605d5c690104c1b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 畫完這個再去死 / Kore Kaite Shine - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fee6ecd3354bc743101c30acedec740d6fe18890&dn=%5BDynamis+One%5D+Kore+Kaite+Shine+-+11+%28CR+1920x1080+AVC+AAC+MKV%29+%5B9CDE762F%5D.mkv&xl=928873378&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 928873378,
+      "pub": "1789745482000",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 画完这个再去死 / Kore Kaite Shine - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fee6ecd3354bc743101c30acedec740d6fe18890&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 928828620,
+      "pub": "2026/09/18 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/fee6ecd3354bc743101c30acedec740d6fe18890",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 画完这个再去死 / Kore Kaite Shine - 11 (CR 1920x1080 AVC AAC MKV)",
@@ -370,6 +763,114 @@
       "torrent_url": "https://mikanime.tv/Download/20260918/fee6ecd3354bc743101c30acedec740d6fe18890.torrent",
       "size": 928828608,
       "pub": "2026-09-18T23:31:20.561047",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 畫完這個再去死 / Kore Kaite Shine - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:d7e7b55d37aade92f021816774ba2ed28241d0d8",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 759545856,
+      "pub": "2026-09-21T16:31:12.681Z",
+      "page_url": "https://bangumi.moe/torrent/6ab15bd09605d5c69080b8d6",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 畫完這個再去死 / Kore Kaite Shine - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:d7e7b55d37aade92f021816774ba2ed28241d0d8&dn=%5BDynamis+One%5D+Kore+Kaite+Shine+-+11+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B29EB86B5%5D.mkv&xl=724363673&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 724363673,
+      "pub": "1790008274986",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 画完这个再去死 / Kore Kaite Shine - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:d7e7b55d37aade92f021816774ba2ed28241d0d8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 724356300,
+      "pub": "2026/09/22 00:31",
+      "page_url": "https://mikanani.me/Home/Episode/d7e7b55d37aade92f021816774ba2ed28241d0d8",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 畫完這個再去死 / Kore Kaite Shine - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:13d84fe3cbdf2fd172546a9aeda11d9c7e96468c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 469132288,
+      "pub": "2026-09-18T15:31:08.939Z",
+      "page_url": "https://bangumi.moe/torrent/6aad593c9605d5c6901046a4",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 画完这个再去死 / Kore Kaite Shine - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:13d84fe3cbdf2fd172546a9aeda11d9c7e96468c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 447427379,
+      "pub": "2026/09/18 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/13d84fe3cbdf2fd172546a9aeda11d9c7e96468c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 畫完這個再去死 / Kore Kaite Shine - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:13d84fe3cbdf2fd172546a9aeda11d9c7e96468c&dn=%5BDynamis+One%5D+%E7%95%AB%E5%AE%8C%E9%80%99%E5%80%8B%E5%86%8D%E5%8E%BB%E6%AD%BB+-+11+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B40099B33%5D.mp4&xl=447402159&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 447402159,
+      "pub": "1789745453271",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -447,121 +948,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:54bb544d1b34cd776f2435ae7eed0420371960b9&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 928933478,
-      "pub": "2026/09/19 23:33",
-      "page_url": "https://mikanani.me/Home/Episode/54bb544d1b34cd776f2435ae7eed0420371960b9",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:54bb544d1b34cd776f2435ae7eed0420371960b9&dn=%5BNix-Raws%5D%20Kore%20Kaite%20Shine%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=928932888&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 928932888,
-      "pub": "1789831988771",
-      "page_url": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:54bb544d1b34cd776f2435ae7eed0420371960b9",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 928932864,
-      "pub": "2026-09-19T15:33:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/54bb544d1b34cd776f2435ae7eed0420371960b9",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Kore Kaite Shine / 畫完這個再去死 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:c07a387471186d712c486eace0df9584478e142d&dn=%5BANi%5D%20%E7%95%AB%E5%AE%8C%E9%80%99%E5%80%8B%E5%86%8D%E5%8E%BB%E6%AD%BB%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=447433178&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 447433178,
-      "pub": "1789745473016",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[MingY] 畫完這個就去死 / Kore Kaite Shine [11][1080p][繁日內嵌]",
-      "magnet": "magnet:?xt=urn:btih:b7e72f974564107ab2623f05a0e9fb61a650772f&dn=%5BMingY%5D%20Kore%20Kaite%20Shine%20%5B11%5D%5BWebRip%5D%5BJPTC%5D.mp4&xl=463816677&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 463816677,
-      "pub": "1791184232828",
-      "page_url": "",
-      "score": 590,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "MingY"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 畫完這個再去死 / Kore Kaite Shine - 11 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:fee6ecd3354bc743101c30acedec740d6fe18890",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 973989888,
-      "pub": "2026-09-18T15:32:23.860Z",
-      "page_url": "https://bangumi.moe/torrent/6aad59879605d5c690104c1b",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
       },
       "episode": 11
     }

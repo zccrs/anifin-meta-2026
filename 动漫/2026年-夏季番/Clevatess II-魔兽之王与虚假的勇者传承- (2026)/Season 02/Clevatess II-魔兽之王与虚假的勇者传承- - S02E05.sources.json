@@ -10,80 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[Nix-Raws] Clevatess II Majuu no Ou to Itsuwari no Yuusha Denshou S02E05 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260812/aa0adf1943fcd88579b5c7f87a53b293705e130c.torrent",
-      "size": 739980096,
-      "pub": "",
-      "page_url": "https://mikanime.tv/Home/Episode/aa0adf1943fcd88579b5c7f87a53b293705e130c",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 5
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[Yameii] Clevatess - S02E05 [English Dub] [CR WEB-DL 1080p H264 AAC] [C7C8D0F6] (Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou | Season 2 | S2)",
-      "magnet": "magnet:?xt=urn:btih:32964d026858f4f990ec7a2c25d261c4be82073e&dn=%5BYameii%5D%20Clevatess%20-%20S02E05%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5BC7C8D0F6%5D%20",
-      "infohash": "32964d026858f4f990ec7a2c25d261c4be82073e",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 06 Aug 2026 00:02:55 -0000",
-      "page_url": "https://nyaa.si/download/2142491.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Yameii"
-      },
-      "episode": 5
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "Clevatess S02E05 Battle With Oneself 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:c8cd43aa3b1c25b6c6041efa9c0cf63d7b0d169c&dn=Clevatess%20S02E05%20Battle%20With%20Oneself%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264-VARYG%20%28C",
-      "infohash": "c8cd43aa3b1c25b6c6041efa9c0cf63d7b0d169c",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 05 Aug 2026 13:51:53 -0000",
-      "page_url": "https://nyaa.si/download/2142166.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 5
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[Yameii] Clevatess - S02E05 [English Dub] [CR WEB-DL 720p H264 AAC] [6C69086C] (Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou | Season 2 | S2)",
-      "magnet": "magnet:?xt=urn:btih:6b087cfc8cdbe5a43cfe959ffd22a1deb72144b9&dn=%5BYameii%5D%20Clevatess%20-%20S02E05%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5B6C69086C%5D%20%28",
-      "infohash": "6b087cfc8cdbe5a43cfe959ffd22a1deb72144b9",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 06 Aug 2026 00:02:03 -0000",
-      "page_url": "https://nyaa.si/download/2142490.torrent",
-      "score": 200,
-      "quality": {
-        "resolution": "720p",
-        "media": "WEB-DL",
-        "group": "Yameii"
-      },
-      "episode": 5
-    },
-    {
       "source": "anibt",
       "season": 2,
       "release_title": "[Nix-Raws] 克雷瓦提斯2：魔兽之王与虚伪的勇者传承 / Clevatess Majuu no Ou to Itsuwari no Yuusha Denshou S02E05 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -146,6 +72,66 @@
     {
       "source": "mikan_cn",
       "season": 2,
+      "release_title": "[Nix-Raws] Clevatess II Majuu no Ou to Itsuwari no Yuusha Denshou S02E05 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260812/aa0adf1943fcd88579b5c7f87a53b293705e130c.torrent",
+      "size": 739980096,
+      "pub": "",
+      "page_url": "https://mikanime.tv/Home/Episode/aa0adf1943fcd88579b5c7f87a53b293705e130c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[Nix-Raws] Clevatess II Majuu no Ou to Itsuwari no Yuusha Denshou S02E05 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:aa0adf1943fcd88579b5c7f87a53b293705e130c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 739979264,
+      "pub": "2026-08-12T13:01:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/aa0adf1943fcd88579b5c7f87a53b293705e130c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[Nix-Raws] Clevatess II Majuu no Ou to Itsuwari no Yuusha Denshou S02E05 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:aa0adf1943fcd88579b5c7f87a53b293705e130c&dn=%5BNix-Raws%5D%20Clevatess%20II%20Majuu%20no%20Ou%20to%20Itsuwari%20no%20Yuusha%20Denshou%20S02%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=739934104&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 739934104,
+      "pub": "1786539685672",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
       "release_title": "[ANi]  Clevatess Ⅱ－魔兽之王与虚假的勇者传承－ - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
       "magnet": "magnet:?xt=urn:btih:db8e60955515a82f18d46c24d574e74da2790ad0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
@@ -153,6 +139,44 @@
       "size": 529426022,
       "pub": "2026/08/05 20:00",
       "page_url": "https://mikanani.me/Home/Episode/db8e60955515a82f18d46c24d574e74da2790ad0",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[ANi] Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－ - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:3OHGBFKVCWUC6GGUNQSNK5HHJWRHSCWQ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 529425408,
+      "pub": "2026-08-05T12:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724261_ANi_Clevatess_-_05_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi]  Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－ - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:db8e60955515a82f18d46c24d574e74da2790ad0&dn=%5BANi%5D%20Clevatess%20%E2%85%A1%EF%BC%8D%E9%AD%94%E7%8D%B8%E4%B9%8B%E7%8E%8B%E8%88%87%E8%99%9B%E5%81%87%E7%9A%84%E5%8B%87%E8%80%85%E5%82%B3%E6%89%BF%EF%BC%8D%20-%2005%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=529385155&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 529385155,
+      "pub": "1785931250223",
+      "page_url": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -203,6 +227,61 @@
     {
       "source": "anime_garden",
       "season": 2,
+      "release_title": "[Skymoon-Raws] Clevatess Ⅱ -魔獸之王與虛假的勇者傳承- / Clevatess Ⅱ -Majuu no Ou to Akago to Shikabane no Yuusha Denshou- - 05 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:NHDBJJF3D6C3P5DHAMYRYIYJMPFW6ZNK",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 378116096,
+      "pub": "2026-08-05T17:37:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724290_Skymoon-Raws_Clevatess_-_-_Clevatess_-Majuu_no_Ou_to_Akago_to_Shikabane_no_Yuusha_Denshou-_-_05_ViuTV_WEB-DL_CHT_1080p_AVC_AAC.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "Clevatess S02E05 Battle With Oneself 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c8cd43aa3b1c25b6c6041efa9c0cf63d7b0d169c&dn=Clevatess%20S02E05%20Battle%20With%20Oneself%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264-VARYG%20%28C",
+      "infohash": "c8cd43aa3b1c25b6c6041efa9c0cf63d7b0d169c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 05 Aug 2026 13:51:53 -0000",
+      "page_url": "https://nyaa.si/download/2142166.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Yameii] Clevatess - S02E05 [English Dub] [CR WEB-DL 1080p H264 AAC] [C7C8D0F6] (Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou | Season 2 | S2)",
+      "magnet": "magnet:?xt=urn:btih:32964d026858f4f990ec7a2c25d261c4be82073e&dn=%5BYameii%5D%20Clevatess%20-%20S02E05%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5BC7C8D0F6%5D%20",
+      "infohash": "32964d026858f4f990ec7a2c25d261c4be82073e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 06 Aug 2026 00:02:55 -0000",
+      "page_url": "https://nyaa.si/download/2142491.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
       "release_title": "[黒ネズミたち] Clevatess Ⅱ-魔兽之王与虚假的勇者传承- / Clevatess II - 05 (B-Global 1920x1080 HEVC AAC MKV)",
       "magnet": "magnet:?xt=urn:btih:de81d1baf840bb093e77affe97d42b72e31569e2",
       "infohash": "",
@@ -215,6 +294,78 @@
         "resolution": "1080p",
         "video_codec": "HEVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[黒ネズミたち] Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－ / Clevatess II - 05 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e2c0da68520470f2696db534958c1ecff2beae2f",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1589137408,
+      "pub": "2026-08-06T00:27:13.268Z",
+      "page_url": "https://bangumi.moe/torrent/6a73d4e1c33bba2a0a9e2ccb",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[黒ネズミたち] Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－ / Clevatess II - 05 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:ad98b8bf195abc94da122f15d72352670de3642e",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781649920,
+      "pub": "2026-08-10T13:31:04.400Z",
+      "page_url": "https://bangumi.moe/torrent/6a79d2989605d5c690c04c8f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[黒ネズミたち] Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－ / Clevatess II - 05 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:55f7fc5400d07698fd0f0708907108a0ddd822b8",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 555063296,
+      "pub": "2026-08-05T12:01:07.636Z",
+      "page_url": "https://bangumi.moe/torrent/6a732603c33bba2a0a8d0402",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Yameii] Clevatess - S02E05 [English Dub] [CR WEB-DL 720p H264 AAC] [6C69086C] (Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou | Season 2 | S2)",
+      "magnet": "magnet:?xt=urn:btih:6b087cfc8cdbe5a43cfe959ffd22a1deb72144b9&dn=%5BYameii%5D%20Clevatess%20-%20S02E05%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5B6C69086C%5D%20%28",
+      "infohash": "6b087cfc8cdbe5a43cfe959ffd22a1deb72144b9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 06 Aug 2026 00:02:03 -0000",
+      "page_url": "https://nyaa.si/download/2142490.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
       },
       "episode": 5
     }

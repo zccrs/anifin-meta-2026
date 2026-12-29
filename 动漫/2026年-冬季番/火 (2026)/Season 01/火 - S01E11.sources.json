@@ -30,43 +30,6 @@
       "episode": 11
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 萤火虫的出嫁 / 萤火虫的出嫁 / ホタルの嫁入り / Hotaru no Yomeiri S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261219/ea148d77b6c45a84bf5302ef99ab55059f5f40ac.torrent",
-      "size": 933861760,
-      "pub": "2026-12-19T00:06:24.228761",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Hotaru no Yomeiri /  萤火虫的出嫁 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261219/b3069f7b78d52c2ad6fbcb7ee924d1704abf4fa6.torrent",
-      "size": 325373120,
-      "pub": "2026-12-19T00:01:04.52547",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ASW] Hikuidori - Ushuu Boro Tobi-gumi - 11 [1080p HEVC x265 10Bit][AAC]",
@@ -86,6 +49,25 @@
       "episode": 11
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 萤火虫的出嫁 / 萤火虫的出嫁 / ホタルの嫁入り / Hotaru no Yomeiri S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261219/ea148d77b6c45a84bf5302ef99ab55059f5f40ac.torrent",
+      "size": 933861760,
+      "pub": "2026-12-19T00:06:24.228761",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Hikuidori: Ushuu Boro Tobi-gumi - 11 [1080p CR WEBRip HEVC AAC][MultiSub][25C72EC8]",
@@ -101,6 +83,24 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Hotaru no Yomeiri /  萤火虫的出嫁 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261219/b3069f7b78d52c2ad6fbcb7ee924d1704abf4fa6.torrent",
+      "size": 325373120,
+      "pub": "2026-12-19T00:01:04.52547",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 11
     },
@@ -126,23 +126,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[SubsPlease] Hikuidori - Ushuu Boro Tobi-gumi - 11 (1080p) [E5AA5E89].mkv",
-      "magnet": "magnet:?xt=urn:btih:3615aad95c314b1cba0f1cd5c575f3532e143269&dn=%5BSubsPlease%5D%20Hikuidori%20-%20Ushuu%20Boro%20Tobi-gumi%20-%2011%20%281080p%29%20%5BE5AA5E89%5D.mkv",
-      "infohash": "3615aad95c314b1cba0f1cd5c575f3532e143269",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 29 Mar 2026 15:54:31 -0000",
-      "page_url": "https://nyaa.si/download/2091546.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "group": "SubsPlease"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "Oedo Fire Slayer The Legend of Phoenix S01E11 The Great Meiwa Fire 1080p CR WEB-DL AAC2.0 H 264-VARYG (Hikuidori, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:900b863ad1392feecc2afe6c50b47353f92828c7&dn=Oedo%20Fire%20Slayer%20The%20Legend%20of%20Phoenix%20S01E11%20The%20Great%20Meiwa%20Fire%201080p%20CR%20WEB-",
       "infohash": "900b863ad1392feecc2afe6c50b47353f92828c7",
@@ -154,6 +137,23 @@
       "quality": {
         "resolution": "1080p",
         "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Hikuidori - Ushuu Boro Tobi-gumi - 11 (1080p) [E5AA5E89].mkv",
+      "magnet": "magnet:?xt=urn:btih:3615aad95c314b1cba0f1cd5c575f3532e143269&dn=%5BSubsPlease%5D%20Hikuidori%20-%20Ushuu%20Boro%20Tobi-gumi%20-%2011%20%281080p%29%20%5BE5AA5E89%5D.mkv",
+      "infohash": "3615aad95c314b1cba0f1cd5c575f3532e143269",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 15:54:31 -0000",
+      "page_url": "https://nyaa.si/download/2091546.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
       },
       "episode": 11
     },

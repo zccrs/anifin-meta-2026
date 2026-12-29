@@ -84,40 +84,6 @@
       "episode": 6
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第6话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:7856cecd15f00bea0845a59a5da2d6ec57adeae6&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC6%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "7856cecd15f00bea0845a59a5da2d6ec57adeae6",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 18:58:51 -0000",
-      "page_url": "https://nyaa.si/download/2115531.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 6
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第06话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:2d8054660741022b69c86585b6ef0661ff05e9a2&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC06%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "2d8054660741022b69c86585b6ef0661ff05e9a2",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 19 Mar 2026 05:54:25 -0000",
-      "page_url": "https://nyaa.si/download/2087774.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 6
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "驭灵师 第6话 超级装逼犯们",
@@ -147,6 +113,40 @@
         "long_title": "超级装逼犯们",
         "duration_ms": 1360000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第06话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:2d8054660741022b69c86585b6ef0661ff05e9a2&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC06%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "2d8054660741022b69c86585b6ef0661ff05e9a2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 19 Mar 2026 05:54:25 -0000",
+      "page_url": "https://nyaa.si/download/2087774.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第6话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:7856cecd15f00bea0845a59a5da2d6ec57adeae6&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC6%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "7856cecd15f00bea0845a59a5da2d6ec57adeae6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 18:58:51 -0000",
+      "page_url": "https://nyaa.si/download/2115531.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 6
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

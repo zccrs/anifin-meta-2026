@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 01 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/350947.torrent",
-      "size": 292285440,
-      "pub": "Wed, 01 Apr 2026 08:32:17 -0700",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 1
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 01 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260401/c9a59fdbfc75de7af94b3b2362a24163dd9792b3.torrent",
-      "size": 292238144,
-      "pub": "2026-04-01T23:30:31.922261",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 1
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -128,6 +94,44 @@
     {
       "source": "anime_garden",
       "season": 1,
+      "release_title": "[ANi] Always a Catch / 溜掉的大魚比不上自己釣到的魚 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:3LKIOV5IXK3R7GH3ZFVNVFZUNQUWVLNV",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 340157440,
+      "pub": "2026-04-01T15:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/716038_ANi_Always_a_Catch_-_01_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Always a Catch - 溜掉的大魚比不上自己釣到的魚 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:dad48757a8bab71f98fbc96ada97346c296aadb5&dn=%5BANi%5D%20%E6%BA%9C%E6%8E%89%E7%9A%84%E5%A4%A7%E9%AD%9A%E6%AF%94%E4%B8%8D%E4%B8%8A%E8%87%AA%E5%B7%B1%E9%87%A3%E5%88%B0%E7%9A%84%E9%AD%9A%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=340133739&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 340133739,
+      "pub": "1777373386556",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
       "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 01 (B-Global 1920x1080 HEVC AAC MKV)",
       "magnet": "magnet:?xt=urn:btih:c9a59fdbfc75de7af94b3b2362a24163dd9792b3",
       "infohash": "",
@@ -135,6 +139,58 @@
       "size": 306487296,
       "pub": "2026-04-01T15:30:36.880Z",
       "page_url": "https://bangumi.moe/torrent/69cd3a1c84f11a93b5c33bf6",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 01 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/350947.torrent",
+      "size": 292285440,
+      "pub": "Wed, 01 Apr 2026 08:32:17 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 01 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260401/c9a59fdbfc75de7af94b3b2362a24163dd9792b3.torrent",
+      "size": 292238144,
+      "pub": "2026-04-01T23:30:31.922261",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 01 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c9a59fdbfc75de7af94b3b2362a24163dd9792b3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 292238131,
+      "pub": "2026/04/01 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/c9a59fdbfc75de7af94b3b2362a24163dd9792b3",
       "score": 525,
       "quality": {
         "resolution": "1080p",

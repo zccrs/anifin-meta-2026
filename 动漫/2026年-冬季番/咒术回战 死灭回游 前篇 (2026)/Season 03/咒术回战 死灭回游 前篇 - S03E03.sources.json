@@ -10,6 +10,26 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "mikan_cn",
+      "season": 3,
+      "release_title": "[沸班亚马制作组] 咒术回战 死灭回游 前篇 - 03 [IQIYI WebRip 2160p HEVC OPUS][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:9cde5cecbadb8afe40e9982b30aa815933389f53&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1030330777,
+      "pub": "2026/01/17 00:03",
+      "page_url": "https://mikanani.me/Home/Episode/9cde5cecbadb8afe40e9982b30aa815933389f53",
+      "score": 1165,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 3
+    },
+    {
       "source": "dmhy",
       "season": 3,
       "release_title": "[沸班亚马制作组] 咒术回战 死灭回游 前篇 - 03 [IQIYI WebRip 2160p HEVC OPUS][简繁内封字幕]",
@@ -62,26 +82,6 @@
         "resolution": "1080p",
         "video_codec": "HEVC",
         "group": "Subeteka"
-      },
-      "episode": 3
-    },
-    {
-      "source": "mikan_cn",
-      "season": 3,
-      "release_title": "[沸班亚马制作组] 咒术回战 死灭回游 前篇 - 03 [IQIYI WebRip 2160p HEVC OPUS][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:9cde5cecbadb8afe40e9982b30aa815933389f53&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1030330777,
-      "pub": "2026/01/17 00:03",
-      "page_url": "https://mikanani.me/Home/Episode/9cde5cecbadb8afe40e9982b30aa815933389f53",
-      "score": 1165,
-      "quality": {
-        "resolution": "2160p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "沸班亚马制作组"
       },
       "episode": 3
     }

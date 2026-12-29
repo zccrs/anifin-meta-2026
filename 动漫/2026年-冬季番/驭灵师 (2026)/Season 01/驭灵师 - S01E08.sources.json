@@ -84,40 +84,6 @@
       "episode": 8
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第8话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:fdb3ca8daf3461cc35ec69b8261b2fd426902619&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC8%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "fdb3ca8daf3461cc35ec69b8261b2fd426902619",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 19:01:53 -0000",
-      "page_url": "https://nyaa.si/download/2115541.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 8
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第08话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:627ed948e21b468b85c37362595509079c9eb69e&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC08%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "627ed948e21b468b85c37362595509079c9eb69e",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 02 Apr 2026 04:29:48 -0000",
-      "page_url": "https://nyaa.si/download/2092915.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 8
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "驭灵师 第8话 让咱们干了这一杯",
@@ -147,6 +113,40 @@
         "long_title": "让咱们干了这一杯",
         "duration_ms": 1349000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第08话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:627ed948e21b468b85c37362595509079c9eb69e&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC08%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "627ed948e21b468b85c37362595509079c9eb69e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 02 Apr 2026 04:29:48 -0000",
+      "page_url": "https://nyaa.si/download/2092915.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第8话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:fdb3ca8daf3461cc35ec69b8261b2fd426902619&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC8%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "fdb3ca8daf3461cc35ec69b8261b2fd426902619",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:01:53 -0000",
+      "page_url": "https://nyaa.si/download/2115541.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

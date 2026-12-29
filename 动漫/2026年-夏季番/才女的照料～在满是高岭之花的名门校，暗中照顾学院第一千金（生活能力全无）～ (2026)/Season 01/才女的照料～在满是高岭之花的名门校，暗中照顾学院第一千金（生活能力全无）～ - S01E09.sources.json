@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[shincaps] Saijo no Osewa ~Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojou-sama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa Suru Koto ni Narimashita~ - 09 (ANIPLUS 1920x1080 H264 AAC).ts",
-      "magnet": "magnet:?xt=urn:btih:aa682cc21cde056806c99a0e4c0f6fcd4587ce8c&dn=%5Bshincaps%5D%20Saijo%20no%20Osewa%20~Takane%20no%20Hanadarake%20na%20Meimonkou%20de%2C%20Gakuin%20Ichi%20no%20",
-      "infohash": "aa682cc21cde056806c99a0e4c0f6fcd4587ce8c",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 31 Aug 2026 12:00:22 -0000",
-      "page_url": "https://nyaa.si/download/2154310.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "shincaps"
-      },
-      "episode": 9
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 才女的侍从 / Saijo no Osewa - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -89,6 +72,26 @@
       "episode": 9
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 才女的侍从 在满是高岭之花的贵族学校暗中照顾（毫无生活自理能力的）学院第一大小姐 / Saijo no Osewa Takane no Hanadarake S01E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:fa875f1d035e06d0f24300881ec40fac291de6ed",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-08-29T20:06:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/fa875f1d035e06d0f24300881ec40fac291de6ed",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ANi]  才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -110,6 +113,43 @@
     {
       "source": "anime_garden",
       "season": 1,
+      "release_title": "[ANi] 才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:PZ6JKW7SST72OUX4DXMHMY4IW3RACUD5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 342360064,
+      "pub": "2026-08-29T19:10:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725938_ANi_-_09_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "才女的侍从 - EP09 [简／繁] (1080p H.264 AAC SRTx2) {才女的侍從 | 才女のお世話}",
+      "magnet": "magnet:?xt=urn:btih:6f5c4621ca2d0882f4ccacefef9add5bc8ca46a3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1653562368,
+      "pub": "2026-08-29T19:48:51.886Z",
+      "page_url": "https://bangumi.moe/torrent/6a9337a39605d5c69053386f",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
       "release_title": "[黒ネズミたち] 才女的近侍 / Saijo no Osewa - 09 (B-Global 1920x1080 HEVC AAC MKV)",
       "magnet": "magnet:?xt=urn:btih:c12829cb25e4470a46c6adbe3d5d0957ac919a86",
       "infohash": "",
@@ -122,6 +162,149 @@
         "resolution": "1080p",
         "video_codec": "HEVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 才女的近侍 / Saijo no Osewa - 09 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c12829cb25e4470a46c6adbe3d5d0957ac919a86&dn=%5BDynamis%20One%5D%20Saijo%20no%20Osewa%20-%2009%20(B-Global%201920x1080%20HEVC%20AAC%20MKV)%20%5B1842C23E%5D.mkv&xl=285923859&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 285923859,
+      "pub": "1788030517112",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐 / Saijo no Osewa - 09 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:06988a5dc04062fcb8719be6d2c0d68c32119827",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 815330304,
+      "pub": "2026-09-03T18:08:52.971Z",
+      "page_url": "https://bangumi.moe/torrent/6a99b7b49605d5c690ff3702",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐 / Saijo no Osewa - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:06e12785be3903f5c0127ad714918d9e744d93f2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 782940160,
+      "pub": "2026-08-29T18:11:07.751Z",
+      "page_url": "https://bangumi.moe/torrent/6a9320bb9605d5c69050de99",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐 / Saijo no Osewa - 09 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:06988a5dc04062fcb8719be6d2c0d68c32119827&dn=%5BDynamis+One%5D+Saijo+no+Osewa+-+09+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BABE68EE2%5D.mkv&xl=777555095&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 777555095,
+      "pub": "1788458932901",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐 / Saijo no Osewa - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:06e12785be3903f5c0127ad714918d9e744d93f2&dn=%5BDynamis%20One%5D%20Saijo%20no%20Osewa%20-%2009%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B2A653EEA%5D.mkv&xl=746668953&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 746668953,
+      "pub": "1788027068267",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐 / Saijo no Osewa - 09 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:38d786a96016b68b34d06b1bce60fc47e9624aa3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 358958080,
+      "pub": "2026-08-29T19:08:55.613Z",
+      "page_url": "https://bangumi.moe/torrent/6a932e479605d5c6905249f2",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 才女的侍從 在滿是高嶺之花的貴族學校暗中照顧（毫無生活自理能力的）學院第一大小姐 / Saijo no Osewa - 09 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:38d786a96016b68b34d06b1bce60fc47e9624aa3&dn=%5BDynamis%20One%5D%20%E6%89%8D%E5%A5%B3%E7%9A%84%E4%BE%8D%E5%BE%9E%20-%2009%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B8AA4F890%5D.mp4&xl=342326486&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 342326486,
+      "pub": "1788030535942",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[shincaps] Saijo no Osewa ~Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojou-sama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa Suru Koto ni Narimashita~ - 09 (ANIPLUS 1920x1080 H264 AAC).ts",
+      "magnet": "magnet:?xt=urn:btih:aa682cc21cde056806c99a0e4c0f6fcd4587ce8c&dn=%5Bshincaps%5D%20Saijo%20no%20Osewa%20~Takane%20no%20Hanadarake%20na%20Meimonkou%20de%2C%20Gakuin%20Ichi%20no%20",
+      "infohash": "aa682cc21cde056806c99a0e4c0f6fcd4587ce8c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 31 Aug 2026 12:00:22 -0000",
+      "page_url": "https://nyaa.si/download/2154310.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "shincaps"
       },
       "episode": 9
     }

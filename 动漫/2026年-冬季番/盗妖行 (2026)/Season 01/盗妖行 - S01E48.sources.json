@@ -27,23 +27,6 @@
       "episode": 48
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第48话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:088d55c1fdadd771a67bd925a38f3430e7396ebd&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC48%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "088d55c1fdadd771a67bd925a38f3430e7396ebd",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 28 Jul 2026 20:07:11 -0000",
-      "page_url": "https://nyaa.si/download/2138735.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 48
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第48话 他是我的大哥！",
@@ -73,6 +56,23 @@
         "long_title": "他是我的大哥！",
         "duration_ms": 429000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第48话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:088d55c1fdadd771a67bd925a38f3430e7396ebd&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC48%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "088d55c1fdadd771a67bd925a38f3430e7396ebd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 28 Jul 2026 20:07:11 -0000",
+      "page_url": "https://nyaa.si/download/2138735.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 48
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -10,6 +10,48 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に見えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:072931788c2e705f648cb2bfdbde6e36768c7e31&dn=%5BLoliHouse%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20-%2006%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=351695718&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 351695718,
+      "pub": "1786527804366",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に见えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:072931788c2e705f648cb2bfdbde6e36768c7e31&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 351692390,
+      "pub": "2026/08/12 17:37",
+      "page_url": "https://mikanani.me/Home/Episode/072931788c2e705f648cb2bfdbde6e36768c7e31",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に见えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -18,6 +60,27 @@
       "torrent_url": "https://mikanime.tv/Download/20260812/072931788c2e705f648cb2bfdbde6e36768c7e31.torrent",
       "size": 351692384,
       "pub": "2026-08-12T17:37:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に見えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:A4UTC6EMFZYF6ZEMWK75XXTOGZ3IY7RR",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 351691776,
+      "pub": "2026-08-12T09:37:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724728_LoliHouse_KakeKoi_-_06_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -73,6 +136,27 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に見えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:072931788c2e705f648cb2bfdbde6e36768c7e31&dn=%5BLoliHouse%5D%20%E4%B8%8E%E5%A5%94%E9%A9%B0%E4%BA%8E%E9%80%8F%E6%98%8E%E4%B9%8B%E5%A4%9C%E7%9A%84%E4%BD%A0%EF%BC%8C%E8%B0%88%E4%B8%80%E5%9C%BA%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%81%8B%E7%88%B1%E3%80%82%20/%20%E9%80%8F%E6%98%8E%E3%81%AA%E5%A4%9C%E3%81%AB%E9%A7%86%E3%81%91%E3%82%8B%E5%90%9B%E3%81%A8%E3%80%81%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E6%81%8B%E3%82%92%E3%81%97%E3%81%9F%E3%80%82%20/%20KakeKoi%20-%2006%20%5BWebRi",
+      "infohash": "072931788c2e705f648cb2bfdbde6e36768c7e31",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 12 Aug 2026 09:37:47 -0000",
+      "page_url": "https://nyaa.si/download/2145115.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[DKB] Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita. - S01E06 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
       "magnet": "magnet:?xt=urn:btih:33184524339af79a62ff906cffe0814fdaaa4378&dn=%5BDKB%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20-%20S01E06%20%5B108",
       "infohash": "33184524339af79a62ff906cffe0814fdaaa4378",
@@ -92,12 +176,166 @@
     {
       "source": "mikan_cn",
       "season": 1,
+      "release_title": "[Nix-Raws] 与奔驰于透明之夜的你，谈一场看不见的恋爱 / Toumei na Yoru ni Kakeru Kimi to Me ni Mienai Koi wo S01E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:7fe15a73ffd4b354017c783b7467f84426e818f1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/08/10 20:33",
+      "page_url": "https://mikanani.me/Home/Episode/7fe15a73ffd4b354017c783b7467f84426e818f1",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 与奔驰于透明之夜的你，谈一场看不见的恋爱 / Toumei na Yoru ni Kakeru Kimi to Me ni Mienai Koi wo S01E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:7fe15a73ffd4b354017c783b7467f84426e818f1",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-08-10T12:33:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/7fe15a73ffd4b354017c783b7467f84426e818f1",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 与奔驰于透明之夜的你，谈一场看不见的恋爱 / Toumei na Yoru ni Kakeru Kimi to Me ni Mienai Koi wo S01E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:7fe15a73ffd4b354017c783b7467f84426e818f1&dn=%5BNix-Raws%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%20Me%20ni%20Mienai%20Koi%20wo%20Shita%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1473291260&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1473291260,
+      "pub": "1786365225292",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] Toumei na Yoru ni Kakeru Kimi to Me ni Mienai Koi o Shita S01E06 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:b2109a00daa6222a0098f963c394124114776f57&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 719427993,
+      "pub": "2026/08/12 21:02",
+      "page_url": "https://mikanani.me/Home/Episode/b2109a00daa6222a0098f963c394124114776f57",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] Toumei na Yoru ni Kakeru Kimi to Me ni Mienai Koi o Shita S01E06 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:b2109a00daa6222a0098f963c394124114776f57&dn=%5BNix-Raws%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%20Me%20ni%20Mienai%20Koi%20o%20Shita%20S01%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=719418451&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 719418451,
+      "pub": "1786539733421",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
       "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简繁内封]",
       "magnet": "",
       "infohash": "",
       "torrent_url": "https://mikanime.tv/Download/20260813/e1d84b6a75a97c1b2484d95760c463532560270e.torrent",
       "size": 249760320,
       "pub": "2026-08-13T01:03:49.775",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:e1d84b6a75a97c1b2484d95760c463532560270e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 249760317,
+      "pub": "2026/08/13 01:03",
+      "page_url": "https://mikanani.me/Home/Episode/e1d84b6a75a97c1b2484d95760c463532560270e",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:4HMEW2TVVF6BWJEE3FLWBRDDKMSWAJYO",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 238235648,
+      "pub": "2026-08-12T17:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724772_Toumei_na_Yoru_ni_Kakeru_Kimi_to_Me_ni_Mienai_Koi_o_Shita_06_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:e1d84b6a75a97c1b2484d95760c463532560270e&dn=%5BSakurato%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20o%20Shita.%20%5B06%5D%5BHEVC-10bit%201080P%20AAC%5D%5BCHS%26CHT%5D.mkv&xl=238194169&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=udp%3A%2F%2Ftracker.anm.li%3A16969%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=udp%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 238194169,
+      "pub": "1786554282912",
+      "page_url": "",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -127,6 +365,24 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:e1d84b6a75a97c1b2484d95760c463532560270e&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E4%B8%8E%E5%A5%94%E9%A9%B0%E4%BA%8E%E9%80%8F%E6%98%8E%E4%B9%8B%E5%A4%9C%E7%9A%84%E4%BD%A0%EF%BC%8C%E8%B0%88%E4%B8%80%E5%9C%BA%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%81%8B%E7%88%B1%E3%80%82%20/%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20K",
+      "infohash": "e1d84b6a75a97c1b2484d95760c463532560270e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 12 Aug 2026 17:03:49 -0000",
+      "page_url": "https://nyaa.si/download/2145369.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Erai-raws] Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita - 06 [1080p CR WEBRip HEVC AAC][MultiSub][FB1D09EC]",
       "magnet": "magnet:?xt=urn:btih:765aaf23459a140d2ddb8a9b28a8fcdf2fa7b525&dn=%5BErai-raws%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita%20-%2006%20%5B10",
       "infohash": "765aaf23459a140d2ddb8a9b28a8fcdf2fa7b525",
@@ -144,15 +400,105 @@
       "episode": 6
     },
     {
-      "source": "dmhy",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][繁体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:4IIJMFNWOTQXRS5LXBHR4NONPSQUXM7K&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:f4ea343640df3b65044598a933c9d3dc3500061d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Thu, 13 Aug 2026 01:03:44 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/724771_Toumei_na_Yoru_ni_Kakeru_Kimi_to_Me_ni_Mienai_Koi_o_Shita_06_1080P.html",
+      "size": 423981219,
+      "pub": "2026/08/13 01:03",
+      "page_url": "https://mikanani.me/Home/Episode/f4ea343640df3b65044598a933c9d3dc3500061d",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:e2109615b674e178cbabb84f1e35cd7ca14bb3ea&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 423949762,
+      "pub": "2026/08/13 01:03",
+      "page_url": "https://mikanani.me/Home/Episode/e2109615b674e178cbabb84f1e35cd7ca14bb3ea",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:f4ea343640df3b65044598a933c9d3dc3500061d&dn=%5BSakurato%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20o%20Shita.%20%5B06%5D%5BAVC-8bit%201080P%20AAC%5D%5BCHS%5D.mp4&xl=404343405&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=udp%3A%2F%2Ftracker.anm.li%3A16969%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=udp%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 404343405,
+      "pub": "1786554290556",
+      "page_url": "",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:6TVDINSA345WKBCFTCUTHSOT3Q2QABQ5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 404330496,
+      "pub": "2026-08-12T17:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724770_Toumei_na_Yoru_ni_Kakeru_Kimi_to_Me_ni_Mienai_Koi_o_Shita_06_1080P.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:4IIJMFNWOTQXRS5LXBHR4NONPSQUXM7K",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 404330496,
+      "pub": "2026-08-12T17:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724771_Toumei_na_Yoru_ni_Kakeru_Kimi_to_Me_ni_Mienai_Koi_o_Shita_06_1080P.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:e2109615b674e178cbabb84f1e35cd7ca14bb3ea&dn=%5BSakurato%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20o%20Shita.%20%5B06%5D%5BAVC-8bit%201080P%20AAC%5D%5BCHT%5D.mp4&xl=404309388&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=udp%3A%2F%2Ftracker.anm.li%3A16969%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=udp%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 404309388,
+      "pub": "1786554286761",
+      "page_url": "",
       "score": 620,
       "quality": {
         "resolution": "1080p",
@@ -180,120 +526,52 @@
       "episode": 6
     },
     {
-      "source": "anibt",
+      "source": "dmhy",
       "season": 1,
-      "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に見えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:072931788c2e705f648cb2bfdbde6e36768c7e31&dn=%5BLoliHouse%5D%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20Koi%20wo%20Shita.%20-%2006%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=351695718&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:4IIJMFNWOTQXRS5LXBHR4NONPSQUXM7K&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 351695718,
-      "pub": "1786527804366",
-      "page_url": "",
-      "score": 875,
+      "size": 1,
+      "pub": "Thu, 13 Aug 2026 01:03:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/724771_Toumei_na_Yoru_ni_Kakeru_Kimi_to_Me_ni_Mienai_Koi_o_Shita_06_1080P.html",
+      "score": 620,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
         "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に见えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:072931788c2e705f648cb2bfdbde6e36768c7e31&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 351692390,
-      "pub": "2026/08/12 17:37",
-      "page_url": "https://mikanani.me/Home/Episode/072931788c2e705f648cb2bfdbde6e36768c7e31",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 6
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に見えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:A4UTC6EMFZYF6ZEMWK75XXTOGZ3IY7RR",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 351691776,
-      "pub": "2026-08-12T09:37:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/724728_LoliHouse_KakeKoi_-_06_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
+        "group": "桜都字幕组"
       },
       "episode": 6
     },
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[LoliHouse] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / 透明な夜に駆ける君と、目に見えない恋をした。 / KakeKoi - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:072931788c2e705f648cb2bfdbde6e36768c7e31&dn=%5BLoliHouse%5D%20%E4%B8%8E%E5%A5%94%E9%A9%B0%E4%BA%8E%E9%80%8F%E6%98%8E%E4%B9%8B%E5%A4%9C%E7%9A%84%E4%BD%A0%EF%BC%8C%E8%B0%88%E4%B8%80%E5%9C%BA%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%81%8B%E7%88%B1%E3%80%82%20/%20%E9%80%8F%E6%98%8E%E3%81%AA%E5%A4%9C%E3%81%AB%E9%A7%86%E3%81%91%E3%82%8B%E5%90%9B%E3%81%A8%E3%80%81%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E6%81%8B%E3%82%92%E3%81%97%E3%81%9F%E3%80%82%20/%20KakeKoi%20-%2006%20%5BWebRi",
-      "infohash": "072931788c2e705f648cb2bfdbde6e36768c7e31",
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:f4ea343640df3b65044598a933c9d3dc3500061d&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E4%B8%8E%E5%A5%94%E9%A9%B0%E4%BA%8E%E9%80%8F%E6%98%8E%E4%B9%8B%E5%A4%9C%E7%9A%84%E4%BD%A0%EF%BC%8C%E8%B0%88%E4%B8%80%E5%9C%BA%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%81%8B%E7%88%B1%E3%80%82%20/%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20K",
+      "infohash": "f4ea343640df3b65044598a933c9d3dc3500061d",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 12 Aug 2026 09:37:47 -0000",
-      "page_url": "https://nyaa.si/download/2145115.torrent",
-      "score": 875,
+      "pub": "Wed, 12 Aug 2026 17:03:40 -0000",
+      "page_url": "https://nyaa.si/download/2145367.torrent",
+      "score": 620,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
         "subtitles": "中文",
-        "group": "LoliHouse"
+        "group": "桜都字幕组"
       },
       "episode": 6
     },
     {
-      "source": "mikan_cn",
+      "source": "nyaa",
       "season": 1,
-      "release_title": "[Nix-Raws] 与奔驰于透明之夜的你，谈一场看不见的恋爱 / Toumei na Yoru ni Kakeru Kimi to Me ni Mienai Koi wo S01E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:7fe15a73ffd4b354017c783b7467f84426e818f1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
+      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:e2109615b674e178cbabb84f1e35cd7ca14bb3ea&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E4%B8%8E%E5%A5%94%E9%A9%B0%E4%BA%8E%E9%80%8F%E6%98%8E%E4%B9%8B%E5%A4%9C%E7%9A%84%E4%BD%A0%EF%BC%8C%E8%B0%88%E4%B8%80%E5%9C%BA%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%81%8B%E7%88%B1%E3%80%82%20/%20Toumei%20na%20Yoru%20ni%20Kakeru%20Kimi%20to%2C%20Me%20ni%20Mienai%20K",
+      "infohash": "e2109615b674e178cbabb84f1e35cd7ca14bb3ea",
       "torrent_url": "",
-      "size": 1503238553,
-      "pub": "2026/08/10 20:33",
-      "page_url": "https://mikanani.me/Home/Episode/7fe15a73ffd4b354017c783b7467f84426e818f1",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[桜都字幕组] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi o Shita. [06][1080P][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:e1d84b6a75a97c1b2484d95760c463532560270e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 249760317,
-      "pub": "2026/08/13 01:03",
-      "page_url": "https://mikanani.me/Home/Episode/e1d84b6a75a97c1b2484d95760c463532560270e",
-      "score": 640,
+      "size": 0,
+      "pub": "Wed, 12 Aug 2026 17:03:45 -0000",
+      "page_url": "https://nyaa.si/download/2145368.torrent",
+      "score": 620,
       "quality": {
         "resolution": "1080p",
         "subtitles": "中文",
@@ -321,6 +599,44 @@
       "episode": 6
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  与奔驰于透明之夜的你，谈一场看不见的恋爱。 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:c29d068dcf4f646c7262b6bd243129f13ac6647c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 282381516,
+      "pub": "2026/08/10 20:30",
+      "page_url": "https://mikanani.me/Home/Episode/c29d068dcf4f646c7262b6bd243129f13ac6647c",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 與奔馳於透明之夜的你，談一場看不見的戀愛。 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:YKOQNDOPJ5SGY4TCW26SIMJJ6E5MMZD4",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 282381312,
+      "pub": "2026-08-10T12:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724581_ANi_-_06_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 6
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[黒ネズミたち] 与奔跑在透明之夜的你，谈一场看不见的恋爱 / Kakekoi - 06 (B-Global 1920x1080 HEVC AAC MKV)",
@@ -334,6 +650,168 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 與奔馳於透明之夜的你，談一場看不見的戀愛。 / Kakekoi - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a72290518f6e86ebd2537a557106a7068b1e0289",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 792199168,
+      "pub": "2026-08-13T15:01:07.472Z",
+      "page_url": "https://bangumi.moe/torrent/6a7ddc339605d5c690261d2b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Kakekoi - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a72290518f6e86ebd2537a557106a7068b1e0289&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 755499008,
+      "pub": "2026/08/13 23:01",
+      "page_url": "https://mikanani.me/Home/Episode/a72290518f6e86ebd2537a557106a7068b1e0289",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 與奔馳於透明之夜的你，談一場看不見的戀愛。 / Kakekoi - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a72290518f6e86ebd2537a557106a7068b1e0289&dn=%5BDynamis%20One%5D%20Kakekoi%20-%2006%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B78575C16%5D.mkv&xl=755495679&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 755495679,
+      "pub": "1786633267936",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 與奔馳於透明之夜的你，談一場看不見的戀愛。 / Kakekoi - 06 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e000c7928f9c99ded1dc09fba72399913589fd11",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 682339328,
+      "pub": "2026-08-10T12:30:56.856Z",
+      "page_url": "https://bangumi.moe/torrent/6a79c4809605d5c690beecc2",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Kakekoi - 06 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e000c7928f9c99ded1dc09fba72399913589fd11&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 650746265,
+      "pub": "2026/08/10 20:30",
+      "page_url": "https://mikanani.me/Home/Episode/e000c7928f9c99ded1dc09fba72399913589fd11",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 與奔馳於透明之夜的你，談一場看不見的戀愛。 / Kakekoi - 06 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e000c7928f9c99ded1dc09fba72399913589fd11&dn=%5BDynamis%20One%5D%20Kakekoi%20-%2006%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B8FAFC2AE%5D.mkv&xl=650734926&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 650734926,
+      "pub": "1786365056934",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 與奔馳於透明之夜的你，談一場看不見的戀愛。 / Kakekoi - 06 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:5a3161743e56c35c35338069fec46593c0bd4bf3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 296096768,
+      "pub": "2026-08-10T12:30:53.210Z",
+      "page_url": "https://bangumi.moe/torrent/6a79c47d9605d5c690beec4f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 与奔驰于透明之夜的你，谈一场看不见的恋爱。 / Kakekoi - 06 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:5a3161743e56c35c35338069fec46593c0bd4bf3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 282381516,
+      "pub": "2026/08/10 20:30",
+      "page_url": "https://mikanani.me/Home/Episode/5a3161743e56c35c35338069fec46593c0bd4bf3",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 與奔馳於透明之夜的你，談一場看不見的戀愛。 / Kakekoi - 06 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:5a3161743e56c35c35338069fec46593c0bd4bf3&dn=%5BDynamis%20One%5D%20%E8%88%87%E5%A5%94%E9%A6%B3%E6%96%BC%E9%80%8F%E6%98%8E%E4%B9%8B%E5%A4%9C%E7%9A%84%E4%BD%A0%EF%BC%8C%E8%AB%87%E4%B8%80%E5%A0%B4%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E6%88%80%E6%84%9B%E3%80%82%20-%2006%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B4BFC0B79%5D.mp4&xl=282379189&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 282379189,
+      "pub": "1786365053676",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 6

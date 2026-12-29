@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:95484300971676ca68ed958b9a7e83da9bb5c600&dn=%5BLoliHouse%5D%20Neko%20to%20Ryuu%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=751016223&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 751016223,
+      "pub": "1788686376156",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -38,6 +59,48 @@
       "torrent_url": "https://mikanime.tv/Download/20260906/95484300971676ca68ed958b9a7e83da9bb5c600.torrent",
       "size": 750990144,
       "pub": "2026-09-06T17:16:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:95484300971676ca68ed958b9a7e83da9bb5c600&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 750990131,
+      "pub": "2026/09/06 17:16",
+      "page_url": "https://mikanani.me/Home/Episode/95484300971676ca68ed958b9a7e83da9bb5c600",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:SVEEGAEXCZ3MU2HNSWFZU7UD3KN3LRQA",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 750989312,
+      "pub": "2026-09-06T09:16:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726462_LoliHouse_Neko_to_Ryuu_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -93,6 +156,46 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:95484300971676ca68ed958b9a7e83da9bb5c600&dn=%5BLoliHouse%5D%20%E7%8C%AB%E4%B8%8E%E9%BE%99%20/%20Neko%20to%20Ryuu%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
+      "infohash": "95484300971676ca68ed958b9a7e83da9bb5c600",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 09:16:24 -0000",
+      "page_url": "https://nyaa.si/download/2157238.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Neko to Ryuu - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:485f8b04e9371c7118dda7bb7b60865834e89b1c&dn=%5BASW%5D%20Neko%20to%20Ryuu%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "485f8b04e9371c7118dda7bb7b60865834e89b1c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 14:18:12 -0000",
+      "page_url": "https://nyaa.si/download/2156696.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[DKB] Neko to Ryuu - S01E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
       "magnet": "magnet:?xt=urn:btih:b456eb3845297c1c99cd359274981ae904328084&dn=%5BDKB%5D%20Neko%20to%20Ryuu%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
       "infohash": "b456eb3845297c1c99cd359274981ae904328084",
@@ -129,21 +232,248 @@
       "episode": 11
     },
     {
-      "source": "nyaa",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[ASW] Neko to Ryuu - 11 [1080p HEVC x265 10Bit][AAC]",
-      "magnet": "magnet:?xt=urn:btih:485f8b04e9371c7118dda7bb7b60865834e89b1c&dn=%5BASW%5D%20Neko%20to%20Ryuu%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
-      "infohash": "485f8b04e9371c7118dda7bb7b60865834e89b1c",
+      "release_title": "[Nix-Raws] 猫与龙 / 猫と竜 / Neko to Ryuu S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9627de07a4f82bbeb69a7780e8551f60cd4d1280&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 05 Sep 2026 14:18:12 -0000",
-      "page_url": "https://nyaa.si/download/2156696.torrent",
-      "score": 685,
+      "size": 1503238553,
+      "pub": "2026/09/05 21:32",
+      "page_url": "https://mikanani.me/Home/Episode/9627de07a4f82bbeb69a7780e8551f60cd4d1280",
+      "score": 640,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "ASW"
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 猫与龙 / 猫と竜 / Neko to Ryuu S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9627de07a4f82bbeb69a7780e8551f60cd4d1280",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-09-05T13:32:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/9627de07a4f82bbeb69a7780e8551f60cd4d1280",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 猫与龙 / 猫と竜 / Neko to Ryuu S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9627de07a4f82bbeb69a7780e8551f60cd4d1280&dn=%5BNix-Raws%5D%20Neko%20to%20Ryuu%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1452992041&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1452992041,
+      "pub": "1788615165128",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][简繁日内封][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:5c1c5811258856188f397fdebea57b2e36e7c507&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 751724134,
+      "pub": "2026/10/03 08:48",
+      "page_url": "https://mikanani.me/Home/Episode/5c1c5811258856188f397fdebea57b2e36e7c507",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][简繁日内封][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:LQOFQEJFRBLBRDZZP7PL5JL3FY3OPRIH",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 751723520,
+      "pub": "2026-10-03T00:48:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728154_07_Neko_to_Ryuu_11_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 猫与龙 / 猫と竜 / Neko to Ryuu S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:d9a712a2f64ec3b5298357e7d0ab742023bfabbc&dn=%5BNix-Raws%5D%20Neko%20to%20Ryuu%20S01%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=727634784&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 727634784,
+      "pub": "1788776208978",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 猫与龙 / 猫と竜 / Neko to Ryuu S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:d9a712a2f64ec3b5298357e7d0ab742023bfabbc&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 727606886,
+      "pub": "2026/09/07 18:16",
+      "page_url": "https://mikanani.me/Home/Episode/d9a712a2f64ec3b5298357e7d0ab742023bfabbc",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 猫与龙 / 猫と竜 / Neko to Ryuu S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:d9a712a2f64ec3b5298357e7d0ab742023bfabbc",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 727606272,
+      "pub": "2026-09-07T10:16:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/d9a712a2f64ec3b5298357e7d0ab742023bfabbc",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:a1d5f112974cd8405941018b2fc7ab07d43f0b0d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 310095380,
+      "pub": "2026/09/20 23:28",
+      "page_url": "https://mikanani.me/Home/Episode/a1d5f112974cd8405941018b2fc7ab07d43f0b0d",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][繁日双语]",
+      "magnet": "magnet:?xt=urn:btih:53761a328fd9fd03e5bf1b8e3fb1d9e7d8ddffb3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 310021980,
+      "pub": "2026/09/20 23:41",
+      "page_url": "https://mikanani.me/Home/Episode/53761a328fd9fd03e5bf1b8e3fb1d9e7d8ddffb3",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:UHK7CEUXJTMEAWKBAGFS7R5LA7KD6CYN",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 295698432,
+      "pub": "2026-09-20T15:28:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727468_07_Neko_to_Ryuu_11_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[貓與龍 / Neko to Ryuu][11][1080p][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:KN3BUMUP3H6QHZN7DOHD7MOZ47MN375T",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 295698432,
+      "pub": "2026-09-20T15:42:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727470_07_Neko_to_Ryuu_11_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:UHK7CEUXJTMEAWKBAGFS7R5LA7KD6CYN&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=ttp%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 20 Sep 2026 23:28:39 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727468_07_Neko_to_Ryuu_11_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
       },
       "episode": 11
     },
@@ -184,15 +514,33 @@
       "episode": 11
     },
     {
-      "source": "dmhy",
+      "source": "nyaa",
       "season": 1,
       "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][简日双语]",
-      "magnet": "magnet:?xt=urn:btih:UHK7CEUXJTMEAWKBAGFS7R5LA7KD6CYN&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=ttp%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
-      "infohash": "",
+      "magnet": "magnet:?xt=urn:btih:a1d5f112974cd8405941018b2fc7ab07d43f0b0d&dn=%E3%80%90%E5%96%B5%E8%90%8C%E5%A5%B6%E8%8C%B6%E5%B1%8B%E3%80%91%E2%98%8507%E6%9C%88%E6%96%B0%E7%95%AA%E2%98%85%5B%E7%8C%AB%E4%B8%8E%E9%BE%99%20/%20Neko%20to%20Ryuu%5D%5B11%5D%5B1080p%5D%5B%E7%AE%80%E6%97%A5%E5%8F%8C%E8%AF%AD%5D",
+      "infohash": "a1d5f112974cd8405941018b2fc7ab07d43f0b0d",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 20 Sep 2026 23:28:39 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/727468_07_Neko_to_Ryuu_11_1080p.html",
+      "size": 0,
+      "pub": "Sun, 20 Sep 2026 15:28:36 -0000",
+      "page_url": "https://nyaa.si/download/2164149.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][简繁日内封][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:5c1c5811258856188f397fdebea57b2e36e7c507&dn=%E3%80%90%E5%96%B5%E8%90%8C%E5%A5%B6%E8%8C%B6%E5%B1%8B%E3%80%91%E2%98%8507%E6%9C%88%E6%96%B0%E7%95%AA%E2%98%85%5B%E7%8C%AB%E4%B8%8E%E9%BE%99%20/%20Neko%20to%20Ryuu%5D%5B11%5D%5B1080p%5D%5B%E7%AE%80%E7%B9%81%E6%97%A5%E5%86%85%E5%B0%81%5D%5B%E6%8B%9B%E5%8B%9F%E7%BF%BB%E8%AF%91%5D",
+      "infohash": "5c1c5811258856188f397fdebea57b2e36e7c507",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Oct 2026 00:48:23 -0000",
+      "page_url": "https://nyaa.si/download/2168863.torrent",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -221,6 +569,82 @@
       "episode": 11
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Neko to Ryū /  貓與龍 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f8ef7914b8ffb051686828f3fce1f0cd765ae6cc&dn=%5BANi%5D%20%E8%B2%93%E8%88%87%E9%BE%8D%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=358121884&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 358121884,
+      "pub": "1788613249921",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Neko to Ryū / 貓與龍 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:7DXXSFFY76YFC2DIFDZ7ZYPQZV3FVZWM",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 358088704,
+      "pub": "2026-09-05T13:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726386_ANi_Neko_to_Ry_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Neko to Ryū /  猫与龙 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f8ef7914b8ffb051686828f3fce1f0cd765ae6cc&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 358088704,
+      "pub": "2026/09/05 21:00",
+      "page_url": "https://mikanani.me/Home/Episode/f8ef7914b8ffb051686828f3fce1f0cd765ae6cc",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Neko to Ryū /  貓與龍 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:7DXXSFFY76YFC2DIFDZ7ZYPQZV3FVZWM&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 05 Sep 2026 21:00:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726386_ANi_Neko_to_Ry_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Neko to Ryuu - 11 [1080p CR WEB-DL AVC AAC][MultiSub][8C5FDB9F]",
@@ -242,6 +666,24 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "The Cat and the Dragon S01E11 Final Resting Place 1080p CR WEB-DL AAC2.0 H.264-VARYG (Neko to Ryuu, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1ea6c65c4b513543f2f2006d9d720f6f3730ee9a&dn=The%20Cat%20and%20the%20Dragon%20S01E11%20Final%20Resting%20Place%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-V",
+      "infohash": "1ea6c65c4b513543f2f2006d9d720f6f3730ee9a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 13:31:27 -0000",
+      "page_url": "https://nyaa.si/download/2156658.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[AnoZu] The Cat and the Dragon S01E11 1080p CR WEB-DL AAC 2.0 H.264 | Neko to Ryuu",
       "magnet": "magnet:?xt=urn:btih:8800cf0d2d4f5d0fcae52ded8a76c3a09cb0e358&dn=%5BAnoZu%5D%20The%20Cat%20and%20the%20Dragon%20S01E11%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Neko%20to%20Ry",
       "infohash": "8800cf0d2d4f5d0fcae52ded8a76c3a09cb0e358",
@@ -255,25 +697,6 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "AnoZu"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] The Cat and the Dragon S01E11 1080p CR WEB-DL AAC2.0 H.264 (Neko to Ryuu, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:de7ff3f2fbb7f4f7e94a0d9ea2a9d723e3a2d52f&dn=%5BToonsHub%5D%20The%20Cat%20and%20the%20Dragon%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Neko%20to%20R",
-      "infohash": "de7ff3f2fbb7f4f7e94a0d9ea2a9d723e3a2d52f",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 05 Sep 2026 13:34:54 -0000",
-      "page_url": "https://nyaa.si/download/2156664.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
       },
       "episode": 11
     },
@@ -316,24 +739,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "The Cat and the Dragon S01E11 Final Resting Place 1080p CR WEB-DL AAC2.0 H.264-VARYG (Neko to Ryuu, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:1ea6c65c4b513543f2f2006d9d720f6f3730ee9a&dn=The%20Cat%20and%20the%20Dragon%20S01E11%20Final%20Resting%20Place%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-V",
-      "infohash": "1ea6c65c4b513543f2f2006d9d720f6f3730ee9a",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 05 Sep 2026 13:31:27 -0000",
-      "page_url": "https://nyaa.si/download/2156658.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "[ToonsHub] The Cat And The Dragon S01E11 1080p MW WEB-DL AAC2.0 H.264 (Neko to Ryuu, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:0dbd238e8a48d70a0e09163400b815b400f7a35d&dn=%5BToonsHub%5D%20The%20Cat%20And%20The%20Dragon%20S01E11%201080p%20MW%20WEB-DL%20AAC2.0%20H.264%20%28Neko%20to%20R",
       "infohash": "0dbd238e8a48d70a0e09163400b815b400f7a35d",
@@ -347,6 +752,187 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Cat and the Dragon S01E11 1080p CR WEB-DL AAC2.0 H.264 (Neko to Ryuu, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:de7ff3f2fbb7f4f7e94a0d9ea2a9d723e3a2d52f&dn=%5BToonsHub%5D%20The%20Cat%20and%20the%20Dragon%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Neko%20to%20R",
+      "infohash": "de7ff3f2fbb7f4f7e94a0d9ea2a9d723e3a2d52f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 13:34:54 -0000",
+      "page_url": "https://nyaa.si/download/2156664.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 貓與龍 / Neko to Ryuu - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c7e11f71aaf14c7bdc758f1fa8895fed2c325c9a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 965486592,
+      "pub": "2026-09-05T13:30:59.503Z",
+      "page_url": "https://bangumi.moe/torrent/6a9c19939605d5c6903da4ec",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 貓與龍 / Neko to Ryuu - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c7e11f71aaf14c7bdc758f1fa8895fed2c325c9a&dn=%5BDynamis+One%5D+Neko+to+Ryuu+-+11+%28CR+1920x1080+AVC+AAC+MKV%29+%5BF4703D3F%5D.mkv&xl=920755345&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 920755345,
+      "pub": "1788615060500",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 猫与龙 / Neko to Ryuu - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c7e11f71aaf14c7bdc758f1fa8895fed2c325c9a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 920754585,
+      "pub": "2026/09/05 21:31",
+      "page_url": "https://mikanani.me/Home/Episode/c7e11f71aaf14c7bdc758f1fa8895fed2c325c9a",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 貓與龍 / Neko to Ryuu - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e221134b20be882030fceb78953bb7e722b34d32",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781775872,
+      "pub": "2026-09-12T12:01:19.525Z",
+      "page_url": "https://bangumi.moe/torrent/6aa53f0f9605d5c69032b697",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 貓與龍 / Neko to Ryuu - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e221134b20be882030fceb78953bb7e722b34d32&dn=%5BDynamis+One%5D+Neko+to+Ryuu+-+11+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B0D147215%5D.mkv&xl=745555176&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745555176,
+      "pub": "1789214480681",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 猫与龙 / Neko to Ryuu - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e221134b20be882030fceb78953bb7e722b34d32&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745537536,
+      "pub": "2026/09/12 20:01",
+      "page_url": "https://mikanani.me/Home/Episode/e221134b20be882030fceb78953bb7e722b34d32",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 貓與龍 / Neko to Ryuu - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:fbabb7040281022a5e89e9ae23ce0e11b8881d8f",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 375484416,
+      "pub": "2026-09-05T13:00:50.757Z",
+      "page_url": "https://bangumi.moe/torrent/6a9c12829605d5c6903cddd1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 貓與龍 / Neko to Ryuu - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:fbabb7040281022a5e89e9ae23ce0e11b8881d8f&dn=%5BDynamis+One%5D+%E8%B2%93%E8%88%87%E9%BE%8D+-+11+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B521FC805%5D.mp4&xl=358094302&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 358094302,
+      "pub": "1788613251918",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 猫与龙 / Neko to Ryuu - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:fbabb7040281022a5e89e9ae23ce0e11b8881d8f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 358088704,
+      "pub": "2026/09/05 21:00",
+      "page_url": "https://mikanani.me/Home/Episode/fbabb7040281022a5e89e9ae23ce0e11b8881d8f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 11
     },
@@ -419,165 +1005,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:95484300971676ca68ed958b9a7e83da9bb5c600&dn=%5BLoliHouse%5D%20Neko%20to%20Ryuu%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=751016223&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 751016223,
-      "pub": "1788686376156",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:95484300971676ca68ed958b9a7e83da9bb5c600&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 750990131,
-      "pub": "2026/09/06 17:16",
-      "page_url": "https://mikanani.me/Home/Episode/95484300971676ca68ed958b9a7e83da9bb5c600",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:SVEEGAEXCZ3MU2HNSWFZU7UD3KN3LRQA",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 750989312,
-      "pub": "2026-09-06T09:16:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/726462_LoliHouse_Neko_to_Ryuu_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 猫与龙 / Neko to Ryuu - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:95484300971676ca68ed958b9a7e83da9bb5c600&dn=%5BLoliHouse%5D%20%E7%8C%AB%E4%B8%8E%E9%BE%99%20/%20Neko%20to%20Ryuu%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
-      "infohash": "95484300971676ca68ed958b9a7e83da9bb5c600",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 06 Sep 2026 09:16:24 -0000",
-      "page_url": "https://nyaa.si/download/2157238.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 猫与龙 / 猫と竜 / Neko to Ryuu S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:9627de07a4f82bbeb69a7780e8551f60cd4d1280&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1503238553,
-      "pub": "2026/09/05 21:32",
-      "page_url": "https://mikanani.me/Home/Episode/9627de07a4f82bbeb69a7780e8551f60cd4d1280",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "【喵萌奶茶屋】★07月新番★[猫与龙 / Neko to Ryuu][11][1080p][简繁日内封][招募翻译]",
-      "magnet": "magnet:?xt=urn:btih:5c1c5811258856188f397fdebea57b2e36e7c507&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 751724134,
-      "pub": "2026/10/03 08:48",
-      "page_url": "https://mikanani.me/Home/Episode/5c1c5811258856188f397fdebea57b2e36e7c507",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "喵萌奶茶屋"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Neko to Ryū /  貓與龍 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:f8ef7914b8ffb051686828f3fce1f0cd765ae6cc&dn=%5BANi%5D%20%E8%B2%93%E8%88%87%E9%BE%8D%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=358121884&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 358121884,
-      "pub": "1788613249921",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 貓與龍 / Neko to Ryuu - 11 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:c7e11f71aaf14c7bdc758f1fa8895fed2c325c9a",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 965486592,
-      "pub": "2026-09-05T13:30:59.503Z",
-      "page_url": "https://bangumi.moe/torrent/6a9c19939605d5c6903da4ec",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
       },
       "episode": 11
     }

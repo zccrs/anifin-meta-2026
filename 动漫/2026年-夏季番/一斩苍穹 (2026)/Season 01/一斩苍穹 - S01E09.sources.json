@@ -31,17 +31,19 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Shridhuu][4K] GuAn / 一斩苍穹 / Yi Zhan Cangqiong / One Slash to Cleave the Heavens - S01E09",
-      "magnet": "magnet:?xt=urn:btih:da5ea3a039ff92c3842f584772925bbb52715bce&dn=%5BShridhuu%5D%5B4K%5D%20GuAn%20/%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20/%20Yi%20Zhan%20Cangqiong%20/%20One%20Slash%20to%20Cleave%20the%20Heavens",
-      "infohash": "da5ea3a039ff92c3842f584772925bbb52715bce",
+      "release_title": "[GM-Team][国漫][一斩苍穹][GuAn][2026][09][GB][4K HEVC 10Bit]",
+      "magnet": "magnet:?xt=urn:btih:500dbbabb53b9549f95fc3a7f86a1eedcbf24fd8&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%5D%5BGuAn%5D%5B2026%5D%5B09%5D%5BGB%5D%5B4K%20HEVC%2010Bit%5D",
+      "infohash": "500dbbabb53b9549f95fc3a7f86a1eedcbf24fd8",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 22 Sep 2026 15:48:55 -0000",
-      "page_url": "https://nyaa.si/download/2165000.torrent",
-      "score": 1050,
+      "pub": "Sat, 19 Sep 2026 10:05:23 -0000",
+      "page_url": "https://nyaa.si/download/2163381.torrent",
+      "score": 1185,
       "quality": {
         "resolution": "2160p",
-        "group": "Shridhuu"
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "GM-Team"
       },
       "episode": 9
     },
@@ -65,19 +67,34 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[GM-Team][国漫][一斩苍穹][GuAn][2026][09][GB][4K HEVC 10Bit]",
-      "magnet": "magnet:?xt=urn:btih:500dbbabb53b9549f95fc3a7f86a1eedcbf24fd8&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%5D%5BGuAn%5D%5B2026%5D%5B09%5D%5BGB%5D%5B4K%20HEVC%2010Bit%5D",
-      "infohash": "500dbbabb53b9549f95fc3a7f86a1eedcbf24fd8",
+      "release_title": "[Shridhuu][4K] GuAn / 一斩苍穹 / Yi Zhan Cangqiong / One Slash to Cleave the Heavens - S01E09",
+      "magnet": "magnet:?xt=urn:btih:da5ea3a039ff92c3842f584772925bbb52715bce&dn=%5BShridhuu%5D%5B4K%5D%20GuAn%20/%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20/%20Yi%20Zhan%20Cangqiong%20/%20One%20Slash%20to%20Cleave%20the%20Heavens",
+      "infohash": "da5ea3a039ff92c3842f584772925bbb52715bce",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 19 Sep 2026 10:05:23 -0000",
-      "page_url": "https://nyaa.si/download/2163381.torrent",
-      "score": 1185,
+      "pub": "Tue, 22 Sep 2026 15:48:55 -0000",
+      "page_url": "https://nyaa.si/download/2165000.torrent",
+      "score": 1050,
       "quality": {
         "resolution": "2160p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "GM-Team"
+        "group": "Shridhuu"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Shridhuu][1080p] GuAn / 一斩苍穹 / Yi Zhan Cangqiong / One Slash to Cleave the Heavens - S01E09",
+      "magnet": "magnet:?xt=urn:btih:e8937aed4e6624fc784c97b1f68e3d97dac828fc&dn=%5BShridhuu%5D%5B1080p%5D%20GuAn%20/%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20/%20Yi%20Zhan%20Cangqiong%20/%20One%20Slash%20to%20Cleave%20the%20Heav",
+      "infohash": "e8937aed4e6624fc784c97b1f68e3d97dac828fc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Sep 2026 15:49:18 -0000",
+      "page_url": "https://nyaa.si/download/2165001.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Shridhuu"
       },
       "episode": 9
     }

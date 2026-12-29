@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 盗妖行 / Aliens Among Immortals - 54 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260820/4fc3e420893eb2c41b6f6881747598dd1ce5ac58.torrent",
-      "size": 318137952,
-      "pub": "2026-08-20T09:00:51.405578",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 54
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Doomdos] - 盗妖行 - 第54话 - [1080p BILIBILI COM WEB-DL]",
@@ -41,6 +24,23 @@
         "resolution": "1080p",
         "media": "WEB-DL",
         "group": "Doomdos"
+      },
+      "episode": 54
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 盗妖行 / Aliens Among Immortals - 54 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260820/4fc3e420893eb2c41b6f6881747598dd1ce5ac58.torrent",
+      "size": 318137952,
+      "pub": "2026-08-20T09:00:51.405578",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
       },
       "episode": 54
     },

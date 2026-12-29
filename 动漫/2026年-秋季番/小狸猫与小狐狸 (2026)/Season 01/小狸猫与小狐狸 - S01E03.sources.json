@@ -67,24 +67,6 @@
       "episode": 3
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 小狸貓和小狐狸 / Tanuki to Kitsune - 03 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "magnet:?xt=urn:btih:5c95a4d571130f468c5799b82b8688a6a9561270&dn=%5BDynamis+One%5D+Tanuki+to+Kitsune+-+03+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BC749938C%5D.mp4&xl=14619298&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 14619298,
-      "pub": "1792276235530",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 3
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Gecko] Tanuki and Kitsune (2026) - S01E03 (タヌキとキツネ; Tanuki to Kitsune (TV)) [YTB.WEB-DL 1080P AVC, Opus][F4FFC3F8]",
@@ -100,6 +82,24 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Gecko"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 小狸貓和小狐狸 / Tanuki to Kitsune - 03 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:5c95a4d571130f468c5799b82b8688a6a9561270&dn=%5BDynamis+One%5D+Tanuki+to+Kitsune+-+03+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BC749938C%5D.mp4&xl=14619298&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 14619298,
+      "pub": "1792276235530",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 3
     }

@@ -84,23 +84,6 @@
       "episode": 18
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第18话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:f1bba93a3a3eb661bf6a9787088e6fe2ac6c1a83&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC18%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "f1bba93a3a3eb661bf6a9787088e6fe2ac6c1a83",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 11 Jun 2026 03:06:19 -0000",
-      "page_url": "https://nyaa.si/download/2120411.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 18
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "驭灵师 第18话 硬刚",
@@ -130,6 +113,23 @@
         "long_title": "硬刚",
         "duration_ms": 1492450
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第18话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:f1bba93a3a3eb661bf6a9787088e6fe2ac6c1a83&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC18%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "f1bba93a3a3eb661bf6a9787088e6fe2ac6c1a83",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 11 Jun 2026 03:06:19 -0000",
+      "page_url": "https://nyaa.si/download/2120411.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 18
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

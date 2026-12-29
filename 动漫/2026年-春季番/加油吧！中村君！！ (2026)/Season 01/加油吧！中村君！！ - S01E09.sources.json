@@ -10,6 +10,48 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6aedf0be559fad39a4f952b5de6b43e5937a5483&dn=%5BLoliHouse%5D%20Ganbare!%20Nakamura-kun!!%20-%2009%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=425012496&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 425012496,
+      "pub": "1784224155988",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6aedf0be559fad39a4f952b5de6b43e5937a5483&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 424987852,
+      "pub": "2026/05/23 09:12",
+      "page_url": "https://mikanani.me/Home/Episode/6aedf0be559fad39a4f952b5de6b43e5937a5483",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -19,6 +61,27 @@
       "size": 424987840,
       "pub": "",
       "page_url": "https://mikanime.tv/Home/Episode/6aedf0be559fad39a4f952b5de6b43e5937a5483",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:NLW7BPSVT6WTTJHZKK25422D4WJXUVED",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 424987648,
+      "pub": "2026-05-23T01:12:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/719472_LoliHouse_Ganbare%21_Nakamura-kun%21%21_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -71,21 +134,40 @@
       "episode": 9
     },
     {
-      "source": "nyaa",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[ToonsHub] Go For It Nakamura-kun S01E09 1080p CR WEB-DL MULTi AAC2.0 H.264 (Ganbare! Nakamura-kun!!, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:d663422baabb91c443c647f7784b4f8c7f3bb1d8&dn=%5BToonsHub%5D%20Go%20For%20It%20Nakamura-kun%20S01E09%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Gan",
-      "infohash": "d663422baabb91c443c647f7784b4f8c7f3bb1d8",
+      "release_title": "[ANi] Go for It Nakamurakun /  加油！中村同学！！ - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:1d7e856d38ba560426b8e757bc2fd776e407aaf3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 20 May 2026 17:10:34 -0000",
-      "page_url": "https://nyaa.si/download/2112152.torrent",
-      "score": 550,
+      "size": 343408640,
+      "pub": "2026/05/21 01:01",
+      "page_url": "https://mikanani.me/Home/Episode/1d7e856d38ba560426b8e757bc2fd776e407aaf3",
+      "score": 600,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Go for It Nakamurakun - 加油！中村同學！！ - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:1d7e856d38ba560426b8e757bc2fd776e407aaf3&dn=%5BANi%5D%20%E5%8A%A0%E6%B2%B9%EF%BC%81%E4%B8%AD%E6%9D%91%E5%90%8C%E5%AD%B8%EF%BC%81%EF%BC%81%20-%2009%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=343370779&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 343370779,
+      "pub": "1779296784781",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 9
     },
@@ -126,18 +208,17 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Yameii] Go For It, Nakamura-kun!! - S01E09 [English Dub] [CR WEB-DL 1080p H264 AAC] [85E85925] (Ganbare! Nakamura-kun!!)",
-      "magnet": "magnet:?xt=urn:btih:c0a09cb9d9ed7bc1735c3b59848a9a0ce89dfc61&dn=%5BYameii%5D%20Go%20For%20It%2C%20Nakamura-kun%21%21%20-%20S01E09%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20",
-      "infohash": "c0a09cb9d9ed7bc1735c3b59848a9a0ce89dfc61",
+      "release_title": "[SubsPlease] Ganbare! Nakamura-kun!! - 09 (1080p) [A1A2D47A].mkv",
+      "magnet": "magnet:?xt=urn:btih:659d256bed681cd1a792c58f1ab97e2497d9567a&dn=%5BSubsPlease%5D%20Ganbare%21%20Nakamura-kun%21%21%20-%2009%20%281080p%29%20%5BA1A2D47A%5D.mkv",
+      "infohash": "659d256bed681cd1a792c58f1ab97e2497d9567a",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 20 May 2026 17:04:18 -0000",
-      "page_url": "https://nyaa.si/download/2112144.torrent",
+      "pub": "Wed, 20 May 2026 17:01:56 -0000",
+      "page_url": "https://nyaa.si/download/2112139.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Yameii"
+        "group": "SubsPlease"
       },
       "episode": 9
     },
@@ -163,17 +244,73 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[SubsPlease] Ganbare! Nakamura-kun!! - 09 (1080p) [A1A2D47A].mkv",
-      "magnet": "magnet:?xt=urn:btih:659d256bed681cd1a792c58f1ab97e2497d9567a&dn=%5BSubsPlease%5D%20Ganbare%21%20Nakamura-kun%21%21%20-%2009%20%281080p%29%20%5BA1A2D47A%5D.mkv",
-      "infohash": "659d256bed681cd1a792c58f1ab97e2497d9567a",
+      "release_title": "[ToonsHub] Go For It Nakamura-kun S01E09 1080p CR WEB-DL MULTi AAC2.0 H.264 (Ganbare! Nakamura-kun!!, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:d663422baabb91c443c647f7784b4f8c7f3bb1d8&dn=%5BToonsHub%5D%20Go%20For%20It%20Nakamura-kun%20S01E09%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Gan",
+      "infohash": "d663422baabb91c443c647f7784b4f8c7f3bb1d8",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 20 May 2026 17:01:56 -0000",
-      "page_url": "https://nyaa.si/download/2112139.torrent",
+      "pub": "Wed, 20 May 2026 17:10:34 -0000",
+      "page_url": "https://nyaa.si/download/2112152.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "group": "SubsPlease"
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Go For It, Nakamura-kun!! - S01E09 [English Dub] [CR WEB-DL 1080p H264 AAC] [85E85925] (Ganbare! Nakamura-kun!!)",
+      "magnet": "magnet:?xt=urn:btih:c0a09cb9d9ed7bc1735c3b59848a9a0ce89dfc61&dn=%5BYameii%5D%20Go%20For%20It%2C%20Nakamura-kun%21%21%20-%20S01E09%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20",
+      "infohash": "c0a09cb9d9ed7bc1735c3b59848a9a0ce89dfc61",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 20 May 2026 17:04:18 -0000",
+      "page_url": "https://nyaa.si/download/2112144.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 加油！中村同學！！ / Ganbare! Nakamura-kun!! - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:26f893d8a4bc862da37f727fbc95922e8cd38b50",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 674579456,
+      "pub": "2026-05-20T17:01:04.989Z",
+      "page_url": "https://bangumi.moe/torrent/6a0de8d0a9616b26395e0840",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 加油！中村同學！！ / Ganbare! Nakamura-kun!! - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:26f893d8a4bc862da37f727fbc95922e8cd38b50&dn=%5BDynamis%20One%5D%20Ganbare!%20Nakamura-kun!!%20-%2009%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5BD40DB961%5D.mkv&xl=643329211&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 643329211,
+      "pub": "1779296465190",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 9
     },
@@ -187,6 +324,60 @@
       "size": 643301376,
       "pub": "",
       "page_url": "https://mikanime.tv/Home/Episode/26f893d8a4bc862da37f727fbc95922e8cd38b50",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:26f893d8a4bc862da37f727fbc95922e8cd38b50&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 643301376,
+      "pub": "2026/05/21 01:01",
+      "page_url": "https://mikanani.me/Home/Episode/26f893d8a4bc862da37f727fbc95922e8cd38b50",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 加油！中村同學！！ / Ganbare! Nakamura-kun!! - 09 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9ac402f781b7fabaa4450d559e6ae985eac9d5f0",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 359650304,
+      "pub": "2026-05-20T17:00:50.198Z",
+      "page_url": "https://bangumi.moe/torrent/6a0de8c2a9616b26395e0702",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 加油！中村同學！！ / Ganbare! Nakamura-kun!! - 09 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9ac402f781b7fabaa4450d559e6ae985eac9d5f0&dn=%5BDynamis%20One%5D%20%E5%8A%A0%E6%B2%B9%EF%BC%81%E4%B8%AD%E6%9D%91%E5%90%8C%E5%AD%B8%EF%BC%81%EF%BC%81%20-%2009%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B64C56FBB%5D.mp4&xl=342993199&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 342993199,
+      "pub": "1779296451110",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -214,20 +405,20 @@
       "episode": 9
     },
     {
-      "source": "nyaa",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[Yameii] Go For It, Nakamura-kun!! - S01E09 [English Dub] [CR WEB-DL 720p H264 AAC] [8243A89B] (Ganbare! Nakamura-kun!!)",
-      "magnet": "magnet:?xt=urn:btih:093eebcdbf32004bc14692a0e759cca6fd1662eb&dn=%5BYameii%5D%20Go%20For%20It%2C%20Nakamura-kun%21%21%20-%20S01E09%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20A",
-      "infohash": "093eebcdbf32004bc14692a0e759cca6fd1662eb",
+      "release_title": "[黒ネズミたち] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9ac402f781b7fabaa4450d559e6ae985eac9d5f0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 20 May 2026 17:03:26 -0000",
-      "page_url": "https://nyaa.si/download/2112143.torrent",
-      "score": 200,
+      "size": 342989209,
+      "pub": "2026/05/21 01:00",
+      "page_url": "https://mikanani.me/Home/Episode/9ac402f781b7fabaa4450d559e6ae985eac9d5f0",
+      "score": 500,
       "quality": {
-        "resolution": "720p",
-        "media": "WEB-DL",
-        "group": "Yameii"
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 9
     },
@@ -251,6 +442,24 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[Yameii] Go For It, Nakamura-kun!! - S01E09 [English Dub] [CR WEB-DL 720p H264 AAC] [8243A89B] (Ganbare! Nakamura-kun!!)",
+      "magnet": "magnet:?xt=urn:btih:093eebcdbf32004bc14692a0e759cca6fd1662eb&dn=%5BYameii%5D%20Go%20For%20It%2C%20Nakamura-kun%21%21%20-%20S01E09%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20A",
+      "infohash": "093eebcdbf32004bc14692a0e759cca6fd1662eb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 20 May 2026 17:03:26 -0000",
+      "page_url": "https://nyaa.si/download/2112143.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[SubsPlease] Ganbare! Nakamura-kun!! - 09 (480p) [94380167].mkv",
       "magnet": "magnet:?xt=urn:btih:f9c70187487a7a8f4c6d06786805ab1bdd71d150&dn=%5BSubsPlease%5D%20Ganbare%21%20Nakamura-kun%21%21%20-%2009%20%28480p%29%20%5B94380167%5D.mkv",
       "infohash": "f9c70187487a7a8f4c6d06786805ab1bdd71d150",
@@ -266,6 +475,57 @@
       "episode": 9
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 加油！中村同學！！ / Ganbare! Nakamura-kun!! - 09 (ABEMA 1280x720 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c8f591f3c23cf53d8cfb2a8d1ea143f46a66c6fd",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 402799616,
+      "pub": "2026-05-27T16:00:52.354Z",
+      "page_url": "https://bangumi.moe/torrent/6a171534a9616b263915cd52",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 加油！中村同學！！ / Ganbare! Nakamura-kun!! - 09 (ABEMA 1280x720 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c8f591f3c23cf53d8cfb2a8d1ea143f46a66c6fd&dn=%5BDynamis%20One%5D%20Ganbare!%20Nakamura-kun!!%20-%2009%20(ABEMA%201280x720%20AVC%20AAC%20MKV)%20%5BB19E501D%5D.mkv&xl=384144741&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 384144741,
+      "pub": "1779897652520",
+      "page_url": "",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 (ABEMA 1280x720 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c8f591f3c23cf53d8cfb2a8d1ea143f46a66c6fd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 384093388,
+      "pub": "2026/05/28 00:00",
+      "page_url": "https://mikanani.me/Home/Episode/c8f591f3c23cf53d8cfb2a8d1ea143f46a66c6fd",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 (ABEMA 1280x720 AVC AAC MKV)",
@@ -277,106 +537,6 @@
       "page_url": "https://mikanime.tv/Home/Episode/c8f591f3c23cf53d8cfb2a8d1ea143f46a66c6fd",
       "score": 0,
       "quality": {
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6aedf0be559fad39a4f952b5de6b43e5937a5483&dn=%5BLoliHouse%5D%20Ganbare!%20Nakamura-kun!!%20-%2009%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=425012496&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 425012496,
-      "pub": "1784224155988",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 9
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6aedf0be559fad39a4f952b5de6b43e5937a5483&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 424987852,
-      "pub": "2026/05/23 09:12",
-      "page_url": "https://mikanani.me/Home/Episode/6aedf0be559fad39a4f952b5de6b43e5937a5483",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 加油！中村同学！！ / Ganbare! Nakamura-kun!! - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:NLW7BPSVT6WTTJHZKK25422D4WJXUVED",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 424987648,
-      "pub": "2026-05-23T01:12:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/719472_LoliHouse_Ganbare%21_Nakamura-kun%21%21_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 9
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Go for It Nakamurakun /  加油！中村同学！！ - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:1d7e856d38ba560426b8e757bc2fd776e407aaf3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 343408640,
-      "pub": "2026/05/21 01:01",
-      "page_url": "https://mikanani.me/Home/Episode/1d7e856d38ba560426b8e757bc2fd776e407aaf3",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 加油！中村同學！！ / Ganbare! Nakamura-kun!! - 09 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:26f893d8a4bc862da37f727fbc95922e8cd38b50",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 674579456,
-      "pub": "2026-05-20T17:01:04.989Z",
-      "page_url": "https://bangumi.moe/torrent/6a0de8d0a9616b26395e0840",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
       },

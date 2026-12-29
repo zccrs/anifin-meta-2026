@@ -10,6 +10,69 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[LoliHouse] 超超超超超喜歡你的100個女朋友 / Hyakkano - 31 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:YAFDXBXEZ52JZR5APKZOC7KZ2GVORPIE",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 612892672,
+      "pub": "2026-08-17T06:23:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725073_LoliHouse_100_Hyakkano_-_31_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 3,
+      "release_title": "[LoliHouse] 超超超超超喜欢你的100个女朋友 / Hyakkano - 31 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:c00a3b86e4cf749cc7a07ab2e17d59d1aae8bd04&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 612892672,
+      "pub": "2026/08/17 14:23",
+      "page_url": "https://mikanani.me/Home/Episode/c00a3b86e4cf749cc7a07ab2e17d59d1aae8bd04",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[LoliHouse] 超超超超超喜歡你的100個女朋友 / Hyakkano - 31 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:c00a3b86e4cf749cc7a07ab2e17d59d1aae8bd04&dn=%5BLoliHouse%5D%20Hyakkano%20-%2031%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=612856165&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 612856165,
+      "pub": "1786948152886",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
       "source": "nyaa",
       "season": 3,
       "release_title": "[Judas] Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo (The 100 Girlfriends Who Really, Really, Really, Really, Really Love You) - S03E07 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
@@ -48,6 +111,81 @@
     {
       "source": "nyaa",
       "season": 3,
+      "release_title": "【喵萌奶茶屋&千夏字幕组】★10月新番★[超超超超超喜欢你的100个女朋友 / Hyakkano][07][1080p][简日双语][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:d73d4960baf161aa848951eef5067fcea714db1b&dn=%E3%80%90%E5%96%B5%E8%90%8C%E5%A5%B6%E8%8C%B6%E5%B1%8B%26%E5%8D%83%E5%A4%8F%E5%AD%97%E5%B9%95%E7%BB%84%E3%80%91%E2%98%8510%E6%9C%88%E6%96%B0%E7%95%AA%E2%98%85%5B%E8%B6%85%E8%B6%85%E8%B6%85%E8%B6%85%E8%B6%85%E5%96%9C%E6%AC%A2%E4%BD%A0%E7%9A%84100%E4%B8%AA%E5%A5%B3%E6%9C%8B%E5%8F%8B%20/%20Hyakkano%5D%5B07%5D%5B1080p%5D%5B%E7%AE%80%E6%97%A5%E5%8F%8C%E8%AF%AD%5D%5B%E6%8B%9B%E5%8B%9F%E7%BF%BB%E8%AF%91%5D",
+      "infohash": "d73d4960baf161aa848951eef5067fcea714db1b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Nov 2023 15:36:34 -0000",
+      "page_url": "https://nyaa.si/download/1748008.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&千夏字幕组"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 3,
+      "release_title": "[ANi]  超超超超超喜欢你的 100 个女朋友 - 31 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:134ab0a1ce64fac2ef921150d87f0345087d6682&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 428762726,
+      "pub": "2026/08/16 22:00",
+      "page_url": "https://mikanani.me/Home/Episode/134ab0a1ce64fac2ef921150d87f0345087d6682",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[ANi] 超超超超超喜歡你的 100 個女朋友 - 31 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:CNFLBIOOMT5MF34SCFINQ7YDIUEH2ZUC",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 428762112,
+      "pub": "2026-08-16T14:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725030_ANi_100_-_31_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[ANi]  超超超超超喜歡你的 100 個女朋友 - 31 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:134ab0a1ce64fac2ef921150d87f0345087d6682&dn=%5BANi%5D%20%E8%B6%85%E8%B6%85%E8%B6%85%E8%B6%85%E8%B6%85%E5%96%9C%E6%AD%A1%E4%BD%A0%E7%9A%84%20100%20%E5%80%8B%E5%A5%B3%E6%9C%8B%E5%8F%8B%20-%2031%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=428723520&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 428723520,
+      "pub": "1786888848083",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 3,
       "release_title": "[ToonsHub] The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p BILI WEB-DL AAC2.0 H.265 (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:2a4afc59e0d84bf186ef793d1f75ee289b744396&dn=%5BToonsHub%5D%20The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S",
       "infohash": "2a4afc59e0d84bf186ef793d1f75ee289b744396",
@@ -61,6 +199,42 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 3,
+      "release_title": "The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p CR WEB-DL AAC2.0 H.264-VARYG (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 3rd Season, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:36ff5566c3420842afa32b604e2f2876076ec8fc&dn=The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S03E07%201080p",
+      "infohash": "36ff5566c3420842afa32b604e2f2876076ec8fc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 16 Aug 2026 14:06:00 -0000",
+      "page_url": "https://nyaa.si/download/2147168.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 3,
+      "release_title": "The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 3rd Season, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f395317a24bda4b87da9bbf809e2e5d017d16d30&dn=The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S03E07%201080p",
+      "infohash": "f395317a24bda4b87da9bbf809e2e5d017d16d30",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 30 Aug 2026 14:04:22 -0000",
+      "page_url": "https://nyaa.si/download/2153885.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
       },
       "episode": 7
     },
@@ -85,13 +259,13 @@
     {
       "source": "nyaa",
       "season": 3,
-      "release_title": "[ToonsHub] The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p CR WEB-DL MULTi AAC2.0 H.264 (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:86dba19b7d54e6cdf25edcbf6a68efdd1a58039a&dn=%5BToonsHub%5D%20The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S",
-      "infohash": "86dba19b7d54e6cdf25edcbf6a68efdd1a58039a",
+      "release_title": "[ToonsHub] The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p CR WEB-DL AAC2.0 H.264 (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:47085f1a666475268f4d57ad493e65b9dc0ce7b5&dn=%5BToonsHub%5D%20The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S",
+      "infohash": "47085f1a666475268f4d57ad493e65b9dc0ce7b5",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sun, 06 Sep 2026 14:13:25 -0000",
-      "page_url": "https://nyaa.si/download/2157387.torrent",
+      "pub": "Sun, 16 Aug 2026 14:03:08 -0000",
+      "page_url": "https://nyaa.si/download/2147164.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -123,137 +297,19 @@
     {
       "source": "nyaa",
       "season": 3,
-      "release_title": "The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 3rd Season, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:f395317a24bda4b87da9bbf809e2e5d017d16d30&dn=The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S03E07%201080p",
-      "infohash": "f395317a24bda4b87da9bbf809e2e5d017d16d30",
+      "release_title": "[ToonsHub] The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p CR WEB-DL MULTi AAC2.0 H.264 (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:86dba19b7d54e6cdf25edcbf6a68efdd1a58039a&dn=%5BToonsHub%5D%20The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S",
+      "infohash": "86dba19b7d54e6cdf25edcbf6a68efdd1a58039a",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sun, 30 Aug 2026 14:04:22 -0000",
-      "page_url": "https://nyaa.si/download/2153885.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 3,
-      "release_title": "The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p CR WEB-DL AAC2.0 H.264-VARYG (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 3rd Season, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:36ff5566c3420842afa32b604e2f2876076ec8fc&dn=The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S03E07%201080p",
-      "infohash": "36ff5566c3420842afa32b604e2f2876076ec8fc",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 16 Aug 2026 14:06:00 -0000",
-      "page_url": "https://nyaa.si/download/2147168.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 3,
-      "release_title": "[ToonsHub] The 100 Girlfriends Who Really Really Really Really REALLY Love You S03E07 1080p CR WEB-DL AAC2.0 H.264 (Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:47085f1a666475268f4d57ad493e65b9dc0ce7b5&dn=%5BToonsHub%5D%20The%20100%20Girlfriends%20Who%20Really%20Really%20Really%20Really%20REALLY%20Love%20You%20S",
-      "infohash": "47085f1a666475268f4d57ad493e65b9dc0ce7b5",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 16 Aug 2026 14:03:08 -0000",
-      "page_url": "https://nyaa.si/download/2147164.torrent",
+      "pub": "Sun, 06 Sep 2026 14:13:25 -0000",
+      "page_url": "https://nyaa.si/download/2157387.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 3,
-      "release_title": "[LoliHouse] 超超超超超喜欢你的100个女朋友 / Hyakkano - 31 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:c00a3b86e4cf749cc7a07ab2e17d59d1aae8bd04&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 612892672,
-      "pub": "2026/08/17 14:23",
-      "page_url": "https://mikanani.me/Home/Episode/c00a3b86e4cf749cc7a07ab2e17d59d1aae8bd04",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 7
-    },
-    {
-      "source": "anime_garden",
-      "season": 3,
-      "release_title": "[LoliHouse] 超超超超超喜歡你的100個女朋友 / Hyakkano - 31 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:YAFDXBXEZ52JZR5APKZOC7KZ2GVORPIE",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 612892672,
-      "pub": "2026-08-17T06:23:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/725073_LoliHouse_100_Hyakkano_-_31_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 7
-    },
-    {
-      "source": "anibt",
-      "season": 3,
-      "release_title": "[LoliHouse] 超超超超超喜歡你的100個女朋友 / Hyakkano - 31 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:c00a3b86e4cf749cc7a07ab2e17d59d1aae8bd04&dn=%5BLoliHouse%5D%20Hyakkano%20-%2031%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=612856165&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 612856165,
-      "pub": "1786948152886",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 3,
-      "release_title": "[ANi]  超超超超超喜欢你的 100 个女朋友 - 31 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:134ab0a1ce64fac2ef921150d87f0345087d6682&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 428762726,
-      "pub": "2026/08/16 22:00",
-      "page_url": "https://mikanani.me/Home/Episode/134ab0a1ce64fac2ef921150d87f0345087d6682",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
       },
       "episode": 7
     },
@@ -272,6 +328,96 @@
         "resolution": "1080p",
         "video_codec": "HEVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 超超超超超喜欢你的100个女朋友 / Hyakkano 3rd Season - 31 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:563eb935f27e38d33525596b94bfedfcb1943f24&dn=%5BDynamis%20One%5D%20Hyakkano%203rd%20Season%20-%2031%20(B-Global%201920x1080%20HEVC%20AAC%20MKV)%20%5BC6D45D66%5D.mkv&xl=343750806&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 343750806,
+      "pub": "1786888846271",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 超超超超超喜欢你的100个女朋友 / Hyakkano 3rd Season - 31 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:563eb935f27e38d33525596b94bfedfcb1943f24&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 343723212,
+      "pub": "2026/08/16 22:00",
+      "page_url": "https://mikanani.me/Home/Episode/563eb935f27e38d33525596b94bfedfcb1943f24",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 超超超超超喜歡你的 100 個女朋友 / Hyakkano 3rd Season - 31 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:291c0b07d35968e568a5eefea49dc2121e0129ec",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 449513472,
+      "pub": "2026-08-16T14:01:02.842Z",
+      "page_url": "https://bangumi.moe/torrent/6a81c29e9605d5c690878567",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 超超超超超喜歡你的 100 個女朋友 / Hyakkano 3rd Season - 31 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:291c0b07d35968e568a5eefea49dc2121e0129ec&dn=%5BDynamis%20One%5D%20%E8%B6%85%E8%B6%85%E8%B6%85%E8%B6%85%E8%B6%85%E5%96%9C%E6%AD%A1%E4%BD%A0%E7%9A%84%20100%20%E5%80%8B%E5%A5%B3%E6%9C%8B%E5%8F%8B%20-%2031%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B754CB0A4%5D.mp4&xl=428692069&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 428692069,
+      "pub": "1786888863808",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[Skymoon-Raws] 超超超超超喜歡你的100個女朋友 / Hyakkano - 31 [ViuTV][WEB-RIP][1080p][AVC AAC][CHT][SRT][MKV]",
+      "magnet": "magnet:?xt=urn:btih:SYZEF5JO274OUV6GK55P2UEDE24DGCOQ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 404226048,
+      "pub": "2026-08-16T14:11:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725033_Skymoon-Raws_100_Hyakkano_-_31_ViuTV_WEB-RIP_1080p_AVC_AAC_CHT_SRT_MKV.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Skymoon-Raws"
       },
       "episode": 7
     },

@@ -27,23 +27,6 @@
       "episode": 10
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 搜神记 - 第10话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:cdebf823133d2a7c8231f240ee89ad4bd98916c9&dn=%5BDoomdos%5D%20-%20%E6%90%9C%E7%A5%9E%E8%AE%B0%20-%20%E7%AC%AC10%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "cdebf823133d2a7c8231f240ee89ad4bd98916c9",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 19 Jul 2026 01:28:48 -0000",
-      "page_url": "https://nyaa.si/download/2134614.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 10
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "搜神记 第10话 血泪诀别",
@@ -73,6 +56,23 @@
         "long_title": "血泪诀别",
         "duration_ms": 1099000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 搜神记 - 第10话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:cdebf823133d2a7c8231f240ee89ad4bd98916c9&dn=%5BDoomdos%5D%20-%20%E6%90%9C%E7%A5%9E%E8%AE%B0%20-%20%E7%AC%AC10%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "cdebf823133d2a7c8231f240ee89ad4bd98916c9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 Jul 2026 01:28:48 -0000",
+      "page_url": "https://nyaa.si/download/2134614.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

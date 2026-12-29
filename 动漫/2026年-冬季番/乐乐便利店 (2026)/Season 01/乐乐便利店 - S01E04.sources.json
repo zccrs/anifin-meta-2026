@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 乐乐便利店 - 第04话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:79b2a0746e3763c61e41d869cb06079e2baf54c0&dn=%5BDoomdos%5D%20-%20%E4%B9%90%E4%B9%90%E4%BE%BF%E5%88%A9%E5%BA%97%20-%20%E7%AC%AC04%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "79b2a0746e3763c61e41d869cb06079e2baf54c0",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 21 Feb 2026 12:29:08 -0000",
-      "page_url": "https://nyaa.si/download/2078534.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 4
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "乐乐便利店 第4话 玩具熊与猫",
@@ -56,6 +39,23 @@
         "long_title": "玩具熊与猫",
         "duration_ms": 708000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 乐乐便利店 - 第04话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:79b2a0746e3763c61e41d869cb06079e2baf54c0&dn=%5BDoomdos%5D%20-%20%E4%B9%90%E4%B9%90%E4%BE%BF%E5%88%A9%E5%BA%97%20-%20%E7%AC%AC04%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "79b2a0746e3763c61e41d869cb06079e2baf54c0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Feb 2026 12:29:08 -0000",
+      "page_url": "https://nyaa.si/download/2078534.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

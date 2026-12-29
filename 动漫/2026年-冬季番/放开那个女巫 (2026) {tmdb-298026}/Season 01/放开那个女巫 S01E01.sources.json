@@ -27,40 +27,6 @@
       "episode": 1
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 放开那个女巫 - 第1话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:5cfa66c5e04c158e34ec415e4b1dba4d7a2ba60c&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC1%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "5cfa66c5e04c158e34ec415e4b1dba4d7a2ba60c",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 19:12:57 -0000",
-      "page_url": "https://nyaa.si/download/2115549.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 1
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 放开那个女巫 - 第01话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:4e7d072094747838a8244e48e94ab3b6d5e6fe1b&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC01%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "4e7d072094747838a8244e48e94ab3b6d5e6fe1b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 01 May 2026 05:08:29 -0000",
-      "page_url": "https://nyaa.si/download/2104859.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 1
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "放开那个女巫 第1话 魂穿中土，异界称王解救蒙冤女巫",
@@ -90,6 +56,40 @@
         "long_title": "魂穿中土，异界称王解救蒙冤女巫",
         "duration_ms": 1358000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 放开那个女巫 - 第01话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:4e7d072094747838a8244e48e94ab3b6d5e6fe1b&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC01%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "4e7d072094747838a8244e48e94ab3b6d5e6fe1b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 01 May 2026 05:08:29 -0000",
+      "page_url": "https://nyaa.si/download/2104859.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 放开那个女巫 - 第1话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:5cfa66c5e04c158e34ec415e4b1dba4d7a2ba60c&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC1%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "5cfa66c5e04c158e34ec415e4b1dba4d7a2ba60c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:12:57 -0000",
+      "page_url": "https://nyaa.si/download/2115549.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -107,24 +107,6 @@
       "episode": 8
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 北斗之拳 拳王军杂鱼们的挽歌 / Hokuto no Ken: Kenougun Zako-tachi no Banka - 08 (ABEMA 1920x1080 AVC AAC MP4)",
-      "magnet": "magnet:?xt=urn:btih:9d83b1f775d1d660ef228234aa52caaf465b4b49&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 126667980,
-      "pub": "2026/03/03 01:00",
-      "page_url": "https://mikanani.me/Home/Episode/9d83b1f775d1d660ef228234aa52caaf465b4b49",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 8
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[LoliHouse] 北斗神拳 拳王军杂兵们的挽歌 / Hokuto no Ken: Kenougun Zako-tachi no Banka - 08 [WebRip 1080p HEVC-10bit AAC][无字幕]",
@@ -141,6 +123,24 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 北斗之拳 拳王军杂鱼们的挽歌 / Hokuto no Ken: Kenougun Zako-tachi no Banka - 08 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9d83b1f775d1d660ef228234aa52caaf465b4b49&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 126667980,
+      "pub": "2026/03/03 01:00",
+      "page_url": "https://mikanani.me/Home/Episode/9d83b1f775d1d660ef228234aa52caaf465b4b49",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 8
     }

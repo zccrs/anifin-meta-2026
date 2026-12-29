@@ -27,23 +27,6 @@
       "episode": 7
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 搜神记 - 第7话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:c56f893e0a4a7a0e75db6c7483d3123eca738611&dn=%5BDoomdos%5D%20-%20%E6%90%9C%E7%A5%9E%E8%AE%B0%20-%20%E7%AC%AC7%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "c56f893e0a4a7a0e75db6c7483d3123eca738611",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 19 Jul 2026 01:19:41 -0000",
-      "page_url": "https://nyaa.si/download/2134609.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 7
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "搜神记 第7话 侠者 科汗淮！",
@@ -73,6 +56,23 @@
         "long_title": "侠者 科汗淮！",
         "duration_ms": 1115000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 搜神记 - 第7话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:c56f893e0a4a7a0e75db6c7483d3123eca738611&dn=%5BDoomdos%5D%20-%20%E6%90%9C%E7%A5%9E%E8%AE%B0%20-%20%E7%AC%AC7%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "c56f893e0a4a7a0e75db6c7483d3123eca738611",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 Jul 2026 01:19:41 -0000",
+      "page_url": "https://nyaa.si/download/2134609.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

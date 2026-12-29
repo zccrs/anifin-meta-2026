@@ -10,25 +10,38 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "dmhy",
+      "source": "bilibili",
       "season": 1,
-      "release_title": "[LoliHouse] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:BTCWY3BNIV6BBKA4SXXFPWRCXSCEXHZU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "release_title": "【4K超清/第12话】和没有信徒的女神大人一起攻略异世界",
+      "magnet": "",
       "infohash": "",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Mon, 28 Dec 2026 02:34:04 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/733518_LoliHouse_Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
-      "score": 875,
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1YM2EzkE9Q",
+      "score": 1000,
       "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
+        "resolution": "2160p",
+        "group": "4K超清/第12话",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 9038,
+        "duration_ms": 1848000
       },
-      "episode": 12
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1YM2EzkE9Q",
+        "title": "【4K超清/第12话】和没有信徒的女神大人一起攻略异世界",
+        "long_title": "",
+        "duration_ms": 1848000,
+        "author": "晓月の诗",
+        "play": 9038
+      }
     },
     {
       "source": "anibt",
@@ -94,6 +107,27 @@
       "episode": 12
     },
     {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:BTCWY3BNIV6BBKA4SXXFPWRCXSCEXHZU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 28 Dec 2026 02:34:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/733518_LoliHouse_Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[LoliHouse] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -124,6 +158,44 @@
       "size": 462012233,
       "pub": "1798381844242",
       "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  和没有信徒的女神大人一起攻略异世界 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:74da946dbfdf26382f9fd78359c0b90ccae68405&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 462002585,
+      "pub": "2026/12/27 22:30",
+      "page_url": "https://mikanani.me/Home/Episode/74da946dbfdf26382f9fd78359c0b90ccae68405",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 和沒有信徒的女神大人一起攻略異世界 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:OTNJI3N734TDQL4726BVTQFZBTFONBAF",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 462002176,
+      "pub": "2026-12-27T14:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733504_ANi_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -169,38 +241,40 @@
       "episode": 12
     },
     {
-      "source": "bilibili",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "【4K超清/第12话】和没有信徒的女神大人一起攻略异世界",
-      "magnet": "",
+      "release_title": "[黒ネズミたち] 和没有信徒的女神大人一起攻略异世界 / Shinja Zero no Megami-sama - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:ac22fd33a54cb323c3b2a7f0b5238f8a5b2a5beb&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1YM2EzkE9Q",
-      "score": 1000,
+      "size": 461897728,
+      "pub": "2026/12/27 22:31",
+      "page_url": "https://mikanani.me/Home/Episode/ac22fd33a54cb323c3b2a7f0b5238f8a5b2a5beb",
+      "score": 500,
       "quality": {
-        "resolution": "2160p",
-        "group": "4K超清/第12话",
-        "platform": "bilibili",
-        "up": "晓月の诗",
-        "play": 9038,
-        "duration_ms": 1848000
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
-      "episode": 12,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 12,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1YM2EzkE9Q",
-        "title": "【4K超清/第12话】和没有信徒的女神大人一起攻略异世界",
-        "long_title": "",
-        "duration_ms": 1848000,
-        "author": "晓月の诗",
-        "play": 9038
-      }
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 和沒有信徒的女神大人一起攻略異世界 / Shinja Zero no Megami-sama - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:ac22fd33a54cb323c3b2a7f0b5238f8a5b2a5beb&dn=%5BDynamis+One%5D+Shinja+Zero+no+Megami-sama+-+12+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BCB3B2BD0%5D.mp4&xl=461849545&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 461849545,
+      "pub": "1798381889794",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

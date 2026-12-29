@@ -27,23 +27,6 @@
       "episode": 15
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第15话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:d86682f223cf2ddc473c64e95d14d922610733fe&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC15%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "d86682f223cf2ddc473c64e95d14d922610733fe",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 02 Apr 2026 04:28:25 -0000",
-      "page_url": "https://nyaa.si/download/2092914.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 15
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第15话 合作愉快",
@@ -73,6 +56,23 @@
         "long_title": "合作愉快",
         "duration_ms": 435000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第15话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:d86682f223cf2ddc473c64e95d14d922610733fe&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC15%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "d86682f223cf2ddc473c64e95d14d922610733fe",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 02 Apr 2026 04:28:25 -0000",
+      "page_url": "https://nyaa.si/download/2092914.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 15
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

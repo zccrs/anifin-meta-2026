@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[沸羊羊制作] 青之箱 / Ao no Hako - 04 [NF WebRip 2160p Ai-Upscale HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:HIH4AVMN64HAMSG53UOMRP3BPDBNZFMY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 23 Nov 2024 20:00:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/683636_Ao_no_Hako_-_04_NF_WebRip_2160p_Ai-Upscale_HEVC-10bit_AAC.html",
+      "score": 1325,
+      "quality": {
+        "resolution": "2160p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸羊羊制作"
+      },
+      "episode": 4
+    },
+    {
       "source": "mikan_cn",
       "season": 2,
       "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [NF WebRip AI2160p H265 Veryslow EAC3][简繁内封字幕]",
@@ -48,6 +69,25 @@
       "episode": 4
     },
     {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [BILIBILI WebRip 2160p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:7D3545J2C42V7OQQMTCFC3KUQRWYPXIE",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1610612736,
+      "pub": "2026-10-26T07:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/729731_-_04_BILIBILI_WebRip_2160p_H265_Veryslow_EAC3.html",
+      "score": 1140,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
       "source": "mikan_cn",
       "season": 2,
       "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [BILIBILI WebRip 2160p H265 Veryslow EAC3][简繁内封字幕]",
@@ -57,6 +97,44 @@
       "size": 1610612736,
       "pub": "2026/10/26 15:32",
       "page_url": "https://mikanani.me/Home/Episode/f8f7de753a17355fba1064c4516d54846d87dd04",
+      "score": 1140,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [BILIBILI WebRip 2160p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:7D3545J2C42V7OQQMTCFC3KUQRWYPXIE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 26 Oct 2026 15:32:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/729731_-_04_BILIBILI_WebRip_2160p_H265_Veryslow_EAC3.html",
+      "score": 1140,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [NF WebRip AI2160p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:NOSG57TWV3LJKNZDEJAALFU6ZRFF3ORL&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 26 Oct 2026 12:43:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/729724_-_04_NF_WebRip_AI2160p_H265_Veryslow_EAC3.html",
       "score": 1140,
       "quality": {
         "resolution": "2160p",
@@ -84,6 +162,397 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:I53JWTV2HRBEYUV6SXDSP6R6QZG75HJC",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 596534272,
+      "pub": "2026-11-23T11:49:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731457_Season_2_Ao_no_Hako_2026_-_04_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:47769b4eba3c424c52be95c727fa3e864dfe9d22&dn=%5BHaruhana%5D%20Ao%20no%20Hako%20S2%20-%2004%20%5BWebRip%5D%5BHEVC-10bit%201080p%5D%5BCHI_JPN%5D.mkv&xl=596492986&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Frhodiumsurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 596492986,
+      "pub": "1795434592379",
+      "page_url": "",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:13d17d901c8b8ab0542d10c9636752f530aecaba&dn=%5BHaruhana%5D%20Ao%20no%20Hako%20S2%20-%2004%20%5BWebRip%5D%5BHEVC-10bit%201080p%5D%5BCHS_JPN%5D.mp4&xl=506061954&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Frhodiumsurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 506061954,
+      "pub": "1795434593826",
+      "page_url": "",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:13d17d901c8b8ab0542d10c9636752f530aecaba&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 506042777,
+      "pub": "2026/11/23 19:48",
+      "page_url": "https://mikanani.me/Home/Episode/13d17d901c8b8ab0542d10c9636752f530aecaba",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:CPIX3EA4ROFLAVBNCDEWGZ2S6UYK5SV2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 506042368,
+      "pub": "2026-11-23T11:48:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731455_Season_2_Ao_no_Hako_2026_-_04_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:634475c7818143f8f768fa038cef44ce97725599&dn=%5BHaruhana%5D%20Ao%20no%20Hako%20S2%20-%2004%20%5BWebRip%5D%5BHEVC-10bit%201080p%5D%5BCHT_JPN%5D.mp4&xl=505883904&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Frhodiumsurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 505883904,
+      "pub": "1795434595259",
+      "page_url": "",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:634475c7818143f8f768fa038cef44ce97725599&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 505833062,
+      "pub": "2026/11/23 19:48",
+      "page_url": "https://mikanani.me/Home/Episode/634475c7818143f8f768fa038cef44ce97725599",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:MNCHLR4BQFB7R53I7IBYZ32EZ2LXEVMZ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 505832448,
+      "pub": "2026-11-23T11:48:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731456_Season_2_Ao_no_Hako_2026_-_04_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:CPIX3EA4ROFLAVBNCDEWGZ2S6UYK5SV2&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 23 Nov 2026 19:48:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731455_Season_2_Ao_no_Hako_2026_-_04_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:I53JWTV2HRBEYUV6SXDSP6R6QZG75HJC&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 23 Nov 2026 19:49:17 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731457_Season_2_Ao_no_Hako_2026_-_04_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:MNCHLR4BQFB7R53I7IBYZ32EZ2LXEVMZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 23 Nov 2026 19:48:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731456_Season_2_Ao_no_Hako_2026_-_04_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[沸羊羊制作] 青之箱 / Ao no Hako - 04 [NF WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:GJPRZNK2TR5RGYE3X6O5TCCQBZFI6ZQA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 23 Nov 2024 19:07:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/683634_Ao_no_Hako_-_04_NF_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸羊羊制作"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:13d17d901c8b8ab0542d10c9636752f530aecaba&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3%20Season%202%20/%20Ao%20no%20Hako%20%282026%29%20-%2004%20%5BWebRip%5D%5BHEVC-10bit%201",
+      "infohash": "13d17d901c8b8ab0542d10c9636752f530aecaba",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 23 Nov 2026 11:48:40 -0000",
+      "page_url": "https://nyaa.si/download/2189617.torrent",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:47769b4eba3c424c52be95c727fa3e864dfe9d22&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3%20Season%202%20/%20Ao%20no%20Hako%20%282026%29%20-%2004%20%5BWebRip%5D%5BHEVC-10bit%201",
+      "infohash": "47769b4eba3c424c52be95c727fa3e864dfe9d22",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 23 Nov 2026 11:49:17 -0000",
+      "page_url": "https://nyaa.si/download/2189619.torrent",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:634475c7818143f8f768fa038cef44ce97725599&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3%20Season%202%20/%20Ao%20no%20Hako%20%282026%29%20-%2004%20%5BWebRip%5D%5BHEVC-10bit%201",
+      "infohash": "634475c7818143f8f768fa038cef44ce97725599",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 23 Nov 2026 11:49:00 -0000",
+      "page_url": "https://nyaa.si/download/2189618.torrent",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [NF WebRip 1080p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:0f9a3093663774852e49f47e813b1d4a09bcd56b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 2469606195,
+      "pub": "2026/10/26 12:14",
+      "page_url": "https://mikanani.me/Home/Episode/0f9a3093663774852e49f47e813b1d4a09bcd56b",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [NF WebRip 1080p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:B6NDBE3GG52IKLSJ6R7ICOY5JIE3ZVLL",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 2469605376,
+      "pub": "2026-10-26T04:14:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/729723_-_04_NF_WebRip_1080p_H265_Veryslow_EAC3.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [AMZN WebRip 1080p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:1d6d9c79f9b89a6d21225d9c6dd635b3831d66f4&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 656198860,
+      "pub": "2026/11/24 19:00",
+      "page_url": "https://mikanani.me/Home/Episode/1d6d9c79f9b89a6d21225d9c6dd635b3831d66f4",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [AMZN WebRip 1080p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:DVWZY6PZXCNG2IJCLWOG3VRVWOBR2ZXU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 625789952,
+      "pub": "2026-11-24T11:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731501_-_04_AMZN_WebRip_1080p_H265_Veryslow_EAC3.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
       },
       "episode": 4
     },
@@ -128,6 +597,139 @@
     {
       "source": "mikan_cn",
       "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:a2bb384fa481c9ec61b630fee764f2d42c4a83dd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511914803,
+      "pub": "2026/10/31 09:27",
+      "page_url": "https://mikanani.me/Home/Episode/a2bb384fa481c9ec61b630fee764f2d42c4a83dd",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[綠茶字幕組] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:UK5TQT5EQHE6YYNWGD7OOZHS2QWEVA65",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511913984,
+      "pub": "2026-10-31T01:27:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/730023_Ao_no_Hako_S2_04_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:AX6BA4WTGSRZVWHIOVEKBZ4HA5G3PFC2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511913984,
+      "pub": "2026-10-31T01:27:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/730024_Ao_no_Hako_S2_04_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:05fc1072d334a39ad8e87548a0e787074db7945a&dn=%5BStudio%20GreenTea%5D%20Ao%20no%20Hako%20S2%20%5B04%5D%5BWebRip%5D%5BHEVC-10bit%201080p%20AAC%5D%5BJPSC%5D.mp4&xl=511870188&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.004430.xyz%3A1337%2Fannounce&tr=udp%3A%2F%2Ftorrents.tmtime.dev%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fbittorrent-tracker.e-n-c-r-y-p-t.net%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511870188,
+      "pub": "1793410047766",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:77ae719c871bc4851629872d7533c5b59123df2b&dn=%5BStudio%20GreenTea%5D%20Ao%20no%20Hako%20S2%20%5B04%5D%5BWebRip%5D%5BHEVC-10bit%201080p%20AAC%20ASSx2%5D.mkv&xl=503550345&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.004430.xyz%3A1337%2Fannounce&tr=udp%3A%2F%2Ftorrents.tmtime.dev%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fbittorrent-tracker.e-n-c-r-y-p-t.net%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 503550345,
+      "pub": "1794336085644",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:77ae719c871bc4851629872d7533c5b59123df2b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 503526195,
+      "pub": "2026/11/11 02:41",
+      "page_url": "https://mikanani.me/Home/Episode/77ae719c871bc4851629872d7533c5b59123df2b",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:O6XHDHEHDPCIKFRJQ4WXKM6FWWISHXZL",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 503525376,
+      "pub": "2026-11-10T18:41:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/730683_Ao_no_Hako_S2_04_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
       "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][简日内嵌]",
       "magnet": "magnet:?xt=urn:btih:21dfad1b8f9573b805703d5cea58d8c948480131&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
@@ -147,18 +749,123 @@
       "episode": 4
     },
     {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:EHP22G4PSVZ3QBLQHVOOUWGYZFEEQAJR",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 501323776,
+      "pub": "2026-10-25T15:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/729685_Season_2_Ao_no_Hako_Season_2_04_WebRip_1080P_AVC-8bit_AAC.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:21dfad1b8f9573b805703d5cea58d8c948480131&dn=%5BTsukigakirei%5D%20Ao%20no%20Hako%20Season%202%20-%2004%20%5BWebRip%201080P%20AVC-8bit%20AAC%5D%5BCHS%26JPN%5D.mp4&xl=501286449&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.peerfect.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.linvk.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ilibr.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftr4ck3r.duckdns.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftorrentclub.online%3A54123%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 501286449,
+      "pub": "1792940605438",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:QRYQZ6VWPTXQDF4OTU5GGDVVGPJIG5PB",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 501219328,
+      "pub": "2026-10-25T15:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/729686_Season_2_Ao_no_Hako_Season_2_04_WebRip_1080P_AVC-8bit_AAC.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:84710cfab67cef01978e9d3a630eb533d28375e1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 501219328,
+      "pub": "2026/10/25 23:03",
+      "page_url": "https://mikanani.me/Home/Episode/84710cfab67cef01978e9d3a630eb533d28375e1",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:84710cfab67cef01978e9d3a630eb533d28375e1&dn=%5BTsukigakirei%5D%20Ao%20no%20Hako%20Season%202%20-%2004%20%5BWebRip%201080P%20AVC-8bit%20AAC%5D%5BCHT%26JPN%5D.mp4&xl=501176768&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.peerfect.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.linvk.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ilibr.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ducks.party%3A1984%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Ftr4ck3r.duckdns.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftorrentclub.online%3A54123%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 501176768,
+      "pub": "1792940608995",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
       "source": "dmhy",
       "season": 2,
-      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [BILIBILI WebRip 2160p H265 Veryslow EAC3][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:7D3545J2C42V7OQQMTCFC3KUQRWYPXIE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [AMZN WebRip 1080p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:DVWZY6PZXCNG2IJCLWOG3VRVWOBR2ZXU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 1,
-      "pub": "Mon, 26 Oct 2026 15:32:41 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/729731_-_04_BILIBILI_WebRip_2160p_H265_Veryslow_EAC3.html",
-      "score": 1140,
+      "pub": "Tue, 24 Nov 2026 19:00:13 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731501_-_04_AMZN_WebRip_1080p_H265_Veryslow_EAC3.html",
+      "score": 640,
       "quality": {
-        "resolution": "2160p",
+        "resolution": "1080p",
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "沸班亚马制作组"
@@ -166,44 +873,330 @@
       "episode": 4
     },
     {
-      "source": "anibt",
+      "source": "dmhy",
       "season": 2,
-      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:47769b4eba3c424c52be95c727fa3e864dfe9d22&dn=%5BHaruhana%5D%20Ao%20no%20Hako%20S2%20-%2004%20%5BWebRip%5D%5BHEVC-10bit%201080p%5D%5BCHI_JPN%5D.mkv&xl=596492986&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Frhodiumsurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [NF WebRip 1080p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:B6NDBE3GG52IKLSJ6R7ICOY5JIE3ZVLL&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 596492986,
-      "pub": "1795434592379",
-      "page_url": "",
-      "score": 825,
+      "size": 1,
+      "pub": "Mon, 26 Oct 2026 12:14:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/729723_-_04_NF_WebRip_1080p_H265_Veryslow_EAC3.html",
+      "score": 640,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
         "media": "WEB-DL",
         "subtitles": "中文",
-        "group": "❀拨雪寻春❀"
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[綠茶字幕組] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:UK5TQT5EQHE6YYNWGD7OOZHS2QWEVA65&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 31 Oct 2026 09:27:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/730023_Ao_no_Hako_S2_04_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:AX6BA4WTGSRZVWHIOVEKBZ4HA5G3PFC2&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 31 Oct 2026 09:27:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/730024_Ao_no_Hako_S2_04_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:O6XHDHEHDPCIKFRJQ4WXKM6FWWISHXZL&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 11 Nov 2026 02:41:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/730683_Ao_no_Hako_S2_04_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 / アオのハコ / Ao no Hako][04][WEBrip][1080P][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:ONBQXVSRCXL7ZO6SVOSAP2K2DLAGSM6A&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 18 Oct 2024 06:37:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/680919_Ao_no_Hako_04_WEBrip_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:EHP22G4PSVZ3QBLQHVOOUWGYZFEEQAJR&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Oct 2026 23:03:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/729685_Season_2_Ao_no_Hako_Season_2_04_WebRip_1080P_AVC-8bit_AAC.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:QRYQZ6VWPTXQDF4OTU5GGDVVGPJIG5PB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Oct 2026 23:03:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/729686_Season_2_Ao_no_Hako_Season_2_04_WebRip_1080P_AVC-8bit_AAC.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
       },
       "episode": 4
     },
     {
       "source": "nyaa",
       "season": 2,
-      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 04 [WebRip][HEVC-10bit 1080p][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:47769b4eba3c424c52be95c727fa3e864dfe9d22&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3%20Season%202%20/%20Ao%20no%20Hako%20%282026%29%20-%2004%20%5BWebRip%5D%5BHEVC-10bit%201",
-      "infohash": "47769b4eba3c424c52be95c727fa3e864dfe9d22",
+      "release_title": "[綠茶字幕組] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:a2bb384fa481c9ec61b630fee764f2d42c4a83dd&dn=%5B%E7%B6%A0%E8%8C%B6%E5%AD%97%E5%B9%95%E7%B5%84%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20Ao%20no%20Hako%20S2%20%5B04%5D%5BWebRip%5D%5B1080p%5D%5B%E7%B9%81%E6%97%A5%E5%85%A7%E5%B5%8C%5D",
+      "infohash": "a2bb384fa481c9ec61b630fee764f2d42c4a83dd",
       "torrent_url": "",
       "size": 0,
-      "pub": "Mon, 23 Nov 2026 11:49:17 -0000",
-      "page_url": "https://nyaa.si/download/2189619.torrent",
-      "score": 825,
+      "pub": "Sat, 31 Oct 2026 01:27:34 -0000",
+      "page_url": "https://nyaa.si/download/2180572.torrent",
+      "score": 640,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:05fc1072d334a39ad8e87548a0e787074db7945a&dn=%5B%E7%BB%BF%E8%8C%B6%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20Ao%20no%20Hako%20S2%20%5B04%5D%5BWebRip%5D%5B1080p%5D%5B%E7%AE%80%E6%97%A5%E5%86%85%E5%B5%8C%5D",
+      "infohash": "05fc1072d334a39ad8e87548a0e787074db7945a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 31 Oct 2026 01:27:46 -0000",
+      "page_url": "https://nyaa.si/download/2180573.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [04][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:77ae719c871bc4851629872d7533c5b59123df2b&dn=%5B%E7%BB%BF%E8%8C%B6%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20Ao%20no%20Hako%20S2%20%5B04%5D%5BWebRip%5D%5B1080p%5D%5B%E7%AE%80%E7%B9%81%E6%97%A5%E5%86%85%E5%B0%81%5D",
+      "infohash": "77ae719c871bc4851629872d7533c5b59123df2b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Nov 2026 18:41:51 -0000",
+      "page_url": "https://nyaa.si/download/2184731.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:21dfad1b8f9573b805703d5cea58d8c948480131&dn=%E3%80%90%E4%BB%8A%E6%99%9A%E6%9C%88%E8%89%B2%E7%9C%9F%E7%BE%8E%E3%80%91%5B%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3%20Season%202%20/%20Ao%20no%20Hako%20Season%202%5D%5B04%5D%5BWebRip%5D%5B1080P%5D%5BAVC-",
+      "infohash": "21dfad1b8f9573b805703d5cea58d8c948480131",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 25 Oct 2026 15:03:35 -0000",
+      "page_url": "https://nyaa.si/download/2178672.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "【今晚月色真美】[青之箱 第二季 / アオのハコ Season 2 / Ao no Hako Season 2][04][WebRip][1080P][AVC-8bit][AAC][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:84710cfab67cef01978e9d3a630eb533d28375e1&dn=%E3%80%90%E4%BB%8A%E6%99%9A%E6%9C%88%E8%89%B2%E7%9C%9F%E7%BE%8E%E3%80%91%5B%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3%20Season%202%20/%20Ao%20no%20Hako%20Season%202%5D%5B04%5D%5BWebRip%5D%5B1080P%5D%5BAVC-",
+      "infohash": "84710cfab67cef01978e9d3a630eb533d28375e1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 25 Oct 2026 15:03:45 -0000",
+      "page_url": "https://nyaa.si/download/2178673.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[北宇治字幕组] 青之箱 / 蓝箱 / Ao no Hako / Blue Box [04][WebRip][HEVC_AAC][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:AEHHOGWBBGMLSGR5QYIEEIN4C6F7HHRD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 27 Oct 2024 00:15:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/681510_Ao_no_Hako_Blue_Box_04_WebRip_HEVC_AAC.html",
+      "score": 215,
+      "quality": {
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "subtitles": "中文",
-        "group": "❀拨雪寻春❀"
+        "group": "北宇治字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[北宇治字幕组] 青之箱 / 青春之箱 / 青春盒子 / 蓝箱 / Ao no Hako / Blue Box [04][WebRip][HEVC_AAC][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:JOGKMCIJMKCRXTDXT32C5DXYHRDOWDWE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 27 Oct 2024 00:15:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/681508_Ao_no_Hako_Blue_Box_04_WebRip_HEVC_AAC.html",
+      "score": 215,
+      "quality": {
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [BILIBILI WebRip 8K_4320p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:d9e5b40f7f7ad7de3cdba6d5dacfa72de31a4b4a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 9985798963,
+      "pub": "2026/11/24 01:19",
+      "page_url": "https://mikanani.me/Home/Episode/d9e5b40f7f7ad7de3cdba6d5dacfa72de31a4b4a",
+      "score": 140,
+      "quality": {
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [BILIBILI WebRip 8K_4320p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:3HS3ID37PLL54PG3U3K5VT5HFXRRUS2K",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 9341553664,
+      "pub": "2026-11-23T17:18:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731476_-_04_BILIBILI_WebRip_8K_4320p_H265_Veryslow_EAC3.html",
+      "score": 140,
+      "quality": {
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[沸班亚马制作组] 青之箱 第二季 - 04 [BILIBILI WebRip 8K_4320p H265 Veryslow EAC3][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:3HS3ID37PLL54PG3U3K5VT5HFXRRUS2K&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 24 Nov 2026 01:18:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731476_-_04_BILIBILI_WebRip_8K_4320p_H265_Veryslow_EAC3.html",
+      "score": 140,
+      "quality": {
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
       },
       "episode": 4
     }

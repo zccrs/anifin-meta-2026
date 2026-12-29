@@ -30,23 +30,6 @@
       "episode": 3
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "Lets go KAIKIGUMI S01E03 Mystery 3 1080p CR WEB-DL AAC2.0 H 264-VARYG (Let's Go Kaiki-gumi, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:dd8501ac5a621ff905e77d03cdea980cb6d6b2af&dn=Lets%20go%20KAIKIGUMI%20S01E03%20Mystery%203%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Let%27s%20Go%20",
-      "infohash": "dd8501ac5a621ff905e77d03cdea980cb6d6b2af",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 19 Jul 2026 08:31:26 -0000",
-      "page_url": "https://nyaa.si/download/2134752.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 3
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 出发吧怪奇组 / レッツゴー怪奇组 / Lets Go Kaikigumi S01E03 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -87,6 +70,23 @@
       "episode": 3
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Lets go KAIKIGUMI S01E03 Mystery 3 1080p CR WEB-DL AAC2.0 H 264-VARYG (Let's Go Kaiki-gumi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:dd8501ac5a621ff905e77d03cdea980cb6d6b2af&dn=Lets%20go%20KAIKIGUMI%20S01E03%20Mystery%203%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Let%27s%20Go%20",
+      "infohash": "dd8501ac5a621ff905e77d03cdea980cb6d6b2af",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 Jul 2026 08:31:26 -0000",
+      "page_url": "https://nyaa.si/download/2134752.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 3
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 03 (CR 1920x1080 AVC AAC MKV)",
@@ -96,6 +96,60 @@
       "size": 1406601216,
       "pub": "2026-07-19T08:31:06.634Z",
       "page_url": "https://bangumi.moe/torrent/6a5c8b4aa9616b2639aed09c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 03 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a953549ef9154d59b9fe8fef802fb02278524ef3&dn=%5BDynamis%20One%5D%20Let's%20Go%20Kaiki-gumi%20-%2003%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5BE9B2636B%5D.mkv&xl=1309562662&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1309562662,
+      "pub": "1784449867334",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 03 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:31bbb63813d810c65e093c2d03727ec13d17ef43",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 784239616,
+      "pub": "2026-07-23T17:00:59.520Z",
+      "page_url": "https://bangumi.moe/torrent/6a6248cba9616b263936d747",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 03 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:31bbb63813d810c65e093c2d03727ec13d17ef43&dn=%5BDynamis%20One%5D%20Let's%20Go%20Kaiki-gumi%20-%2003%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B17F4DCD1%5D.mkv&xl=747905611&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 747905611,
+      "pub": "1784826059398",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",

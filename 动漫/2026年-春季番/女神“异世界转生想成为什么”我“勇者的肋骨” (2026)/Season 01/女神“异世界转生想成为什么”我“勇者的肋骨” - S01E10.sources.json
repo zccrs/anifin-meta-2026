@@ -10,6 +10,61 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K超清/第10话】 女神：异世界转生想成为什么 我：勇者的肋骨",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV16QES6xEMX",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "4K超清/第10话",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 19757,
+        "duration_ms": 1798000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV16QES6xEMX",
+        "title": "【4K超清/第10话】 女神：异世界转生想成为什么 我：勇者的肋骨",
+        "long_title": "",
+        "duration_ms": 1798000,
+        "author": "晓月の诗",
+        "play": 19757
+      }
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 女神“异世界转生想成为什么”我“勇者的肋骨” / Yuusha no Rokkotsu de - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1084479242,
+      "pub": "2026/06/10 14:19",
+      "page_url": "https://mikanani.me/Home/Episode/6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 女神“异世界转生想成为什么”我“勇者的肋骨” / Yuusha no Rokkotsu de - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -18,6 +73,48 @@
       "torrent_url": "https://mikanime.tv/Download/20260610/6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf.torrent",
       "size": 1084479232,
       "pub": "2026-06-10T14:19:53.182",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 女神“异世界转生想成为什么”我“勇者的肋骨” / Yuusha no Rokkotsu de - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:NK3576B2HDGYDSD3O23UMTGTNOC6ZPFP",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1006003200,
+      "pub": "2026-06-10T06:19:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/720646_LoliHouse_Yuusha_no_Rokkotsu_de_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 女神“异世界转生想成为什么”我“勇者的肋骨” / Yuusha no Rokkotsu de - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf&dn=%5BLoliHouse%5D%20Yuusha%20no%20Rokkotsu%20de%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=1005968314&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1005968314,
+      "pub": "1784223586914",
+      "page_url": "",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -73,6 +170,27 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[LoliHouse] 女神“异世界转生想成为什么”我“勇者的肋骨” / Yuusha no Rokkotsu de - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf&dn=%5BLoliHouse%5D%20%E5%A5%B3%E7%A5%9E%E2%80%9C%E5%BC%82%E4%B8%96%E7%95%8C%E8%BD%AC%E7%94%9F%E6%83%B3%E6%88%90%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9D%E6%88%91%E2%80%9C%E5%8B%87%E8%80%85%E7%9A%84%E8%82%8B%E9%AA%A8%E2%80%9D%20/%20Yuusha%20no%20Rokkotsu%20de%20-%2010%20%5BWebRip%201080p%20HE",
+      "infohash": "6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 10 Jun 2026 06:19:51 -0000",
+      "page_url": "https://nyaa.si/download/2120081.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Judas] Megami \"Isekai Tensei Nani ni Naritai desu ka\" Ore \"Yuusha no Rokkotsu de\" (My Ribdiculous Reincarnation) - S01E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
       "magnet": "magnet:?xt=urn:btih:d7fd6b36a548bde1be6337b101a28b1be605d1d9&dn=%5BJudas%5D%20Megami%20%22Isekai%20Tensei%20Nani%20ni%20Naritai%20desu%20ka%22%20Ore%20%22Yuusha%20no%20Rokkotsu%20d",
       "infohash": "d7fd6b36a548bde1be6337b101a28b1be605d1d9",
@@ -105,6 +223,44 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] 女神「異世界轉生想成為什麼」我「勇者的肋骨」 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:f36c1644e5ba6bf906efb9d256a1028ac6fc01a8&dn=%5BANi%5D%20%E5%A5%B3%E7%A5%9E%E3%80%8C%E7%95%B0%E4%B8%96%E7%95%8C%E8%BD%89%E7%94%9F%E6%83%B3%E6%88%90%E7%82%BA%E4%BB%80%E9%BA%BC%E3%80%8D%E6%88%91%E3%80%8C%E5%8B%87%E8%80%85%E7%9A%84%E8%82%8B%E9%AA%A8%E3%80%8D%20-%2010%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=690011236&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 690011236,
+      "pub": "1781029301974",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  女神「异世界转生想成为什么」我「勇者的肋骨」 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f36c1644e5ba6bf906efb9d256a1028ac6fc01a8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 689963008,
+      "pub": "2026/06/10 02:17",
+      "page_url": "https://mikanani.me/Home/Episode/f36c1644e5ba6bf906efb9d256a1028ac6fc01a8",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 10
     },
@@ -146,6 +302,41 @@
       "episode": 10
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "女神「异世界转生想成为什么」我「勇者的肋骨」 - EP10 [简／繁] (1080p H.264 AAC DDP SRTx2) {女神『异世界転生何になりたいですか』俺『勇者の肋骨で』}",
+      "magnet": "magnet:?xt=urn:btih:cd1189ac3cf92e80e4efd822159f449958a9654e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 818392596,
+      "pub": "2026/06/10 17:41",
+      "page_url": "https://mikanani.me/Home/Episode/cd1189ac3cf92e80e4efd822159f449958a9654e",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "My Ribdiculous Reincarnation S01E10 1080p CR WEB-DL AAC2.0 H 264-VARYG (Megami \"Isekai Tensei Nani ni Naritai Desu ka\" Ore \"Yuusha no Rokkotsu de\", Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:d8406ef35e748fe35ea82b239c9f3cb42684940b&dn=My%20Ribdiculous%20Reincarnation%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Megami%20%22",
+      "infohash": "d8406ef35e748fe35ea82b239c9f3cb42684940b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 09 Jun 2026 18:16:26 -0000",
+      "page_url": "https://nyaa.si/download/2119976.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ToonsHub] My Ribdiculous Reincarnation S01E10 1080p CR WEB-DL AAC2.0 H.264 (Megami \"Isekai Tensei Nani ni Naritai Desu ka\" Ore \"Yuusha no Rokkotsu de\", Multi-Subs)",
@@ -165,19 +356,110 @@
       "episode": 10
     },
     {
-      "source": "nyaa",
+      "source": "anibt",
       "season": 1,
-      "release_title": "My Ribdiculous Reincarnation S01E10 1080p CR WEB-DL AAC2.0 H 264-VARYG (Megami \"Isekai Tensei Nani ni Naritai Desu ka\" Ore \"Yuusha no Rokkotsu de\", Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:d8406ef35e748fe35ea82b239c9f3cb42684940b&dn=My%20Ribdiculous%20Reincarnation%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Megami%20%22",
-      "infohash": "d8406ef35e748fe35ea82b239c9f3cb42684940b",
+      "release_title": "[黒ネズミたち] 女神「異世界轉生想成為什麼」我「勇者的肋骨」 / Rokkotsu - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3df5159674bdb3a8daacf42b564f50d2ffa7e802&dn=%5BDynamis%20One%5D%20Rokkotsu%20-%2010%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B8F8A5B1D%5D.mkv&xl=1198427104&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 09 Jun 2026 18:16:26 -0000",
-      "page_url": "https://nyaa.si/download/2119976.torrent",
-      "score": 550,
+      "size": 1198427104,
+      "pub": "1781029023505",
+      "page_url": "",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL"
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女神「异世界转生想成为什么」我「勇者的肋骨」 / Rokkotsu - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3df5159674bdb3a8daacf42b564f50d2ffa7e802&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1181116006,
+      "pub": "2026/06/10 02:17",
+      "page_url": "https://mikanani.me/Home/Episode/3df5159674bdb3a8daacf42b564f50d2ffa7e802",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女神「異世界轉生想成為什麼」我「勇者的肋骨」 / Rokkotsu - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9ec96e78f72824787f8cac1334f3822ca591567f&dn=%5BDynamis%20One%5D%20Rokkotsu%20-%2010%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5BB1290DF2%5D.mkv&xl=718848685&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 718848685,
+      "pub": "1781028074963",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女神「异世界转生想成为什么」我「勇者的肋骨」 / Rokkotsu - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9ec96e78f72824787f8cac1334f3822ca591567f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 718798848,
+      "pub": "2026/06/10 02:01",
+      "page_url": "https://mikanani.me/Home/Episode/9ec96e78f72824787f8cac1334f3822ca591567f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女神「异世界转生想成为什么」我「勇者的肋骨」 / Rokkotsu - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:e8edc97f0519894fef3cb52df53e47b072b1c39d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 689019289,
+      "pub": "2026/06/10 02:15",
+      "page_url": "https://mikanani.me/Home/Episode/e8edc97f0519894fef3cb52df53e47b072b1c39d",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女神「異世界轉生想成為什麼」我「勇者的肋骨」 / Rokkotsu - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:e8edc97f0519894fef3cb52df53e47b072b1c39d&dn=%5BDynamis%20One%5D%20%E5%A5%B3%E7%A5%9E%E3%80%8C%E7%95%B0%E4%B8%96%E7%95%8C%E8%BD%89%E7%94%9F%E6%83%B3%E6%88%90%E7%82%BA%E4%BB%80%E9%BA%BC%E3%80%8D%E6%88%91%E3%80%8C%E5%8B%87%E8%80%85%E7%9A%84%E8%82%8B%E9%AA%A8%E3%80%8D%20-%2010%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5BF2CA9455%5D.mp4&xl=688969513&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 688969513,
+      "pub": "1781028954597",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 10
     },
@@ -218,146 +500,13 @@
         "group": "Erai-raws"
       },
       "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 女神“异世界转生想成为什么”我“勇者的肋骨” / Yuusha no Rokkotsu de - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1084479242,
-      "pub": "2026/06/10 14:19",
-      "page_url": "https://mikanani.me/Home/Episode/6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 女神“异世界转生想成为什么”我“勇者的肋骨” / Yuusha no Rokkotsu de - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:NK3576B2HDGYDSD3O23UMTGTNOC6ZPFP",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1006003200,
-      "pub": "2026-06-10T06:19:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/720646_LoliHouse_Yuusha_no_Rokkotsu_de_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 女神“异世界转生想成为什么”我“勇者的肋骨” / Yuusha no Rokkotsu de - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf&dn=%5BLoliHouse%5D%20%E5%A5%B3%E7%A5%9E%E2%80%9C%E5%BC%82%E4%B8%96%E7%95%8C%E8%BD%AC%E7%94%9F%E6%83%B3%E6%88%90%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9D%E6%88%91%E2%80%9C%E5%8B%87%E8%80%85%E7%9A%84%E8%82%8B%E9%AA%A8%E2%80%9D%20/%20Yuusha%20no%20Rokkotsu%20de%20-%2010%20%5BWebRip%201080p%20HE",
-      "infohash": "6ab7dff83a38cd81c87b76b7464cd36b85ecbcaf",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 10 Jun 2026 06:19:51 -0000",
-      "page_url": "https://nyaa.si/download/2120081.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  女神「异世界转生想成为什么」我「勇者的肋骨」 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:f36c1644e5ba6bf906efb9d256a1028ac6fc01a8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 689963008,
-      "pub": "2026/06/10 02:17",
-      "page_url": "https://mikanani.me/Home/Episode/f36c1644e5ba6bf906efb9d256a1028ac6fc01a8",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 女神「异世界转生想成为什么」我「勇者的肋骨」 / Rokkotsu - 10 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:3df5159674bdb3a8daacf42b564f50d2ffa7e802&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1181116006,
-      "pub": "2026/06/10 02:17",
-      "page_url": "https://mikanani.me/Home/Episode/3df5159674bdb3a8daacf42b564f50d2ffa7e802",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 10
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K超清/第10话】 女神：异世界转生想成为什么 我：勇者的肋骨",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV16QES6xEMX",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "4K超清/第10话",
-        "platform": "bilibili",
-        "up": "晓月の诗",
-        "play": 19757,
-        "duration_ms": 1798000
-      },
-      "episode": 10,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 10,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV16QES6xEMX",
-        "title": "【4K超清/第10话】 女神：异世界转生想成为什么 我：勇者的肋骨",
-        "long_title": "",
-        "duration_ms": 1798000,
-        "author": "晓月の诗",
-        "play": 19757
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
       "anime_garden",
       "bilibili",
       "dmhy",

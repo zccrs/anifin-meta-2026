@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 最强废渣皇子暗中活跃于帝位之争 / Degarashi Ouji no Anyaku Teii Arasoi - 09 [WebRip 1080p HEVC-10bit AAC][无中字]",
+      "magnet": "magnet:?xt=urn:btih:e743dbee579b4ae9b567d4f9d907f9b137d9552c&dn=%5BLoliHouse%5D%20Saikyou%20Degarashi%20Ouji%20no%20Anyaku%20Teii%20Arasoi%20-%2009%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D.mkv&xl=422938055&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 422938055,
+      "pub": "1788265599850",
+      "page_url": "",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 最强废渣皇子暗中活跃于帝位之争 / Degarashi Ouji no Anyaku Teii Arasoi - 09 [WebRip 1080p HEVC-10bit AAC][无中字]",
@@ -18,6 +39,48 @@
       "torrent_url": "https://mikanime.tv/Download/20260901/e743dbee579b4ae9b567d4f9d907f9b137d9552c.torrent",
       "size": 422890688,
       "pub": "2026-09-01T20:23:00",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 最强废渣皇子暗中活跃于帝位之争 / Degarashi Ouji no Anyaku Teii Arasoi - 09 [WebRip 1080p HEVC-10bit AAC][无中字]",
+      "magnet": "magnet:?xt=urn:btih:e743dbee579b4ae9b567d4f9d907f9b137d9552c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 422890496,
+      "pub": "2026-09-01T12:23:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/e743dbee579b4ae9b567d4f9d907f9b137d9552c",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 最强废渣皇子暗中活跃于帝位之争 / Degarashi Ouji no Anyaku Teii Arasoi - 09 [WebRip 1080p HEVC-10bit AAC][无中字]",
+      "magnet": "magnet:?xt=urn:btih:45B5X3SXTNFOTNLH2T45SB7ZWE35SVJM",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 422890496,
+      "pub": "2026-09-01T12:23:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726135_LoliHouse_Degarashi_Ouji_no_Anyaku_Teii_Arasoi_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 855,
       "quality": {
         "resolution": "1080p",
@@ -73,107 +136,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Cattleya] The Insipid Prince's Furtive Grab for the Throne - S01E09 - Switching Places and th… (CR WEB-DL 1080p AAC x264) [E1B15F41] | Saikyou Degarashi Ouji no Anyaku Teii Arasoi: Munou wo Enjiru SS Rank Ouji wa Koui Keishou-sen wo Kage kara Shihai suru",
-      "magnet": "magnet:?xt=urn:btih:ff6391edceb17f96ccaea38c10542c4f9d5dfe15&dn=%5BCattleya%5D%20The%20Insipid%20Prince%27s%20Furtive%20Grab%20for%20the%20Throne%20-%20S01E09%20-%20Switching",
-      "infohash": "ff6391edceb17f96ccaea38c10542c4f9d5dfe15",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 31 Aug 2026 13:07:05 -0000",
-      "page_url": "https://nyaa.si/download/2154373.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Cattleya"
-      },
-      "episode": 9
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] The Insipid Princes Furtive Grab for the Throne S01E09 1080p CR WEB-DL AAC2.0 H.264 (Saikyou Degarashi Ouji no Anyaku Teii Arasoi: Munou wo Enjiru SS Rank Ouji wa Koui Keishou-sen wo Kage kara Shihai suru, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:1dcf1269cec50347ed6123e364c4ddafab9432dd&dn=%5BToonsHub%5D%20The%20Insipid%20Princes%20Furtive%20Grab%20for%20the%20Throne%20S01E09%201080p%20CR%20WEB-D",
-      "infohash": "1dcf1269cec50347ed6123e364c4ddafab9432dd",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 31 Aug 2026 13:05:10 -0000",
-      "page_url": "https://nyaa.si/download/2154368.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 最强废渣皇子暗中活跃于帝位之争 / Degarashi Ouji no Anyaku Teii Arasoi - 09 [WebRip 1080p HEVC-10bit AAC][无中字]",
-      "magnet": "magnet:?xt=urn:btih:e743dbee579b4ae9b567d4f9d907f9b137d9552c&dn=%5BLoliHouse%5D%20Saikyou%20Degarashi%20Ouji%20no%20Anyaku%20Teii%20Arasoi%20-%2009%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D.mkv&xl=422938055&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 422938055,
-      "pub": "1788265599850",
-      "page_url": "",
-      "score": 855,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 最强废渣皇子暗中活跃于帝位之争 / Degarashi Ouji no Anyaku Teii Arasoi - 09 [WebRip 1080p HEVC-10bit AAC][无中字]",
-      "magnet": "magnet:?xt=urn:btih:e743dbee579b4ae9b567d4f9d907f9b137d9552c",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 422890496,
-      "pub": "2026-09-01T12:23:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/e743dbee579b4ae9b567d4f9d907f9b137d9552c",
-      "score": 855,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 最强废渣皇子暗中活跃于帝位之争 / Degarashi Ouji no Anyaku Teii Arasoi - 09 [WebRip 1080p HEVC-10bit AAC][无中字]",
-      "magnet": "magnet:?xt=urn:btih:45B5X3SXTNFOTNLH2T45SB7ZWE35SVJM",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 422890496,
-      "pub": "2026-09-01T12:23:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/726135_LoliHouse_Degarashi_Ouji_no_Anyaku_Teii_Arasoi_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 855,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 9
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "[LoliHouse] 最强废渣皇子暗中活跃于帝位之争 / Degarashi Ouji no Anyaku Teii Arasoi - 09 [WebRip 1080p HEVC-10bit AAC][无中字]",
       "magnet": "magnet:?xt=urn:btih:e743dbee579b4ae9b567d4f9d907f9b137d9552c&dn=%5BLoliHouse%5D%20%E6%9C%80%E5%BC%BA%E5%BA%9F%E6%B8%A3%E7%9A%87%E5%AD%90%E6%9A%97%E4%B8%AD%E6%B4%BB%E8%B7%83%E4%BA%8E%E5%B8%9D%E4%BD%8D%E4%B9%8B%E4%BA%89%20/%20Degarashi%20Ouji%20no%20Anyaku%20Teii%20Arasoi%20-%2009%20%5BWebRip%20",
       "infohash": "e743dbee579b4ae9b567d4f9d907f9b137d9552c",
@@ -213,6 +175,64 @@
       "episode": 9
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 最强出涸皇子的暗跃帝位争夺 / Saikyou Degarashi Ouji no Anyaku Teii Arasoi Munou wo Enjiru S01E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:c0bae14413a20e13bee0b99771f28789cae0b5ca&dn=%5BNix-Raws%5D%20Saikyou%20Degarashi%20Ouji%20no%20Anyaku%20Teii%20Arasoi%20Munou%20wo%20Enjiru%20SS%20Rank%20Ouji%20wa%20Koui%20Keishou-sen%20wo%20Kage%20kara%20Shihai%20suru%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1475094933&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1475094933,
+      "pub": "1788181465805",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Cattleya] The Insipid Prince's Furtive Grab for the Throne - S01E09 - Switching Places and th… (CR WEB-DL 1080p AAC x264) [E1B15F41] | Saikyou Degarashi Ouji no Anyaku Teii Arasoi: Munou wo Enjiru SS Rank Ouji wa Koui Keishou-sen wo Kage kara Shihai suru",
+      "magnet": "magnet:?xt=urn:btih:ff6391edceb17f96ccaea38c10542c4f9d5dfe15&dn=%5BCattleya%5D%20The%20Insipid%20Prince%27s%20Furtive%20Grab%20for%20the%20Throne%20-%20S01E09%20-%20Switching",
+      "infohash": "ff6391edceb17f96ccaea38c10542c4f9d5dfe15",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 31 Aug 2026 13:07:05 -0000",
+      "page_url": "https://nyaa.si/download/2154373.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Cattleya"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Insipid Princes Furtive Grab for the Throne S01E09 1080p CR WEB-DL AAC2.0 H.264 (Saikyou Degarashi Ouji no Anyaku Teii Arasoi: Munou wo Enjiru SS Rank Ouji wa Koui Keishou-sen wo Kage kara Shihai suru, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1dcf1269cec50347ed6123e364c4ddafab9432dd&dn=%5BToonsHub%5D%20The%20Insipid%20Princes%20Furtive%20Grab%20for%20the%20Throne%20S01E09%201080p%20CR%20WEB-D",
+      "infohash": "1dcf1269cec50347ed6123e364c4ddafab9432dd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 31 Aug 2026 13:05:10 -0000",
+      "page_url": "https://nyaa.si/download/2154368.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 最強廢渣皇子暗中活躍於帝位之爭 / Saikyou Degarashi Ouji no Anyaku Teii Arasoi - 09 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -222,6 +242,60 @@
       "size": 782750720,
       "pub": "2026-09-04T12:30:53.145Z",
       "page_url": "https://bangumi.moe/torrent/6a9ab9fd9605d5c6901839a9",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 最強廢渣皇子暗中活躍於帝位之爭 / Saikyou Degarashi Ouji no Anyaku Teii Arasoi - 09 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e470306d34a02b151c6d9cb1ae15aea328f6f138&dn=%5BDynamis+One%5D+Saikyou+Degarashi+Ouji+no+Anyaku+Teii+Arasoi+-+09+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BD28DD8D2%5D.mkv&xl=746486032&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 746486032,
+      "pub": "1788525052387",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 最強廢渣皇子暗中活躍於帝位之爭 / Saikyou Degarashi Ouji no Anyaku Teii Arasoi - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:54a67ca3855b6fc241f29ffb02185cab1a9c2930",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 590714880,
+      "pub": "2026-08-31T13:01:25.500Z",
+      "page_url": "https://bangumi.moe/torrent/6a957b259605d5c69091289f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 最強廢渣皇子暗中活躍於帝位之爭 / Saikyou Degarashi Ouji no Anyaku Teii Arasoi - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:54a67ca3855b6fc241f29ffb02185cab1a9c2930&dn=%5BDynamis%20One%5D%20Saikyou%20Degarashi%20Ouji%20no%20Anyaku%20Teii%20Arasoi%20-%2009%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B22664A1F%5D.mkv&xl=563352118&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 563352118,
+      "pub": "1788181285233",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",

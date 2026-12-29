@@ -1,0 +1,779 @@
+{
+  "schema": 1,
+  "work_id": "21ecbda599d6",
+  "title": "攻壳机动队 THE GHOST IN THE SHELL",
+  "year": "2026",
+  "tmdb": "255358",
+  "path": "动漫/2026年-夏季番/攻壳机动队 THE GHOST IN THE SHELL (2026)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 攻壳机动队 / The Ghost in the Shell - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:bb923bbeae47b09603de6a98fe2b93d6f54b4782&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 774509690,
+      "pub": "2026/08/15 01:01",
+      "page_url": "https://mikanani.me/Home/Episode/bb923bbeae47b09603de6a98fe2b93d6f54b4782",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 攻壳机动队 / The Ghost in the Shell - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:bb923bbeae47b09603de6a98fe2b93d6f54b4782&dn=%5BLoliHouse%5D%20The%20Ghost%20in%20the%20Shell%20-%2006%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=738628671&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 738628671,
+      "pub": "1786727082878",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 攻壳机动队 / The Ghost in the Shell - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:XOJDXPVOI6YJMA66NKMP4K4T232UWR4C",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 738616320,
+      "pub": "2026-08-14T17:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724887_LoliHouse_The_Ghost_in_the_Shell_-_06_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 攻壳机动队 / The Ghost in the Shell - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:XOJDXPVOI6YJMA66NKMP4K4T232UWR4C&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 15 Aug 2026 01:01:19 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/724887_LoliHouse_The_Ghost_in_the_Shell_-_06_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 攻壳机动队 / The Ghost in the Shell - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:bb923bbeae47b09603de6a98fe2b93d6f54b4782&dn=%5BLoliHouse%5D%20%E6%94%BB%E5%A3%B3%E6%9C%BA%E5%8A%A8%E9%98%9F%20/%20The%20Ghost%20in%20the%20Shell%20-%2006%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81",
+      "infohash": "bb923bbeae47b09603de6a98fe2b93d6f54b4782",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 14 Aug 2026 17:01:23 -0000",
+      "page_url": "https://nyaa.si/download/2146240.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL / - 06 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:73418a4d8ed2a25c9652985fc252a53a71e63fb1&dn=%5BHaruhana%5D%20THE%20GHOST%20IN%20THE%20SHELL%20-%2006%20%5BWebRip%5D%5BHEVC-10bit%201080p%5D%5BCHI_JPN%5D.mkv&xl=641982723&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Frhodiumsurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 641982723,
+      "pub": "1787525755918",
+      "page_url": "",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻壳机动队 THE GHOST IN THE SHELL / - 06 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:73418a4d8ed2a25c9652985fc252a53a71e63fb1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 641938227,
+      "pub": "2026/08/24 06:56",
+      "page_url": "https://mikanani.me/Home/Episode/73418a4d8ed2a25c9652985fc252a53a71e63fb1",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:ONAYUTMO2KRFZFSSTBP4EUVFHJY6MP5R",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 641937408,
+      "pub": "2026-08-23T12:23:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725535_THE_GHOST_IN_THE_SHELL_THE_GHOST_IN_THE_SHELL_-_06_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻壳机动队 THE GHOST IN THE SHELL / - 06 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:ec58cdbaad41f49e334d2e8d413692860f6fd864&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 547042099,
+      "pub": "2026/08/24 06:55",
+      "page_url": "https://mikanani.me/Home/Episode/ec58cdbaad41f49e334d2e8d413692860f6fd864",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:5RMM3OVNIH2J4M2NF2GUCNUSQYHW7WDE",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 547041280,
+      "pub": "2026-08-23T12:23:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725534_THE_GHOST_IN_THE_SHELL_THE_GHOST_IN_THE_SHELL_-_06_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL / - 06 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:ec58cdbaad41f49e334d2e8d413692860f6fd864&dn=%5BHaruhana%5D%20THE%20GHOST%20IN%20THE%20SHELL%20-%2006%20%5BWebRip%5D%5BHEVC-10bit%201080p%5D%5BCHT_JPN%5D.mkv&xl=547007425&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Frhodiumsurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 547007425,
+      "pub": "1787525741421",
+      "page_url": "",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL / - 06 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:7807c0877a833b93081e90f11fd3b4be3718a020&dn=%5BHaruhana%5D%20THE%20GHOST%20IN%20THE%20SHELL%20-%2006%20%5BWebRip%5D%5BHEVC-10bit%201080p%5D%5BCHS_JPN%5D.mkv&xl=546943781&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Frhodiumsurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 546943781,
+      "pub": "1787525723915",
+      "page_url": "",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻壳机动队 THE GHOST IN THE SHELL / - 06 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:7807c0877a833b93081e90f11fd3b4be3718a020&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 546937241,
+      "pub": "2026/08/24 06:55",
+      "page_url": "https://mikanani.me/Home/Episode/7807c0877a833b93081e90f11fd3b4be3718a020",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:PAD4BB32QM5ZGCA6SDYR7U5UXY3RRIBA",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 546936832,
+      "pub": "2026-08-23T12:23:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725533_THE_GHOST_IN_THE_SHELL_THE_GHOST_IN_THE_SHELL_-_06_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:PAD4BB32QM5ZGCA6SDYR7U5UXY3RRIBA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 23 Aug 2026 20:23:17 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/725533_THE_GHOST_IN_THE_SHELL_THE_GHOST_IN_THE_SHELL_-_06_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:ONAYUTMO2KRFZFSSTBP4EUVFHJY6MP5R&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 23 Aug 2026 20:23:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/725535_THE_GHOST_IN_THE_SHELL_THE_GHOST_IN_THE_SHELL_-_06_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:5RMM3OVNIH2J4M2NF2GUCNUSQYHW7WDE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 23 Aug 2026 20:23:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/725534_THE_GHOST_IN_THE_SHELL_THE_GHOST_IN_THE_SHELL_-_06_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:7807c0877a833b93081e90f11fd3b4be3718a020&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E6%94%BB%E5%A3%B3%E6%9C%BA%E5%8A%A8%E9%98%9F%20THE%20GHOST%20IN%20THE%20SHELL%20/%20%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A%20THE%20GHOST%20IN%20THE%20SHELL%20-%2006%20%5BWebRi",
+      "infohash": "7807c0877a833b93081e90f11fd3b4be3718a020",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Aug 2026 12:23:17 -0000",
+      "page_url": "https://nyaa.si/download/2150355.torrent",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:73418a4d8ed2a25c9652985fc252a53a71e63fb1&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E6%94%BB%E5%A3%B3%E6%9C%BA%E5%8A%A8%E9%98%9F%20THE%20GHOST%20IN%20THE%20SHELL%20/%20%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A%20THE%20GHOST%20IN%20THE%20SHELL%20-%2006%20%5BWebRi",
+      "infohash": "73418a4d8ed2a25c9652985fc252a53a71e63fb1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Aug 2026 12:23:57 -0000",
+      "page_url": "https://nyaa.si/download/2150357.torrent",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 攻壳机动队 THE GHOST IN THE SHELL / 攻殻機動隊 THE GHOST IN THE SHELL - 06 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:ec58cdbaad41f49e334d2e8d413692860f6fd864&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E6%94%BB%E5%A3%B3%E6%9C%BA%E5%8A%A8%E9%98%9F%20THE%20GHOST%20IN%20THE%20SHELL%20/%20%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A%20THE%20GHOST%20IN%20THE%20SHELL%20-%2006%20%5BWebRi",
+      "infohash": "ec58cdbaad41f49e334d2e8d413692860f6fd864",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Aug 2026 12:23:36 -0000",
+      "page_url": "https://nyaa.si/download/2150356.torrent",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:cfed247aa146efcf5d380c71c92a4aaa216deb88&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 592026009,
+      "pub": "2026/08/29 05:04",
+      "page_url": "https://mikanani.me/Home/Episode/cfed247aa146efcf5d380c71c92a4aaa216deb88",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:Z7WSI6VBI3X46XJYBRY4SKSKVIQW324I",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 592025600,
+      "pub": "2026-08-28T21:04:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725856_The_Ghost_in_the_Shell_Koukaku_Kidoutai_2026_06_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:cfed247aa146efcf5d380c71c92a4aaa216deb88&dn=%5BStudio%20GreenTea%5D%20Koukaku%20Kidoutai%20-%20The%20Ghost%20in%20the%20Shell%20%5B06%5D%5BWebRip%5D%5BHEVC-10bit%201080p%20AAC%20ASSx2%5D.mkv&xl=592007196&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.004430.xyz%3A1337%2Fannounce&tr=udp%3A%2F%2Ftorrents.tmtime.dev%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fbittorrent-tracker.e-n-c-r-y-p-t.net%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 592007196,
+      "pub": "1787951025242",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 攻殼機動隊 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:9c0b30380745b9ed5383419b1fbce8eb50c58956&dn=%5BStudio%20GreenTea%5D%20Koukaku%20Kidoutai%20-%20The%20Ghost%20in%20the%20Shell%20%5B06%5D%5BWebRip%5D%5BHEVC-10bit%201080p%20AAC%5D%5BJPTC%5D.mp4&xl=578300797&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.004430.xyz%3A1337%2Fannounce&tr=udp%3A%2F%2Ftorrents.tmtime.dev%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fbittorrent-tracker.e-n-c-r-y-p-t.net%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 578300797,
+      "pub": "1787064875777",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 攻殼機動隊 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:TQFTAOAHIW462U4DIGNR7PHI5NIMLCKW",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 578289664,
+      "pub": "2026-08-18T14:54:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725165_The_Ghost_in_the_Shell_Koukaku_Kidoutai_2026_06_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:9c0b30380745b9ed5383419b1fbce8eb50c58956&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 578289664,
+      "pub": "2026/08/18 22:54",
+      "page_url": "https://mikanani.me/Home/Episode/9c0b30380745b9ed5383419b1fbce8eb50c58956",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:4fa38154ab65f0e9e8455ade0dfabbba8b8e558f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 577031372,
+      "pub": "2026/08/18 22:54",
+      "page_url": "https://mikanani.me/Home/Episode/4fa38154ab65f0e9e8455ade0dfabbba8b8e558f",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:J6RYCVFLMXYOT2CFLLPA36V3XKFY4VMP",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 577031168,
+      "pub": "2026-08-18T14:54:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725164_The_Ghost_in_the_Shell_Koukaku_Kidoutai_2026_06_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:4fa38154ab65f0e9e8455ade0dfabbba8b8e558f&dn=%5BStudio%20GreenTea%5D%20Koukaku%20Kidoutai%20-%20The%20Ghost%20in%20the%20Shell%20%5B06%5D%5BWebRip%5D%5BHEVC-10bit%201080p%20AAC%5D%5BJPSC%5D.mp4&xl=577012948&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.004430.xyz%3A1337%2Fannounce&tr=udp%3A%2F%2Ftorrents.tmtime.dev%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fbittorrent-tracker.e-n-c-r-y-p-t.net%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 577012948,
+      "pub": "1787064873325",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:J6RYCVFLMXYOT2CFLLPA36V3XKFY4VMP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 18 Aug 2026 22:54:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/725164_The_Ghost_in_the_Shell_Koukaku_Kidoutai_2026_06_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:Z7WSI6VBI3X46XJYBRY4SKSKVIQW324I&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 29 Aug 2026 05:04:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/725856_The_Ghost_in_the_Shell_Koukaku_Kidoutai_2026_06_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:4fa38154ab65f0e9e8455ade0dfabbba8b8e558f&dn=%5B%E7%BB%BF%E8%8C%B6%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E6%94%BB%E5%A3%B3%E6%9C%BA%E5%8A%A8%E9%98%9F%20The%20Ghost%20in%20the%20Shell%20/%20Koukaku%20Kidoutai%202026%20%5B06%5D%5BWebRip%5D%5B1080p%5D",
+      "infohash": "4fa38154ab65f0e9e8455ade0dfabbba8b8e558f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 18 Aug 2026 14:54:45 -0000",
+      "page_url": "https://nyaa.si/download/2148082.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 攻壳机动队 The Ghost in the Shell / Koukaku Kidoutai 2026 [06][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:cfed247aa146efcf5d380c71c92a4aaa216deb88&dn=%5B%E7%BB%BF%E8%8C%B6%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E6%94%BB%E5%A3%B3%E6%9C%BA%E5%8A%A8%E9%98%9F%20The%20Ghost%20in%20the%20Shell%20/%20Koukaku%20Kidoutai%202026%20%5B06%5D%5BWebRip%5D%5B1080p%5D",
+      "infohash": "cfed247aa146efcf5d380c71c92a4aaa216deb88",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 28 Aug 2026 21:04:08 -0000",
+      "page_url": "https://nyaa.si/download/2152786.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[云光字幕组] 新 攻壳机动队THE.GHOST.IN.THE.SHELL[06][简体双语][1080p]招募翻译",
+      "magnet": "magnet:?xt=urn:btih:254b01f30ca9991592d86f63acf814147f78c893&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 675702374,
+      "pub": "2026/08/22 00:05",
+      "page_url": "https://mikanani.me/Home/Episode/254b01f30ca9991592d86f63acf814147f78c893",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "云光字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[云光字幕组] 新 攻壳机动队THE.GHOST.IN.THE.SHELL[06][简体双语][1080p]招募翻译",
+      "magnet": "magnet:?xt=urn:btih:EVFQD4YMVGMRLEWYN5R2Z6AUCR7XRSET",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 675701760,
+      "pub": "2026-08-21T16:05:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725357_THE_GHOST_IN_THE_SHELL_06_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "云光字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[云光字幕组] 新 攻壳机动队THE.GHOST.IN.THE.SHELL[06][简体双语][1080p]招募翻译",
+      "magnet": "magnet:?xt=urn:btih:EVFQD4YMVGMRLEWYN5R2Z6AUCR7XRSET&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%2Fannounce&tr=https%3A%2F%2Ftr.zukizuki.org%2Fannounce&tr=http%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=https%3A%2F%2Fsparkle.ghostchu-services.top%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Fipv4announce.sktorrent.eu%3A6969%2Fannounce&tr=http%3A%2F%2F207.241.231.226%3A6969%2Fannounce&tr=http%3A%2F%2F207.241.226.111%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%2Fannounce.php&tr=https%3A%2F%2Ftracker1.520.jp%2Fannounce&tr=http%3A%2F%2Fipv4.rer.lol%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.gcrenwp.top%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Faboutbeautifulgallopinghorsesinthegreenpasture.online%3A80%2Fannounce&tr=http%3A%2F%2Fbvarf.tracker.sh%3A2086%2Fannounce&tr=http%3A%2F%2Ftr.highstar.shop%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dhitechnical.com%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fcny.fan%3A443%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=https%3A%2F%2Ftorrent.tracker.durukanbal.com%3A443%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.iochimari.moe%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeblog.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.pmman.tech%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 22 Aug 2026 00:05:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/725357_THE_GHOST_IN_THE_SHELL_06_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "云光字幕组"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "攻壳机动队「攻壳机动队 THE GHOST IN THE SHELL」 S01E06 1080p 日英双语-多国字幕",
+      "magnet": "magnet:?xt=urn:btih:ea39c19fa8104340688bea1329b08579ff38af7f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1825361100,
+      "pub": "2026/08/12 01:43",
+      "page_url": "https://mikanani.me/Home/Episode/ea39c19fa8104340688bea1329b08579ff38af7f",
+      "score": 520,
+      "quality": {
+        "resolution": "1080p"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "攻殼機動隊「攻殻機動隊 THE GHOST IN THE SHELL」 S01E06 1080p 日英雙語-多國字幕",
+      "magnet": "magnet:?xt=urn:btih:5I44DH5ICBBUA2EL5IJSTMEFPH7TRL37",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1825360896,
+      "pub": "2026-08-11T17:43:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724677_THE_GHOST_IN_THE_SHELL_S01E06_1080p_-.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p"
+      },
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "anime_garden",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

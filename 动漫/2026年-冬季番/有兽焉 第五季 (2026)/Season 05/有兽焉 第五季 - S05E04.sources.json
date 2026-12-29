@@ -29,23 +29,6 @@
       "episode": 4
     },
     {
-      "source": "mikan_cn",
-      "season": 5,
-      "release_title": "[黒ネズミたち] 有兽焉 第五季 / Fabulous Beasts 5th Season - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260306/7cd411e9e276f49b6c6ad4a1d4275f132c98a868.torrent",
-      "size": 161480704,
-      "pub": "2026-03-06T11:00:28.835819",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 4
-    },
-    {
       "source": "nyaa",
       "season": 5,
       "release_title": "[Gecko] Fabulous Beasts - S05E04 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC][4FE69B57]",
@@ -61,6 +44,23 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Gecko"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 5,
+      "release_title": "[黒ネズミたち] 有兽焉 第五季 / Fabulous Beasts 5th Season - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260306/7cd411e9e276f49b6c6ad4a1d4275f132c98a868.torrent",
+      "size": 161480704,
+      "pub": "2026-03-06T11:00:28.835819",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
       },
       "episode": 4
     },

@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:fdb4780410111e8ecad0de23e9db5c4f8456ff4b&dn=%5BLoliHouse%5D%20Ryoumin%200-nin%20Start%20no%20Henkyou%20Ryoushu-sama%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=583130152&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 583130152,
+      "pub": "1788537304952",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -33,11 +54,53 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:fdb4780410111e8ecad0de23e9db5c4f8456ff4b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 583113113,
+      "pub": "2026/09/04 23:50",
+      "page_url": "https://mikanani.me/Home/Episode/fdb4780410111e8ecad0de23e9db5c4f8456ff4b",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
       "magnet": "",
       "infohash": "",
       "torrent_url": "https://mikanime.tv/Download/20260904/fdb4780410111e8ecad0de23e9db5c4f8456ff4b.torrent",
       "size": 583113088,
       "pub": "2026-09-04T23:50:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:7W2HQBAQCEPI5SWQ3YR6TW24J6CFN72L",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 583112704,
+      "pub": "2026-09-04T15:50:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726326_LoliHouse_0_Ryoumin_0-nin_Start_no_Henkyou_Ryoushu-sama_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -93,6 +156,46 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:fdb4780410111e8ecad0de23e9db5c4f8456ff4b&dn=%5BLoliHouse%5D%20%E4%BB%8E0%E4%BD%8D%E5%B1%85%E6%B0%91%E5%BC%80%E5%A7%8B%E7%9A%84%E8%BE%B9%E5%A2%83%E9%A2%86%E4%B8%BB%E5%A4%A7%E4%BA%BA%20/%20Ryoumin%200-nin%20Start%20no%20Henkyou%20Ryoushu-sama%20-%2010%20%5BW",
+      "infohash": "fdb4780410111e8ecad0de23e9db5c4f8456ff4b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:50:36 -0000",
+      "page_url": "https://nyaa.si/download/2156271.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:e4a3b63695dd69154f436b0b10f6e0f9bd6644d9&dn=%5BASW%5D%20Ryoumin%200-nin%20Start%20no%20Henkyou%20Ryoushu-sama%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BA",
+      "infohash": "e4a3b63695dd69154f436b0b10f6e0f9bd6644d9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 14:04:32 -0000",
+      "page_url": "https://nyaa.si/download/2156187.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[DKB] Ryoumin 0-Nin Start no Henkyou Ryoushu-sama - S01E10 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
       "magnet": "magnet:?xt=urn:btih:e62061bb7fb6c9f1cf13eb03e1cba232a8ba16e6&dn=%5BDKB%5D%20Ryoumin%200-Nin%20Start%20no%20Henkyou%20Ryoushu-sama%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010b",
       "infohash": "e62061bb7fb6c9f1cf13eb03e1cba232a8ba16e6",
@@ -129,21 +232,122 @@
       "episode": 10
     },
     {
-      "source": "nyaa",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[ASW] Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [1080p HEVC x265 10Bit][AAC]",
-      "magnet": "magnet:?xt=urn:btih:e4a3b63695dd69154f436b0b10f6e0f9bd6644d9&dn=%5BASW%5D%20Ryoumin%200-nin%20Start%20no%20Henkyou%20Ryoushu-sama%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BA",
-      "infohash": "e4a3b63695dd69154f436b0b10f6e0f9bd6644d9",
+      "release_title": "[Nix-Raws] 从 0 位居民开始的边境领主大人 / Ryoumin 0-Nin Start no Henkyou Ryoushu-sama S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:0088b6aa2a49568de51361a209cf549c87184f1b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 04 Sep 2026 14:04:32 -0000",
-      "page_url": "https://nyaa.si/download/2156187.torrent",
-      "score": 685,
+      "size": 1503238553,
+      "pub": "2026/09/04 21:34",
+      "page_url": "https://mikanani.me/Home/Episode/0088b6aa2a49568de51361a209cf549c87184f1b",
+      "score": 640,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "ASW"
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 从 0 位居民开始的边境领主大人 / Ryoumin 0-Nin Start no Henkyou Ryoushu-sama S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:0088b6aa2a49568de51361a209cf549c87184f1b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-09-04T13:34:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/0088b6aa2a49568de51361a209cf549c87184f1b",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 从 0 位居民开始的边境领主大人 / Ryoumin 0-Nin Start no Henkyou Ryoushu-sama S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:0088b6aa2a49568de51361a209cf549c87184f1b&dn=%5BNix-Raws%5D%20Ryoumin%200-Nin%20Start%20no%20Henkyou%20Ryoushu-sama%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1476701914&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1476701914,
+      "pub": "1788528884494",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 从 0 位居民开始的边境领主大人 / Ryoumin 0-Nin Start no Henkyou Ryoushu-sama S01E10 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8d0e3a8bb2674b036b82221f599804d51aa36492&dn=%5BNix-Raws%5D%20Ryoumin%200-Nin%20Start%20no%20Henkyou%20Ryoushu-sama%20S01%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=718110862&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 718110862,
+      "pub": "1788579844388",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 从 0 位居民开始的边境领主大人 / Ryoumin 0-Nin Start no Henkyou Ryoushu-sama S01E10 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8d0e3a8bb2674b036b82221f599804d51aa36492&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 718064844,
+      "pub": "2026/09/05 11:44",
+      "page_url": "https://mikanani.me/Home/Episode/8d0e3a8bb2674b036b82221f599804d51aa36492",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 从 0 位居民开始的边境领主大人 / Ryoumin 0-Nin Start no Henkyou Ryoushu-sama S01E10 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8d0e3a8bb2674b036b82221f599804d51aa36492",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 718064640,
+      "pub": "2026-09-05T03:44:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/8d0e3a8bb2674b036b82221f599804d51aa36492",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
       },
       "episode": 10
     },
@@ -167,6 +371,63 @@
       "episode": 10
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  从 0 位居民开始的边境领主大人 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:36bcfa82a5df914fa53b18d63fb022616b4ff5e2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 365219020,
+      "pub": "2026/09/04 21:30",
+      "page_url": "https://mikanani.me/Home/Episode/36bcfa82a5df914fa53b18d63fb022616b4ff5e2",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 從 0 位居民開始的邊境領主大人 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:G26PVAVF36IU7JJ3DDLD7MBCMFVU75PC",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 365218816,
+      "pub": "2026-09-04T13:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726313_ANi_0_-_10_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi]  從 0 位居民開始的邊境領主大人 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:36bcfa82a5df914fa53b18d63fb022616b4ff5e2&dn=%5BANi%5D%20%E5%BE%9E%200%20%E4%BD%8D%E5%B1%85%E6%B0%91%E9%96%8B%E5%A7%8B%E7%9A%84%E9%82%8A%E5%A2%83%E9%A0%98%E4%B8%BB%E5%A4%A7%E4%BA%BA%20-%2010%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=365168190&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 365168190,
+      "pub": "1788528650858",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [1080p CR WEB-DL AVC AAC][MultiSub][43F4B364]",
@@ -186,15 +447,69 @@
       "episode": 10
     },
     {
-      "source": "dmhy",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[猎户压制部] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama [10] [1080p] [繁日内嵌] [2026年7月番]",
-      "magnet": "magnet:?xt=urn:btih:QE3DR6XD4QL3RGAS6R2V3P72XUO4Y2YU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.miotracker.com%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fmediaclub.tv%2Fannounce.php&tr=http%3A%2F%2Fmilanesitracker.tekcities.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%2Fannounce&tr=https%3A%2F%2Ft.btcland.xyz%2Fannounce&tr=https%3A%2F%2Ftp.m-team.cc%2Fannounce.php&tr=https%3A%2F%2Ftr.burnabyhighstar.com%2Fannounce&tr=https%3A%2F%2Ftr.doogh.club%2Fannounce&tr=https%3A%2F%2Ftr.fuckbitcoin.xyz%2Fannounce&tr=https%3A%2F%2Ftr.highstar.shop%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%2Fannounce&tr=https%3A%2F%2Ftracker.vectahosting.eu%3A8443%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F207.241.226.111%3A6969%2Fannounce&tr=http%3A%2F%2F207.241.231.226%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A1b10%3A1000%3A8101%3A0%3A242%3Aac11%3A2%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A470%3A1%3A189%3A0%3A1%3A2%3A3%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2a04%3Aac00%3A1%3A3dd8%3A%3A1%3A2710%5D%3A2710%2Fannounce&tr=http%3A%2F%2Fbuny.uk%3A6969%2Fannounce&tr=http%3A%2F%2Ffosstorrents.com%3A6969%2Fannounce&tr=http%3A%2F%2Fhome.yxgz.vip%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.nucozer-tracker.ml%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.zerobytes.xyz%3A1337%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Frt.optizone.ru%2Fannounce&tr=http%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=http%3A%2F%2Ftracker1.bt.moack.co.kr%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%2Fannounce&tr=https%3A%2F%2Ftr.torland.ga%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%2Fannounce&tr=https%3A%2F%2Ftracker.iriseden.fr%2Fannounce&tr=https%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=https%3A%2F%2Ftracker.nitrix.me%2Fannounce&tr=https%3A%2F%2Ftracker.yarr.pt%2Fannounce&tr=http%3A%2F%2Fbtracker.top%3A11451%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Ftk.nvacg.org%3A3333%2Fannounce&tr=http%3A%2F%2Ftracker.loadbt.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%2Fannounce&tr=http%3A%2F%2Fopentracker.xyz%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=https%3A%2F%2Fchihaya-heroku.120181311.xyz%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=http%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrenttracker.nwc.acsalaska.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=https%3A%2F%2Fabir0dev.github.io%2Fannounce&tr=https%3A%2F%2Fopentracker.cc%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%2Fannounce&tr=https%3A%2F%2Ftr.abirxo.cf%2Fannounce&tr=https%3A%2F%2Ftracker.feb217.tk%3A8443%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.merded.xyz%3A8000%2Fannounce&tr=http%3A%2F%2F5rt.tace.ru%3A60889%2Fannounce&tr=http%3A%2F%2Fbt.3kb.xyz%2Fannounce&tr=http%3A%2F%2Fcloud.nyap2p.com%3A8080%2Fannounce&tr=http%3A%2F%2Fipv4announce.sktorrent.eu%3A6969%2Fannounce&tr=http%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=http%3A%2F%2Frt.tace.ru%2Fannounce&tr=http%3A%2F%2Fsiambit.org%2Fannounce.php&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker-cdn.moeking.me%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dutchtracking.nl%2Fannounce&tr=http%3A%2F%2Ftracker.noobsubs.net%2Fannounce&tr=http%3A%2F%2Ftracker.trackerfix.com%2Fannounce&tr=http%3A%2F%2Ftracker.vraphim.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.steins-gate.moe%3A2096%2Fannounce&tr=https%3A%2F%2Ftracker.coalition.space%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=https%3A%2F%2Ftracker.parrotsec.org%2Fannounce&tr=https%3A%2F%2Ftracker.sloppyta.co%2Fannounce&tr=https%3A%2F%2Ftracker6.lelux.fi%2Fannounce&tr=http%3A%2F%2Fipv6.rer.lol%3A6969%2Fannounce&tr=http%3A%2F%2Ftaciturn-shadow.spb.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.co%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%2Fannounce&tr=https%3A%2F%2Ftracker.gcrenwp.top%2Fannounce&tr=https%3A%2F%2Ftracker.kmzs123.cn%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%2Fannounce&tr=https%3A%2F%2Ftrackers.mlsub.net%2Fannounce&tr=http%3A%2F%2Ftr.kxmp.cf%2Fannounce",
+      "magnet": "magnet:?xt=urn:btih:813638fae3e417b89812f4755dbffabd1dcc6b14&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Fri, 11 Sep 2026 22:26:12 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/726777_0_Ryoumin_0-nin_Start_no_Henkyou_Ryoushu-sama_10_1080p_2026_7.html",
+      "size": 390279987,
+      "pub": "2026/09/11 22:26",
+      "page_url": "https://mikanani.me/Home/Episode/813638fae3e417b89812f4755dbffabd1dcc6b14",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[猎户压制部] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama [10] [1080p] [繁日内嵌] [2026年7月番]",
+      "magnet": "magnet:?xt=urn:btih:QE3DR6XD4QL3RGAS6R2V3P72XUO4Y2YU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 390279168,
+      "pub": "2026-09-11T14:26:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726777_0_Ryoumin_0-nin_Start_no_Henkyou_Ryoushu-sama_10_1080p_2026_7.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[猎户压制部] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama [10] [1080p] [简日内嵌] [2026年7月番]",
+      "magnet": "magnet:?xt=urn:btih:7c7947bc0002cb1ecc8411e9b47921e8b3adb8d0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 389965414,
+      "pub": "2026/09/11 22:25",
+      "page_url": "https://mikanani.me/Home/Episode/7c7947bc0002cb1ecc8411e9b47921e8b3adb8d0",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[猎户压制部] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama [10] [1080p] [简日内嵌] [2026年7月番]",
+      "magnet": "magnet:?xt=urn:btih:PR4UPPAAALFR5TEECHU3I6JB5CZ23OGQ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 389964800,
+      "pub": "2026-09-11T14:25:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726775_0_Ryoumin_0-nin_Start_no_Henkyou_Ryoushu-sama_10_1080p_2026_7.html",
       "score": 590,
       "quality": {
         "resolution": "1080p",
@@ -213,6 +528,24 @@
       "size": 1,
       "pub": "Fri, 11 Sep 2026 22:25:45 +0800",
       "page_url": "http://share.dmhy.org/topics/view/726775_0_Ryoumin_0-nin_Start_no_Henkyou_Ryoushu-sama_10_1080p_2026_7.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[猎户压制部] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama [10] [1080p] [繁日内嵌] [2026年7月番]",
+      "magnet": "magnet:?xt=urn:btih:QE3DR6XD4QL3RGAS6R2V3P72XUO4Y2YU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.miotracker.com%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fmediaclub.tv%2Fannounce.php&tr=http%3A%2F%2Fmilanesitracker.tekcities.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%2Fannounce&tr=https%3A%2F%2Ft.btcland.xyz%2Fannounce&tr=https%3A%2F%2Ftp.m-team.cc%2Fannounce.php&tr=https%3A%2F%2Ftr.burnabyhighstar.com%2Fannounce&tr=https%3A%2F%2Ftr.doogh.club%2Fannounce&tr=https%3A%2F%2Ftr.fuckbitcoin.xyz%2Fannounce&tr=https%3A%2F%2Ftr.highstar.shop%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%2Fannounce&tr=https%3A%2F%2Ftracker.vectahosting.eu%3A8443%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F207.241.226.111%3A6969%2Fannounce&tr=http%3A%2F%2F207.241.231.226%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A1b10%3A1000%3A8101%3A0%3A242%3Aac11%3A2%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A470%3A1%3A189%3A0%3A1%3A2%3A3%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2a04%3Aac00%3A1%3A3dd8%3A%3A1%3A2710%5D%3A2710%2Fannounce&tr=http%3A%2F%2Fbuny.uk%3A6969%2Fannounce&tr=http%3A%2F%2Ffosstorrents.com%3A6969%2Fannounce&tr=http%3A%2F%2Fhome.yxgz.vip%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.nucozer-tracker.ml%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.zerobytes.xyz%3A1337%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Frt.optizone.ru%2Fannounce&tr=http%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=http%3A%2F%2Ftracker1.bt.moack.co.kr%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%2Fannounce&tr=https%3A%2F%2Ftr.torland.ga%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%2Fannounce&tr=https%3A%2F%2Ftracker.iriseden.fr%2Fannounce&tr=https%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=https%3A%2F%2Ftracker.nitrix.me%2Fannounce&tr=https%3A%2F%2Ftracker.yarr.pt%2Fannounce&tr=http%3A%2F%2Fbtracker.top%3A11451%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Ftk.nvacg.org%3A3333%2Fannounce&tr=http%3A%2F%2Ftracker.loadbt.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%2Fannounce&tr=http%3A%2F%2Fopentracker.xyz%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=https%3A%2F%2Fchihaya-heroku.120181311.xyz%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=http%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrenttracker.nwc.acsalaska.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=https%3A%2F%2Fabir0dev.github.io%2Fannounce&tr=https%3A%2F%2Fopentracker.cc%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%2Fannounce&tr=https%3A%2F%2Ftr.abirxo.cf%2Fannounce&tr=https%3A%2F%2Ftracker.feb217.tk%3A8443%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.merded.xyz%3A8000%2Fannounce&tr=http%3A%2F%2F5rt.tace.ru%3A60889%2Fannounce&tr=http%3A%2F%2Fbt.3kb.xyz%2Fannounce&tr=http%3A%2F%2Fcloud.nyap2p.com%3A8080%2Fannounce&tr=http%3A%2F%2Fipv4announce.sktorrent.eu%3A6969%2Fannounce&tr=http%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=http%3A%2F%2Frt.tace.ru%2Fannounce&tr=http%3A%2F%2Fsiambit.org%2Fannounce.php&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker-cdn.moeking.me%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dutchtracking.nl%2Fannounce&tr=http%3A%2F%2Ftracker.noobsubs.net%2Fannounce&tr=http%3A%2F%2Ftracker.trackerfix.com%2Fannounce&tr=http%3A%2F%2Ftracker.vraphim.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.steins-gate.moe%3A2096%2Fannounce&tr=https%3A%2F%2Ftracker.coalition.space%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=https%3A%2F%2Ftracker.parrotsec.org%2Fannounce&tr=https%3A%2F%2Ftracker.sloppyta.co%2Fannounce&tr=https%3A%2F%2Ftracker6.lelux.fi%2Fannounce&tr=http%3A%2F%2Fipv6.rer.lol%3A6969%2Fannounce&tr=http%3A%2F%2Ftaciturn-shadow.spb.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.co%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%2Fannounce&tr=https%3A%2F%2Ftracker.gcrenwp.top%2Fannounce&tr=https%3A%2F%2Ftracker.kmzs123.cn%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%2Fannounce&tr=https%3A%2F%2Ftrackers.mlsub.net%2Fannounce&tr=http%3A%2F%2Ftr.kxmp.cf%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 11 Sep 2026 22:26:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726777_0_Ryoumin_0-nin_Start_no_Henkyou_Ryoushu-sama_10_1080p_2026_7.html",
       "score": 590,
       "quality": {
         "resolution": "1080p",
@@ -243,24 +576,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "The Frontier Lord Begins with Zero Subjects S01E10 The Frontier Lord and His Sons and Daughters 1080p BILI WEB-DL AAC2.0 H.264-VARYG (Ryoumin 0-Nin Start no Henkyou Ryoushu-sama, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:bd3db65c6abf02ab8b577e4bd500f8bcf64c31fe&dn=The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20S01E10%20The%20Frontier%20Lord%20and%20His%20Son",
-      "infohash": "bd3db65c6abf02ab8b577e4bd500f8bcf64c31fe",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 02 Oct 2026 13:31:42 -0000",
-      "page_url": "https://nyaa.si/download/2168642.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "The Frontier Lord Begins with Zero Subjects S01E10 1080p BILI WEB-DL AAC2.0 H.264-VARYG (Ryoumin 0-Nin Start no Henkyou Ryoushu-sama, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:49df155c2edb6f7bbaafdc21756f5e00934e0eab&dn=The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20S01E10%201080p%20BILI%20WEB-DL%20AAC2.0%20H.26",
       "infohash": "49df155c2edb6f7bbaafdc21756f5e00934e0eab",
@@ -273,44 +588,6 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Unfucked] The Frontier Lord Begins with Zero Subjects - S01E10 (1080p CR WEB-DL AVC AAC 2.0) [Multi-Subs] | Ryoumin 0-nin Start no Henkyou Ryoushu-sama",
-      "magnet": "magnet:?xt=urn:btih:d56545445d157726c7db702c1c242becf52933e7&dn=%5BUnfucked%5D%20The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20-%20S01E10%20%281080p%20CR%20WEB-DL",
-      "infohash": "d56545445d157726c7db702c1c242becf52933e7",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 04 Sep 2026 13:54:33 -0000",
-      "page_url": "https://nyaa.si/download/2156175.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Unfucked"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Cattleya] The Frontier Lord Begins with Zero Subjects - S01E10 - The Frontier Lord and His Son and Daughters (CR WEB-DL 1080p AAC x264) [AB2655A8] | Ryoumin 0-Nin Start no Henkyou Ryoushu-sama",
-      "magnet": "magnet:?xt=urn:btih:798a258bac7dc91d39cf2d6801a349fab5e71e89&dn=%5BCattleya%5D%20The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20-%20S01E10%20-%20The%20Frontier%20L",
-      "infohash": "798a258bac7dc91d39cf2d6801a349fab5e71e89",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 04 Sep 2026 13:54:00 -0000",
-      "page_url": "https://nyaa.si/download/2156173.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Cattleya"
       },
       "episode": 10
     },
@@ -335,19 +612,18 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] The Frontier Lord Begins with Zero Subjects S01E10 1080p CR WEB-DL AAC2.0 H.264 (Ryoumin 0-Nin Start no Henkyou Ryoushu-sama, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:ff2d5099c4a4188caff4300dc952f57094b5e86c&dn=%5BToonsHub%5D%20The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20S01E10%201080p%20CR%20WEB-DL%20AA",
-      "infohash": "ff2d5099c4a4188caff4300dc952f57094b5e86c",
+      "release_title": "The Frontier Lord Begins with Zero Subjects S01E10 The Frontier Lord and His Sons and Daughters 1080p BILI WEB-DL AAC2.0 H.264-VARYG (Ryoumin 0-Nin Start no Henkyou Ryoushu-sama, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:bd3db65c6abf02ab8b577e4bd500f8bcf64c31fe&dn=The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20S01E10%20The%20Frontier%20Lord%20and%20His%20Son",
+      "infohash": "bd3db65c6abf02ab8b577e4bd500f8bcf64c31fe",
       "torrent_url": "",
       "size": 0,
-      "pub": "Fri, 04 Sep 2026 13:37:33 -0000",
-      "page_url": "https://nyaa.si/download/2156167.torrent",
+      "pub": "Fri, 02 Oct 2026 13:31:42 -0000",
+      "page_url": "https://nyaa.si/download/2168642.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "media": "WEB-DL"
       },
       "episode": 10
     },
@@ -373,19 +649,19 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] The Frontier Lord Begins with Zero Subjects S01E10 1080p AMZN WEB-DL DDP2.0 H.264 (Ryoumin 0-Nin Start no Henkyou Ryoushu-sama, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:298c08cd939c2ff36e8a90634e1e6fcc1b799255&dn=%5BToonsHub%5D%20The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20S01E10%201080p%20AMZN%20WEB-DL%20",
-      "infohash": "298c08cd939c2ff36e8a90634e1e6fcc1b799255",
+      "release_title": "[Cattleya] The Frontier Lord Begins with Zero Subjects - S01E10 - The Frontier Lord and His Son and Daughters (CR WEB-DL 1080p AAC x264) [AB2655A8] | Ryoumin 0-Nin Start no Henkyou Ryoushu-sama",
+      "magnet": "magnet:?xt=urn:btih:798a258bac7dc91d39cf2d6801a349fab5e71e89&dn=%5BCattleya%5D%20The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20-%20S01E10%20-%20The%20Frontier%20L",
+      "infohash": "798a258bac7dc91d39cf2d6801a349fab5e71e89",
       "torrent_url": "",
       "size": 0,
-      "pub": "Fri, 04 Sep 2026 13:32:06 -0000",
-      "page_url": "https://nyaa.si/download/2156164.torrent",
+      "pub": "Fri, 04 Sep 2026 13:54:00 -0000",
+      "page_url": "https://nyaa.si/download/2156173.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "Cattleya"
       },
       "episode": 10
     },
@@ -409,6 +685,117 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[ToonsHub] The Frontier Lord Begins with Zero Subjects S01E10 1080p AMZN WEB-DL DDP2.0 H.264 (Ryoumin 0-Nin Start no Henkyou Ryoushu-sama, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:298c08cd939c2ff36e8a90634e1e6fcc1b799255&dn=%5BToonsHub%5D%20The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20S01E10%201080p%20AMZN%20WEB-DL%20",
+      "infohash": "298c08cd939c2ff36e8a90634e1e6fcc1b799255",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 13:32:06 -0000",
+      "page_url": "https://nyaa.si/download/2156164.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Frontier Lord Begins with Zero Subjects S01E10 1080p CR WEB-DL AAC2.0 H.264 (Ryoumin 0-Nin Start no Henkyou Ryoushu-sama, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ff2d5099c4a4188caff4300dc952f57094b5e86c&dn=%5BToonsHub%5D%20The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20S01E10%201080p%20CR%20WEB-DL%20AA",
+      "infohash": "ff2d5099c4a4188caff4300dc952f57094b5e86c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 13:37:33 -0000",
+      "page_url": "https://nyaa.si/download/2156167.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Unfucked] The Frontier Lord Begins with Zero Subjects - S01E10 (1080p CR WEB-DL AVC AAC 2.0) [Multi-Subs] | Ryoumin 0-nin Start no Henkyou Ryoushu-sama",
+      "magnet": "magnet:?xt=urn:btih:d56545445d157726c7db702c1c242becf52933e7&dn=%5BUnfucked%5D%20The%20Frontier%20Lord%20Begins%20with%20Zero%20Subjects%20-%20S01E10%20%281080p%20CR%20WEB-DL",
+      "infohash": "d56545445d157726c7db702c1c242becf52933e7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 13:54:33 -0000",
+      "page_url": "https://nyaa.si/download/2156175.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Unfucked"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从领民0人开始的边境领主生活 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0911341f9f49be9202899e6b82d4958ce53a8257",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 299693056,
+      "pub": "2026-09-04T13:30:42.156Z",
+      "page_url": "https://bangumi.moe/torrent/6a9ac8029605d5c69019ad24",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从领民0人开始的边境领主生活 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0911341f9f49be9202899e6b82d4958ce53a8257&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 285841817,
+      "pub": "2026/09/04 21:30",
+      "page_url": "https://mikanani.me/Home/Episode/0911341f9f49be9202899e6b82d4958ce53a8257",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从领民0人开始的边境领主生活 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0911341f9f49be9202899e6b82d4958ce53a8257&dn=%5BDynamis+One%5D+Ryoumin+0-nin+Start+no+Henkyou+Ryoushu-sama+-+10+%28B-Global+1920x1080+HEVC+AAC+MKV%29+%5BA31B77FE%5D.mkv&xl=285810222&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 285810222,
+      "pub": "1788528642562",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Mocha] Ryoumin 0-nin Start no Henkyou Ryoushu-sama (The Frontier Lord Begins with Zero Subjects) - 10 [WEB 1080p x265][AAC][7573E323].mkv",
       "magnet": "magnet:?xt=urn:btih:b5b22c3e924e0d019074b8b786c8558fcd4f1d2e&dn=%5BMocha%5D%20Ryoumin%200-nin%20Start%20no%20Henkyou%20Ryoushu-sama%20%28The%20Frontier%20Lord%20Begins%20wi",
       "infohash": "b5b22c3e924e0d019074b8b786c8558fcd4f1d2e",
@@ -421,6 +808,114 @@
         "resolution": "1080p",
         "video_codec": "HEVC",
         "group": "Mocha"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從 0 位居民開始的邊境領主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c05a8d0177fef07b741ad9407b06ea95e1c7a088",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 869740544,
+      "pub": "2026-09-04T13:30:59.589Z",
+      "page_url": "https://bangumi.moe/torrent/6a9ac8139605d5c69019af3b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從 0 位居民開始的邊境領主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c05a8d0177fef07b741ad9407b06ea95e1c7a088&dn=%5BDynamis+One%5D+Ryoumin+0-nin+Start+no+Henkyou+Ryoushu-sama+-+10+%28CR+1920x1080+AVC+AAC+MKV%29+%5BD22F50D0%5D.mkv&xl=829449072&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 829449072,
+      "pub": "1788528659336",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从 0 位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c05a8d0177fef07b741ad9407b06ea95e1c7a088&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 829423616,
+      "pub": "2026/09/04 21:31",
+      "page_url": "https://mikanani.me/Home/Episode/c05a8d0177fef07b741ad9407b06ea95e1c7a088",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從 0 位居民開始的邊境領主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7ecb06efe6ba0f04c15788af120e89d8d01305e1",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 382866432,
+      "pub": "2026-09-04T13:30:56.743Z",
+      "page_url": "https://bangumi.moe/torrent/6a9ac8109605d5c69019aede",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從 0 位居民開始的邊境領主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7ecb06efe6ba0f04c15788af120e89d8d01305e1&dn=%5BDynamis+One%5D+%E5%BE%9E+0+%E4%BD%8D%E5%B1%85%E6%B0%91%E9%96%8B%E5%A7%8B%E7%9A%84%E9%82%8A%E5%A2%83%E9%A0%98%E4%B8%BB%E5%A4%A7%E4%BA%BA+-+10+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B9A76AD72%5D.mp4&xl=365130774&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 365130774,
+      "pub": "1788528656519",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从 0 位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7ecb06efe6ba0f04c15788af120e89d8d01305e1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 365114163,
+      "pub": "2026/09/04 21:30",
+      "page_url": "https://mikanani.me/Home/Episode/7ecb06efe6ba0f04c15788af120e89d8d01305e1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 10
     },
@@ -510,165 +1005,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 10
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:fdb4780410111e8ecad0de23e9db5c4f8456ff4b&dn=%5BLoliHouse%5D%20Ryoumin%200-nin%20Start%20no%20Henkyou%20Ryoushu-sama%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=583130152&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 583130152,
-      "pub": "1788537304952",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:fdb4780410111e8ecad0de23e9db5c4f8456ff4b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 583113113,
-      "pub": "2026/09/04 23:50",
-      "page_url": "https://mikanani.me/Home/Episode/fdb4780410111e8ecad0de23e9db5c4f8456ff4b",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:7W2HQBAQCEPI5SWQ3YR6TW24J6CFN72L",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 583112704,
-      "pub": "2026-09-04T15:50:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/726326_LoliHouse_0_Ryoumin_0-nin_Start_no_Henkyou_Ryoushu-sama_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:fdb4780410111e8ecad0de23e9db5c4f8456ff4b&dn=%5BLoliHouse%5D%20%E4%BB%8E0%E4%BD%8D%E5%B1%85%E6%B0%91%E5%BC%80%E5%A7%8B%E7%9A%84%E8%BE%B9%E5%A2%83%E9%A2%86%E4%B8%BB%E5%A4%A7%E4%BA%BA%20/%20Ryoumin%200-nin%20Start%20no%20Henkyou%20Ryoushu-sama%20-%2010%20%5BW",
-      "infohash": "fdb4780410111e8ecad0de23e9db5c4f8456ff4b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 04 Sep 2026 15:50:36 -0000",
-      "page_url": "https://nyaa.si/download/2156271.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 从 0 位居民开始的边境领主大人 / Ryoumin 0-Nin Start no Henkyou Ryoushu-sama S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:0088b6aa2a49568de51361a209cf549c87184f1b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1503238553,
-      "pub": "2026/09/04 21:34",
-      "page_url": "https://mikanani.me/Home/Episode/0088b6aa2a49568de51361a209cf549c87184f1b",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  从 0 位居民开始的边境领主大人 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:36bcfa82a5df914fa53b18d63fb022616b4ff5e2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 365219020,
-      "pub": "2026/09/04 21:30",
-      "page_url": "https://mikanani.me/Home/Episode/36bcfa82a5df914fa53b18d63fb022616b4ff5e2",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[猎户压制部] 从0位居民开始的边境领主大人 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama [10] [1080p] [繁日内嵌] [2026年7月番]",
-      "magnet": "magnet:?xt=urn:btih:813638fae3e417b89812f4755dbffabd1dcc6b14&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 390279987,
-      "pub": "2026/09/11 22:26",
-      "page_url": "https://mikanani.me/Home/Episode/813638fae3e417b89812f4755dbffabd1dcc6b14",
-      "score": 590,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "猎户压制部"
-      },
-      "episode": 10
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 从领民0人开始的边境领主生活 / Ryoumin 0-nin Start no Henkyou Ryoushu-sama - 10 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:0911341f9f49be9202899e6b82d4958ce53a8257",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 299693056,
-      "pub": "2026-09-04T13:30:42.156Z",
-      "page_url": "https://bangumi.moe/torrent/6a9ac8029605d5c69019ad24",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
       },
       "episode": 10
     }

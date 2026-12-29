@@ -84,40 +84,6 @@
       "episode": 13
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第13话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:e319482094d609922dbca43ed69b4541393741ac&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC13%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "e319482094d609922dbca43ed69b4541393741ac",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 19:08:20 -0000",
-      "page_url": "https://nyaa.si/download/2115546.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 13
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第13话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:4c74495410f1ed8135ca2b2a5b2fb4b35d6574e4&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC13%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "4c74495410f1ed8135ca2b2a5b2fb4b35d6574e4",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 07 May 2026 03:01:56 -0000",
-      "page_url": "https://nyaa.si/download/2106992.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 13
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "驭灵师 第13话 对女孩子不要乱伸爪子",
@@ -147,6 +113,40 @@
         "long_title": "对女孩子不要乱伸爪子",
         "duration_ms": 1225000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第13话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:4c74495410f1ed8135ca2b2a5b2fb4b35d6574e4&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC13%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "4c74495410f1ed8135ca2b2a5b2fb4b35d6574e4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 07 May 2026 03:01:56 -0000",
+      "page_url": "https://nyaa.si/download/2106992.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第13话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:e319482094d609922dbca43ed69b4541393741ac&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC13%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "e319482094d609922dbca43ed69b4541393741ac",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:08:20 -0000",
+      "page_url": "https://nyaa.si/download/2115546.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 13
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

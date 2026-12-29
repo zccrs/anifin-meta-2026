@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 29岁单身中坚冒险家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:ENGU65XNDCIH23MBV4RKM2JL2WKOZK7I",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 498597888,
+      "pub": "2026-02-26T14:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/713980_LoliHouse_29_29-sai_Dokushin_Chuuken_Boukensha_no_Nichijou_-_08_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 29岁单身中坚冒险家的日常 /  29-sai Dokushin Chuuken Boukensha no Nichijou - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -54,19 +75,19 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Judas] 29-sai Dokushin Chuuken Boukensha no Nichijou (An Adventurer’s Daily Grind at Age 29) - S01E08 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:2d03e4354dba2bb8779792e0ea4cd22e232d7a7a&dn=%5BJudas%5D%2029-sai%20Dokushin%20Chuuken%20Boukensha%20no%20Nichijou%20%28An%20Adventurer%E2%80%99s%20Daily%20Gri",
-      "infohash": "2d03e4354dba2bb8779792e0ea4cd22e232d7a7a",
+      "release_title": "[ASW] 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:6d6bd059bdd8ea60d74c929d5d945d43d701e63f&dn=%5BASW%5D%2029-sai%20Dokushin%20Chuuken%20Boukensha%20no%20Nichijou%20-%2008%20%5B1080p%20HEVC%20x265%2010Bit%5D",
+      "infohash": "6d6bd059bdd8ea60d74c929d5d945d43d701e63f",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 25 Feb 2026 17:16:52 -0000",
-      "page_url": "https://nyaa.si/download/2080012.torrent",
+      "pub": "Wed, 25 Feb 2026 14:05:31 -0000",
+      "page_url": "https://nyaa.si/download/2079867.torrent",
       "score": 685,
       "quality": {
         "resolution": "1080p",
         "bit_depth": 10,
         "video_codec": "HEVC",
-        "group": "Judas"
+        "group": "ASW"
       },
       "episode": 8
     },
@@ -92,19 +113,19 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ASW] 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 [1080p HEVC x265 10Bit][AAC]",
-      "magnet": "magnet:?xt=urn:btih:6d6bd059bdd8ea60d74c929d5d945d43d701e63f&dn=%5BASW%5D%2029-sai%20Dokushin%20Chuuken%20Boukensha%20no%20Nichijou%20-%2008%20%5B1080p%20HEVC%20x265%2010Bit%5D",
-      "infohash": "6d6bd059bdd8ea60d74c929d5d945d43d701e63f",
+      "release_title": "[Judas] 29-sai Dokushin Chuuken Boukensha no Nichijou (An Adventurer’s Daily Grind at Age 29) - S01E08 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:2d03e4354dba2bb8779792e0ea4cd22e232d7a7a&dn=%5BJudas%5D%2029-sai%20Dokushin%20Chuuken%20Boukensha%20no%20Nichijou%20%28An%20Adventurer%E2%80%99s%20Daily%20Gri",
+      "infohash": "2d03e4354dba2bb8779792e0ea4cd22e232d7a7a",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 25 Feb 2026 14:05:31 -0000",
-      "page_url": "https://nyaa.si/download/2079867.torrent",
+      "pub": "Wed, 25 Feb 2026 17:16:52 -0000",
+      "page_url": "https://nyaa.si/download/2080012.torrent",
       "score": 685,
       "quality": {
         "resolution": "1080p",
         "bit_depth": 10,
         "video_codec": "HEVC",
-        "group": "ASW"
+        "group": "Judas"
       },
       "episode": 8
     },
@@ -130,18 +151,17 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Yameii] An Adventurer's Daily Grind at Age 29 - S01E08 [English Dub] [CR WEB-DL 1080p H264 AAC] [E087ABA2] (29-sai Dokushin Chuuken Boukensha no Nichijou)",
-      "magnet": "magnet:?xt=urn:btih:2c8a508517ea8eacf5b7a4b9c8640e4b18a755a7&dn=%5BYameii%5D%20An%20Adventurer%27s%20Daily%20Grind%20at%20Age%2029%20-%20S01E08%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL",
-      "infohash": "2c8a508517ea8eacf5b7a4b9c8640e4b18a755a7",
+      "release_title": "An Adventurers Daily Grind at Age 29 S01E08 1080p CR WEB-DL AAC2.0 H 264-VARYG (29-sai Dokushin Chuuken Boukensha no Nichijou, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f0697ef4f01c7149de109975a684319002425806&dn=An%20Adventurers%20Daily%20Grind%20at%20Age%2029%20S01E08%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28",
+      "infohash": "f0697ef4f01c7149de109975a684319002425806",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 11 Mar 2026 12:05:19 -0000",
-      "page_url": "https://nyaa.si/download/2084897.torrent",
+      "pub": "Wed, 25 Feb 2026 13:03:57 -0000",
+      "page_url": "https://nyaa.si/download/2079845.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Yameii"
+        "media": "WEB-DL"
       },
       "episode": 8
     },
@@ -159,6 +179,42 @@
       "quality": {
         "resolution": "1080p",
         "media": "WEB-DL"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 (1080p) [C156A6BD].mkv",
+      "magnet": "magnet:?xt=urn:btih:34129e40e1081aa3b463d928a118ab0bb408d653&dn=%5BSubsPlease%5D%2029-sai%20Dokushin%20Chuuken%20Boukensha%20no%20Nichijou%20-%2008%20%281080p%29%20%5BC156A6B",
+      "infohash": "34129e40e1081aa3b463d928a118ab0bb408d653",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 25 Feb 2026 13:04:21 -0000",
+      "page_url": "https://nyaa.si/download/2079846.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] An Adventurers Daily Grind at Age 29 S01E08 1080p CR WEB-DL AAC2.0 H.264 (29-sai Dokushin Chuuken Boukensha no Nichijou, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:734b4f961e3b1cc298413dcfa92f1231424ffe63&dn=%5BToonsHub%5D%20An%20Adventurers%20Daily%20Grind%20at%20Age%2029%20S01E08%201080p%20CR%20WEB-DL%20AAC2.0%20H.",
+      "infohash": "734b4f961e3b1cc298413dcfa92f1231424ffe63",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 25 Feb 2026 13:02:06 -0000",
+      "page_url": "https://nyaa.si/download/2079835.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
       },
       "episode": 8
     },
@@ -184,53 +240,36 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[SubsPlease] 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 (1080p) [C156A6BD].mkv",
-      "magnet": "magnet:?xt=urn:btih:34129e40e1081aa3b463d928a118ab0bb408d653&dn=%5BSubsPlease%5D%2029-sai%20Dokushin%20Chuuken%20Boukensha%20no%20Nichijou%20-%2008%20%281080p%29%20%5BC156A6B",
-      "infohash": "34129e40e1081aa3b463d928a118ab0bb408d653",
+      "release_title": "[Yameii] An Adventurer's Daily Grind at Age 29 - S01E08 [English Dub] [CR WEB-DL 1080p H264 AAC] [E087ABA2] (29-sai Dokushin Chuuken Boukensha no Nichijou)",
+      "magnet": "magnet:?xt=urn:btih:2c8a508517ea8eacf5b7a4b9c8640e4b18a755a7&dn=%5BYameii%5D%20An%20Adventurer%27s%20Daily%20Grind%20at%20Age%2029%20-%20S01E08%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL",
+      "infohash": "2c8a508517ea8eacf5b7a4b9c8640e4b18a755a7",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 25 Feb 2026 13:04:21 -0000",
-      "page_url": "https://nyaa.si/download/2079846.torrent",
+      "pub": "Wed, 11 Mar 2026 12:05:19 -0000",
+      "page_url": "https://nyaa.si/download/2084897.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "group": "SubsPlease"
+        "media": "WEB-DL",
+        "group": "Yameii"
       },
       "episode": 8
     },
     {
-      "source": "nyaa",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "An Adventurers Daily Grind at Age 29 S01E08 1080p CR WEB-DL AAC2.0 H 264-VARYG (29-sai Dokushin Chuuken Boukensha no Nichijou, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:f0697ef4f01c7149de109975a684319002425806&dn=An%20Adventurers%20Daily%20Grind%20at%20Age%2029%20S01E08%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28",
-      "infohash": "f0697ef4f01c7149de109975a684319002425806",
+      "release_title": "[黒ネズミたち] 29 歲單身中堅冒險家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e41c7b6e28dc9166d2da179faba36bb7c5bc7654",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 25 Feb 2026 13:03:57 -0000",
-      "page_url": "https://nyaa.si/download/2079845.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 8
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] An Adventurers Daily Grind at Age 29 S01E08 1080p CR WEB-DL AAC2.0 H.264 (29-sai Dokushin Chuuken Boukensha no Nichijou, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:734b4f961e3b1cc298413dcfa92f1231424ffe63&dn=%5BToonsHub%5D%20An%20Adventurers%20Daily%20Grind%20at%20Age%2029%20S01E08%201080p%20CR%20WEB-DL%20AAC2.0%20H.",
-      "infohash": "734b4f961e3b1cc298413dcfa92f1231424ffe63",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 25 Feb 2026 13:02:06 -0000",
-      "page_url": "https://nyaa.si/download/2079835.torrent",
-      "score": 550,
+      "size": 1374389248,
+      "pub": "2026-02-25T13:07:58.095Z",
+      "page_url": "https://bangumi.moe/torrent/699ef42e38b31e03ee1702d9",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "黒ネズミたち"
       },
       "episode": 8
     },
@@ -244,6 +283,24 @@
       "size": 1288490188,
       "pub": "2026/02/25 21:07",
       "page_url": "https://mikanani.me/Home/Episode/e41c7b6e28dc9166d2da179faba36bb7c5bc7654",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 29 歲單身中堅冒險家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:feadcfd3605856a4833db2a7c72e5d557f3baa5b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 783348736,
+      "pub": "2026-02-28T18:01:28.385Z",
+      "page_url": "https://bangumi.moe/torrent/69a32d7838b31e03ee6651ce",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -271,20 +328,20 @@
       "episode": 8
     },
     {
-      "source": "nyaa",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "[Yameii] An Adventurer's Daily Grind at Age 29 - S01E08 [English Dub] [CR WEB-DL 720p H264 AAC] [67031AF4] (29-sai Dokushin Chuuken Boukensha no Nichijou)",
-      "magnet": "magnet:?xt=urn:btih:57eba21989aee2a7036033943d9ab5d68b95e1a8&dn=%5BYameii%5D%20An%20Adventurer%27s%20Daily%20Grind%20at%20Age%2029%20-%20S01E08%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL",
-      "infohash": "57eba21989aee2a7036033943d9ab5d68b95e1a8",
+      "release_title": "[黒ネズミたち] 29 歲單身中堅冒險家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9f9938aa01b7b3815296cdef7523bd60c6734eec",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 11 Mar 2026 12:04:24 -0000",
-      "page_url": "https://nyaa.si/download/2084896.torrent",
-      "score": 200,
+      "size": 481620992,
+      "pub": "2026-02-25T13:01:16.706Z",
+      "page_url": "https://bangumi.moe/torrent/699ef29c38b31e03ee16e46f",
+      "score": 500,
       "quality": {
-        "resolution": "720p",
-        "media": "WEB-DL",
-        "group": "Yameii"
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 8
     },
@@ -306,41 +363,20 @@
       "episode": 8
     },
     {
-      "source": "anime_garden",
+      "source": "nyaa",
       "season": 1,
-      "release_title": "[LoliHouse] 29岁单身中坚冒险家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:ENGU65XNDCIH23MBV4RKM2JL2WKOZK7I",
-      "infohash": "",
+      "release_title": "[Yameii] An Adventurer's Daily Grind at Age 29 - S01E08 [English Dub] [CR WEB-DL 720p H264 AAC] [67031AF4] (29-sai Dokushin Chuuken Boukensha no Nichijou)",
+      "magnet": "magnet:?xt=urn:btih:57eba21989aee2a7036033943d9ab5d68b95e1a8&dn=%5BYameii%5D%20An%20Adventurer%27s%20Daily%20Grind%20at%20Age%2029%20-%20S01E08%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL",
+      "infohash": "57eba21989aee2a7036033943d9ab5d68b95e1a8",
       "torrent_url": "",
-      "size": 498597888,
-      "pub": "2026-02-26T14:32:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/713980_LoliHouse_29_29-sai_Dokushin_Chuuken_Boukensha_no_Nichijou_-_08_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 12:04:24 -0000",
+      "page_url": "https://nyaa.si/download/2084896.torrent",
+      "score": 200,
       "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
+        "resolution": "720p",
         "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 8
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 29 歲單身中堅冒險家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:e41c7b6e28dc9166d2da179faba36bb7c5bc7654",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1374389248,
-      "pub": "2026-02-25T13:07:58.095Z",
-      "page_url": "https://bangumi.moe/torrent/699ef42e38b31e03ee1702d9",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
+        "group": "Yameii"
       },
       "episode": 8
     }

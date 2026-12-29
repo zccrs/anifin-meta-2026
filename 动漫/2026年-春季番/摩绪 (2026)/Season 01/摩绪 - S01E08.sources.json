@@ -30,41 +30,6 @@
       "episode": 8
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] MAO /  MAO 摩绪 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260525/5d2ce857cc277fa017b484ffc232e6503d0175c2.torrent",
-      "size": 437570752,
-      "pub": "2026-05-25T12:01:44.18312",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 8
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 摩绪 / Mao - 08 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260523/2f840fa55c270216f3c946e3aa5347adbb7b9b4e.torrent",
-      "size": 292238144,
-      "pub": "2026-05-23T23:45:41.564442",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 8
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] MAO摩绪 - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -145,6 +110,25 @@
       "episode": 8
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[绿茶字幕组]「凭你也想讨伐魔王？」被勇者小队逐出队伍，只好在王都自在过活 / Omae Gotoki ga Maou ni Kateru to Omou na [08][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:PFC2ZKUEPJQN7OPYJLPUU2IK3VFW5EDQ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 302408704,
+      "pub": "2026-03-23T13:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715520_Omae_Gotoki_ga_Maou_ni_Kateru_to_Omou_na_08_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 8
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ANi] MAO - MAO 摩緒 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
@@ -154,6 +138,43 @@
       "size": 437599914,
       "pub": "1779681987109",
       "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] MAO /  MAO 摩绪 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260525/5d2ce857cc277fa017b484ffc232e6503d0175c2.torrent",
+      "size": 437570752,
+      "pub": "2026-05-25T12:01:44.18312",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] MAO / MAO 摩緒 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:LUWOQV6ME572AF5UQT74EMXGKA6QC5OC",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 437570560,
+      "pub": "2026-05-25T04:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/719635_ANi_MAO_MAO_-_08_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -177,6 +198,77 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 08 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260523/2f840fa55c270216f3c946e3aa5347adbb7b9b4e.torrent",
+      "size": 292238144,
+      "pub": "2026-05-23T23:45:41.564442",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 08 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:2f379417328b62fbcf4cdd2c9f3da75a7a0eb4c2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 835945472,
+      "pub": "2026-05-28T15:31:00.864Z",
+      "page_url": "https://bangumi.moe/torrent/6a185fb4a9616b26393056d1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔王的女兒太溫柔了!! / Maou no Musume wa Yasashisugiru!! - 08 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:dbb5f540778ee5c2802aee874a1f0c747519581b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 782982144,
+      "pub": "2026-03-02T14:30:35.303Z",
+      "page_url": "https://bangumi.moe/torrent/69a59f0b84f11a93b5e9f561",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 08 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:f5e29df007894965472907008bef604560095626",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 458562560,
+      "pub": "2026-05-25T04:00:57.694Z",
+      "page_url": "https://bangumi.moe/torrent/6a13c979a9616b2639d262b9",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 8

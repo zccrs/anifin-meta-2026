@@ -90,6 +90,25 @@
       "episode": 5
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] MAO - MAO 摩緒 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:bad16e205b6fe5505bb9ab816ac313837e2415aa&dn=%5BANi%5D%20MAO%20%E6%91%A9%E7%B7%92%20-%2005%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=523711312&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 523711312,
+      "pub": "1777867538494",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 摩绪 / Mao - 05 (B-Global 1920x1080 HEVC AAC MKV)",
@@ -103,6 +122,42 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 05 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3dd50ad03991f87e3b908546d3ec430cd3da2f07",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 835881984,
+      "pub": "2026-05-07T15:31:08.226Z",
+      "page_url": "https://bangumi.moe/torrent/69fcb03ca9616b2639185ded",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 05 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:f4b1ed30d2cd71b3718781ba646f82b8384756ab",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 548855808,
+      "pub": "2026-05-04T04:01:59.750Z",
+      "page_url": "https://bangumi.moe/torrent/69f81a3784f11a93b5f6b751",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 5

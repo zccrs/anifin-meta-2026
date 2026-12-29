@@ -28,23 +28,6 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 库吉马唱歌的家 / Kujima Utaeba Ie Hororo - 01 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260409/765fcf5524c805231d25f74d4c90c41a5abab6dc.torrent",
-      "size": 819042688,
-      "pub": "2026-04-09T22:04:33.584683",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 1
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[ANi] 庫吉馬唱歌的家 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -82,6 +65,23 @@
       "episode": 1
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 库吉马唱歌的家 / Kujima Utaeba Ie Hororo - 01 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260409/765fcf5524c805231d25f74d4c90c41a5abab6dc.torrent",
+      "size": 819042688,
+      "pub": "2026-04-09T22:04:33.584683",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 庫吉馬唱歌的家 / Kujima Utaeba Ie Hororo - 01 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -91,6 +91,24 @@
       "size": 782100480,
       "pub": "2026-04-13T16:31:49.632Z",
       "page_url": "https://bangumi.moe/torrent/69dd1a7584f11a93b5f47c32",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 庫吉馬唱歌的家 / Kujima Utaeba Ie Hororo - 01 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:833d29efff124482b443ed121707bfebea0c3810",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 388643840,
+      "pub": "2026-04-09T14:04:22.303Z",
+      "page_url": "https://bangumi.moe/torrent/69d7b1e684f11a93b58a7dc5",
       "score": 500,
       "quality": {
         "resolution": "1080p",

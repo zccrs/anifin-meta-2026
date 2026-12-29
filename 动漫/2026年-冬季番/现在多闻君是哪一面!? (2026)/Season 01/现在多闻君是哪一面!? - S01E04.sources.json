@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 现在的是哪一个多闻？！ / Tamon-kun Ima Docchi!? - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6Y5V7X7DRM27D72M3SACC6SS2LORIH4I",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 569376768,
+      "pub": "2026-01-22T03:54:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711688_LoliHouse_Tamon-kun_Ima_Docchi%21_-_04_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 现在的是哪一个多闻？！ / Tamon-kun Ima Docchi!? - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -51,20 +72,38 @@
       "episode": 4
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Tamons BSide / 現在的是哪一個多聞！？ - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:WKNMYCKRQ735KY57ZECJK4PEXVEN2I4N",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 422680576,
+      "pub": "2026-01-21T16:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711673_ANi_Tamons_BSide_-_04_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Yameii] Tamon's B-Side - S01E04 [English Dub] [CR WEB-DL 1080p H264 AAC] [16AB185C] (Tamon-kun Ima Docchi!?)",
-      "magnet": "magnet:?xt=urn:btih:62ce3c64ff7b9ade9edea8c5199b617c5f9a9ac3&dn=%5BYameii%5D%20Tamon%27s%20B-Side%20-%20S01E04%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B16AB1",
-      "infohash": "62ce3c64ff7b9ade9edea8c5199b617c5f9a9ac3",
+      "release_title": "Tamons B side S01E04 Youre a Sniper of Love 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Tamon-kun Ima Docchi!?, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:afb60ba79e9b5f05fb53297d3ae284752252b96a&dn=Tamons%20B%20side%20S01E04%20Youre%20a%20Sniper%20of%20Love%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H%20264-VA",
+      "infohash": "afb60ba79e9b5f05fb53297d3ae284752252b96a",
       "torrent_url": "",
       "size": 0,
-      "pub": "Thu, 28 May 2026 15:04:26 -0000",
-      "page_url": "https://nyaa.si/download/2115016.torrent",
+      "pub": "Thu, 28 May 2026 15:02:09 -0000",
+      "page_url": "https://nyaa.si/download/2115012.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Yameii"
+        "media": "WEB-DL"
       },
       "episode": 4
     },
@@ -90,17 +129,18 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "Tamons B side S01E04 Youre a Sniper of Love 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Tamon-kun Ima Docchi!?, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:afb60ba79e9b5f05fb53297d3ae284752252b96a&dn=Tamons%20B%20side%20S01E04%20Youre%20a%20Sniper%20of%20Love%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H%20264-VA",
-      "infohash": "afb60ba79e9b5f05fb53297d3ae284752252b96a",
+      "release_title": "[Yameii] Tamon's B-Side - S01E04 [English Dub] [CR WEB-DL 1080p H264 AAC] [16AB185C] (Tamon-kun Ima Docchi!?)",
+      "magnet": "magnet:?xt=urn:btih:62ce3c64ff7b9ade9edea8c5199b617c5f9a9ac3&dn=%5BYameii%5D%20Tamon%27s%20B-Side%20-%20S01E04%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B16AB1",
+      "infohash": "62ce3c64ff7b9ade9edea8c5199b617c5f9a9ac3",
       "torrent_url": "",
       "size": 0,
-      "pub": "Thu, 28 May 2026 15:02:09 -0000",
-      "page_url": "https://nyaa.si/download/2115012.torrent",
+      "pub": "Thu, 28 May 2026 15:04:26 -0000",
+      "page_url": "https://nyaa.si/download/2115016.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL"
+        "media": "WEB-DL",
+        "group": "Yameii"
       },
       "episode": 4
     },
@@ -122,64 +162,6 @@
       "episode": 4
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Yameii] Tamon's B-Side - S01E04 [English Dub] [CR WEB-DL 720p H264 AAC] [E25BCBB2] (Tamon-kun Ima Docchi!?)",
-      "magnet": "magnet:?xt=urn:btih:7a468f922421f843f1a034f5418c8636347de99e&dn=%5BYameii%5D%20Tamon%27s%20B-Side%20-%20S01E04%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5BE25BCB",
-      "infohash": "7a468f922421f843f1a034f5418c8636347de99e",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 28 May 2026 15:03:29 -0000",
-      "page_url": "https://nyaa.si/download/2115014.torrent",
-      "score": 200,
-      "quality": {
-        "resolution": "720p",
-        "media": "WEB-DL",
-        "group": "Yameii"
-      },
-      "episode": 4
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 现在的是哪一个多闻？！ / Tamon-kun Ima Docchi!? - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6Y5V7X7DRM27D72M3SACC6SS2LORIH4I",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 569376768,
-      "pub": "2026-01-22T03:54:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/711688_LoliHouse_Tamon-kun_Ima_Docchi%21_-_04_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 4
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] Tamons BSide / 現在的是哪一個多聞！？ - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:WKNMYCKRQ735KY57ZECJK4PEXVEN2I4N",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 422680576,
-      "pub": "2026-01-21T16:02:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/711673_ANi_Tamons_BSide_-_04_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 4
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 现在多闻君是哪一面！？ / Tamon-kun Ima Docchi!? - 04 (B-Global 1920x1080 HEVC AAC MKV)",
@@ -194,6 +176,78 @@
         "resolution": "1080p",
         "video_codec": "HEVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 现在的是哪一个多闻！？ / Tamon-kun Ima Docchi!? - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:70d23444e7cc3f4656a6eaf452f35162f8d47455",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 852911104,
+      "pub": "2026-01-21T16:04:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/70d23444e7cc3f4656a6eaf452f35162f8d47455",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 现在的是哪一个多闻！？ / Tamon-kun Ima Docchi!? - 04 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:a9c15a13fbb8db9b212dd0c167a9d3e92e76051f",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 747424768,
+      "pub": "2026-01-24T17:30:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/a9c15a13fbb8db9b212dd0c167a9d3e92e76051f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 现在的是哪一个多闻！？ / Tamon-kun Ima Docchi!? - 04 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:59a5f5799f1d9d918778ad834ad9f681fcbe9db3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 422366208,
+      "pub": "2026-01-21T16:01:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/59a5f5799f1d9d918778ad834ad9f681fcbe9db3",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Tamon's B-Side - S01E04 [English Dub] [CR WEB-DL 720p H264 AAC] [E25BCBB2] (Tamon-kun Ima Docchi!?)",
+      "magnet": "magnet:?xt=urn:btih:7a468f922421f843f1a034f5418c8636347de99e&dn=%5BYameii%5D%20Tamon%27s%20B-Side%20-%20S01E04%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5BE25BCB",
+      "infohash": "7a468f922421f843f1a034f5418c8636347de99e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 May 2026 15:03:29 -0000",
+      "page_url": "https://nyaa.si/download/2115014.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
       },
       "episode": 4
     }

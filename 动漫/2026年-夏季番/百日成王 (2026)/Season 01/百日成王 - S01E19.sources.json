@@ -12,6 +12,24 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第19话 - [4K BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:a5ca61f2349fa41ddd9f2ba86a681e76bbd9e507&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC19%E8%AF%9D%20-%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "a5ca61f2349fa41ddd9f2ba86a681e76bbd9e507",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 25 Aug 2026 04:03:32 -0000",
+      "page_url": "https://nyaa.si/download/2151133.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 19
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[ASW] Bai Ri Cheng Wang - 19 [1080p HEVC x265 10Bit][AAC]",
       "magnet": "magnet:?xt=urn:btih:283f251f7e5b1aa215efcc909895951ecc6ea0d5&dn=%5BASW%5D%20Bai%20Ri%20Cheng%20Wang%20-%2019%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
       "infohash": "283f251f7e5b1aa215efcc909895951ecc6ea0d5",
@@ -87,6 +105,24 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第19话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:71630501ff2ccc4112419d416fe41a67815ae079&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC19%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "71630501ff2ccc4112419d416fe41a67815ae079",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 25 Aug 2026 04:02:11 -0000",
+      "page_url": "https://nyaa.si/download/2151131.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 19
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[SubsPlease] Bai Ri Cheng Wang - 19 (1080p) [0947C57E].mkv",
       "magnet": "magnet:?xt=urn:btih:3ee0e159ef9fced24c2dd9a8f512b3344ea46deb&dn=%5BSubsPlease%5D%20Bai%20Ri%20Cheng%20Wang%20-%2019%20%281080p%29%20%5B0947C57E%5D.mkv",
       "infohash": "3ee0e159ef9fced24c2dd9a8f512b3344ea46deb",
@@ -136,6 +172,37 @@
       "episode": 19
     },
     {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第19话 我是谁！？我是你大哥！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368418",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 745000
+      },
+      "episode": 19,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 19,
+        "ep_id": 4368418,
+        "cid": 41122860286,
+        "bvid": "BV1WZ8T6rEmS",
+        "season_id": 118920,
+        "title": "19",
+        "long_title": "我是谁！？我是你大哥！",
+        "duration_ms": 745000
+      }
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[SubsPlease] Bai Ri Cheng Wang - 19 (720p) [E0385453].mkv",
@@ -168,73 +235,6 @@
         "group": "SubsPlease"
       },
       "episode": 19
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 百日成王 - 第19话 - [4K BILIBILI COM WEB-DL]",
-      "magnet": "magnet:?xt=urn:btih:a5ca61f2349fa41ddd9f2ba86a681e76bbd9e507&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC19%E8%AF%9D%20-%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
-      "infohash": "a5ca61f2349fa41ddd9f2ba86a681e76bbd9e507",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 25 Aug 2026 04:03:32 -0000",
-      "page_url": "https://nyaa.si/download/2151133.torrent",
-      "score": 1050,
-      "quality": {
-        "resolution": "2160p",
-        "media": "WEB-DL",
-        "group": "Doomdos"
-      },
-      "episode": 19
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 百日成王 - 第19话 - [1080p BILIBILI COM WEB-DL]",
-      "magnet": "magnet:?xt=urn:btih:71630501ff2ccc4112419d416fe41a67815ae079&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC19%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
-      "infohash": "71630501ff2ccc4112419d416fe41a67815ae079",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 25 Aug 2026 04:02:11 -0000",
-      "page_url": "https://nyaa.si/download/2151131.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Doomdos"
-      },
-      "episode": 19
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "百日成王 第19话 我是谁！？我是你大哥！",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2026-08-25",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep4368418",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 745000
-      },
-      "episode": 19,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 19,
-        "ep_id": 4368418,
-        "cid": 41122860286,
-        "bvid": "BV1WZ8T6rEmS",
-        "season_id": 118920,
-        "title": "19",
-        "long_title": "我是谁！？我是你大哥！",
-        "duration_ms": 745000
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

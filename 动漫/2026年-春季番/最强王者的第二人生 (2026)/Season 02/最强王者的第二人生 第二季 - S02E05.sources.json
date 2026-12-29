@@ -10,6 +10,44 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[ANi] The Beginning After the End / 終末起點 第 2 季 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:Y4YX3QSV3CJLXLUUIQXTZVK6NZIYNHUM",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 467979264,
+      "pub": "2026-04-29T16:46:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/718030_ANi_The_Beginning_After_the_End_2_-_05_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi] The Beginning After the End - 終末起點 第 2 季 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:c7317dc255d892bbae94442f3cd55e6e51869e8c&dn=%5BANi%5D%20%E7%B5%82%E6%9C%AB%E8%B5%B7%E9%BB%9E%20%E7%AC%AC%202%20%E5%AD%A3%20-%2005%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=467933419&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 467933419,
+      "pub": "1777481489475",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
       "source": "mikan_cn",
       "season": 2,
       "release_title": "[猎户压制部] 终末起点 第二季 / Saikyou no Ousama, Nidome no Jinsei wa Nani o Suru S2 [05] [1080p] [繁日内嵌] [2026年4月番]",
@@ -28,21 +66,38 @@
       "episode": 5
     },
     {
-      "source": "nyaa",
+      "source": "anime_garden",
       "season": 2,
-      "release_title": "[ToonsHub] The Beginning After the End S02E05 1080p CR WEB-DL MULTi AAC2.0 H.264 (Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:1da5078297e55a2f0db12d1f7acde8134505fddc&dn=%5BToonsHub%5D%20The%20Beginning%20After%20the%20End%20S02E05%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264",
-      "infohash": "1da5078297e55a2f0db12d1f7acde8134505fddc",
+      "release_title": "[猎户压制部] 终末起点 第二季 / Saikyou no Ousama, Nidome no Jinsei wa Nani o Suru S2 [05] [1080p] [繁日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:VHZXNIJLDOHIQYU6GAF7JLQISAFXOE2X",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 20 May 2026 17:53:05 -0000",
-      "page_url": "https://nyaa.si/download/2112191.torrent",
-      "score": 550,
+      "size": 376228864,
+      "pub": "2026-05-03T15:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/718246_Saikyou_no_Ousama_Nidome_no_Jinsei_wa_Nani_o_Suru_S2_05_1080p_2026_4.html",
+      "score": 590,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[猎户压制部] 三岁开始做王者 第二季 / Saikyou no Ousama, Nidome no Jinsei wa Nani o Suru S2 [05] [1080p] [简日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:3FQQG5L3DNTMJTEFQ2KFY7QJWO5ZVBXB",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 373921792,
+      "pub": "2026-05-03T15:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/718244_Saikyou_no_Ousama_Nidome_no_Jinsei_wa_Nani_o_Suru_S2_05_1080p_2026_4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
       },
       "episode": 5
     },
@@ -83,40 +138,21 @@
       "episode": 5
     },
     {
-      "source": "anime_garden",
+      "source": "nyaa",
       "season": 2,
-      "release_title": "[ANi] The Beginning After the End / 終末起點 第 2 季 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:Y4YX3QSV3CJLXLUUIQXTZVK6NZIYNHUM",
-      "infohash": "",
+      "release_title": "[ToonsHub] The Beginning After the End S02E05 1080p CR WEB-DL MULTi AAC2.0 H.264 (Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1da5078297e55a2f0db12d1f7acde8134505fddc&dn=%5BToonsHub%5D%20The%20Beginning%20After%20the%20End%20S02E05%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264",
+      "infohash": "1da5078297e55a2f0db12d1f7acde8134505fddc",
       "torrent_url": "",
-      "size": 467979264,
-      "pub": "2026-04-29T16:46:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/718030_ANi_The_Beginning_After_the_End_2_-_05_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
+      "size": 0,
+      "pub": "Wed, 20 May 2026 17:53:05 -0000",
+      "page_url": "https://nyaa.si/download/2112191.torrent",
+      "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 5
-    },
-    {
-      "source": "anibt",
-      "season": 2,
-      "release_title": "[ANi] The Beginning After the End - 終末起點 第 2 季 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
-      "magnet": "magnet:?xt=urn:btih:c7317dc255d892bbae94442f3cd55e6e51869e8c&dn=%5BANi%5D%20%E7%B5%82%E6%9C%AB%E8%B5%B7%E9%BB%9E%20%E7%AC%AC%202%20%E5%AD%A3%20-%2005%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=467933419&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 467933419,
-      "pub": "1777481489475",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
+        "group": "ToonsHub"
       },
       "episode": 5
     },

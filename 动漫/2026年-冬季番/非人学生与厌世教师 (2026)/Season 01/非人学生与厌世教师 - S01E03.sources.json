@@ -10,6 +10,48 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[三明治摆烂组&LoliHouse] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:PHMJ3XAFFTQ3GKLYVFFXQ7UEAVCA3Z3A",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 314572800,
+      "pub": "2026-01-27T02:11:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/712069_LoliHouse_Jingai_Kyoushitsu_no_Ningengirai_Kyoushi_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "三明治摆烂组&LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[三明治摆烂组&LoliHouse] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:79d89ddc052ce1b32978a94b787e8405440de760&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 314572800,
+      "pub": "2026/01/27 10:11",
+      "page_url": "https://mikanani.me/Home/Episode/79d89ddc052ce1b32978a94b787e8405440de760",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "三明治摆烂组&LoliHouse"
+      },
+      "episode": 3
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[三明治摆烂组&LoliHouse] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -51,118 +93,6 @@
       "episode": 3
     },
     {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[桜都字幕組] 非人學生與厭世教師 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][繁體內嵌]",
-      "magnet": "magnet:?xt=urn:btih:XJJIVTL77RD43VHJ2HHP6HDUSJWKMAMJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce",
-      "infohash": "ba528acd7ffc47cdd4e9d1ceff1c74926ca60189",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 25 Jan 2026 01:58:52 +0800",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕組"
-      },
-      "episode": 3
-    },
-    {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[桜都字幕组] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][简体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:SPESD5MMDNVUX7PEAQOPMYS7AMGXWD2V&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce",
-      "infohash": "93c921f58c1b6b4bfde4041cf6625f030d7b0f55",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 25 Jan 2026 01:58:26 +0800",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 3
-    },
-    {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[桜都字幕組] 非人學生與厭世教師 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][繁體內嵌]",
-      "magnet": "magnet:?xt=urn:btih:XJJIVTL77RD43VHJ2HHP6HDUSJWKMAMJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 25 Jan 2026 01:58:52 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/711890_Jingai_Kyoushitsu_no_Ningengirai_Kyoushi_03_1080p.html",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕組"
-      },
-      "episode": 3
-    },
-    {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[桜都字幕组] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][简体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:SPESD5MMDNVUX7PEAQOPMYS7AMGXWD2V&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 25 Jan 2026 01:58:26 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/711888_Jingai_Kyoushitsu_no_Ningengirai_Kyoushi_03_1080p.html",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 3
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[三明治摆烂组&LoliHouse] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:79d89ddc052ce1b32978a94b787e8405440de760&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 314572800,
-      "pub": "2026/01/27 10:11",
-      "page_url": "https://mikanani.me/Home/Episode/79d89ddc052ce1b32978a94b787e8405440de760",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "三明治摆烂组&LoliHouse"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[三明治摆烂组&LoliHouse] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:PHMJ3XAFFTQ3GKLYVFFXQ7UEAVCA3Z3A",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 314572800,
-      "pub": "2026-01-27T02:11:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/712069_LoliHouse_Jingai_Kyoushitsu_no_Ningengirai_Kyoushi_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "三明治摆烂组&LoliHouse"
-      },
-      "episode": 3
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[三明治摆烂组&LoliHouse] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -180,6 +110,24 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "三明治摆烂组&LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:93c921f58c1b6b4bfde4041cf6625f030d7b0f55&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 499856179,
+      "pub": "2026/01/25 01:58",
+      "page_url": "https://mikanani.me/Home/Episode/93c921f58c1b6b4bfde4041cf6625f030d7b0f55",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
       },
       "episode": 3
     },
@@ -220,6 +168,94 @@
       "episode": 3
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:SPESD5MMDNVUX7PEAQOPMYS7AMGXWD2V",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 499855360,
+      "pub": "2026-01-24T17:58:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711888_Jingai_Kyoushitsu_no_Ningengirai_Kyoushi_03_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 非人學生與厭世教師 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:XJJIVTL77RD43VHJ2HHP6HDUSJWKMAMJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce",
+      "infohash": "ba528acd7ffc47cdd4e9d1ceff1c74926ca60189",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jan 2026 01:58:52 +0800",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 非人學生與厭世教師 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:XJJIVTL77RD43VHJ2HHP6HDUSJWKMAMJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jan 2026 01:58:52 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/711890_Jingai_Kyoushitsu_no_Ningengirai_Kyoushi_03_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:SPESD5MMDNVUX7PEAQOPMYS7AMGXWD2V&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce",
+      "infohash": "93c921f58c1b6b4bfde4041cf6625f030d7b0f55",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jan 2026 01:58:26 +0800",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi [03][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:SPESD5MMDNVUX7PEAQOPMYS7AMGXWD2V&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jan 2026 01:58:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/711888_Jingai_Kyoushitsu_no_Ningengirai_Kyoushi_03_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 3
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi]  非人学生与厌世教师 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -239,6 +275,25 @@
       "episode": 3
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 非人學生與厭世教師 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:T3BALXLK6GITX57IY6WFR6SGSD3YYZ3I",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 310168576,
+      "pub": "2026-01-24T15:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711879_ANi_-_03_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 (CR 1920x1080 AVC AAC MKV)",
@@ -248,6 +303,96 @@
       "size": 1181116006,
       "pub": "2026/01/24 23:32",
       "page_url": "https://mikanani.me/Home/Episode/f5ff760f7e64c1faccb96acdc3043092820e81ba",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:f5ff760f7e64c1faccb96acdc3043092820e81ba",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1181115392,
+      "pub": "2026-01-24T15:32:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/f5ff760f7e64c1faccb96acdc3043092820e81ba",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 非人學生與厭世教師 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:16e3ac690948397ae222b1275c76139f51ebe2a7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 783757312,
+      "pub": "2026-01-29T17:30:35.890Z",
+      "page_url": "https://bangumi.moe/torrent/697b993b21e3ebbdf9c11b75",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:16e3ac690948397ae222b1275c76139f51ebe2a7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 747424972,
+      "pub": "2026/01/30 01:30",
+      "page_url": "https://mikanani.me/Home/Episode/16e3ac690948397ae222b1275c76139f51ebe2a7",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:3267a8d93f72c56c11c70bc6271ffc131a2afb71&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 309749350,
+      "pub": "2026/01/24 23:37",
+      "page_url": "https://mikanani.me/Home/Episode/3267a8d93f72c56c11c70bc6271ffc131a2afb71",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 非人学生与厌世教师 / Jingai Kyoushitsu no Ningengirai Kyoushi - 03 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:3267a8d93f72c56c11c70bc6271ffc131a2afb71",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 309748736,
+      "pub": "2026-01-24T15:37:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/3267a8d93f72c56c11c70bc6271ffc131a2afb71",
       "score": 500,
       "quality": {
         "resolution": "1080p",

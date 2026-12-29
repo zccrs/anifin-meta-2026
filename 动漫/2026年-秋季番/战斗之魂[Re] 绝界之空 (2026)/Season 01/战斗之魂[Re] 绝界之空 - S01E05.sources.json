@@ -69,6 +69,25 @@
       "episode": 5
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Battle Spirits 絕界之空 [5] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:M5PI6ZUHOW7NTRM37KYPXZZR63VBLTCZ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 688494592,
+      "pub": "2026-11-03T14:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/730246_ANi_Battle_Spirits_5_-_Re_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Gecko] 战斗之魂[Re] 绝界之空 / Battle Spirits [Re] ZEKKAI NO KU - S01E05 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re] Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][CC3E5EE1]",
@@ -78,6 +97,25 @@
       "size": 718641257,
       "pub": "1793763484166",
       "page_url": "",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E05 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re] Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][CC3E5EE1]",
+      "magnet": "magnet:?xt=urn:btih:97fc62515bfe2d5f3fc6659627df06880886ac11&dn=%5BGecko%5D%20Battle%20Spirits%20%5BRe%5D%20ZEKKAI%20NO%20KU%20-%20S01E05%20%28Battle%20Spirits%20%5BRe%5D%20%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA%3B%20Bat",
+      "infohash": "97fc62515bfe2d5f3fc6659627df06880886ac11",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 04 Nov 2026 03:38:02 -0000",
+      "page_url": "https://nyaa.si/download/2182239.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -106,21 +144,20 @@
       "episode": 5
     },
     {
-      "source": "nyaa",
+      "source": "anibt",
       "season": 1,
-      "release_title": "[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E05 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re] Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][CC3E5EE1]",
-      "magnet": "magnet:?xt=urn:btih:97fc62515bfe2d5f3fc6659627df06880886ac11&dn=%5BGecko%5D%20Battle%20Spirits%20%5BRe%5D%20ZEKKAI%20NO%20KU%20-%20S01E05%20%28Battle%20Spirits%20%5BRe%5D%20%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA%3B%20Bat",
-      "infohash": "97fc62515bfe2d5f3fc6659627df06880886ac11",
+      "release_title": "[黒ネズミたち] Battle Spirits [Re] 絕界之空 / Battle Spirits [Re]: Zekkai no Kuu - 05 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:a26b119745bae48765d598c2e44859c800f1029d&dn=%5BDynamis+One%5D+Battle+Spirits+%5BRe%5D%3A+Zekkai+no+Kuu+-+05+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B25A29897%5D.mp4&xl=688501613&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 04 Nov 2026 03:38:02 -0000",
-      "page_url": "https://nyaa.si/download/2182239.torrent",
-      "score": 550,
+      "size": 688501613,
+      "pub": "1793716266665",
+      "page_url": "",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "黒ネズミたち"
       },
       "episode": 5
     }

@@ -27,23 +27,6 @@
       "episode": 32
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第32话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:49a3401f53fc1adb3dd736ff2c339951b330c9d4&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC32%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "49a3401f53fc1adb3dd736ff2c339951b330c9d4",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 02 Jun 2026 01:03:51 -0000",
-      "page_url": "https://nyaa.si/download/2116934.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 32
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第32话 最后的后手",
@@ -73,6 +56,23 @@
         "long_title": "最后的后手",
         "duration_ms": 439000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第32话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:49a3401f53fc1adb3dd736ff2c339951b330c9d4&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC32%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "49a3401f53fc1adb3dd736ff2c339951b330c9d4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 02 Jun 2026 01:03:51 -0000",
+      "page_url": "https://nyaa.si/download/2116934.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 32
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -10,14 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
+      "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] MAO摩绪 - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
+      "magnet": "magnet:?xt=urn:btih:d5f70cb8070c55b4b897c3fb240792188c826787&dn=%5BLoliHouse%5D%20MAO%20-%2022%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=858517095&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
       "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260830/d5f70cb8070c55b4b897c3fb240792188c826787.torrent",
-      "size": 858469184,
-      "pub": "2026-08-30T22:13:00",
+      "torrent_url": "",
+      "size": 858517095,
+      "pub": "1788099345756",
+      "page_url": "",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -32,48 +33,12 @@
     {
       "source": "mikan_cn",
       "season": 1,
-      "release_title": "[ANi] MAO /  MAO 摩绪 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260831/765951fbb976aa073fa1944a5a51251bd29746fb.torrent",
-      "size": 617611264,
-      "pub": "2026-08-31T12:01:05.066356",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 22
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 摩绪 / Mao - 22 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260829/126a32ce48ea31593f8b88118a163809a8bd9b28.torrent",
-      "size": 401185184,
-      "pub": "2026-08-29T23:45:51.810725",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 22
-    },
-    {
-      "source": "anibt",
-      "season": 1,
       "release_title": "[LoliHouse] MAO摩绪 - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:d5f70cb8070c55b4b897c3fb240792188c826787&dn=%5BLoliHouse%5D%20MAO%20-%2022%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=858517095&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "magnet": "",
       "infohash": "",
-      "torrent_url": "",
-      "size": 858517095,
-      "pub": "1788099345756",
-      "page_url": "",
+      "torrent_url": "https://mikanime.tv/Download/20260830/d5f70cb8070c55b4b897c3fb240792188c826787.torrent",
+      "size": 858469184,
+      "pub": "2026-08-30T22:13:00",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -128,6 +93,43 @@
       "episode": 22
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] MAO / MAO 摩緒 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:OZMVD65ZO2VAOP5BSRFFUUJFDPJJORX3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 617611264,
+      "pub": "2026-09-01T02:59:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726107_ANi_MAO_MAO_-_22_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 22
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] MAO /  MAO 摩绪 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260831/765951fbb976aa073fa1944a5a51251bd29746fb.torrent",
+      "size": 617611264,
+      "pub": "2026-08-31T12:01:05.066356",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 22
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] MAO /  MAO 摩绪 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -137,6 +139,25 @@
       "size": 617611264,
       "pub": "2026/08/31 12:01",
       "page_url": "https://mikanani.me/Home/Episode/765951fbb976aa073fa1944a5a51251bd29746fb",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 22
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] MAO /  MAO 摩緒 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:765951fbb976aa073fa1944a5a51251bd29746fb&dn=%5BANi%5D%20MAO%20%E6%91%A9%E7%B7%92%20-%2022%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=617589834&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 617589834,
+      "pub": "1788148865200",
+      "page_url": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -160,6 +181,167 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 22 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:126a32ce48ea31593f8b88118a163809a8bd9b28&dn=%5BDynamis%20One%5D%20Mao%20-%2022%20(B-Global%201920x1080%20HEVC%20AAC%20MKV)%20%5B7A1F2376%5D.mkv&xl=401189724&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 401189724,
+      "pub": "1788018352405",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 22 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260829/126a32ce48ea31593f8b88118a163809a8bd9b28.torrent",
+      "size": 401185184,
+      "pub": "2026-08-29T23:45:51.810725",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 22 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:126a32ce48ea31593f8b88118a163809a8bd9b28&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 401185177,
+      "pub": "2026/08/29 23:45",
+      "page_url": "https://mikanani.me/Home/Episode/126a32ce48ea31593f8b88118a163809a8bd9b28",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 22 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a0958063ab97d130f07c5d32a661c50c49d8f7e2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 836165632,
+      "pub": "2026-09-03T15:31:05.779Z",
+      "page_url": "https://bangumi.moe/torrent/6a9992b99605d5c690fd3a9c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩绪 / Mao - 22 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a0958063ab97d130f07c5d32a661c50c49d8f7e2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 797442048,
+      "pub": "2026/09/03 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/a0958063ab97d130f07c5d32a661c50c49d8f7e2",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 22 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a0958063ab97d130f07c5d32a661c50c49d8f7e2&dn=%5BDynamis+One%5D+Mao+-+22+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B2D406D31%5D.mkv&xl=797429425&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 797429425,
+      "pub": "1788449466102",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 22 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:3f8079f755b833d606585a0abcccceffc6c48ad3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 647558144,
+      "pub": "2026-08-31T04:01:09.621Z",
+      "page_url": "https://bangumi.moe/torrent/6a94fc859605d5c690842cad",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩绪 / Mao - 22 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:3f8079f755b833d606585a0abcccceffc6c48ad3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 617611264,
+      "pub": "2026/08/31 12:01",
+      "page_url": "https://mikanani.me/Home/Episode/3f8079f755b833d606585a0abcccceffc6c48ad3",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 22 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:3f8079f755b833d606585a0abcccceffc6c48ad3&dn=%5BDynamis%20One%5D%20MAO%20%E6%91%A9%E7%B7%92%20-%2022%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B5B08FD34%5D.mp4&xl=617563899&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 617563899,
+      "pub": "1788148869943",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 22

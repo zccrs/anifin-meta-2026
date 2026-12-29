@@ -27,23 +27,6 @@
       "episode": 16
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第16话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:2714f08fe4fa599bd6fe3a81fece2a180e5b269a&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC16%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "2714f08fe4fa599bd6fe3a81fece2a180e5b269a",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 07 Apr 2026 03:32:09 -0000",
-      "page_url": "https://nyaa.si/download/2095006.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 16
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第16话 身份多就是方便啊！",
@@ -73,6 +56,23 @@
         "long_title": "身份多就是方便啊！",
         "duration_ms": 437000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第16话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:2714f08fe4fa599bd6fe3a81fece2a180e5b269a&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC16%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "2714f08fe4fa599bd6fe3a81fece2a180e5b269a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Apr 2026 03:32:09 -0000",
+      "page_url": "https://nyaa.si/download/2095006.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 16
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

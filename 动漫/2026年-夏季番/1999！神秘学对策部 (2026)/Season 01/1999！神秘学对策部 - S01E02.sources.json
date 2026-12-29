@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 1999！神秘学对策部 英配版 - 第2话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:07c43a2604eec6a2a9df1afd2bd591110f6a11d1&dn=%5BDoomdos%5D%20-%201999%EF%BC%81%E7%A5%9E%E7%A7%98%E5%AD%A6%E5%AF%B9%E7%AD%96%E9%83%A8%20%E8%8B%B1%E9%85%8D%E7%89%88%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "07c43a2604eec6a2a9df1afd2bd591110f6a11d1",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 02 Aug 2026 02:07:13 -0000",
-      "page_url": "https://nyaa.si/download/2140507.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 2
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 1999！神秘学对策部 中配版 - 第2话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:3b1308b0e39917b64835edc645032aaced5fa693&dn=%5BDoomdos%5D%20-%201999%EF%BC%81%E7%A5%9E%E7%A7%98%E5%AD%A6%E5%AF%B9%E7%AD%96%E9%83%A8%20%E4%B8%AD%E9%85%8D%E7%89%88%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "3b1308b0e39917b64835edc645032aaced5fa693",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 02 Aug 2026 02:04:31 -0000",
-      "page_url": "https://nyaa.si/download/2140503.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 2
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "1999！神秘学对策部 英配版 第2话 不靠谱记忆大调查！",
@@ -73,6 +39,40 @@
         "long_title": "不靠谱记忆大调查！",
         "duration_ms": 402000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 1999！神秘学对策部 中配版 - 第2话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:3b1308b0e39917b64835edc645032aaced5fa693&dn=%5BDoomdos%5D%20-%201999%EF%BC%81%E7%A5%9E%E7%A7%98%E5%AD%A6%E5%AF%B9%E7%AD%96%E9%83%A8%20%E4%B8%AD%E9%85%8D%E7%89%88%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "3b1308b0e39917b64835edc645032aaced5fa693",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Aug 2026 02:04:31 -0000",
+      "page_url": "https://nyaa.si/download/2140503.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 1999！神秘学对策部 英配版 - 第2话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:07c43a2604eec6a2a9df1afd2bd591110f6a11d1&dn=%5BDoomdos%5D%20-%201999%EF%BC%81%E7%A5%9E%E7%A7%98%E5%AD%A6%E5%AF%B9%E7%AD%96%E9%83%A8%20%E8%8B%B1%E9%85%8D%E7%89%88%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "07c43a2604eec6a2a9df1afd2bd591110f6a11d1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Aug 2026 02:07:13 -0000",
+      "page_url": "https://nyaa.si/download/2140507.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

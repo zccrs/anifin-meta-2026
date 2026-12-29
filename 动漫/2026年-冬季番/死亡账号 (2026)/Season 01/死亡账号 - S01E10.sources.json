@@ -12,25 +12,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Judas] Dead Account - S01E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:e11e26bcaa943449aff9f28922f2f2b7b982c2a4&dn=%5BJudas%5D%20Dead%20Account%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28Weekly%29",
-      "infohash": "e11e26bcaa943449aff9f28922f2f2b7b982c2a4",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 14 Mar 2026 18:33:21 -0000",
-      "page_url": "https://nyaa.si/download/2086200.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "Judas"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "[ASW] Dead Account - 10 [1080p HEVC x265 10Bit][AAC]",
       "magnet": "magnet:?xt=urn:btih:45301d4330f45554c8209f99297ea3e9918d031c&dn=%5BASW%5D%20Dead%20Account%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
       "infohash": "45301d4330f45554c8209f99297ea3e9918d031c",
@@ -50,6 +31,25 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[Judas] Dead Account - S01E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:e11e26bcaa943449aff9f28922f2f2b7b982c2a4&dn=%5BJudas%5D%20Dead%20Account%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28Weekly%29",
+      "infohash": "e11e26bcaa943449aff9f28922f2f2b7b982c2a4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 14 Mar 2026 18:33:21 -0000",
+      "page_url": "https://nyaa.si/download/2086200.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Erai-raws] Dead Account - 10 [1080p CR WEBRip HEVC AAC][MultiSub][20ED399D]",
       "magnet": "magnet:?xt=urn:btih:78fd2f0bcf06e6d4aa408347db76d87faacff987&dn=%5BErai-raws%5D%20Dead%20Account%20-%2010%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B20ED399D%5D",
       "infohash": "78fd2f0bcf06e6d4aa408347db76d87faacff987",
@@ -63,6 +63,44 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Dead Account /  死亡帐号 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:8719807810679bf35442fba7086538ad325c9b85&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 510237081,
+      "pub": "2026/03/14 23:01",
+      "page_url": "https://mikanani.me/Home/Episode/8719807810679bf35442fba7086538ad325c9b85",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Dead Account / 死亡帳號 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:Q4MYA6AQM6N7GVCC7OTQQZJYVUZFZG4F",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 510236672,
+      "pub": "2026-03-14T15:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714961_ANi_Dead_Account_-_10_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 10
     },
@@ -126,18 +164,17 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Yameii] Dead Account - S01E10 [English Dub] [CR WEB-DL 1080p H264 AAC] [41C796B9]",
-      "magnet": "magnet:?xt=urn:btih:082aefff68b01fae22f8a3c4d3507e72e088d94a&dn=%5BYameii%5D%20Dead%20Account%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B41C796B",
-      "infohash": "082aefff68b01fae22f8a3c4d3507e72e088d94a",
+      "release_title": "Dead Account S01E10 Hes a Freezer-type 1080p CR WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c3b96dd505ab05b527f80045b893e8b256671bf5&dn=Dead%20Account%20S01E10%20Hes%20a%20Freezer-type%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi",
+      "infohash": "c3b96dd505ab05b527f80045b893e8b256671bf5",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 28 Mar 2026 15:13:49 -0000",
-      "page_url": "https://nyaa.si/download/2091029.torrent",
+      "pub": "Sat, 14 Mar 2026 15:06:13 -0000",
+      "page_url": "https://nyaa.si/download/2086052.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Yameii"
+        "media": "WEB-DL"
       },
       "episode": 10
     },
@@ -161,25 +198,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] Dead Account S01E10 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:1fa8aaca3594b5cbe757ad4d697c20a2f855274a&dn=%5BToonsHub%5D%20Dead%20Account%20S01E10%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20Mu",
-      "infohash": "1fa8aaca3594b5cbe757ad4d697c20a2f855274a",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 28 Mar 2026 15:03:28 -0000",
-      "page_url": "https://nyaa.si/download/2091011.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "Dead Account S01E10 Pria Itu Tipe Pembeku 1080p BILI WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:06b77302cc4a6c12e5fe3e433c8ad7e4ac8c3dda&dn=Dead%20Account%20S01E10%20Pria%20Itu%20Tipe%20Pembeku%201080p%20BILI%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28",
       "infohash": "06b77302cc4a6c12e5fe3e433c8ad7e4ac8c3dda",
@@ -197,17 +215,17 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "Dead Account S01E10 Hes a Freezer-type 1080p CR WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:c3b96dd505ab05b527f80045b893e8b256671bf5&dn=Dead%20Account%20S01E10%20Hes%20a%20Freezer-type%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi",
-      "infohash": "c3b96dd505ab05b527f80045b893e8b256671bf5",
+      "release_title": "[SubsPlease] Dead Account - 10 (1080p) [9D81655A].mkv",
+      "magnet": "magnet:?xt=urn:btih:1a6f5b1bedca9aa9d3fd11b02237218e7df4b20e&dn=%5BSubsPlease%5D%20Dead%20Account%20-%2010%20%281080p%29%20%5B9D81655A%5D.mkv",
+      "infohash": "1a6f5b1bedca9aa9d3fd11b02237218e7df4b20e",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 14 Mar 2026 15:06:13 -0000",
-      "page_url": "https://nyaa.si/download/2086052.torrent",
+      "pub": "Sat, 14 Mar 2026 15:02:41 -0000",
+      "page_url": "https://nyaa.si/download/2086039.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL"
+        "group": "SubsPlease"
       },
       "episode": 10
     },
@@ -233,17 +251,55 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[SubsPlease] Dead Account - 10 (1080p) [9D81655A].mkv",
-      "magnet": "magnet:?xt=urn:btih:1a6f5b1bedca9aa9d3fd11b02237218e7df4b20e&dn=%5BSubsPlease%5D%20Dead%20Account%20-%2010%20%281080p%29%20%5B9D81655A%5D.mkv",
-      "infohash": "1a6f5b1bedca9aa9d3fd11b02237218e7df4b20e",
+      "release_title": "[ToonsHub] Dead Account S01E10 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1fa8aaca3594b5cbe757ad4d697c20a2f855274a&dn=%5BToonsHub%5D%20Dead%20Account%20S01E10%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20Mu",
+      "infohash": "1fa8aaca3594b5cbe757ad4d697c20a2f855274a",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 14 Mar 2026 15:02:41 -0000",
-      "page_url": "https://nyaa.si/download/2086039.torrent",
+      "pub": "Sat, 28 Mar 2026 15:03:28 -0000",
+      "page_url": "https://nyaa.si/download/2091011.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "group": "SubsPlease"
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Dead Account - S01E10 [English Dub] [CR WEB-DL 1080p H264 AAC] [41C796B9]",
+      "magnet": "magnet:?xt=urn:btih:082aefff68b01fae22f8a3c4d3507e72e088d94a&dn=%5BYameii%5D%20Dead%20Account%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B41C796B",
+      "infohash": "082aefff68b01fae22f8a3c4d3507e72e088d94a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Mar 2026 15:13:49 -0000",
+      "page_url": "https://nyaa.si/download/2091029.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c17be45ae5b5c1f6537c60a75907180ce4bae4c2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 333855744,
+      "pub": "2026-03-14T15:00:38.305Z",
+      "page_url": "https://bangumi.moe/torrent/69b5781684f11a93b50c471c",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
       },
       "episode": 10
     },
@@ -260,6 +316,132 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c17be45ae5b5c1f6537c60a75907180ce4bae4c2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 318347673,
+      "pub": "2026/03/14 23:00",
+      "page_url": "https://mikanani.me/Home/Episode/c17be45ae5b5c1f6537c60a75907180ce4bae4c2",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡帳號 / Dead Account - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:af938524f08d8980297a573e3144188ff23c40c5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1374389248,
+      "pub": "2026-03-14T15:01:48.281Z",
+      "page_url": "https://bangumi.moe/torrent/69b5785c84f11a93b50c4c85",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡帐号 / Dead Account - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:af938524f08d8980297a573e3144188ff23c40c5&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1288490188,
+      "pub": "2026/03/14 23:01",
+      "page_url": "https://mikanani.me/Home/Episode/af938524f08d8980297a573e3144188ff23c40c5",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡帳號 / Dead Account - 10 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:08b74f37c1466c3476778d232aab830e74dc4ce2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 780465152,
+      "pub": "2026-03-17T17:00:47.294Z",
+      "page_url": "https://bangumi.moe/torrent/69b988bf84f11a93b5579f41",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡帐号 / Dead Account - 10 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:08b74f37c1466c3476778d232aab830e74dc4ce2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 744279244,
+      "pub": "2026/03/18 01:00",
+      "page_url": "https://mikanani.me/Home/Episode/08b74f37c1466c3476778d232aab830e74dc4ce2",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡帳號 / Dead Account - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:ef4befa89d9f938df5d9a871f77d2c16daf240ac",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 534500352,
+      "pub": "2026-03-14T15:04:45.961Z",
+      "page_url": "https://bangumi.moe/torrent/69b5790d84f11a93b50c5a4b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡帐号 / Dead Account - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:ef4befa89d9f938df5d9a871f77d2c16daf240ac&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 509712793,
+      "pub": "2026/03/14 23:04",
+      "page_url": "https://mikanani.me/Home/Episode/ef4befa89d9f938df5d9a871f77d2c16daf240ac",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 10
@@ -303,6 +485,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[SubsPlease] Dead Account - 10 (720p) [C4E51E48].mkv",
+      "magnet": "magnet:?xt=urn:btih:6f16111f863ae77b3b8f0cfa7b8ebd548d9b2477&dn=%5BSubsPlease%5D%20Dead%20Account%20-%2010%20%28720p%29%20%5BC4E51E48%5D.mkv",
+      "infohash": "6f16111f863ae77b3b8f0cfa7b8ebd548d9b2477",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 14 Mar 2026 15:02:25 -0000",
+      "page_url": "https://nyaa.si/download/2086035.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Yameii] Dead Account - S01E10 [English Dub] [CR WEB-DL 720p H264 AAC] [7ECC04C2]",
       "magnet": "magnet:?xt=urn:btih:0e41299b16542e043fde94d9034de0242284afee&dn=%5BYameii%5D%20Dead%20Account%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5B7ECC04C2",
       "infohash": "0e41299b16542e043fde94d9034de0242284afee",
@@ -315,23 +514,6 @@
         "resolution": "720p",
         "media": "WEB-DL",
         "group": "Yameii"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[SubsPlease] Dead Account - 10 (720p) [C4E51E48].mkv",
-      "magnet": "magnet:?xt=urn:btih:6f16111f863ae77b3b8f0cfa7b8ebd548d9b2477&dn=%5BSubsPlease%5D%20Dead%20Account%20-%2010%20%28720p%29%20%5BC4E51E48%5D.mkv",
-      "infohash": "6f16111f863ae77b3b8f0cfa7b8ebd548d9b2477",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 14 Mar 2026 15:02:25 -0000",
-      "page_url": "https://nyaa.si/download/2086035.torrent",
-      "score": 200,
-      "quality": {
-        "resolution": "720p",
-        "group": "SubsPlease"
       },
       "episode": 10
     },
@@ -368,62 +550,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Dead Account /  死亡帐号 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:8719807810679bf35442fba7086538ad325c9b85&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 510237081,
-      "pub": "2026/03/14 23:01",
-      "page_url": "https://mikanani.me/Home/Episode/8719807810679bf35442fba7086538ad325c9b85",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 10
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] Dead Account / 死亡帳號 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:Q4MYA6AQM6N7GVCC7OTQQZJYVUZFZG4F",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 510236672,
-      "pub": "2026-03-14T15:01:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/714961_ANi_Dead_Account_-_10_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 10
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 10 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:c17be45ae5b5c1f6537c60a75907180ce4bae4c2",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 333855744,
-      "pub": "2026-03-14T15:00:38.305Z",
-      "page_url": "https://bangumi.moe/torrent/69b5781684f11a93b50c471c",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
       },
       "episode": 10
     }

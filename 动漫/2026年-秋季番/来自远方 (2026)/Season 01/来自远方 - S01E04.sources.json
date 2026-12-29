@@ -10,60 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 来自远方 / 来自远方 / 彼方から / From Far Away S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261110/d5d81a51971c97b4cb708013e55ea380595cf4b1.torrent",
-      "size": 912365952,
-      "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 4
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Kanata Kara /  来自远方 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261026/08744f800e08365d66e4949b7543b94bae131969.torrent",
-      "size": 457284000,
-      "pub": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 4
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 04 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261026/e7f3ae25db59a8d29a0b224b32c0c8b1aeff4f6d.torrent",
-      "size": 912365952,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 4
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Nix-Raws] 来自远方 / 來自遠方 / 彼方から / From Far Away S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -104,6 +50,25 @@
       "episode": 4
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 来自远方 / 来自远方 / 彼方から / From Far Away S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261110/d5d81a51971c97b4cb708013e55ea380595cf4b1.torrent",
+      "size": 912365952,
+      "pub": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 4
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 来自远方 / 来自远方 / 彼方から / From Far Away S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -127,12 +92,68 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Kanata Kara /  来自远方 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261026/08744f800e08365d66e4949b7543b94bae131969.torrent",
+      "size": 457284000,
+      "pub": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kanata Kara /  来自远方 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
       "magnet": "magnet:?xt=urn:btih:08744f800e08365d66e4949b7543b94bae131969&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 457283993,
       "pub": "2026/10/26 00:01",
       "page_url": "https://mikanani.me/Home/Episode/08744f800e08365d66e4949b7543b94bae131969",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Kanata Kara / 來自遠方 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:BB2E7AAOBA3F2ZXESSNXKQ5ZJOXBGGLJ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 457283584,
+      "pub": "2026-10-25T16:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/729694_ANi_Kanata_Kara_-_04_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Kanata Kara / 來自遠方 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:08744f800e08365d66e4949b7543b94bae131969&dn=%5BANi%5D%20%E4%BE%86%E8%87%AA%E9%81%A0%E6%96%B9%20-%2004%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=457242465&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 457242465,
+      "pub": "1792944055853",
+      "page_url": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -188,6 +209,167 @@
       "size": 956636160,
       "pub": "2026-10-25T16:01:12.904Z",
       "page_url": "https://bangumi.moe/torrent/6ade27c8992853e4c9b7ff8c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e7f3ae25db59a8d29a0b224b32c0c8b1aeff4f6d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 912365977,
+      "pub": "2026/10/26 00:01",
+      "page_url": "https://mikanani.me/Home/Episode/e7f3ae25db59a8d29a0b224b32c0c8b1aeff4f6d",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261026/e7f3ae25db59a8d29a0b224b32c0c8b1aeff4f6d.torrent",
+      "size": 912365952,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 來自遠方 / Kanata kara - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e7f3ae25db59a8d29a0b224b32c0c8b1aeff4f6d&dn=%5BDynamis+One%5D+Kanata+kara+-+04+%28CR+1920x1080+AVC+AAC+MKV%29+%5BB46FA1B3%5D.mkv&xl=912319989&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 912319989,
+      "pub": "1792944074578",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 來自遠方 / Kanata kara - 04 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:b282c5c72b66f7ebec65d085c62dcd3e241c9389",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 782268416,
+      "pub": "2026-10-30T18:00:45.310Z",
+      "page_url": "https://bangumi.moe/torrent/6ae4db4d992853e4c97b0005",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 04 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:b282c5c72b66f7ebec65d085c62dcd3e241c9389&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 746061824,
+      "pub": "2026/10/31 02:00",
+      "page_url": "https://mikanani.me/Home/Episode/b282c5c72b66f7ebec65d085c62dcd3e241c9389",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 來自遠方 / Kanata kara - 04 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:b282c5c72b66f7ebec65d085c62dcd3e241c9389&dn=%5BDynamis+One%5D+Kanata+kara+-+04+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B41B851E4%5D.mkv&xl=746030561&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 746030561,
+      "pub": "1793383246186",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 來自遠方 / Kanata kara - 04 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:d50baa5fea5a9937e851def22ec3eff4ca9b4bd8",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 479397888,
+      "pub": "2026-10-25T16:00:45.436Z",
+      "page_url": "https://bangumi.moe/torrent/6ade27ad992853e4c9b7f9c1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 來自遠方 / Kanata kara - 04 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:d50baa5fea5a9937e851def22ec3eff4ca9b4bd8&dn=%5BDynamis+One%5D+Kanata+kara+-+04+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BB24102B2%5D.mp4&xl=457193298&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 457193298,
+      "pub": "1792944046362",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 04 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:d50baa5fea5a9937e851def22ec3eff4ca9b4bd8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 457179136,
+      "pub": "2026/10/26 00:00",
+      "page_url": "https://mikanani.me/Home/Episode/d50baa5fea5a9937e851def22ec3eff4ca9b4bd8",
       "score": 500,
       "quality": {
         "resolution": "1080p",

@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 铁旅！meet with 铁道少女 / TETSURYO! Meet With Tetsudou Musume - 12 [AMZN][1080P][CHS&CHT&EN][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370712.torrent",
-      "size": 0,
-      "pub": "Thu, 24 Dec 2026 08:29:02 -0800",
-      "page_url": "https://acg.rip/t/370712",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ANi] 鐵旅！meet with 鐵道少女 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -104,6 +87,24 @@
     {
       "source": "anibt",
       "season": 1,
+      "release_title": "[黒ネズミたち] 鐵旅！meet with 鐵道少女 / Tetsuryou! Meet with Tetsudou Musume - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:5803bee14d6f478223c77de809b3865a1b580b4b&dn=%5BDynamis+One%5D+Tetsuryou%21+Meet+with+Tetsudou+Musume+-+12+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BDD4822B1%5D.mkv&xl=738379364&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 738379364,
+      "pub": "1798389124954",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
       "release_title": "[ToonsHub] 铁旅！meet with 铁道少女 / TETSURYO! Meet With Tetsudou Musume - 12 [AMZN][1080P][CHS&CHT&EN][MKV]",
       "magnet": "magnet:?xt=urn:btih:0c2ce5fdd84fc141f74f2dfa5a322ebc6cdf7324&dn=TETSURYO.Meet.With.Tetsudou.Musume.S01E12.1080p.AMZN.WEB-DL.JPN.DDP2.0.H.264.MSubs-ToonsHub.mkv&xl=615734641&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2FBC018FD2_17981297329.mkv",
       "infohash": "",
@@ -111,6 +112,59 @@
       "size": 615734641,
       "pub": "1798129740424",
       "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鐵旅！meet with 鐵道少女 / Tetsuryou! Meet with Tetsudou Musume - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:4de0398f2835fd9dca228904b2bf193de3f53a9e",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 334988288,
+      "pub": "2026-12-24T16:01:20.499Z",
+      "page_url": "https://bangumi.moe/torrent/6b2d41d0992853e4c967de2e",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鐵旅！meet with 鐵道少女 / Tetsuryou! Meet with Tetsudou Musume - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:4de0398f2835fd9dca228904b2bf193de3f53a9e&dn=%5BDynamis+One%5D+Tetsuryou%21+Meet+with+Tetsudou+Musume+-+12+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B2286FFE5%5D.mp4&xl=319469283&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 319469283,
+      "pub": "1798128073894",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[ToonsHub] 铁旅！meet with 铁道少女 / TETSURYO! Meet With Tetsudou Musume - 12 [AMZN][1080P][CHS&CHT&EN][MKV]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/370712.torrent",
+      "size": 0,
+      "pub": "Thu, 24 Dec 2026 08:29:02 -0800",
+      "page_url": "https://acg.rip/t/370712",
       "score": 500,
       "quality": {
         "resolution": "1080p",

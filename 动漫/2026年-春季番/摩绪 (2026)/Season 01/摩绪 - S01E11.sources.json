@@ -30,41 +30,6 @@
       "episode": 11
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] MAO /  MAO 摩绪 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260615/b69dbc4d4aa2712d0f47241c950337031c70e18c.torrent",
-      "size": 773639360,
-      "pub": "2026-06-15T12:02:29.755752",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 摩绪 / Mao - 11 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260613/2e207d524ed15b0727fe4add298abfadf02482fc.torrent",
-      "size": 470076608,
-      "pub": "2026-06-13T23:45:52.673585",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 11
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] MAO摩绪 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -167,6 +132,25 @@
     {
       "source": "anime_garden",
       "season": 1,
+      "release_title": "[绿茶字幕组]「凭你也想讨伐魔王？」被勇者小队逐出队伍，只好在王都自在过活 / Omae Gotoki ga Maou ni Kateru to Omou na [11][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:GDPS6MNNQFB44DG5YZGOQT62XQ4TC6HU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 318032896,
+      "pub": "2026-04-15T15:26:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717028_Omae_Gotoki_ga_Maou_ni_Kateru_to_Omou_na_11_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
       "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [11][1080P][简繁内封]",
       "magnet": "magnet:?xt=urn:btih:OKAMJ6QJK5OOQ6K3TPXFZDVIKHV26UOI",
       "infohash": "",
@@ -179,6 +163,60 @@
         "resolution": "1080p",
         "subtitles": "中文",
         "group": "桜都字幕组"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [11][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:EG5R7IMBTUDHIOFQQ2NTUMQWLSPGQ4XP",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 449104896,
+      "pub": "2026-03-15T07:59:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715001_Maou_no_Musume_wa_Yasashi_Sugiru%21%21_11_1080P.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [11][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:73B2Y4UOP2OFJ2ZXIAO2UWFE5Q5QNVTU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 448790528,
+      "pub": "2026-03-15T07:59:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715000_Maou_no_Musume_wa_Yasashi_Sugiru%21%21_11_1080P.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] MAO /  MAO 摩绪 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260615/b69dbc4d4aa2712d0f47241c950337031c70e18c.torrent",
+      "size": 773639360,
+      "pub": "2026-06-15T12:02:29.755752",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 11
     },
@@ -202,6 +240,25 @@
       "episode": 11
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] MAO - MAO 摩緒 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:b69dbc4d4aa2712d0f47241c950337031c70e18c&dn=%5BANi%5D%20MAO%20%E6%91%A9%E7%B7%92%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=773628083&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 773628083,
+      "pub": "1781496485956",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 摩绪 / Mao - 11 (B-Global 1920x1080 HEVC AAC MKV)",
@@ -215,6 +272,113 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260613/2e207d524ed15b0727fe4add298abfadf02482fc.torrent",
+      "size": 470076608,
+      "pub": "2026-06-13T23:45:52.673585",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3706cf28ac033b30025192af4a574610d16d6a0a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 835053568,
+      "pub": "2026-06-18T15:31:01.746Z",
+      "page_url": "https://bangumi.moe/torrent/6a340f35a9616b263948bf3f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:4baa1d55ddb2c7b72420cc28f10c16bdb76dbb35",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 810915840,
+      "pub": "2026-06-15T04:01:01.673Z",
+      "page_url": "https://bangumi.moe/torrent/6a2f78fda9616b2639eaebd6",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔王的女兒太溫柔了!! / Maou no Musume wa Yasashisugiru!! - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:2e9d8e971dcfc9841f412a8e9c0c92929a0dc4b4",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 794967040,
+      "pub": "2026-03-10T13:31:32.410Z",
+      "page_url": "https://bangumi.moe/torrent/69b01d3484f11a93b5ac1b20",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔王的女兒太溫柔了!! / Maou no Musume wa Yasashisugiru!! - 11 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:352f9bb37170378c6a6eb337c7728335db6b287b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 782373888,
+      "pub": "2026-03-23T14:30:35.560Z",
+      "page_url": "https://bangumi.moe/torrent/69c14e8b84f11a93b5e84916",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔王的女兒太溫柔了!! / Maou no Musume wa Yasashisugiru!! - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:c5055120a0a44f2f0f2d3c4e22bd4ae36fe14879",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 392502272,
+      "pub": "2026-03-17T13:05:58.243Z",
+      "page_url": "https://bangumi.moe/torrent/69b951b684f11a93b553c6b3",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 11

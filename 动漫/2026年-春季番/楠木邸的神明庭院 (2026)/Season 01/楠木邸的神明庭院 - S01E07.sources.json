@@ -12,25 +12,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Judas] Kami no Niwatsuki Kusunoki-tei (Kusunoki's Garden of Gods) - S01E07 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:c6650255b1063c917170a7adeb8f48ea9c0b80de&dn=%5BJudas%5D%20Kami%20no%20Niwatsuki%20Kusunoki-tei%20%28Kusunoki%27s%20Garden%20of%20Gods%29%20-%20S01E07%20%5B108",
-      "infohash": "c6650255b1063c917170a7adeb8f48ea9c0b80de",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 16 May 2026 20:59:22 -0000",
-      "page_url": "https://nyaa.si/download/2110714.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "Judas"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "[ASW] Kami no Niwatsuki Kusunoki-tei - 07 [1080p HEVC x265 10Bit][AAC]",
       "magnet": "magnet:?xt=urn:btih:e5d35f8f6d874587633d842baf7366ad7d930d5c&dn=%5BASW%5D%20Kami%20no%20Niwatsuki%20Kusunoki-tei%20-%2007%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
       "infohash": "e5d35f8f6d874587633d842baf7366ad7d930d5c",
@@ -44,6 +25,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Kami no Niwatsuki Kusunoki-tei (Kusunoki's Garden of Gods) - S01E07 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:c6650255b1063c917170a7adeb8f48ea9c0b80de&dn=%5BJudas%5D%20Kami%20no%20Niwatsuki%20Kusunoki-tei%20%28Kusunoki%27s%20Garden%20of%20Gods%29%20-%20S01E07%20%5B108",
+      "infohash": "c6650255b1063c917170a7adeb8f48ea9c0b80de",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 16 May 2026 20:59:22 -0000",
+      "page_url": "https://nyaa.si/download/2110714.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
       },
       "episode": 7
     },
@@ -70,11 +70,68 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Kusunokis Garden of Gods /  楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:a378fc7efc3991195cfb6acecadb6b3d2c815ae6&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 348022374,
+      "pub": "2026/05/17 00:32",
+      "page_url": "https://mikanani.me/Home/Episode/a378fc7efc3991195cfb6acecadb6b3d2c815ae6",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kusunokis Garden of Gods /  楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
       "magnet": "",
       "infohash": "",
       "torrent_url": "https://mikanime.tv/Download/20260517/a378fc7efc3991195cfb6acecadb6b3d2c815ae6.torrent",
       "size": 348022368,
       "pub": "2026-05-17T00:32:38.018313",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Kusunokis Garden of Gods / 楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:UN4PY7X4HGIRSXH3NLHMVW3LHUWICWXG",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 348021760,
+      "pub": "2026-05-16T16:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/719077_ANi_Kusunokis_Garden_of_Gods_-_07_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Kusunokis Garden of Gods - 楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:a378fc7efc3991195cfb6acecadb6b3d2c815ae6&dn=%5BANi%5D%20%E6%A5%A0%E6%9C%A8%E9%82%B8%E7%9A%84%E7%A5%9E%E6%98%8E%E5%BA%AD%E9%99%A2%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=348004663&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 348004663,
+      "pub": "1778949207802",
+      "page_url": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -142,19 +199,36 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] Kusunokis Garden of Gods S01E07 1080p CR WEB-DL AAC2.0 H.264 (Kami no Niwatsuki Kusunoki-tei , Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:87a68855ab3655e4039b6e37d6d32074c93211f3&dn=%5BToonsHub%5D%20Kusunokis%20Garden%20of%20Gods%20S01E07%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Kami%20no",
-      "infohash": "87a68855ab3655e4039b6e37d6d32074c93211f3",
+      "release_title": "[ANi] Kusunokis Garden of Gods /  楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:a378fc7efc3991195cfb6acecadb6b3d2c815ae6&dn=%5BANi%5D%20Kusunokis%20Garden%20of%20Gods%20/%20%20%E6%A5%A0%E6%9C%A8%E9%82%B8%E7%9A%84%E7%A5%9E%E6%98%8E%E5%BA%AD%E9%99%A2%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BC",
+      "infohash": "a378fc7efc3991195cfb6acecadb6b3d2c815ae6",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 16 May 2026 16:32:42 -0000",
-      "page_url": "https://nyaa.si/download/2110599.torrent",
-      "score": 550,
+      "pub": "Sat, 16 May 2026 16:32:37 -0000",
+      "page_url": "https://nyaa.si/download/2110598.torrent",
+      "score": 600,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Kusunokis Garden of Gods S01E07 The Key to Power Lies in Memories 1080p BILI WEB-DL AAC2.0 H 264-VARYG (Kami no Niwatsuki Kusunoki-tei, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:642288c0dbbda2c246dc310f452a63c65b57298e&dn=Kusunokis%20Garden%20of%20Gods%20S01E07%20The%20Key%20to%20Power%20Lies%20in%20Memories%201080p%20BILI%20WEB",
+      "infohash": "642288c0dbbda2c246dc310f452a63c65b57298e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 16 May 2026 16:31:38 -0000",
+      "page_url": "https://nyaa.si/download/2110589.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
       },
       "episode": 7
     },
@@ -178,93 +252,19 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "Kusunokis Garden of Gods S01E07 The Key to Power Lies in Memories 1080p BILI WEB-DL AAC2.0 H 264-VARYG (Kami no Niwatsuki Kusunoki-tei, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:642288c0dbbda2c246dc310f452a63c65b57298e&dn=Kusunokis%20Garden%20of%20Gods%20S01E07%20The%20Key%20to%20Power%20Lies%20in%20Memories%201080p%20BILI%20WEB",
-      "infohash": "642288c0dbbda2c246dc310f452a63c65b57298e",
+      "release_title": "[ToonsHub] Kusunokis Garden of Gods S01E07 1080p CR WEB-DL AAC2.0 H.264 (Kami no Niwatsuki Kusunoki-tei , Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:87a68855ab3655e4039b6e37d6d32074c93211f3&dn=%5BToonsHub%5D%20Kusunokis%20Garden%20of%20Gods%20S01E07%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Kami%20no",
+      "infohash": "87a68855ab3655e4039b6e37d6d32074c93211f3",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 16 May 2026 16:31:38 -0000",
-      "page_url": "https://nyaa.si/download/2110589.torrent",
+      "pub": "Sat, 16 May 2026 16:32:42 -0000",
+      "page_url": "https://nyaa.si/download/2110599.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Kusunokis Garden of Gods /  楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:a378fc7efc3991195cfb6acecadb6b3d2c815ae6&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 348022374,
-      "pub": "2026/05/17 00:32",
-      "page_url": "https://mikanani.me/Home/Episode/a378fc7efc3991195cfb6acecadb6b3d2c815ae6",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] Kusunokis Garden of Gods / 楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:UN4PY7X4HGIRSXH3NLHMVW3LHUWICWXG",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 348021760,
-      "pub": "2026-05-16T16:32:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/719077_ANi_Kusunokis_Garden_of_Gods_-_07_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Kusunokis Garden of Gods - 楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
-      "magnet": "magnet:?xt=urn:btih:a378fc7efc3991195cfb6acecadb6b3d2c815ae6&dn=%5BANi%5D%20%E6%A5%A0%E6%9C%A8%E9%82%B8%E7%9A%84%E7%A5%9E%E6%98%8E%E5%BA%AD%E9%99%A2%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=348004663&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 348004663,
-      "pub": "1778949207802",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ANi] Kusunokis Garden of Gods /  楠木邸的神明庭院 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:a378fc7efc3991195cfb6acecadb6b3d2c815ae6&dn=%5BANi%5D%20Kusunokis%20Garden%20of%20Gods%20/%20%20%E6%A5%A0%E6%9C%A8%E9%82%B8%E7%9A%84%E7%A5%9E%E6%98%8E%E5%BA%AD%E9%99%A2%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BC",
-      "infohash": "a378fc7efc3991195cfb6acecadb6b3d2c815ae6",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 16 May 2026 16:32:37 -0000",
-      "page_url": "https://nyaa.si/download/2110598.torrent",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
+        "group": "ToonsHub"
       },
       "episode": 7
     },
@@ -282,6 +282,204 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fc889769c30603bba966c15c7d3ad130b60cbccd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 276194918,
+      "pub": "2026/05/17 00:30",
+      "page_url": "https://mikanani.me/Home/Episode/fc889769c30603bba966c15c7d3ad130b60cbccd",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fc889769c30603bba966c15c7d3ad130b60cbccd&dn=%5BDynamis%20One%5D%20Kami%20no%20Niwatsuki%20Kusunoki-tei%20-%2007%20(B-Global%201920x1080%20HEVC%20AAC%20MKV)%20%5BDF9528EC%5D.mkv&xl=276161326&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 276161326,
+      "pub": "1778949048704",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8fc59fb91df9228564aa9fb19c7fdcf89289746e",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781702144,
+      "pub": "2026-05-21T17:00:50.602Z",
+      "page_url": "https://bangumi.moe/torrent/6a0f3a42a9616b2639777c62",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8fc59fb91df9228564aa9fb19c7fdcf89289746e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745537536,
+      "pub": "2026/05/22 01:00",
+      "page_url": "https://mikanani.me/Home/Episode/8fc59fb91df9228564aa9fb19c7fdcf89289746e",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8fc59fb91df9228564aa9fb19c7fdcf89289746e&dn=%5BDynamis%20One%5D%20Kami%20no%20Niwatsuki%20Kusunoki-tei%20-%2007%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B91634FC4%5D.mkv&xl=745488483&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745488483,
+      "pub": "1779382850970",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:279b3a1d530466c4665d1253025340c7f06ef4ff",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 731696128,
+      "pub": "2026-05-16T16:31:05.189Z",
+      "page_url": "https://bangumi.moe/torrent/6a089bc9a9616b2639f58668",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:279b3a1d530466c4665d1253025340c7f06ef4ff&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 697827328,
+      "pub": "2026/05/17 00:31",
+      "page_url": "https://mikanani.me/Home/Episode/279b3a1d530466c4665d1253025340c7f06ef4ff",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:279b3a1d530466c4665d1253025340c7f06ef4ff&dn=%5BDynamis%20One%5D%20Kami%20no%20Niwatsuki%20Kusunoki-tei%20-%2007%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B59881DA7%5D.mkv&xl=697803553&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 697803553,
+      "pub": "1778949065341",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:dc51d396c7c655e05cbdf31882330c52859493ae",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 364547072,
+      "pub": "2026-05-16T16:30:59.406Z",
+      "page_url": "https://bangumi.moe/torrent/6a089bc3a9616b2639f585ef",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:dc51d396c7c655e05cbdf31882330c52859493ae&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 347707801,
+      "pub": "2026/05/17 00:30",
+      "page_url": "https://mikanani.me/Home/Episode/dc51d396c7c655e05cbdf31882330c52859493ae",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 楠木邸的神明庭院 / Kami no Niwatsuki Kusunoki-tei - 07 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:dc51d396c7c655e05cbdf31882330c52859493ae&dn=%5BDynamis%20One%5D%20%E6%A5%A0%E6%9C%A8%E9%82%B8%E7%9A%84%E7%A5%9E%E6%98%8E%E5%BA%AD%E9%99%A2%20-%2007%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B32A87F80%5D.mp4&xl=347664065&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 347664065,
+      "pub": "1778949059816",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 7

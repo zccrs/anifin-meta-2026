@@ -31,17 +31,19 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Shridhuu][4K] GuAn - 一斩苍穹 (Yi Zhan Cangqiong) - EP04",
-      "magnet": "magnet:?xt=urn:btih:eac3cf42a09826c5978a3bed2020c49bb6932e19&dn=%5BShridhuu%5D%5B4K%5D%20GuAn%20-%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20%28Yi%20Zhan%20Cangqiong%29%20-%20EP04",
-      "infohash": "eac3cf42a09826c5978a3bed2020c49bb6932e19",
+      "release_title": "[GM-Team][国漫][一斩苍穹][GuAn][2026][04][GB][4K HEVC 10Bit]",
+      "magnet": "magnet:?xt=urn:btih:6cd725020f31a8fcacc48970342f9e48c00f148d&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%5D%5BGuAn%5D%5B2026%5D%5B04%5D%5BGB%5D%5B4K%20HEVC%2010Bit%5D",
+      "infohash": "6cd725020f31a8fcacc48970342f9e48c00f148d",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 15 Aug 2026 14:38:42 -0000",
-      "page_url": "https://nyaa.si/download/2146549.torrent",
-      "score": 1050,
+      "pub": "Tue, 11 Aug 2026 04:55:36 -0000",
+      "page_url": "https://nyaa.si/download/2144756.torrent",
+      "score": 1185,
       "quality": {
         "resolution": "2160p",
-        "group": "Shridhuu"
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "GM-Team"
       },
       "episode": 4
     },
@@ -65,19 +67,34 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[GM-Team][国漫][一斩苍穹][GuAn][2026][04][GB][4K HEVC 10Bit]",
-      "magnet": "magnet:?xt=urn:btih:6cd725020f31a8fcacc48970342f9e48c00f148d&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%5D%5BGuAn%5D%5B2026%5D%5B04%5D%5BGB%5D%5B4K%20HEVC%2010Bit%5D",
-      "infohash": "6cd725020f31a8fcacc48970342f9e48c00f148d",
+      "release_title": "[Shridhuu][4K] GuAn - 一斩苍穹 (Yi Zhan Cangqiong) - EP04",
+      "magnet": "magnet:?xt=urn:btih:eac3cf42a09826c5978a3bed2020c49bb6932e19&dn=%5BShridhuu%5D%5B4K%5D%20GuAn%20-%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20%28Yi%20Zhan%20Cangqiong%29%20-%20EP04",
+      "infohash": "eac3cf42a09826c5978a3bed2020c49bb6932e19",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 11 Aug 2026 04:55:36 -0000",
-      "page_url": "https://nyaa.si/download/2144756.torrent",
-      "score": 1185,
+      "pub": "Sat, 15 Aug 2026 14:38:42 -0000",
+      "page_url": "https://nyaa.si/download/2146549.torrent",
+      "score": 1050,
       "quality": {
         "resolution": "2160p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "GM-Team"
+        "group": "Shridhuu"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Shridhuu][1080p] GuAn - 一斩苍穹 (Yi Zhan Cangqiong) - EP04",
+      "magnet": "magnet:?xt=urn:btih:1c42a8c999fc35f0be33cb185f8a5b0ccbac1071&dn=%5BShridhuu%5D%5B1080p%5D%20GuAn%20-%20%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%20%28Yi%20Zhan%20Cangqiong%29%20-%20EP04",
+      "infohash": "1c42a8c999fc35f0be33cb185f8a5b0ccbac1071",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 15 Aug 2026 14:39:32 -0000",
+      "page_url": "https://nyaa.si/download/2146552.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Shridhuu"
       },
       "episode": 4
     }

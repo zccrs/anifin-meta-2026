@@ -10,6 +10,48 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:7c21698ed2563d5d850b79c33597499337761e50&dn=%5BLoliHouse%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2024%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=553275265&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 553275265,
+      "pub": "1789933010805",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:7c21698ed2563d5d850b79c33597499337761e50&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 553228697,
+      "pub": "2026/09/21 03:36",
+      "page_url": "https://mikanani.me/Home/Episode/7c21698ed2563d5d850b79c33597499337761e50",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 24
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -18,6 +60,27 @@
       "torrent_url": "https://mikanime.tv/Download/20260921/7c21698ed2563d5d850b79c33597499337761e50.torrent",
       "size": 553228672,
       "pub": "2026-09-21T03:36:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:PQQWTDWSKY6V3BILPHBTLF2JSM3XMHSQ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 553228288,
+      "pub": "2026-09-20T19:36:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727481_LoliHouse_Kuroneko_to_Majo_no_Kyoushitsu_-_24_WebRip_1080p_HEVC-10bit_AAC_END.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -73,19 +136,21 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[DKB] Kuroneko to Majo no Kyoushitsu - S01E24 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
-      "magnet": "magnet:?xt=urn:btih:591bd369336bea24a75b8889fd3258ee6e2dd072&dn=%5BDKB%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%20S01E24%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMult",
-      "infohash": "591bd369336bea24a75b8889fd3258ee6e2dd072",
+      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:7c21698ed2563d5d850b79c33597499337761e50&dn=%5BLoliHouse%5D%20%E9%BB%91%E7%8C%AB%E4%B8%8E%E9%AD%94%E5%A5%B3%E7%9A%84%E6%95%99%E5%AE%A4%20/%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2024%20%5BWebRip%201080p%20HEVC-10",
+      "infohash": "7c21698ed2563d5d850b79c33597499337761e50",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sun, 20 Sep 2026 18:28:53 -0000",
-      "page_url": "https://nyaa.si/download/2164264.torrent",
-      "score": 685,
+      "pub": "Sun, 20 Sep 2026 19:36:15 -0000",
+      "page_url": "https://nyaa.si/download/2164294.torrent",
+      "score": 875,
       "quality": {
         "resolution": "1080p",
         "bit_depth": 10,
         "video_codec": "HEVC",
-        "group": "DKB"
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
       },
       "episode": 24
     },
@@ -105,6 +170,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Kuroneko to Majo no Kyoushitsu - S01E24 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:591bd369336bea24a75b8889fd3258ee6e2dd072&dn=%5BDKB%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%20S01E24%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMult",
+      "infohash": "591bd369336bea24a75b8889fd3258ee6e2dd072",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Sep 2026 18:28:53 -0000",
+      "page_url": "https://nyaa.si/download/2164264.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
       },
       "episode": 24
     },
@@ -147,6 +231,66 @@
       "episode": 24
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 黑猫与魔女的教室 / 黒猫と魔女の教室 / Kuroneko to Majo no Kyoushitsu S01E24 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8661822c8c2afd5fe2623e9c18f58777b3f16d33&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1288490188,
+      "pub": "2026/09/20 23:05",
+      "page_url": "https://mikanani.me/Home/Episode/8661822c8c2afd5fe2623e9c18f58777b3f16d33",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 黑猫与魔女的教室 / 黒猫と魔女の教室 / Kuroneko to Majo no Kyoushitsu S01E24 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8661822c8c2afd5fe2623e9c18f58777b3f16d33",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1288489984,
+      "pub": "2026-09-20T15:05:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/8661822c8c2afd5fe2623e9c18f58777b3f16d33",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 黑猫与魔女的教室 / 黒猫と魔女の教室 / Kuroneko to Majo no Kyoushitsu S01E24 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8661822c8c2afd5fe2623e9c18f58777b3f16d33&dn=%5BNix-Raws%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1246507910&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1246507910,
+      "pub": "1789916711173",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 24
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Kuroneko to Majo no Kyoushitsu - 24 [1080p CR WEBRip HEVC AAC][MultiSub][4637E414]",
@@ -162,6 +306,63 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Kuroneko to Majo no Kyoushitsu / 黑貓與魔女的教室 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:bfc08773d57307297a592324868e64e60373ac28&dn=%5BANi%5D%20%E9%BB%91%E8%B2%93%E8%88%87%E9%AD%94%E5%A5%B3%E7%9A%84%E6%95%99%E5%AE%A4%20-%2024%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=486869313&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 486869313,
+      "pub": "1789916459519",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kuroneko to Majo no Kyoushitsu /  黑猫与魔女的教室 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:bfc08773d57307297a592324868e64e60373ac28&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 486853836,
+      "pub": "2026/09/20 23:00",
+      "page_url": "https://mikanani.me/Home/Episode/bfc08773d57307297a592324868e64e60373ac28",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Kuroneko to Majo no Kyoushitsu / 黑貓與魔女的教室 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:X7AIO46VOMDSS6SZEMSINDTE4YBXHLBI",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 486853632,
+      "pub": "2026-09-20T15:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727465_ANi_Kuroneko_to_Majo_no_Kyoushitsu_-_24_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 24
     },
@@ -200,25 +401,6 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
-      },
-      "episode": 24
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] The Classroom of a Black Cat and a Witch S01E24 1080p CR WEB-DL AAC2.0 H.264 (Kuroneko to Majo no Kyoushitsu, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:f802bd4d2c95ec4f48b233303d582f17f1ec45eb&dn=%5BToonsHub%5D%20The%20Classroom%20of%20a%20Black%20Cat%20and%20a%20Witch%20S01E24%201080p%20CR%20WEB-DL%20AAC2.",
-      "infohash": "f802bd4d2c95ec4f48b233303d582f17f1ec45eb",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 20 Sep 2026 15:17:52 -0000",
-      "page_url": "https://nyaa.si/download/2164147.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
       },
       "episode": 24
     },
@@ -273,6 +455,187 @@
       "quality": {
         "resolution": "1080p",
         "group": "SubsPlease"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Classroom of a Black Cat and a Witch S01E24 1080p CR WEB-DL AAC2.0 H.264 (Kuroneko to Majo no Kyoushitsu, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f802bd4d2c95ec4f48b233303d582f17f1ec45eb&dn=%5BToonsHub%5D%20The%20Classroom%20of%20a%20Black%20Cat%20and%20a%20Witch%20S01E24%201080p%20CR%20WEB-DL%20AAC2.",
+      "infohash": "f802bd4d2c95ec4f48b233303d582f17f1ec45eb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Sep 2026 15:17:52 -0000",
+      "page_url": "https://nyaa.si/download/2164147.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑貓與魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0a3c10f6f3e6fc700eb4a6773a1127e7cc4cc43a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1342177280,
+      "pub": "2026-09-20T15:02:21.875Z",
+      "page_url": "https://bangumi.moe/torrent/6aaff57d9605d5c690581818",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0a3c10f6f3e6fc700eb4a6773a1127e7cc4cc43a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1288490188,
+      "pub": "2026/09/20 23:02",
+      "page_url": "https://mikanani.me/Home/Episode/0a3c10f6f3e6fc700eb4a6773a1127e7cc4cc43a",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑貓與魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0a3c10f6f3e6fc700eb4a6773a1127e7cc4cc43a&dn=%5BDynamis+One%5D+Kuroneko+to+Majo+no+Kyoushitsu+-+24+%28CR+1920x1080+AVC+AAC+MKV%29+%5B40B70D22%5D.mkv&xl=1246457172&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1246457172,
+      "pub": "1789916543502",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑貓與魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:85d9a87a472a710a491a0328fb95ce6a5b07bb47",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781534208,
+      "pub": "2026-09-24T18:31:02.166Z",
+      "page_url": "https://bangumi.moe/torrent/6ab56c669605d5c690f25c78",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑貓與魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:85d9a87a472a710a491a0328fb95ce6a5b07bb47&dn=%5BDynamis+One%5D+Kuroneko+to+Majo+no+Kyoushitsu+-+24+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B5D13C501%5D.mkv&xl=745333476&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745333476,
+      "pub": "1790274664613",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:85d9a87a472a710a491a0328fb95ce6a5b07bb47&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745327820,
+      "pub": "2026/09/25 02:31",
+      "page_url": "https://mikanani.me/Home/Episode/85d9a87a472a710a491a0328fb95ce6a5b07bb47",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑貓與魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2ea2eaa565c8e41614d12b8ba67d537ab58a58f8",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 510488576,
+      "pub": "2026-09-20T15:01:04.608Z",
+      "page_url": "https://bangumi.moe/torrent/6aaff5309605d5c690580c89",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2ea2eaa565c8e41614d12b8ba67d537ab58a58f8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 486853836,
+      "pub": "2026/09/20 23:01",
+      "page_url": "https://mikanani.me/Home/Episode/2ea2eaa565c8e41614d12b8ba67d537ab58a58f8",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黑貓與魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2ea2eaa565c8e41614d12b8ba67d537ab58a58f8&dn=%5BDynamis+One%5D+%E9%BB%91%E8%B2%93%E8%88%87%E9%AD%94%E5%A5%B3%E7%9A%84%E6%95%99%E5%AE%A4+-+24+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BEC54105B%5D.mp4&xl=486837167&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 486837167,
+      "pub": "1789916465473",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 24
     },
@@ -345,147 +708,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 24
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:7c21698ed2563d5d850b79c33597499337761e50&dn=%5BLoliHouse%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2024%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=553275265&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 553275265,
-      "pub": "1789933010805",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 24
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:7c21698ed2563d5d850b79c33597499337761e50&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 553228697,
-      "pub": "2026/09/21 03:36",
-      "page_url": "https://mikanani.me/Home/Episode/7c21698ed2563d5d850b79c33597499337761e50",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 24
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:PQQWTDWSKY6V3BILPHBTLF2JSM3XMHSQ",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 553228288,
-      "pub": "2026-09-20T19:36:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/727481_LoliHouse_Kuroneko_to_Majo_no_Kyoushitsu_-_24_WebRip_1080p_HEVC-10bit_AAC_END.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 24
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:7c21698ed2563d5d850b79c33597499337761e50&dn=%5BLoliHouse%5D%20%E9%BB%91%E7%8C%AB%E4%B8%8E%E9%AD%94%E5%A5%B3%E7%9A%84%E6%95%99%E5%AE%A4%20/%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2024%20%5BWebRip%201080p%20HEVC-10",
-      "infohash": "7c21698ed2563d5d850b79c33597499337761e50",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 20 Sep 2026 19:36:15 -0000",
-      "page_url": "https://nyaa.si/download/2164294.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 24
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 黑猫与魔女的教室 / 黒猫と魔女の教室 / Kuroneko to Majo no Kyoushitsu S01E24 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:8661822c8c2afd5fe2623e9c18f58777b3f16d33&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1288490188,
-      "pub": "2026/09/20 23:05",
-      "page_url": "https://mikanani.me/Home/Episode/8661822c8c2afd5fe2623e9c18f58777b3f16d33",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 24
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Kuroneko to Majo no Kyoushitsu / 黑貓與魔女的教室 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:bfc08773d57307297a592324868e64e60373ac28&dn=%5BANi%5D%20%E9%BB%91%E8%B2%93%E8%88%87%E9%AD%94%E5%A5%B3%E7%9A%84%E6%95%99%E5%AE%A4%20-%2024%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=486869313&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 486869313,
-      "pub": "1789916459519",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 24
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 黑貓與魔女的教室 / Kuroneko to Majo no Kyoushitsu - 24 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:0a3c10f6f3e6fc700eb4a6773a1127e7cc4cc43a",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1342177280,
-      "pub": "2026-09-20T15:02:21.875Z",
-      "page_url": "https://bangumi.moe/torrent/6aaff57d9605d5c690581818",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
       },
       "episode": 24
     },

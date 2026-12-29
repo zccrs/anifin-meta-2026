@@ -10,6 +10,39 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第1话【Dark Machine The Animation】4K高清完整纯享版",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Rnpk6MESj",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "platform": "bilibili",
+        "up": "星寻动漫",
+        "play": 52,
+        "duration_ms": 1708000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Rnpk6MESj",
+        "title": "第1话【Dark Machine The Animation】4K高清完整纯享版",
+        "long_title": "",
+        "duration_ms": 1708000,
+        "author": "星寻动漫",
+        "play": 52
+      }
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -18,6 +51,27 @@
       "torrent_url": "https://mikanime.tv/Download/20261019/6504e4f683731f2623b185a7c5575c16aa7ac420.torrent",
       "size": 890975040,
       "pub": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6504e4f683731f2623b185a7c5575c16aa7ac420&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 890975027,
+      "pub": "2026/10/19 12:00",
+      "page_url": "https://mikanani.me/Home/Episode/6504e4f683731f2623b185a7c5575c16aa7ac420",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -112,6 +166,46 @@
       "episode": 1
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6504e4f683731f2623b185a7c5575c16aa7ac420&dn=%5BLoliHouse%5D%20%E6%9A%97%E6%9C%BA%20DARK%20MACHINE%20/%20DARK%20MACHINE%20THE%20ANIMATION%20-%2001%20%5BWebRip%201080p%20HEVC",
+      "infohash": "6504e4f683731f2623b185a7c5575c16aa7ac420",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 19 Oct 2026 04:00:18 -0000",
+      "page_url": "https://nyaa.si/download/2176067.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  暗机 DARK MACHINE - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:24a66bfc5ce1a07247d2e181788f3ddd1c723ec7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 649487974,
+      "pub": "2026/10/14 02:16",
+      "page_url": "https://mikanani.me/Home/Episode/24a66bfc5ce1a07247d2e181788f3ddd1c723ec7",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[ANi] 闇機 DARK MACHINE - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -184,100 +278,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6504e4f683731f2623b185a7c5575c16aa7ac420&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 890975027,
-      "pub": "2026/10/19 12:00",
-      "page_url": "https://mikanani.me/Home/Episode/6504e4f683731f2623b185a7c5575c16aa7ac420",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 1
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6504e4f683731f2623b185a7c5575c16aa7ac420&dn=%5BLoliHouse%5D%20%E6%9A%97%E6%9C%BA%20DARK%20MACHINE%20/%20DARK%20MACHINE%20THE%20ANIMATION%20-%2001%20%5BWebRip%201080p%20HEVC",
-      "infohash": "6504e4f683731f2623b185a7c5575c16aa7ac420",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 19 Oct 2026 04:00:18 -0000",
-      "page_url": "https://nyaa.si/download/2176067.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 1
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  暗机 DARK MACHINE - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:24a66bfc5ce1a07247d2e181788f3ddd1c723ec7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 649487974,
-      "pub": "2026/10/14 02:16",
-      "page_url": "https://mikanani.me/Home/Episode/24a66bfc5ce1a07247d2e181788f3ddd1c723ec7",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 1
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "第1话【Dark Machine The Animation】4K高清完整纯享版",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1Rnpk6MESj",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "platform": "bilibili",
-        "up": "星寻动漫",
-        "play": 52,
-        "duration_ms": 1708000
-      },
-      "episode": 1,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 1,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1Rnpk6MESj",
-        "title": "第1话【Dark Machine The Animation】4K高清完整纯享版",
-        "long_title": "",
-        "duration_ms": 1708000,
-        "author": "星寻动漫",
-        "play": 52
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

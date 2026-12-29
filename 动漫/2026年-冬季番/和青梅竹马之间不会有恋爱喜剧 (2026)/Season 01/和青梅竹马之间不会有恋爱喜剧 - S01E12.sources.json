@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹馬的戀愛喜劇無法成立 / 幼馴染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:387d4010bf70272d1ea36a1bbee7948a9bdc3a85&dn=%5BLoliHouse%5D%20Osananajimi%20to%20wa%20Love%20Comedy%20ni%20Naranai%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=475337543&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 475337543,
+      "pub": "1784226054386",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹馬的戀愛喜劇無法成立 / 幼馴染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -33,11 +54,53 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹马的恋爱喜剧无法成立 / 幼驯染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:387d4010bf70272d1ea36a1bbee7948a9bdc3a85&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 475319500,
+      "pub": "2026/03/24 16:09",
+      "page_url": "https://mikanani.me/Home/Episode/387d4010bf70272d1ea36a1bbee7948a9bdc3a85",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹马的恋爱喜剧无法成立 / 幼驯染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
       "magnet": "",
       "infohash": "",
       "torrent_url": "https://mikanime.tv/Download/20260324/387d4010bf70272d1ea36a1bbee7948a9bdc3a85.torrent",
       "size": 475319488,
       "pub": "2026-03-24T16:09:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹馬的戀愛喜劇無法成立 / 幼馴染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:HB6UAEF7OATS2HVDNIN35Z4URKN5YOUF",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 475319296,
+      "pub": "2026-03-24T08:09:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715560_LoliHouse_osalove_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -91,69 +154,6 @@
       "episode": 12
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹馬的戀愛喜劇無法成立 / 幼馴染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:387d4010bf70272d1ea36a1bbee7948a9bdc3a85&dn=%5BLoliHouse%5D%20Osananajimi%20to%20wa%20Love%20Comedy%20ni%20Naranai%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=475337543&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 475337543,
-      "pub": "1784226054386",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹马的恋爱喜剧无法成立 / 幼驯染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:387d4010bf70272d1ea36a1bbee7948a9bdc3a85&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 475319500,
-      "pub": "2026/03/24 16:09",
-      "page_url": "https://mikanani.me/Home/Episode/387d4010bf70272d1ea36a1bbee7948a9bdc3a85",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹馬的戀愛喜劇無法成立 / 幼馴染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:HB6UAEF7OATS2HVDNIN35Z4URKN5YOUF",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 475319296,
-      "pub": "2026-03-24T08:09:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/715560_LoliHouse_osalove_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[LoliHouse] 和青梅竹马之间不会有恋爱喜剧 / 青梅竹馬的戀愛喜劇無法成立 / 幼馴染とはラブコメにならない / osalove - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -171,6 +171,25 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 青梅竹馬的戀愛喜劇無法成立 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:Y2H3JK55S7BWX2LAJDCK7TOUIFYQHADJ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 414187520,
+      "pub": "2026-03-23T15:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715539_ANi_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 12
     },
@@ -203,6 +222,96 @@
       "size": 930253824,
       "pub": "2026-03-23T15:47:26.535Z",
       "page_url": "https://bangumi.moe/torrent/69c1608e84f11a93b5e9a331",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 青梅竹马的恋爱喜剧无法成立 / Osananajimi to wa Love Comedy ni Naranai - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6b00b218255f697c9c05444659eba7f2dbbef180&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 887200153,
+      "pub": "2026/03/23 23:47",
+      "page_url": "https://mikanani.me/Home/Episode/6b00b218255f697c9c05444659eba7f2dbbef180",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 青梅竹馬的戀愛喜劇無法成立 / Osananajimi to wa Love Comedy ni Naranai - 12 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7d0bc5829bfd4e6c67d012c1369b5718cf7baed4",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 788129792,
+      "pub": "2026-03-27T16:00:38.005Z",
+      "page_url": "https://bangumi.moe/torrent/69c6a9a684f11a93b549a0ac",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 青梅竹马的恋爱喜剧无法成立 / Osananajimi to wa Love Comedy ni Naranai - 12 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7d0bc5829bfd4e6c67d012c1369b5718cf7baed4&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 751619276,
+      "pub": "2026/03/28 00:00",
+      "page_url": "https://mikanani.me/Home/Episode/7d0bc5829bfd4e6c67d012c1369b5718cf7baed4",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 青梅竹馬的戀愛喜劇無法成立 / Osananajimi to wa Love Comedy ni Naranai - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:3ef59e60dd91113c90b5222b9e4d58d0f2724bc7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 434088960,
+      "pub": "2026-03-23T15:31:01.412Z",
+      "page_url": "https://bangumi.moe/torrent/69c15cb584f11a93b5e95940",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 青梅竹马的恋爱喜剧无法成立 / Osananajimi to wa Love Comedy ni Naranai - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:3ef59e60dd91113c90b5222b9e4d58d0f2724bc7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 413977804,
+      "pub": "2026/03/23 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/3ef59e60dd91113c90b5222b9e4d58d0f2724bc7",
       "score": 500,
       "quality": {
         "resolution": "1080p",

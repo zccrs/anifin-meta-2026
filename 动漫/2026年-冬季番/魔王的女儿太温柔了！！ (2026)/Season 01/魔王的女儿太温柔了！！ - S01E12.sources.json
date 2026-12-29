@@ -10,6 +10,46 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 12 [WebRip 1080p HEVC-10bit AAC][无字幕]",
+      "magnet": "magnet:?xt=urn:btih:e18871d19583eff3e3361450e28765192afb9663&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 421695324,
+      "pub": "2026/03/18 14:03",
+      "page_url": "https://mikanani.me/Home/Episode/e18871d19583eff3e3361450e28765192afb9663",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 12 [WebRip 1080p HEVC-10bit AAC][无字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:e18871d19583eff3e3361450e28765192afb9663&dn=%5BLoliHouse%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru!!%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D.mkv&xl=402162085&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 402162085,
+      "pub": "1784226214115",
+      "page_url": "",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 12 [WebRip 1080p HEVC-10bit AAC][无字幕][END]",
@@ -51,6 +91,26 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 12 [WebRip 1080p HEVC-10bit AAC][无字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:e18871d19583eff3e3361450e28765192afb9663&dn=%5BLoliHouse%5D%20%E9%AD%94%E7%8E%8B%E7%9A%84%E5%A5%B3%E5%84%BF%E5%A4%AA%E6%B8%A9%E6%9F%94%E4%BA%86%21%21%20/%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%5BWebRip%201080p%20",
+      "infohash": "e18871d19583eff3e3361450e28765192afb9663",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 18 Mar 2026 06:03:22 -0000",
+      "page_url": "https://nyaa.si/download/2087415.torrent",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[ASW] Maou no Musume wa Yasashi Sugiru!! - 12 [1080p HEVC x265 10Bit][AAC]",
       "magnet": "magnet:?xt=urn:btih:2680ae57855a90dbee3475dd62f3d62977edb0ca&dn=%5BASW%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
       "infohash": "2680ae57855a90dbee3475dd62f3d62977edb0ca",
@@ -68,6 +128,24 @@
       "episode": 12
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:b78ec161095a75ca43772e98732d5da40af02b33&dn=%5BSakurato%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru!!%20%5B12%5D%5BHEVC-10bit%201080P%20AAC%5D%5BCHS%26CHT%5D.mkv&xl=268645351&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=udp%3A%2F%2Ftracker.anm.li%3A16969%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=udp%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 268645351,
+      "pub": "1784258634578",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][简繁内封]",
@@ -76,6 +154,24 @@
       "torrent_url": "https://mikanime.tv/Download/20260322/b78ec161095a75ca43772e98732d5da40af02b33.torrent",
       "size": 268645184,
       "pub": "2026-03-22T01:54:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:b78ec161095a75ca43772e98732d5da40af02b33&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 268645171,
+      "pub": "2026/03/22 01:54",
+      "page_url": "https://mikanani.me/Home/Episode/b78ec161095a75ca43772e98732d5da40af02b33",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -120,15 +216,87 @@
       "episode": 12
     },
     {
-      "source": "dmhy",
+      "source": "nyaa",
       "season": 1,
-      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][繁体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:3PLN3GKFPJVD24R4FLP6PIP2Y6NDQG5G&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:b78ec161095a75ca43772e98732d5da40af02b33&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E9%AD%94%E7%8E%8B%E7%9A%84%E5%A5%B3%E5%84%BF%E5%A4%AA%E6%B8%A9%E6%9F%94%E4%BA%86%EF%BC%81%EF%BC%81%20/%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20%5B12%5D%5B1080P%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%5D",
+      "infohash": "b78ec161095a75ca43772e98732d5da40af02b33",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Mar 2026 17:54:53 -0000",
+      "page_url": "https://nyaa.si/download/2088848.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:5e645a6d4126b8bb3ee9f5c4a4fe5699eddedbd2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 22 Mar 2026 01:54:48 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/715386_Maou_no_Musume_wa_Yasashi_Sugiru%21%21_12_1080P.html",
+      "size": 416169328,
+      "pub": "2026/03/22 01:54",
+      "page_url": "https://mikanani.me/Home/Episode/5e645a6d4126b8bb3ee9f5c4a4fe5699eddedbd2",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:dbd6dd99457a6a3d723c2adfe7a1fac79a381ba6&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 396886016,
+      "pub": "2026/03/22 01:54",
+      "page_url": "https://mikanani.me/Home/Episode/dbd6dd99457a6a3d723c2adfe7a1fac79a381ba6",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:5e645a6d4126b8bb3ee9f5c4a4fe5699eddedbd2&dn=%5BSakurato%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru!!%20%5B12%5D%5BAVC-8bit%201080P%20AAC%5D%5BCHS%5D.mp4&xl=396885848&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=udp%3A%2F%2Ftracker.anm.li%3A16969%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=udp%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 396885848,
+      "pub": "1784258641527",
+      "page_url": "",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:dbd6dd99457a6a3d723c2adfe7a1fac79a381ba6&dn=%5BSakurato%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru!!%20%5B12%5D%5BAVC-8bit%201080P%20AAC%5D%5BCHT%5D.mp4&xl=396873298&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=udp%3A%2F%2Ftracker.anm.li%3A16969%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=udp%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 396873298,
+      "pub": "1784258638020",
+      "page_url": "",
       "score": 620,
       "quality": {
         "resolution": "1080p",
@@ -156,163 +324,52 @@
       "episode": 12
     },
     {
-      "source": "nyaa",
+      "source": "dmhy",
       "season": 1,
-      "release_title": "[ToonsHub] The Demon Kings Daughter is Too Kind S01E12 1080p CR WEB-DL AAC2.0 H.264 (Maou no Musume wa Yasashi Sugiru!!, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:3df30960ebd070ae758c8855a757e9a7709265b4&dn=%5BToonsHub%5D%20The%20Demon%20Kings%20Daughter%20is%20Too%20Kind%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.",
-      "infohash": "3df30960ebd070ae758c8855a757e9a7709265b4",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 17 Mar 2026 13:30:04 -0000",
-      "page_url": "https://nyaa.si/download/2087170.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "The Demon Kings Daughter is Too Kind S01E12 1080p CR WEB-DL AAC2.0 H 264-VARYG (Maou no Musume wa Yasashi Sugiru!!, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:3f2fe4f76817bb30a777cc1cbda479af230ad945&dn=The%20Demon%20Kings%20Daughter%20is%20Too%20Kind%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28",
-      "infohash": "3f2fe4f76817bb30a777cc1cbda479af230ad945",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 17 Mar 2026 13:06:27 -0000",
-      "page_url": "https://nyaa.si/download/2087162.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[SubsPlease] Maou no Musume wa Yasashi Sugiru!! - 12 (1080p) [971EB257].mkv",
-      "magnet": "magnet:?xt=urn:btih:ebf853f1084f2c986b9cb09e54c8a1e68744322e&dn=%5BSubsPlease%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%281080p%29%20%5B971EB257%5D.mkv",
-      "infohash": "ebf853f1084f2c986b9cb09e54c8a1e68744322e",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 17 Mar 2026 13:02:21 -0000",
-      "page_url": "https://nyaa.si/download/2087158.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "group": "SubsPlease"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[SubsPlease] Maou no Musume wa Yasashi Sugiru!! - 12 (720p) [F0812114].mkv",
-      "magnet": "magnet:?xt=urn:btih:c263414a4734430a7b450a9860f891f91164ff4b&dn=%5BSubsPlease%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%28720p%29%20%5BF0812114%5D.mkv",
-      "infohash": "c263414a4734430a7b450a9860f891f91164ff4b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 17 Mar 2026 13:01:46 -0000",
-      "page_url": "https://nyaa.si/download/2087155.torrent",
-      "score": 200,
-      "quality": {
-        "resolution": "720p",
-        "group": "SubsPlease"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[SubsPlease] Maou no Musume wa Yasashi Sugiru!! - 12 (480p) [BE0CE8D9].mkv",
-      "magnet": "magnet:?xt=urn:btih:465c54bc0bbb7ff3030b0862cd160ff2f8961f44&dn=%5BSubsPlease%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%28480p%29%20%5BBE0CE8D9%5D.mkv",
-      "infohash": "465c54bc0bbb7ff3030b0862cd160ff2f8961f44",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 17 Mar 2026 13:01:20 -0000",
-      "page_url": "https://nyaa.si/download/2087152.torrent",
-      "score": 80,
-      "quality": {
-        "resolution": "480p",
-        "group": "SubsPlease"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 12 [WebRip 1080p HEVC-10bit AAC][无字幕]",
-      "magnet": "magnet:?xt=urn:btih:e18871d19583eff3e3361450e28765192afb9663&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:3PLN3GKFPJVD24R4FLP6PIP2Y6NDQG5G&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 421695324,
-      "pub": "2026/03/18 14:03",
-      "page_url": "https://mikanani.me/Home/Episode/e18871d19583eff3e3361450e28765192afb9663",
-      "score": 785,
+      "size": 1,
+      "pub": "Sun, 22 Mar 2026 01:54:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715386_Maou_no_Musume_wa_Yasashi_Sugiru%21%21_12_1080P.html",
+      "score": 620,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 12 [WebRip 1080p HEVC-10bit AAC][无字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:e18871d19583eff3e3361450e28765192afb9663&dn=%5BLoliHouse%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru!!%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D.mkv&xl=402162085&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 402162085,
-      "pub": "1784226214115",
-      "page_url": "",
-      "score": 785,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "LoliHouse"
+        "subtitles": "中文",
+        "group": "桜都字幕组"
       },
       "episode": 12
     },
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 12 [WebRip 1080p HEVC-10bit AAC][无字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:e18871d19583eff3e3361450e28765192afb9663&dn=%5BLoliHouse%5D%20%E9%AD%94%E7%8E%8B%E7%9A%84%E5%A5%B3%E5%84%BF%E5%A4%AA%E6%B8%A9%E6%9F%94%E4%BA%86%21%21%20/%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%5BWebRip%201080p%20",
-      "infohash": "e18871d19583eff3e3361450e28765192afb9663",
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:5e645a6d4126b8bb3ee9f5c4a4fe5699eddedbd2&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E9%AD%94%E7%8E%8B%E7%9A%84%E5%A5%B3%E5%84%BF%E5%A4%AA%E6%B8%A9%E6%9F%94%E4%BA%86%EF%BC%81%EF%BC%81%20/%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20%5B12%5D%5B1080P%5D%5B%E7%AE%80%E4%BD%93%E5%86%85%E5%B5%8C%5D",
+      "infohash": "5e645a6d4126b8bb3ee9f5c4a4fe5699eddedbd2",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 18 Mar 2026 06:03:22 -0000",
-      "page_url": "https://nyaa.si/download/2087415.torrent",
-      "score": 785,
+      "pub": "Sat, 21 Mar 2026 17:54:45 -0000",
+      "page_url": "https://nyaa.si/download/2088846.torrent",
+      "score": 620,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "LoliHouse"
+        "subtitles": "中文",
+        "group": "桜都字幕组"
       },
       "episode": 12
     },
     {
-      "source": "anibt",
+      "source": "nyaa",
       "season": 1,
-      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:b78ec161095a75ca43772e98732d5da40af02b33&dn=%5BSakurato%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru!!%20%5B12%5D%5BHEVC-10bit%201080P%20AAC%5D%5BCHS%26CHT%5D.mkv&xl=268645351&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=udp%3A%2F%2Ftracker.anm.li%3A16969%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=udp%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [12][1080P][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:dbd6dd99457a6a3d723c2adfe7a1fac79a381ba6&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E9%AD%94%E7%8E%8B%E7%9A%84%E5%A5%B3%E5%84%BF%E5%A4%AA%E6%B8%A9%E6%9F%94%E4%BA%86%EF%BC%81%EF%BC%81%20/%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20%5B12%5D%5B1080P%5D%5B%E7%B9%81%E4%BD%93%E5%86%85%E5%B5%8C%5D",
+      "infohash": "dbd6dd99457a6a3d723c2adfe7a1fac79a381ba6",
       "torrent_url": "",
-      "size": 268645351,
-      "pub": "1784258634578",
-      "page_url": "",
-      "score": 640,
+      "size": 0,
+      "pub": "Sat, 21 Mar 2026 17:54:49 -0000",
+      "page_url": "https://nyaa.si/download/2088847.torrent",
+      "score": 620,
       "quality": {
         "resolution": "1080p",
         "subtitles": "中文",
@@ -359,6 +416,59 @@
       "episode": 12
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Demon Kings Daughter is Too Kind S01E12 1080p CR WEB-DL AAC2.0 H 264-VARYG (Maou no Musume wa Yasashi Sugiru!!, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3f2fe4f76817bb30a777cc1cbda479af230ad945&dn=The%20Demon%20Kings%20Daughter%20is%20Too%20Kind%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28",
+      "infohash": "3f2fe4f76817bb30a777cc1cbda479af230ad945",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 17 Mar 2026 13:06:27 -0000",
+      "page_url": "https://nyaa.si/download/2087162.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Maou no Musume wa Yasashi Sugiru!! - 12 (1080p) [971EB257].mkv",
+      "magnet": "magnet:?xt=urn:btih:ebf853f1084f2c986b9cb09e54c8a1e68744322e&dn=%5BSubsPlease%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%281080p%29%20%5B971EB257%5D.mkv",
+      "infohash": "ebf853f1084f2c986b9cb09e54c8a1e68744322e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 17 Mar 2026 13:02:21 -0000",
+      "page_url": "https://nyaa.si/download/2087158.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Demon Kings Daughter is Too Kind S01E12 1080p CR WEB-DL AAC2.0 H.264 (Maou no Musume wa Yasashi Sugiru!!, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3df30960ebd070ae758c8855a757e9a7709265b4&dn=%5BToonsHub%5D%20The%20Demon%20Kings%20Daughter%20is%20Too%20Kind%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.",
+      "infohash": "3df30960ebd070ae758c8855a757e9a7709265b4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 17 Mar 2026 13:30:04 -0000",
+      "page_url": "https://nyaa.si/download/2087170.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashisugiru!! - 12 (ABEMA 1920x1080 AVC AAC MP4)",
@@ -373,6 +483,76 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashisugiru!! - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:dae67413f6ecd16d0a5437b09c2743501730b456&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 734003200,
+      "pub": "2026/03/17 21:01",
+      "page_url": "https://mikanani.me/Home/Episode/dae67413f6ecd16d0a5437b09c2743501730b456",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashisugiru!! - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:547962fbc1541492ee9bfef7d18681834478bce4&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 342779494,
+      "pub": "2026/03/24 21:00",
+      "page_url": "https://mikanani.me/Home/Episode/547962fbc1541492ee9bfef7d18681834478bce4",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Maou no Musume wa Yasashi Sugiru!! - 12 (720p) [F0812114].mkv",
+      "magnet": "magnet:?xt=urn:btih:c263414a4734430a7b450a9860f891f91164ff4b&dn=%5BSubsPlease%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%28720p%29%20%5BF0812114%5D.mkv",
+      "infohash": "c263414a4734430a7b450a9860f891f91164ff4b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 17 Mar 2026 13:01:46 -0000",
+      "page_url": "https://nyaa.si/download/2087155.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Maou no Musume wa Yasashi Sugiru!! - 12 (480p) [BE0CE8D9].mkv",
+      "magnet": "magnet:?xt=urn:btih:465c54bc0bbb7ff3030b0862cd160ff2f8961f44&dn=%5BSubsPlease%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2012%20%28480p%29%20%5BBE0CE8D9%5D.mkv",
+      "infohash": "465c54bc0bbb7ff3030b0862cd160ff2f8961f44",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 17 Mar 2026 13:01:20 -0000",
+      "page_url": "https://nyaa.si/download/2087152.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
       },
       "episode": 12
     },

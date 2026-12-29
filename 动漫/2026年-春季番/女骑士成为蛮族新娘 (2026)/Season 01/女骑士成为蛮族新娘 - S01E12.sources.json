@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 女骑士成为蛮族新娘 / Himekishi wa Barbaroi no Yome - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:cd8dbbf22b3e71a18718c4f1b7d72954c7ad1bb7&dn=%5BLoliHouse%5D%20Himekishi%20wa%20Barbaroi%20no%20Yome%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20ASSx2%5D.mkv&xl=480710344&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 480710344,
+      "pub": "1784223138808",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[LoliHouse] 女骑士成为蛮族新娘 / Himekishi wa Barbaroi no Yome - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -38,6 +59,27 @@
       "torrent_url": "https://mikanime.tv/Download/20260627/cd8dbbf22b3e71a18718c4f1b7d72954c7ad1bb7.torrent",
       "size": 480667232,
       "pub": "2026-06-27T16:49:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 女骑士成为蛮族新娘 / Himekishi wa Barbaroi no Yome - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:ZWG3X4RLHZY2DBYYYTY3PVZJKTD22G5X",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 480666624,
+      "pub": "2026-06-27T08:49:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/721633_LoliHouse_Himekishi_wa_Barbaroi_no_Yome_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -93,173 +135,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Yameii] The Warrior Princess and the Barbaric King - S01E12 [English Dub] [CR WEB-DL 1080p H264 AAC] [63113509] (Hime Kishi wa Barbaroi no Yome)",
-      "magnet": "magnet:?xt=urn:btih:3a258684d298a8f4cc04c9bd40862ef6ff43b366&dn=%5BYameii%5D%20The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20W",
-      "infohash": "3a258684d298a8f4cc04c9bd40862ef6ff43b366",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 09 Jul 2026 12:34:29 -0000",
-      "page_url": "https://nyaa.si/download/2130124.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Yameii"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] The Warrior Princess and the Barbaric King S01E12 1080p CR WEB-DL DUAL AAC2.0 H.264 (Hime Kishi wa Barbaroi no Yome, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:5e750f4ca7ce9a5e26a4190c075421da028df121&dn=%5BToonsHub%5D%20The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20S01E12%201080p%20CR%20WEB-DL%20DUA",
-      "infohash": "5e750f4ca7ce9a5e26a4190c075421da028df121",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 09 Jul 2026 12:32:57 -0000",
-      "page_url": "https://nyaa.si/download/2130122.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "The Warrior Princess and the Barbaric King S01E12 The Crimson Warrior of Glory 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Hime Kishi wa Barbaroi no Yome, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:a8d883c48c29d2bbf57e674b79370881be592a2d&dn=The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20S01E12%20The%20Crimson%20Warrior%20of%20Glory%201",
-      "infohash": "a8d883c48c29d2bbf57e674b79370881be592a2d",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 09 Jul 2026 12:32:05 -0000",
-      "page_url": "https://nyaa.si/download/2130117.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "The Warrior Princess and the Barbaric King S01E12 The Crimson Warrior of Glory 1080p CR WEB-DL AAC2.0 H 264-VARYG (Hime Kishi wa Barbaroi no Yome, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:c0c3ac538827deb40dc6f02e4e701cd4289e2fcf&dn=The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20S01E12%20The%20Crimson%20Warrior%20of%20Glory%201",
-      "infohash": "c0c3ac538827deb40dc6f02e4e701cd4289e2fcf",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 25 Jun 2026 12:33:19 -0000",
-      "page_url": "https://nyaa.si/download/2125272.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] The Warrior Princess and the Barbaric King S01E12 1080p CR WEB-DL AAC2.0 H.264 (Hime Kishi wa Barbaroi no Yome, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:9a90e41c2bb037ab0a9d1a08489fead35d29f26a&dn=%5BToonsHub%5D%20The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20S01E12%201080p%20CR%20WEB-DL%20AAC",
-      "infohash": "9a90e41c2bb037ab0a9d1a08489fead35d29f26a",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 25 Jun 2026 12:32:23 -0000",
-      "page_url": "https://nyaa.si/download/2125270.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Ironclad] Hime Kishi wa Barbaroi no Yome - S01E12 [WEB.1080p.AV1] | The Warrior Princess and the Barbaric King (Multi-Subs) (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:d6c23d3561b356defd5f9cab95e88bfec4c43b27&dn=%5BIronclad%5D%20Hime%20Kishi%20wa%20Barbaroi%20no%20Yome%20-%20S01E12%20%5BWEB.1080p.AV1%5D%20%7C%20The%20Warrior",
-      "infohash": "d6c23d3561b356defd5f9cab95e88bfec4c43b27",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 26 Jun 2026 00:29:27 -0000",
-      "page_url": "https://nyaa.si/download/2125452.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Ironclad"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Yameii] The Warrior Princess and the Barbaric King - S01E12 [English Dub] [CR WEB-DL 720p H264 AAC] [9FF2061F] (Hime Kishi wa Barbaroi no Yome)",
-      "magnet": "magnet:?xt=urn:btih:49eea48fe3cecdeb8870838c0c9e09e634d10170&dn=%5BYameii%5D%20The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20W",
-      "infohash": "49eea48fe3cecdeb8870838c0c9e09e634d10170",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 09 Jul 2026 12:33:48 -0000",
-      "page_url": "https://nyaa.si/download/2130123.torrent",
-      "score": 200,
-      "quality": {
-        "resolution": "720p",
-        "media": "WEB-DL",
-        "group": "Yameii"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 女骑士成为蛮族新娘 / Himekishi wa Barbaroi no Yome - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:cd8dbbf22b3e71a18718c4f1b7d72954c7ad1bb7&dn=%5BLoliHouse%5D%20Himekishi%20wa%20Barbaroi%20no%20Yome%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20ASSx2%5D.mkv&xl=480710344&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 480710344,
-      "pub": "1784223138808",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 女骑士成为蛮族新娘 / Himekishi wa Barbaroi no Yome - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:ZWG3X4RLHZY2DBYYYTY3PVZJKTD22G5X",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 480666624,
-      "pub": "2026-06-27T08:49:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/721633_LoliHouse_Himekishi_wa_Barbaroi_no_Yome_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "[LoliHouse] 女骑士成为蛮族新娘 / Himekishi wa Barbaroi no Yome - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
       "magnet": "magnet:?xt=urn:btih:cd8dbbf22b3e71a18718c4f1b7d72954c7ad1bb7&dn=%5BLoliHouse%5D%20%E5%A5%B3%E9%AA%91%E5%A3%AB%E6%88%90%E4%B8%BA%E8%9B%AE%E6%97%8F%E6%96%B0%E5%A8%98%20/%20Himekishi%20wa%20Barbaroi%20no%20Yome%20-%2012%20%5BWebRip%201080p%20HEVC-10",
       "infohash": "cd8dbbf22b3e71a18718c4f1b7d72954c7ad1bb7",
@@ -298,6 +173,96 @@
       "episode": 12
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Warrior Princess and the Barbaric King S01E12 The Crimson Warrior of Glory 1080p CR WEB-DL AAC2.0 H 264-VARYG (Hime Kishi wa Barbaroi no Yome, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c0c3ac538827deb40dc6f02e4e701cd4289e2fcf&dn=The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20S01E12%20The%20Crimson%20Warrior%20of%20Glory%201",
+      "infohash": "c0c3ac538827deb40dc6f02e4e701cd4289e2fcf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 25 Jun 2026 12:33:19 -0000",
+      "page_url": "https://nyaa.si/download/2125272.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Warrior Princess and the Barbaric King S01E12 The Crimson Warrior of Glory 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Hime Kishi wa Barbaroi no Yome, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a8d883c48c29d2bbf57e674b79370881be592a2d&dn=The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20S01E12%20The%20Crimson%20Warrior%20of%20Glory%201",
+      "infohash": "a8d883c48c29d2bbf57e674b79370881be592a2d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 09 Jul 2026 12:32:05 -0000",
+      "page_url": "https://nyaa.si/download/2130117.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Warrior Princess and the Barbaric King S01E12 1080p CR WEB-DL AAC2.0 H.264 (Hime Kishi wa Barbaroi no Yome, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:9a90e41c2bb037ab0a9d1a08489fead35d29f26a&dn=%5BToonsHub%5D%20The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20S01E12%201080p%20CR%20WEB-DL%20AAC",
+      "infohash": "9a90e41c2bb037ab0a9d1a08489fead35d29f26a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 25 Jun 2026 12:32:23 -0000",
+      "page_url": "https://nyaa.si/download/2125270.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Warrior Princess and the Barbaric King S01E12 1080p CR WEB-DL DUAL AAC2.0 H.264 (Hime Kishi wa Barbaroi no Yome, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5e750f4ca7ce9a5e26a4190c075421da028df121&dn=%5BToonsHub%5D%20The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20S01E12%201080p%20CR%20WEB-DL%20DUA",
+      "infohash": "5e750f4ca7ce9a5e26a4190c075421da028df121",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 09 Jul 2026 12:32:57 -0000",
+      "page_url": "https://nyaa.si/download/2130122.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] The Warrior Princess and the Barbaric King - S01E12 [English Dub] [CR WEB-DL 1080p H264 AAC] [63113509] (Hime Kishi wa Barbaroi no Yome)",
+      "magnet": "magnet:?xt=urn:btih:3a258684d298a8f4cc04c9bd40862ef6ff43b366&dn=%5BYameii%5D%20The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20W",
+      "infohash": "3a258684d298a8f4cc04c9bd40862ef6ff43b366",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 09 Jul 2026 12:34:29 -0000",
+      "page_url": "https://nyaa.si/download/2130124.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 女騎士成為蠻族新娘 / Himekishi wa Barbaroi no Yome - 12 (CR 1920x1080 AVC AAC MKV)",
@@ -312,6 +277,131 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女騎士成為蠻族新娘 / Himekishi wa Barbaroi no Yome - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:569ddac927809ef0363bfc3cb0cd9418711e40e8&dn=%5BDynamis%20One%5D%20Himekishi%20wa%20Barbaroi%20no%20Yome%20-%2012%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B9C69B245%5D.mkv&xl=896986602&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 896986602,
+      "pub": "1782390676194",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女騎士成為蠻族新娘 / Himekishi wa Barbaroi no Yome - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7c16f8638a4a9a852f37f78c63cf84bc6fd112d8",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781135872,
+      "pub": "2026-06-26T13:31:16.666Z",
+      "page_url": "https://bangumi.moe/torrent/6a3e7f24a9616b26391ee57e",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女騎士成為蠻族新娘 / Himekishi wa Barbaroi no Yome - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7c16f8638a4a9a852f37f78c63cf84bc6fd112d8&dn=%5BDynamis%20One%5D%20Himekishi%20wa%20Barbaroi%20no%20Yome%20-%2012%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B789FE768%5D.mkv&xl=744948712&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 744948712,
+      "pub": "1782480677050",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女騎士成為蠻族新娘 / Himekishi wa Barbaroi no Yome - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2ab2957664bc398680066f6ffc035e60ced6a4ca",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 476126208,
+      "pub": "2026-06-25T12:30:55.987Z",
+      "page_url": "https://bangumi.moe/torrent/6a3d1f7fa9616b26390437ab",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 女騎士成為蠻族新娘 / Himekishi wa Barbaroi no Yome - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2ab2957664bc398680066f6ffc035e60ced6a4ca&dn=%5BDynamis%20One%5D%20%E5%A5%B3%E9%A8%8E%E5%A3%AB%E6%88%90%E7%82%BA%E8%A0%BB%E6%97%8F%E6%96%B0%E5%A8%98%20-%2012%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B439EB6D8%5D.mp4&xl=454069781&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 454069781,
+      "pub": "1782390657519",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Ironclad] Hime Kishi wa Barbaroi no Yome - S01E12 [WEB.1080p.AV1] | The Warrior Princess and the Barbaric King (Multi-Subs) (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:d6c23d3561b356defd5f9cab95e88bfec4c43b27&dn=%5BIronclad%5D%20Hime%20Kishi%20wa%20Barbaroi%20no%20Yome%20-%20S01E12%20%5BWEB.1080p.AV1%5D%20%7C%20The%20Warrior",
+      "infohash": "d6c23d3561b356defd5f9cab95e88bfec4c43b27",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 26 Jun 2026 00:29:27 -0000",
+      "page_url": "https://nyaa.si/download/2125452.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Ironclad"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] The Warrior Princess and the Barbaric King - S01E12 [English Dub] [CR WEB-DL 720p H264 AAC] [9FF2061F] (Hime Kishi wa Barbaroi no Yome)",
+      "magnet": "magnet:?xt=urn:btih:49eea48fe3cecdeb8870838c0c9e09e634d10170&dn=%5BYameii%5D%20The%20Warrior%20Princess%20and%20the%20Barbaric%20King%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20W",
+      "infohash": "49eea48fe3cecdeb8870838c0c9e09e634d10170",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 09 Jul 2026 12:33:48 -0000",
+      "page_url": "https://nyaa.si/download/2130123.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
       },
       "episode": 12
     }

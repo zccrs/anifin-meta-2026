@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 将夜 / Ever Night - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260502/90e5deecf43e13216b34744af73af4c96470a078.torrent",
-      "size": 547776128,
-      "pub": "2026-05-02T12:00:48.676537",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 3
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ToonsHub] Jiang Ye S01E03 1080p BILI WEB-DL AAC2.0 H.265 (Ever Night, Multi-Subs)",
@@ -42,6 +25,23 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 将夜 / Ever Night - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260502/90e5deecf43e13216b34744af73af4c96470a078.torrent",
+      "size": 547776128,
+      "pub": "2026-05-02T12:00:48.676537",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
       },
       "episode": 3
     },

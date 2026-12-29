@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 29岁单身中坚冒险家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 03 [WebRip 1080p HEVC-10bit AAC][简体内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:MZFC6ABOV3RRUW2SZHTATEBIXQJ7SJ2E",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 458752000,
+      "pub": "2026-01-23T11:57:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711800_LoliHouse_29_29-sai_Dokushin_Chuuken_Boukensha_no_Nichijou_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 3
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 29岁单身中坚冒险家的日常 /  29-sai Dokushin Chuuken Boukensha no Nichijou - 03 [WebRip 1080p HEVC-10bit AAC][简体内封字幕]",
@@ -73,27 +94,6 @@
     {
       "source": "anime_garden",
       "season": 1,
-      "release_title": "[LoliHouse] 29岁单身中坚冒险家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 03 [WebRip 1080p HEVC-10bit AAC][简体内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:MZFC6ABOV3RRUW2SZHTATEBIXQJ7SJ2E",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 458752000,
-      "pub": "2026-01-23T11:57:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/711800_LoliHouse_29_29-sai_Dokushin_Chuuken_Boukensha_no_Nichijou_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 855,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
       "release_title": "[黒ネズミたち] 29 岁单身中坚冒险家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 03 (CR 1920x1080 AVC AAC MKV)",
       "magnet": "magnet:?xt=urn:btih:013d56f4c8487be7cbf141cce57b79fe7d3ca78b",
       "infohash": "",
@@ -101,6 +101,42 @@
       "size": 1288489984,
       "pub": "2026-01-21T13:07:00.000Z",
       "page_url": "https://mikanani.me/Home/Episode/013d56f4c8487be7cbf141cce57b79fe7d3ca78b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 29 岁单身中坚冒险家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 03 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:d76f066a9bbc5eec151d7b237b7bd7cef96c3a80",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 747110400,
+      "pub": "2026-01-24T15:00:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/d76f066a9bbc5eec151d7b237b7bd7cef96c3a80",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 29 岁单身中坚冒险家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 03 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:c38da26411430ad1f4174a4019db9e9aa42734e8",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 421317632,
+      "pub": "2026-01-21T13:40:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/c38da26411430ad1f4174a4019db9e9aa42734e8",
       "score": 500,
       "quality": {
         "resolution": "1080p",

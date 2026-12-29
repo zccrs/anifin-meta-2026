@@ -12,25 +12,6 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[DKB] World Is Dancing - S01E12 [1080p][HEVC x265 10bit][weekly]",
-      "magnet": "magnet:?xt=urn:btih:166c0d804e8c7c2edc307bc3f921771d7725aaf8&dn=%5BDKB%5D%20World%20Is%20Dancing%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5Bweekly%5D",
-      "infohash": "166c0d804e8c7c2edc307bc3f921771d7725aaf8",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 14 Sep 2026 17:27:26 -0000",
-      "page_url": "https://nyaa.si/download/2161597.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "DKB"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
       "release_title": "[ASW] World Is Dancing - 12 [1080p HEVC x265 10Bit][AAC]",
       "magnet": "magnet:?xt=urn:btih:4507978c8a2356338ff47310dd02a2548ead67ba&dn=%5BASW%5D%20World%20Is%20Dancing%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
       "infohash": "4507978c8a2356338ff47310dd02a2548ead67ba",
@@ -44,6 +25,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] World Is Dancing - S01E12 [1080p][HEVC x265 10bit][weekly]",
+      "magnet": "magnet:?xt=urn:btih:166c0d804e8c7c2edc307bc3f921771d7725aaf8&dn=%5BDKB%5D%20World%20Is%20Dancing%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5Bweekly%5D",
+      "infohash": "166c0d804e8c7c2edc307bc3f921771d7725aaf8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 14 Sep 2026 17:27:26 -0000",
+      "page_url": "https://nyaa.si/download/2161597.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
       },
       "episode": 12
     },
@@ -83,6 +83,84 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] THE WORLD IS DANCING 世界在起舞 / ワールド イズ ダンシング / World Is Dancing S01E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:a0c9dddda2935dd204b589e317f1089ec74b935d",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 706320384,
+      "pub": "2026-09-15T10:11:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/a0c9dddda2935dd204b589e317f1089ec74b935d",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] THE WORLD IS DANCING 世界在起舞 / ワールド イズ ダンシング / World Is Dancing S01E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:a0c9dddda2935dd204b589e317f1089ec74b935d&dn=%5BNix-Raws%5D%20World%20Is%20Dancing%20S01%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=706314338&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 706314338,
+      "pub": "1789467066250",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] THE WORLD IS DANCING 世界在起舞 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:22afa27684595ba54a03cdc02a0bd8f29671f016&dn=%5BANi%5D%20THE%20WORLD%20IS%20DANCING%20%E4%B8%96%E7%95%8C%E5%9C%A8%E8%B5%B7%E8%88%9E%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=416852764&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 416852764,
+      "pub": "1789392652373",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] THE WORLD IS DANCING 世界在起舞 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:EKX2E5UELFN2KSQDZXACUC6Y6KLHD4AW",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 416808960,
+      "pub": "2026-09-14T13:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727053_ANi_THE_WORLD_IS_DANCING_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 12
     },
@@ -145,6 +223,25 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[ANi]  THE WORLD IS DANCING 世界在起舞 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:22afa27684595ba54a03cdc02a0bd8f29671f016&dn=%5BANi%5D%20%20THE%20WORLD%20IS%20DANCING%20%E4%B8%96%E7%95%8C%E5%9C%A8%E8%B5%B7%E8%88%9E%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D%5BMP4%5D",
+      "infohash": "22afa27684595ba54a03cdc02a0bd8f29671f016",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 14 Sep 2026 13:30:49 -0000",
+      "page_url": "https://nyaa.si/download/2161403.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Erai-raws] World Is Dancing - 12 [1080p HIDIVE WEB-DL AVC AAC][6F12D4EE]",
       "magnet": "magnet:?xt=urn:btih:fa10cfef12f6d032acbf850a839cd15dae7c025b&dn=%5BErai-raws%5D%20World%20Is%20Dancing%20-%2012%20%5B1080p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5B6F12D4EE%5D",
       "infohash": "fa10cfef12f6d032acbf850a839cd15dae7c025b",
@@ -162,39 +259,21 @@
       "episode": 12
     },
     {
-      "source": "nyaa",
+      "source": "anibt",
       "season": 1,
-      "release_title": "The World Is Dancing S01E12 Reclaiming Intentions 1080p HIDI WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audio)",
-      "magnet": "magnet:?xt=urn:btih:97be80a1d9dde75ac13275461012ba5ca7404843&dn=The%20World%20Is%20Dancing%20S01E12%20Reclaiming%20Intentions%201080p%20HIDI%20WEB-DL%20DUAL%20AAC2.0%20",
-      "infohash": "97be80a1d9dde75ac13275461012ba5ca7404843",
+      "release_title": "[Gecko] The World Is Dancing - S01E12 (ワールド イズ ダンシング; World Is Dancing) [CTHP.WEB-DL 1080P AVC, AAC, D-SUB][446248B6]",
+      "magnet": "magnet:?xt=urn:btih:447b168cef397695f12273eeb42d125b9a8169f4&dn=%5BGecko%5D+The+World+Is+Dancing+-+S01E12+%5BCTHP.WEB-DL+1080P+AVC%2C+AAC%2C+D-SUB%5D%5B446248B6%5D.mkv&xl=706319404&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=https%3A%2F%2Ftracker.anirena.com%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.anirena.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=wss%3A%2F%2Ftracker.btorrent.xyz%3A443&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fd%2FlouU4-X0icpYrZWWPX-qHCo41JXvYCZ-dv_b_3W5QCfnA-9D&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fu%2FnXsgGX9cPoOAqgxjI8nTFnYwIeRuNm4RToWYD5QCqYeP-EKS",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 19 Nov 2026 12:41:09 -0000",
-      "page_url": "https://nyaa.si/download/2187891.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] The World Is Dancing S01E12 1080p HIDIVE WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, English-Sub)",
-      "magnet": "magnet:?xt=urn:btih:a31899c09c7bdaee037369eb575914e2a4cacfd1&dn=%5BToonsHub%5D%20The%20World%20Is%20Dancing%20S01E12%201080p%20HIDIVE%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Du",
-      "infohash": "a31899c09c7bdaee037369eb575914e2a4cacfd1",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 11 Nov 2026 17:03:01 -0000",
-      "page_url": "https://nyaa.si/download/2185093.torrent",
+      "size": 706319404,
+      "pub": "1789471804079",
+      "page_url": "",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "Gecko"
       },
       "episode": 12
     },
@@ -208,6 +287,60 @@
       "size": 0,
       "pub": "Wed, 11 Nov 2026 17:01:56 -0000",
       "page_url": "https://nyaa.si/download/2185085.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The World Is Dancing S01E12 Reclaiming Intentions 1080p AMZN WEB-DL DDP2.0 H.264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8a0345a82fdca3e9f2dee43fb26609488b6635df&dn=The%20World%20Is%20Dancing%20S01E12%20Reclaiming%20Intentions%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264",
+      "infohash": "8a0345a82fdca3e9f2dee43fb26609488b6635df",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 14 Sep 2026 13:44:00 -0000",
+      "page_url": "https://nyaa.si/download/2161420.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The World Is Dancing S01E12 Reclaiming Intentions 1080p HIDI WEB-DL AAC2.0 H.264-VARYG",
+      "magnet": "magnet:?xt=urn:btih:a72545b65b637b49bb1170e695b95bd4ab7f6b75&dn=The%20World%20Is%20Dancing%20S01E12%20Reclaiming%20Intentions%201080p%20HIDI%20WEB-DL%20AAC2.0%20H.264",
+      "infohash": "a72545b65b637b49bb1170e695b95bd4ab7f6b75",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 14 Sep 2026 13:45:28 -0000",
+      "page_url": "https://nyaa.si/download/2161427.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The World Is Dancing S01E12 Reclaiming Intentions 1080p HIDI WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:97be80a1d9dde75ac13275461012ba5ca7404843&dn=The%20World%20Is%20Dancing%20S01E12%20Reclaiming%20Intentions%201080p%20HIDI%20WEB-DL%20DUAL%20AAC2.0%20",
+      "infohash": "97be80a1d9dde75ac13275461012ba5ca7404843",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 19 Nov 2026 12:41:09 -0000",
+      "page_url": "https://nyaa.si/download/2187891.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -238,6 +371,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[SubsPlease] World Is Dancing - 12 (1080p) [8C55444F].mkv",
+      "magnet": "magnet:?xt=urn:btih:dfb27267b38a598207a163db59cfb1330d87767d&dn=%5BSubsPlease%5D%20World%20Is%20Dancing%20-%2012%20%281080p%29%20%5B8C55444F%5D.mkv",
+      "infohash": "dfb27267b38a598207a163db59cfb1330d87767d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 14 Sep 2026 13:33:34 -0000",
+      "page_url": "https://nyaa.si/download/2161414.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[SubsPlus+] The World Is Dancing - S01E12 (ADN WEB-DL 1080p AVC AAC) | World Is Dancing",
       "magnet": "magnet:?xt=urn:btih:5809ae5d8581b55330e5e068cd2cdd4bddc7d846&dn=%5BSubsPlus%2B%5D%20The%20World%20Is%20Dancing%20-%20S01E12%20%28ADN%20WEB-DL%201080p%20AVC%20AAC%29%20%7C%20World%20Is%20",
       "infohash": "5809ae5d8581b55330e5e068cd2cdd4bddc7d846",
@@ -251,6 +401,44 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "SubsPlus+"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The World Is Dancing S01E12 1080p HIDIVE WEB-DL AAC2.0 H.264 (English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:bc7c3b9493e7d4f8c9c1703d6b0adbbf336df78e&dn=%5BToonsHub%5D%20The%20World%20Is%20Dancing%20S01E12%201080p%20HIDIVE%20WEB-DL%20AAC2.0%20H.264%20%28English",
+      "infohash": "bc7c3b9493e7d4f8c9c1703d6b0adbbf336df78e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 14 Sep 2026 13:32:45 -0000",
+      "page_url": "https://nyaa.si/download/2161409.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The World Is Dancing S01E12 1080p HIDIVE WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:a31899c09c7bdaee037369eb575914e2a4cacfd1&dn=%5BToonsHub%5D%20The%20World%20Is%20Dancing%20S01E12%201080p%20HIDIVE%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Du",
+      "infohash": "a31899c09c7bdaee037369eb575914e2a4cacfd1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Nov 2026 17:03:01 -0000",
+      "page_url": "https://nyaa.si/download/2185093.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
       },
       "episode": 12
     },
@@ -274,74 +462,20 @@
       "episode": 12
     },
     {
-      "source": "nyaa",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "The World Is Dancing S01E12 Reclaiming Intentions 1080p HIDI WEB-DL AAC2.0 H.264-VARYG",
-      "magnet": "magnet:?xt=urn:btih:a72545b65b637b49bb1170e695b95bd4ab7f6b75&dn=The%20World%20Is%20Dancing%20S01E12%20Reclaiming%20Intentions%201080p%20HIDI%20WEB-DL%20AAC2.0%20H.264",
-      "infohash": "a72545b65b637b49bb1170e695b95bd4ab7f6b75",
+      "release_title": "[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:2524e7a473a516d7a668bc5364b8cc38c3a44f8d",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 14 Sep 2026 13:45:28 -0000",
-      "page_url": "https://nyaa.si/download/2161427.torrent",
-      "score": 550,
+      "size": 781272064,
+      "pub": "2026-09-18T13:01:31.781Z",
+      "page_url": "https://bangumi.moe/torrent/6aad362b9605d5c6900d1bf7",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "The World Is Dancing S01E12 Reclaiming Intentions 1080p AMZN WEB-DL DDP2.0 H.264-VARYG (Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:8a0345a82fdca3e9f2dee43fb26609488b6635df&dn=The%20World%20Is%20Dancing%20S01E12%20Reclaiming%20Intentions%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264",
-      "infohash": "8a0345a82fdca3e9f2dee43fb26609488b6635df",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 14 Sep 2026 13:44:00 -0000",
-      "page_url": "https://nyaa.si/download/2161420.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[SubsPlease] World Is Dancing - 12 (1080p) [8C55444F].mkv",
-      "magnet": "magnet:?xt=urn:btih:dfb27267b38a598207a163db59cfb1330d87767d&dn=%5BSubsPlease%5D%20World%20Is%20Dancing%20-%2012%20%281080p%29%20%5B8C55444F%5D.mkv",
-      "infohash": "dfb27267b38a598207a163db59cfb1330d87767d",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 14 Sep 2026 13:33:34 -0000",
-      "page_url": "https://nyaa.si/download/2161414.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "group": "SubsPlease"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] The World Is Dancing S01E12 1080p HIDIVE WEB-DL AAC2.0 H.264 (English-Sub)",
-      "magnet": "magnet:?xt=urn:btih:bc7c3b9493e7d4f8c9c1703d6b0adbbf336df78e&dn=%5BToonsHub%5D%20The%20World%20Is%20Dancing%20S01E12%201080p%20HIDIVE%20WEB-DL%20AAC2.0%20H.264%20%28English",
-      "infohash": "bc7c3b9493e7d4f8c9c1703d6b0adbbf336df78e",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 14 Sep 2026 13:32:45 -0000",
-      "page_url": "https://nyaa.si/download/2161409.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "黒ネズミたち"
       },
       "episode": 12
     },
@@ -372,6 +506,60 @@
       "torrent_url": "https://mikanime.tv/Download/20260918/2524e7a473a516d7a668bc5364b8cc38c3a44f8d.torrent",
       "size": 745118080,
       "pub": "2026-09-18T21:01:21.934504",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:2524e7a473a516d7a668bc5364b8cc38c3a44f8d&dn=%5BDynamis+One%5D+World+Is+Dancing+-+12+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B1C147C0C%5D.mkv&xl=745075223&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745075223,
+      "pub": "1789736484411",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:8554cffc33d289f9e859721289c5bfd0d5555156",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 437066752,
+      "pub": "2026-09-14T13:30:49.799Z",
+      "page_url": "https://bangumi.moe/torrent/6aa7f7099605d5c6907f7527",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:8554cffc33d289f9e859721289c5bfd0d5555156&dn=%5BDynamis+One%5D+THE+WORLD+IS+DANCING+%E4%B8%96%E7%95%8C%E5%9C%A8%E8%B5%B7%E8%88%9E+-+12+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B3B185A94%5D.mp4&xl=416815989&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 416815989,
+      "pub": "1789392652698",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -467,121 +655,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[Nix-Raws] THE WORLD IS DANCING 世界在起舞 / ワールド イズ ダンシング / World Is Dancing S01E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:a0c9dddda2935dd204b589e317f1089ec74b935d",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 706320384,
-      "pub": "2026-09-15T10:11:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/a0c9dddda2935dd204b589e317f1089ec74b935d",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[Nix-Raws] THE WORLD IS DANCING 世界在起舞 / ワールド イズ ダンシング / World Is Dancing S01E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:a0c9dddda2935dd204b589e317f1089ec74b935d&dn=%5BNix-Raws%5D%20World%20Is%20Dancing%20S01%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=706314338&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 706314338,
-      "pub": "1789467066250",
-      "page_url": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] THE WORLD IS DANCING 世界在起舞 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:22afa27684595ba54a03cdc02a0bd8f29671f016&dn=%5BANi%5D%20THE%20WORLD%20IS%20DANCING%20%E4%B8%96%E7%95%8C%E5%9C%A8%E8%B5%B7%E8%88%9E%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=416852764&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 416852764,
-      "pub": "1789392652373",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ANi]  THE WORLD IS DANCING 世界在起舞 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:22afa27684595ba54a03cdc02a0bd8f29671f016&dn=%5BANi%5D%20%20THE%20WORLD%20IS%20DANCING%20%E4%B8%96%E7%95%8C%E5%9C%A8%E8%B5%B7%E8%88%9E%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D%5BMP4%5D",
-      "infohash": "22afa27684595ba54a03cdc02a0bd8f29671f016",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 14 Sep 2026 13:30:49 -0000",
-      "page_url": "https://nyaa.si/download/2161403.torrent",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[Gecko] The World Is Dancing - S01E12 (ワールド イズ ダンシング; World Is Dancing) [CTHP.WEB-DL 1080P AVC, AAC, D-SUB][446248B6]",
-      "magnet": "magnet:?xt=urn:btih:447b168cef397695f12273eeb42d125b9a8169f4&dn=%5BGecko%5D+The+World+Is+Dancing+-+S01E12+%5BCTHP.WEB-DL+1080P+AVC%2C+AAC%2C+D-SUB%5D%5B446248B6%5D.mkv&xl=706319404&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=https%3A%2F%2Ftracker.anirena.com%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.anirena.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=wss%3A%2F%2Ftracker.btorrent.xyz%3A443&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fd%2FlouU4-X0icpYrZWWPX-qHCo41JXvYCZ-dv_b_3W5QCfnA-9D&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fu%2FnXsgGX9cPoOAqgxjI8nTFnYwIeRuNm4RToWYD5QCqYeP-EKS",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 706319404,
-      "pub": "1789471804079",
-      "page_url": "",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 12 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:2524e7a473a516d7a668bc5364b8cc38c3a44f8d",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 781272064,
-      "pub": "2026-09-18T13:01:31.781Z",
-      "page_url": "https://bangumi.moe/torrent/6aad362b9605d5c6900d1bf7",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
       },
       "episode": 12
     }

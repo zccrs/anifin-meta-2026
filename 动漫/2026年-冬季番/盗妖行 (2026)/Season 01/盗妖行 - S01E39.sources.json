@@ -27,23 +27,6 @@
       "episode": 39
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第39话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:18f421afdf402e82f159a9daad680db32fc7fa7f&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC39%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "18f421afdf402e82f159a9daad680db32fc7fa7f",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 25 Jun 2026 01:02:38 -0000",
-      "page_url": "https://nyaa.si/download/2125178.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 39
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第39话 好一个回旋镖",
@@ -73,6 +56,23 @@
         "long_title": "好一个回旋镖",
         "duration_ms": 429000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第39话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:18f421afdf402e82f159a9daad680db32fc7fa7f&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC39%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "18f421afdf402e82f159a9daad680db32fc7fa7f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 25 Jun 2026 01:02:38 -0000",
+      "page_url": "https://nyaa.si/download/2125178.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 39
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

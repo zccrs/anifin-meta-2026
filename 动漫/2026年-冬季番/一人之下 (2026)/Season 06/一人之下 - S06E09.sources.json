@@ -3,29 +3,12 @@
   "work_id": "5c50a0293439",
   "title": "一人之下",
   "year": "2026",
-  "tmdb": "",
+  "tmdb": "67063",
   "path": "动漫/2026年-冬季番/一人之下 (2026)",
   "season": 6,
   "episode": 9,
   "default_index": 0,
   "sources": [
-    {
-      "source": "nyaa",
-      "season": 6,
-      "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E09 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, M-SUB][1C84FBB8]",
-      "magnet": "magnet:?xt=urn:btih:32850725f603e7d1503e11de59251025daead0eb&dn=%5BGecko%5D%20Hitori%20No%20Shita%20-%20The%20Outcast%20-%20S06E09%20%28%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%3B%20Yi%20Ren%20Zhi%20Xia%206%3B%20Hitori%20n",
-      "infohash": "32850725f603e7d1503e11de59251025daead0eb",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 20 Feb 2026 02:02:10 -0000",
-      "score": 50,
-      "quality": {
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
-      },
-      "episode": 9
-    },
     {
       "source": "bilibili",
       "season": 6,
@@ -56,6 +39,50 @@
         "long_title": "有求皆苦，无欲则刚",
         "duration_ms": 1346303
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E09 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, M-SUB][1C84FBB8]",
+      "magnet": "magnet:?xt=urn:btih:32850725f603e7d1503e11de59251025daead0eb&dn=%5BGecko%5D%20Hitori%20No%20Shita%20-%20The%20Outcast%20-%20S06E09%20%28%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%3B%20Yi%20Ren%20Zhi%20Xia%206%3B%20Hitori%20n",
+      "infohash": "32850725f603e7d1503e11de59251025daead0eb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 20 Feb 2026 02:02:10 -0000",
+      "score": 50,
+      "quality": {
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 6,
+      "release_title": "[7月新番][一人之下][日语版][09][1280x720][GB][MP4]",
+      "magnet": "magnet:?xt=urn:btih:1a5586b5bf2fe4138c25aefe933e60c80822e985&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 150365798,
+      "pub": "2016/09/10 00:36",
+      "page_url": "https://mikanani.me/Home/Episode/1a5586b5bf2fe4138c25aefe933e60c80822e985",
+      "score": 0,
+      "quality": {
+        "group": "7月新番"
+      },
+      "episode": 9
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

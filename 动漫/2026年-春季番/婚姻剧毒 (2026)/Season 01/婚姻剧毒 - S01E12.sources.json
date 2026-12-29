@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻劇毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536&dn=%5BLoliHouse%5D%20MARRIAGETOXIN%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=606936738&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 606936738,
+      "pub": "1784223192894",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻劇毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -33,11 +54,53 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻剧毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 606915788,
+      "pub": "2026/06/24 12:22",
+      "page_url": "https://mikanani.me/Home/Episode/f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻剧毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
       "magnet": "",
       "infohash": "",
       "torrent_url": "https://mikanime.tv/Download/20260624/f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536.torrent",
       "size": 606915776,
       "pub": "2026-06-24T12:22:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻劇毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6A5AENUFSTC5DVTLTM6J6TXY4RVQZFJW",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 606915584,
+      "pub": "2026-06-24T04:22:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/721473_LoliHouse_Marriagetoxin_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -93,19 +156,21 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[DKB] Marriagetoxin - S01E12 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
-      "magnet": "magnet:?xt=urn:btih:be2d22941f3a02439f888750a3351ac444aaf5b0&dn=%5BDKB%5D%20Marriagetoxin%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
-      "infohash": "be2d22941f3a02439f888750a3351ac444aaf5b0",
+      "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻劇毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536&dn=%5BLoliHouse%5D%20%E5%A9%9A%E5%A7%BB%E5%89%A7%E6%AF%92%20/%20%E5%A9%9A%E5%A7%BB%E5%8A%87%E6%AF%92%20/%20%E3%83%9E%E3%83%AA%E3%83%83%E3%82%B8%E3%83%88%E3%82%AD%E3%82%B7%E3%83%B3%20/%20Marriagetoxin%20-%2012%20%5BWebRip%201080p%20HEVC-10bit",
+      "infohash": "f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 23 Jun 2026 19:18:14 -0000",
-      "page_url": "https://nyaa.si/download/2124820.torrent",
-      "score": 685,
+      "pub": "Wed, 24 Jun 2026 04:22:25 -0000",
+      "page_url": "https://nyaa.si/download/2124904.torrent",
+      "score": 875,
       "quality": {
         "resolution": "1080p",
         "bit_depth": 10,
         "video_codec": "HEVC",
-        "group": "DKB"
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
       },
       "episode": 12
     },
@@ -125,6 +190,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Marriagetoxin - S01E12 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:be2d22941f3a02439f888750a3351ac444aaf5b0&dn=%5BDKB%5D%20Marriagetoxin%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "be2d22941f3a02439f888750a3351ac444aaf5b0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 23 Jun 2026 19:18:14 -0000",
+      "page_url": "https://nyaa.si/download/2124820.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
       },
       "episode": 12
     },
@@ -163,6 +247,63 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Marriage Toxin /  婚姻剧毒 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:501aaa761fd1a646ef13b964d67e68de246b50ec&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 524078284,
+      "pub": "2026/06/23 22:31",
+      "page_url": "https://mikanani.me/Home/Episode/501aaa761fd1a646ef13b964d67e68de246b50ec",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Marriage Toxin / 婚姻劇毒 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:KANKU5Q72GTEN3YTXFSNM7TI3YSGWUHM",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 524078080,
+      "pub": "2026-06-23T14:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/721448_ANi_Marriage_Toxin_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Marriage Toxin - 婚姻劇毒 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:501aaa761fd1a646ef13b964d67e68de246b50ec&dn=%5BANi%5D%20%E5%A9%9A%E5%A7%BB%E5%8A%87%E6%AF%92%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=524048851&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 524048851,
+      "pub": "1782225311772",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 12
     },
@@ -224,6 +365,44 @@
       "episode": 12
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] 婚姻劇毒 / Marriage Toxin - 12 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:EHPYFP3XT5OMP42AKRYJVJXHZI3ADFS2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 380108800,
+      "pub": "2026-06-23T17:13:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/721462_Skymoon-Raws_Marriage_Toxin_-_12_ViuTV_WEB-DL_CHT_1080p_AVC_AAC.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] 婚姻剧毒 / Marriage Toxin - 12 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:21df82bf779f5cc7f34054709aa6e7ca3601965a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 380108800,
+      "pub": "2026/06/24 01:13",
+      "page_url": "https://mikanani.me/Home/Episode/21df82bf779f5cc7f34054709aa6e7ca3601965a",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 12
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[Skymoon-Raws] 婚姻劇毒 / Marriage Toxin - 12 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
@@ -245,32 +424,13 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] MARRIAGETOXIN S01E12 1080p CR WEB-DL MULTi AAC2.0 H.264 (Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:8037f007d24f3ed8aa6c8312db07858644d9ac7f&dn=%5BToonsHub%5D%20MARRIAGETOXIN%20S01E12%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Multi-Audio%2C",
-      "infohash": "8037f007d24f3ed8aa6c8312db07858644d9ac7f",
+      "release_title": "MARRIAGETOXIN S01E12 Heart and Soul 1080p BILI WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:29e5af5f775726f9c65ad2326ee6ae35e698dae4&dn=MARRIAGETOXIN%20S01E12%20Heart%20and%20Soul%201080p%20BILI%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi-",
+      "infohash": "29e5af5f775726f9c65ad2326ee6ae35e698dae4",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 14 Jul 2026 15:23:28 -0000",
-      "page_url": "https://nyaa.si/download/2132526.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "MARRIAGETOXIN S01E12 Heart and Soul 1080p CR WEB-DL MULTi AAC2.0 H 264-VARYG (Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:df64265768deb507c34e80dd1e9c88505848063b&dn=MARRIAGETOXIN%20S01E12%20Heart%20and%20Soul%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H%20264-VARYG%20%28Mu",
-      "infohash": "df64265768deb507c34e80dd1e9c88505848063b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 14 Jul 2026 15:11:23 -0000",
-      "page_url": "https://nyaa.si/download/2132524.torrent",
+      "pub": "Tue, 23 Jun 2026 16:14:01 -0000",
+      "page_url": "https://nyaa.si/download/2124759.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -281,37 +441,17 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Yameii] MARRIAGETOXIN - S01E12 [English Dub] [CR WEB-DL 1080p H264 AAC] [E3F60ABA] (Marriage Toxin)",
-      "magnet": "magnet:?xt=urn:btih:2495c3de7271bd279a80c5f434703e4f49d16399&dn=%5BYameii%5D%20MARRIAGETOXIN%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5BE3F60A",
-      "infohash": "2495c3de7271bd279a80c5f434703e4f49d16399",
+      "release_title": "MARRIAGETOXIN S01E12 Heart and Soul 1080p CR WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:55431a5cb00faf925034a0ebf030d86fd5f7690b&dn=MARRIAGETOXIN%20S01E12%20Heart%20and%20Soul%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi-Su",
+      "infohash": "55431a5cb00faf925034a0ebf030d86fd5f7690b",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 07 Jul 2026 14:39:50 -0000",
-      "page_url": "https://nyaa.si/download/2129435.torrent",
+      "pub": "Tue, 23 Jun 2026 14:32:59 -0000",
+      "page_url": "https://nyaa.si/download/2124678.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Yameii"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] MARRIAGETOXIN S01E12 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:35716ec4b390f295a62b815c0bbde6191bfc450b&dn=%5BToonsHub%5D%20MARRIAGETOXIN%20S01E12%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20M",
-      "infohash": "35716ec4b390f295a62b815c0bbde6191bfc450b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 07 Jul 2026 14:35:19 -0000",
-      "page_url": "https://nyaa.si/download/2129431.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "media": "WEB-DL"
       },
       "episode": 12
     },
@@ -335,13 +475,13 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "MARRIAGETOXIN S01E12 Heart and Soul 1080p BILI WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:29e5af5f775726f9c65ad2326ee6ae35e698dae4&dn=MARRIAGETOXIN%20S01E12%20Heart%20and%20Soul%201080p%20BILI%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi-",
-      "infohash": "29e5af5f775726f9c65ad2326ee6ae35e698dae4",
+      "release_title": "MARRIAGETOXIN S01E12 Heart and Soul 1080p CR WEB-DL MULTi AAC2.0 H 264-VARYG (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:df64265768deb507c34e80dd1e9c88505848063b&dn=MARRIAGETOXIN%20S01E12%20Heart%20and%20Soul%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H%20264-VARYG%20%28Mu",
+      "infohash": "df64265768deb507c34e80dd1e9c88505848063b",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 23 Jun 2026 16:14:01 -0000",
-      "page_url": "https://nyaa.si/download/2124759.torrent",
+      "pub": "Tue, 14 Jul 2026 15:11:23 -0000",
+      "page_url": "https://nyaa.si/download/2132524.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -369,6 +509,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[SubsPlease] MARRIAGETOXIN - 12 (1080p) [197C2C9C].mkv",
+      "magnet": "magnet:?xt=urn:btih:57255717a0d9398254a809e96e81c1baa8a5d538&dn=%5BSubsPlease%5D%20MARRIAGETOXIN%20-%2012%20%281080p%29%20%5B197C2C9C%5D.mkv",
+      "infohash": "57255717a0d9398254a809e96e81c1baa8a5d538",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 23 Jun 2026 14:33:09 -0000",
+      "page_url": "https://nyaa.si/download/2124681.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[ToonsHub] MARRIAGETOXIN S01E12 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:d1436693990b6f203cb0f64861c510eb3df9dd96&dn=%5BToonsHub%5D%20MARRIAGETOXIN%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
       "infohash": "d1436693990b6f203cb0f64861c510eb3df9dd96",
@@ -376,6 +533,44 @@
       "size": 0,
       "pub": "Tue, 23 Jun 2026 14:35:57 -0000",
       "page_url": "https://nyaa.si/download/2124690.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] MARRIAGETOXIN S01E12 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:35716ec4b390f295a62b815c0bbde6191bfc450b&dn=%5BToonsHub%5D%20MARRIAGETOXIN%20S01E12%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20M",
+      "infohash": "35716ec4b390f295a62b815c0bbde6191bfc450b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jul 2026 14:35:19 -0000",
+      "page_url": "https://nyaa.si/download/2129431.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] MARRIAGETOXIN S01E12 1080p CR WEB-DL MULTi AAC2.0 H.264 (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8037f007d24f3ed8aa6c8312db07858644d9ac7f&dn=%5BToonsHub%5D%20MARRIAGETOXIN%20S01E12%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Multi-Audio%2C",
+      "infohash": "8037f007d24f3ed8aa6c8312db07858644d9ac7f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 14 Jul 2026 15:23:28 -0000",
+      "page_url": "https://nyaa.si/download/2132526.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -407,34 +602,72 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[SubsPlease] MARRIAGETOXIN - 12 (1080p) [197C2C9C].mkv",
-      "magnet": "magnet:?xt=urn:btih:57255717a0d9398254a809e96e81c1baa8a5d538&dn=%5BSubsPlease%5D%20MARRIAGETOXIN%20-%2012%20%281080p%29%20%5B197C2C9C%5D.mkv",
-      "infohash": "57255717a0d9398254a809e96e81c1baa8a5d538",
+      "release_title": "[Yameii] MARRIAGETOXIN - S01E12 [English Dub] [CR WEB-DL 1080p H264 AAC] [E3F60ABA] (Marriage Toxin)",
+      "magnet": "magnet:?xt=urn:btih:2495c3de7271bd279a80c5f434703e4f49d16399&dn=%5BYameii%5D%20MARRIAGETOXIN%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5BE3F60A",
+      "infohash": "2495c3de7271bd279a80c5f434703e4f49d16399",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 23 Jun 2026 14:33:09 -0000",
-      "page_url": "https://nyaa.si/download/2124681.torrent",
+      "pub": "Tue, 07 Jul 2026 14:39:50 -0000",
+      "page_url": "https://nyaa.si/download/2129435.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "group": "SubsPlease"
+        "media": "WEB-DL",
+        "group": "Yameii"
       },
       "episode": 12
     },
     {
-      "source": "nyaa",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "MARRIAGETOXIN S01E12 Heart and Soul 1080p CR WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:55431a5cb00faf925034a0ebf030d86fd5f7690b&dn=MARRIAGETOXIN%20S01E12%20Heart%20and%20Soul%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi-Su",
-      "infohash": "55431a5cb00faf925034a0ebf030d86fd5f7690b",
+      "release_title": "[黒ネズミたち] 婚姻剧毒 / Marriagetoxin - 12 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e1cb52882300f802a7321042bbc683104bab2516",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 23 Jun 2026 14:32:59 -0000",
-      "page_url": "https://nyaa.si/download/2124678.torrent",
-      "score": 550,
+      "size": 357763072,
+      "pub": "2026-06-23T14:30:54.767Z",
+      "page_url": "https://bangumi.moe/torrent/6a3a989ea9616b2639d29af7",
+      "score": 525,
       "quality": {
         "resolution": "1080p",
-        "media": "WEB-DL"
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 婚姻剧毒 / Marriagetoxin - 12 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e1cb52882300f802a7321042bbc683104bab2516&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 341206630,
+      "pub": "2026/06/23 22:30",
+      "page_url": "https://mikanani.me/Home/Episode/e1cb52882300f802a7321042bbc683104bab2516",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 婚姻剧毒 / Marriagetoxin - 12 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e1cb52882300f802a7321042bbc683104bab2516&dn=%5BDynamis%20One%5D%20Marriagetoxin%20-%2012%20(B-Global%201920x1080%20HEVC%20AAC%20MKV)%20%5B828947ED%5D.mkv&xl=341187001&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 341187001,
+      "pub": "1782225055699",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
       },
       "episode": 12
     },
@@ -453,6 +686,114 @@
         "resolution": "1080p",
         "video_codec": "HEVC",
         "group": "derpie"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 婚姻劇毒 / Marriagetoxin - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6938eb505b1ed8afdb134d2b3fe5ed8e7a8e280c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 789944320,
+      "pub": "2026-06-26T16:31:19.037Z",
+      "page_url": "https://bangumi.moe/torrent/6a3ea957a9616b2639222e5f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 婚姻劇毒 / Marriagetoxin - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6938eb505b1ed8afdb134d2b3fe5ed8e7a8e280c&dn=%5BDynamis%20One%5D%20Marriagetoxin%20-%2012%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B62D2D1BF%5D.mkv&xl=753346894&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 753346894,
+      "pub": "1782491480584",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 婚姻剧毒 / Marriagetoxin - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6938eb505b1ed8afdb134d2b3fe5ed8e7a8e280c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 753296998,
+      "pub": "2026/06/27 00:31",
+      "page_url": "https://mikanani.me/Home/Episode/6938eb505b1ed8afdb134d2b3fe5ed8e7a8e280c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 婚姻劇毒 / Marriagetoxin - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:6fd99423dc006e5fc5b66c779d2a8dd8f3449fb0",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 548603904,
+      "pub": "2026-06-23T14:31:38.686Z",
+      "page_url": "https://bangumi.moe/torrent/6a3a98caa9616b2639d29e9b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 婚姻剧毒 / Marriagetoxin - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:6fd99423dc006e5fc5b66c779d2a8dd8f3449fb0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 523239424,
+      "pub": "2026/06/23 22:31",
+      "page_url": "https://mikanani.me/Home/Episode/6fd99423dc006e5fc5b66c779d2a8dd8f3449fb0",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 婚姻劇毒 / Marriagetoxin - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:6fd99423dc006e5fc5b66c779d2a8dd8f3449fb0&dn=%5BDynamis%20One%5D%20%E5%A9%9A%E5%A7%BB%E5%8A%87%E6%AF%92%20-%2012%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B5E7EF637%5D.mp4&xl=523191826&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 523191826,
+      "pub": "1782225100106",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 12
     },
@@ -478,6 +819,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[SubsPlease] MARRIAGETOXIN - 12 (720p) [4790992D].mkv",
+      "magnet": "magnet:?xt=urn:btih:be827f49265fcaa0d155ccd18604ae638b66a0e8&dn=%5BSubsPlease%5D%20MARRIAGETOXIN%20-%2012%20%28720p%29%20%5B4790992D%5D.mkv",
+      "infohash": "be827f49265fcaa0d155ccd18604ae638b66a0e8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 23 Jun 2026 14:31:59 -0000",
+      "page_url": "https://nyaa.si/download/2124670.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Yameii] MARRIAGETOXIN - S01E12 [English Dub] [CR WEB-DL 720p H264 AAC] [C2451473] (Marriage Toxin)",
       "magnet": "magnet:?xt=urn:btih:b48cf4a593f6f5917243199c2cbd35bfdb795fba&dn=%5BYameii%5D%20MARRIAGETOXIN%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5BC245147",
       "infohash": "b48cf4a593f6f5917243199c2cbd35bfdb795fba",
@@ -490,23 +848,6 @@
         "resolution": "720p",
         "media": "WEB-DL",
         "group": "Yameii"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[SubsPlease] MARRIAGETOXIN - 12 (720p) [4790992D].mkv",
-      "magnet": "magnet:?xt=urn:btih:be827f49265fcaa0d155ccd18604ae638b66a0e8&dn=%5BSubsPlease%5D%20MARRIAGETOXIN%20-%2012%20%28720p%29%20%5B4790992D%5D.mkv",
-      "infohash": "be827f49265fcaa0d155ccd18604ae638b66a0e8",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 23 Jun 2026 14:31:59 -0000",
-      "page_url": "https://nyaa.si/download/2124670.torrent",
-      "score": 200,
-      "quality": {
-        "resolution": "720p",
-        "group": "SubsPlease"
       },
       "episode": 12
     },
@@ -543,146 +884,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻劇毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536&dn=%5BLoliHouse%5D%20MARRIAGETOXIN%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=606936738&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 606936738,
-      "pub": "1784223192894",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻剧毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 606915788,
-      "pub": "2026/06/24 12:22",
-      "page_url": "https://mikanani.me/Home/Episode/f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻劇毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6A5AENUFSTC5DVTLTM6J6TXY4RVQZFJW",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 606915584,
-      "pub": "2026-06-24T04:22:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/721473_LoliHouse_Marriagetoxin_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 婚姻剧毒 / 婚姻劇毒 / マリッジトキシン / Marriagetoxin - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536&dn=%5BLoliHouse%5D%20%E5%A9%9A%E5%A7%BB%E5%89%A7%E6%AF%92%20/%20%E5%A9%9A%E5%A7%BB%E5%8A%87%E6%AF%92%20/%20%E3%83%9E%E3%83%AA%E3%83%83%E3%82%B8%E3%83%88%E3%82%AD%E3%82%B7%E3%83%B3%20/%20Marriagetoxin%20-%2012%20%5BWebRip%201080p%20HEVC-10bit",
-      "infohash": "f03a02368594c5d1d66b9b3c9f4ef8e46b0c9536",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 24 Jun 2026 04:22:25 -0000",
-      "page_url": "https://nyaa.si/download/2124904.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Marriage Toxin /  婚姻剧毒 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:501aaa761fd1a646ef13b964d67e68de246b50ec&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 524078284,
-      "pub": "2026/06/23 22:31",
-      "page_url": "https://mikanani.me/Home/Episode/501aaa761fd1a646ef13b964d67e68de246b50ec",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Skymoon-Raws] 婚姻剧毒 / Marriage Toxin - 12 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
-      "magnet": "magnet:?xt=urn:btih:21df82bf779f5cc7f34054709aa6e7ca3601965a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 380108800,
-      "pub": "2026/06/24 01:13",
-      "page_url": "https://mikanani.me/Home/Episode/21df82bf779f5cc7f34054709aa6e7ca3601965a",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Skymoon-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 婚姻剧毒 / Marriagetoxin - 12 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:e1cb52882300f802a7321042bbc683104bab2516",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 357763072,
-      "pub": "2026-06-23T14:30:54.767Z",
-      "page_url": "https://bangumi.moe/torrent/6a3a989ea9616b2639d29af7",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
       },
       "episode": 12
     }

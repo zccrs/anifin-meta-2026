@@ -27,23 +27,6 @@
       "episode": 49
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第49话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:fa4bc0450bfc34b6825fe478cd93b07eba0827c0&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC49%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "fa4bc0450bfc34b6825fe478cd93b07eba0827c0",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 30 Jul 2026 01:02:06 -0000",
-      "page_url": "https://nyaa.si/download/2139155.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 49
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第49话 这个也不行！",
@@ -73,6 +56,23 @@
         "long_title": "这个也不行！",
         "duration_ms": 439000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第49话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:fa4bc0450bfc34b6825fe478cd93b07eba0827c0&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC49%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "fa4bc0450bfc34b6825fe478cd93b07eba0827c0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 30 Jul 2026 01:02:06 -0000",
+      "page_url": "https://nyaa.si/download/2139155.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 49
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

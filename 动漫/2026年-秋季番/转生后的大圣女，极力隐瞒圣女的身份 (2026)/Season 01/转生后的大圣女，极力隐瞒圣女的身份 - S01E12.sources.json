@@ -10,25 +10,38 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "dmhy",
+      "source": "bilibili",
       "season": 1,
-      "release_title": "[LoliHouse] 转生后的大圣女，极力隐瞒圣女的身份 / 转生了的大圣女，拼死隐瞒自己身为圣女的身份 / Daiseijo - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:6LCCWMJJADOPV6T3LPXM5OU6G62LCSF5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "release_title": "【4K超高清】第12话「转生后的大圣女 极力隐瞒圣女的身份」",
+      "magnet": "",
       "infohash": "",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 13 Dec 2026 14:10:43 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/732704_LoliHouse_Daiseijo_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1vtyNzvEUV",
+      "score": 1000,
       "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
+        "resolution": "2160p",
+        "group": "4K超高清",
+        "platform": "bilibili",
+        "up": "櫻花动漫",
+        "play": 4469,
+        "duration_ms": 1901000
       },
-      "episode": 12
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1vtyNzvEUV",
+        "title": "【4K超高清】第12话「转生后的大圣女 极力隐瞒圣女的身份」",
+        "long_title": "",
+        "duration_ms": 1901000,
+        "author": "櫻花动漫",
+        "play": 4469
+      }
     },
     {
       "source": "anime_garden",
@@ -61,6 +74,27 @@
       "size": 389636360,
       "pub": "1797142429984",
       "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 转生后的大圣女，极力隐瞒圣女的身份 / 转生了的大圣女，拼死隐瞒自己身为圣女的身份 / Daiseijo - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6LCCWMJJADOPV6T3LPXM5OU6G62LCSF5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 13 Dec 2026 14:10:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/732704_LoliHouse_Daiseijo_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -114,6 +148,26 @@
       "episode": 12
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 转生后的大圣女，极力隐瞒圣女的身分 / Tensei shita Dai Seijo wa Seijo de Aru Koto wo Hita Kakusu S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:a6e450ad5eab8631f786d281be23f9bfa64209f1",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 883215360,
+      "pub": "2026-12-12T13:03:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/a6e450ad5eab8631f786d281be23f9bfa64209f1",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ANi] A Tale of the Secret Saint / 轉生後的大聖女，極力隱瞞聖女的身分 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -123,6 +177,25 @@
       "size": 299834475,
       "pub": "1797080444783",
       "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] A Tale of the Secret Saint / 轉生後的大聖女，極力隱瞞聖女的身分 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:2S4WEQWZNNC5GYURSL4VXZ2NZKC3NFSZ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 299787264,
+      "pub": "2026-12-12T13:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732646_ANi_A_Tale_of_the_Secret_Saint_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -151,38 +224,40 @@
       "episode": 12
     },
     {
-      "source": "bilibili",
+      "source": "anibt",
       "season": 1,
-      "release_title": "【4K超高清】第12话「转生后的大圣女 极力隐瞒圣女的身份」",
-      "magnet": "",
+      "release_title": "[黒ネズミたち] 轉生後的大聖女，極力隱瞞聖女的身分 / Daiseijo - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:446939b50c2c7c11162cc56f7d5bd32e43d4a938&dn=%5BDynamis+One%5D+Daiseijo+-+12+%28CR+1920x1080+AVC+AAC+MKV%29+%5B80C2C7DA%5D.mkv&xl=881578308&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1vtyNzvEUV",
-      "score": 1000,
+      "size": 881578308,
+      "pub": "1797080447634",
+      "page_url": "",
+      "score": 500,
       "quality": {
-        "resolution": "2160p",
-        "group": "4K超高清",
-        "platform": "bilibili",
-        "up": "櫻花动漫",
-        "play": 4469,
-        "duration_ms": 1901000
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
-      "episode": 12,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 12,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1vtyNzvEUV",
-        "title": "【4K超高清】第12话「转生后的大圣女 极力隐瞒圣女的身份」",
-        "long_title": "",
-        "duration_ms": 1901000,
-        "author": "櫻花动漫",
-        "play": 4469
-      }
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 轉生後的大聖女，極力隱瞞聖女的身分 / Daiseijo - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:f34e9431f4500447086a0c0f7b367dd3b482f126&dn=%5BDynamis+One%5D+Daiseijo+-+12+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B57B252BE%5D.mp4&xl=299797317&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 299797317,
+      "pub": "1797080429985",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

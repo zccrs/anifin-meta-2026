@@ -10,6 +10,65 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[诸神字幕组][文豪野犬 汪！][Bungo Stray Dogs Wan][09][简繁日语字幕][1080P][HEVC MKV]",
+      "magnet": "magnet:?xt=urn:btih:5JV7PZWJET4PY65OMPGI7E72QDBG2YLP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 15 Mar 2021 17:31:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/562743_Bungo_Stray_Dogs_Wan_09_1080P_HEVC_MKV.html",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "诸神字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungou Stray Dogs Wan S02E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:cc9da275b763e00e2a597d9f8d582f973a522788&dn=%5BNix-Raws%5D%20Bungou%20Stray%20Dogs%20Wan%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=719888336&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 719888336,
+      "pub": "1787834614041",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungou Stray Dogs Wan S02E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:cc9da275b763e00e2a597d9f8d582f973a522788",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 719847424,
+      "pub": "2026-08-27T12:45:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/cc9da275b763e00e2a597d9f8d582f973a522788",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungou Stray Dogs Wan S02E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -38,6 +97,26 @@
       "size": 719847424,
       "pub": "2026/08/27 20:45",
       "page_url": "https://mikanani.me/Home/Episode/cc9da275b763e00e2a597d9f8d582f973a522788",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungo Stray Dogs WAN S02E09 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:0a7605286f3edc5754854ce8c9b092f0d66c8211&dn=%5BNix-Raws%5D%20Bungo%20Stray%20Dogs%20WAN%20S02%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=366688590&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 366688590,
+      "pub": "1787883283115",
+      "page_url": "",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -88,6 +167,45 @@
       "episode": 9
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungo Stray Dogs WAN S02E09 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:0a7605286f3edc5754854ce8c9b092f0d66c8211",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 366686208,
+      "pub": "2026-08-28T02:14:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/0a7605286f3edc5754854ce8c9b092f0d66c8211",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:b4844378c129c3c6ccdb4ae17d6046565c89cd27&dn=%5BANi%5D%20%E6%96%87%E8%B1%AA%E9%87%8E%E7%8A%AC%20%E6%B1%AA%EF%BC%81%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2009%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=201247791&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 201247791,
+      "pub": "1787834446993",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -125,6 +243,25 @@
       "episode": 9
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Bungo Stray Dogs Wan S02 / 文豪野犬 汪！第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:WSCEG6GBFHB4NTG3JLQX2YCGKZOITTJH",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 201221120,
+      "pub": "2026-08-27T12:40:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725769_ANi_Bungo_Stray_Dogs_Wan_S02_-_09_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -146,37 +283,57 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[AnoZu] Bungo Stray Dogs Wan! S02E09 1080p CR WEB-DL Dual-Audio AAC 2.0 H.264 | Bungou Stray Dogs Wan! 2",
-      "magnet": "magnet:?xt=urn:btih:4873269b79d602563a2c864c8319415d15ecc393&dn=%5BAnoZu%5D%20Bungo%20Stray%20Dogs%20Wan%21%20S02E09%201080p%20CR%20WEB-DL%20Dual-Audio%20AAC%202.0%20H.264%20%7C%20",
-      "infohash": "4873269b79d602563a2c864c8319415d15ecc393",
+      "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:b4844378c129c3c6ccdb4ae17d6046565c89cd27&dn=%5BANi%5D%20Bungo%20Stray%20Dogs%20Wan%20S02%20/%20%20%E6%96%87%E8%B1%AA%E9%87%8E%E7%8A%AC%20%E6%B1%AA%EF%BC%81%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2009%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D",
+      "infohash": "b4844378c129c3c6ccdb4ae17d6046565c89cd27",
       "torrent_url": "",
       "size": 0,
-      "pub": "Thu, 17 Sep 2026 12:47:16 -0000",
-      "page_url": "https://nyaa.si/download/2162503.torrent",
+      "pub": "Thu, 27 Aug 2026 12:40:45 -0000",
+      "page_url": "https://nyaa.si/download/2152118.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[NC-Raws] 文豪野犬 汪！ / Bungou Stray Dogs Wan! - 09 [WEB-DL][1080p][AVC AAC][CHS_CHT_TH_SRT][MKV]",
+      "magnet": "magnet:?xt=urn:btih:45KIV7PXVSPMGY52RSLT5SBXUDOXMFGI&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 10 Mar 2021 00:30:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/562204_NC-Raws_Bungou_Stray_Dogs_Wan%21_-_09_WEB-DL_1080p_AVC_AAC_CHS_CHT_TH_SRT_MKV.html",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "AnoZu"
+        "group": "NC-Raws"
       },
       "episode": 9
     },
     {
-      "source": "nyaa",
+      "source": "dmhy",
       "season": 1,
-      "release_title": "Bungo Stray Dogs WAN S02E09 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Bungou Stray Dogs Wan! 2, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:182043d99b07b17c7bb43a079040885a3e695406&dn=Bungo%20Stray%20Dogs%20WAN%20S02E09%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264-VARYG%20%28Bungou%20Stra",
-      "infohash": "182043d99b07b17c7bb43a079040885a3e695406",
+      "release_title": "[NC-Raws] 文豪野犬 汪！（僅限港澳台地區） / Bungou Stray Dogs Wan! - 09 [WEB-DL][1080p][AVC AAC][CHS_CHT_SRT][MKV]",
+      "magnet": "magnet:?xt=urn:btih:JUZHECDPHWPSXTAIXTWHKVHUPJPQZ4YH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 17 Sep 2026 12:46:06 -0000",
-      "page_url": "https://nyaa.si/download/2162499.torrent",
+      "size": 1,
+      "pub": "Wed, 10 Mar 2021 00:31:19 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/562206_NC-Raws_Bungou_Stray_Dogs_Wan%21_-_09_WEB-DL_1080p_AVC_AAC_CHS_CHT_SRT_MKV.html",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL"
+        "media": "WEB-DL",
+        "group": "NC-Raws"
       },
       "episode": 9
     },
@@ -190,6 +347,24 @@
       "size": 0,
       "pub": "Thu, 27 Aug 2026 12:45:59 -0000",
       "page_url": "https://nyaa.si/download/2152131.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Bungo Stray Dogs WAN S02E09 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Bungou Stray Dogs Wan! 2, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:182043d99b07b17c7bb43a079040885a3e695406&dn=Bungo%20Stray%20Dogs%20WAN%20S02E09%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264-VARYG%20%28Bungou%20Stra",
+      "infohash": "182043d99b07b17c7bb43a079040885a3e695406",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 17 Sep 2026 12:46:06 -0000",
+      "page_url": "https://nyaa.si/download/2162499.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -218,80 +393,111 @@
       "episode": 9
     },
     {
-      "source": "anibt",
+      "source": "nyaa",
       "season": 1,
-      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungou Stray Dogs Wan S02E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:cc9da275b763e00e2a597d9f8d582f973a522788&dn=%5BNix-Raws%5D%20Bungou%20Stray%20Dogs%20Wan%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=719888336&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
+      "release_title": "[AnoZu] Bungo Stray Dogs Wan! S02E09 1080p CR WEB-DL Dual-Audio AAC 2.0 H.264 | Bungou Stray Dogs Wan! 2",
+      "magnet": "magnet:?xt=urn:btih:4873269b79d602563a2c864c8319415d15ecc393&dn=%5BAnoZu%5D%20Bungo%20Stray%20Dogs%20Wan%21%20S02E09%201080p%20CR%20WEB-DL%20Dual-Audio%20AAC%202.0%20H.264%20%7C%20",
+      "infohash": "4873269b79d602563a2c864c8319415d15ecc393",
       "torrent_url": "",
-      "size": 719888336,
-      "pub": "1787834614041",
-      "page_url": "",
-      "score": 640,
+      "size": 0,
+      "pub": "Thu, 17 Sep 2026 12:47:16 -0000",
+      "page_url": "https://nyaa.si/download/2162503.torrent",
+      "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungou Stray Dogs Wan S02E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:cc9da275b763e00e2a597d9f8d582f973a522788",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 719847424,
-      "pub": "2026-08-27T12:45:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/cc9da275b763e00e2a597d9f8d582f973a522788",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:b4844378c129c3c6ccdb4ae17d6046565c89cd27&dn=%5BANi%5D%20%E6%96%87%E8%B1%AA%E9%87%8E%E7%8A%AC%20%E6%B1%AA%EF%BC%81%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2009%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=201247791&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 201247791,
-      "pub": "1787834446993",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
+        "group": "AnoZu"
       },
       "episode": 9
     },
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:b4844378c129c3c6ccdb4ae17d6046565c89cd27&dn=%5BANi%5D%20Bungo%20Stray%20Dogs%20Wan%20S02%20/%20%20%E6%96%87%E8%B1%AA%E9%87%8E%E7%8A%AC%20%E6%B1%AA%EF%BC%81%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2009%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D",
-      "infohash": "b4844378c129c3c6ccdb4ae17d6046565c89cd27",
+      "release_title": "[NC-Raws] 文豪野犬 汪！ / Bungou Stray Dogs Wan! - 09 [WEB-DL][1080p][AVC AAC][CHS_CHT_TH_SRT][MKV]",
+      "magnet": "magnet:?xt=urn:btih:e7548afdf7ac9ec363ba8c973ec837a0dd7614c8&dn=%5BNC-Raws%5D%20%E6%96%87%E8%B1%AA%E9%87%8E%E7%8A%AC%20%E6%B1%AA%EF%BC%81%20/%20Bungou%20Stray%20Dogs%20Wan%21%20-%2009%20%5BWEB-DL%5D%5B1080p%5D%5BAVC%20AAC%5D%5BCHS_CHT",
+      "infohash": "e7548afdf7ac9ec363ba8c973ec837a0dd7614c8",
       "torrent_url": "",
       "size": 0,
-      "pub": "Thu, 27 Aug 2026 12:40:45 -0000",
-      "page_url": "https://nyaa.si/download/2152118.torrent",
-      "score": 600,
+      "pub": "Tue, 09 Mar 2021 16:30:55 -0000",
+      "page_url": "https://nyaa.si/download/1354686.torrent",
+      "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ANi"
+        "group": "NC-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[NC-Raws] 文豪野犬 汪！（僅限港澳台地區） / Bungou Stray Dogs Wan! - 09 [WEB-DL][1080p][AVC AAC][CHS_CHT_SRT][MKV]",
+      "magnet": "magnet:?xt=urn:btih:4d3272086f3d9f2bcc08bcec7554f47a5f0cf307&dn=%5BNC-Raws%5D%20%E6%96%87%E8%B1%AA%E9%87%8E%E7%8A%AC%20%E6%B1%AA%EF%BC%81%EF%BC%88%E5%83%85%E9%99%90%E6%B8%AF%E6%BE%B3%E5%8F%B0%E5%9C%B0%E5%8D%80%EF%BC%89%20/%20Bungou%20Stray%20Dogs%20Wan%21%20-%2009%20%5BWEB-DL%5D%5B1080p%5D%5BAVC%20AAC",
+      "infohash": "4d3272086f3d9f2bcc08bcec7554f47a5f0cf307",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 09 Mar 2021 16:31:18 -0000",
+      "page_url": "https://nyaa.si/download/1354688.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "NC-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[诸神字幕组][文豪野犬 汪！][Bungo Stray Dogs Wan][09][简日双语字幕][720P][CHS MP4]",
+      "magnet": "magnet:?xt=urn:btih:CHJUZJLW3DAMEO2QOKU7SSQ37KMUPLZY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 15 Mar 2021 17:31:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/562742_Bungo_Stray_Dogs_Wan_09_720P_CHS_MP4.html",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "诸神字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极影字幕社】★1月新番[文豪野犬 汪! Bungou Stray Dogs Wan!][09][720P][GB][MP4]",
+      "magnet": "magnet:?xt=urn:btih:IU5JI6MA4DKOHIDQZVDNUL2INDMT53MF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 10 Mar 2021 20:16:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/562280_1_%21_Bungou_Stray_Dogs_Wan%21_09_720P_GB_MP4.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "极影字幕社"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【極影字幕社】★1月新番[文豪野犬 汪! Bungou Stray Dogs Wan!][09][720P][BIG5][MP4]",
+      "magnet": "magnet:?xt=urn:btih:XT5WG3A2N7CIH6ZD3NJC7LAARFU4GSU5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 10 Mar 2021 20:17:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/562281_1_%21_Bungou_Stray_Dogs_Wan%21_09_720P_BIG5_MP4.html",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "極影字幕社"
       },
       "episode": 9
     }

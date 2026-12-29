@@ -10,6 +10,69 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:bf0dd1786ca59ee0c31e014ab40961c43d306bef&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 640145162,
+      "pub": "2026/04/16 14:13",
+      "page_url": "https://mikanani.me/Home/Episode/bf0dd1786ca59ee0c31e014ab40961c43d306bef",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:bf0dd1786ca59ee0c31e014ab40961c43d306bef&dn=%5BLoliHouse%5D%20Nigetsuri%20-%2003%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=610486243&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 610486243,
+      "pub": "1784225347856",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:X4G5C6DMUWPOBQY6AFFLICLBYQ6TA27P",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 610480128,
+      "pub": "2026-04-16T06:13:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717065_LoliHouse_Nigetsuri_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 3
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken - 03 [1080p CR WEBRip HEVC AAC][MultiSub][164377D2]",
@@ -25,6 +88,63 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Always a Catch - 溜掉的大魚比不上自己釣到的魚 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:964ed785d7463dd4d521910472e497965ce1ca2b&dn=%5BANi%5D%20%E6%BA%9C%E6%8E%89%E7%9A%84%E5%A4%A7%E9%AD%9A%E6%AF%94%E4%B8%8D%E4%B8%8A%E8%87%AA%E5%B7%B1%E9%87%A3%E5%88%B0%E7%9A%84%E9%AD%9A%20-%2003%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=440929905&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 440929905,
+      "pub": "1777373389532",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Always a Catch / 溜掉的大魚比不上自己釣到的魚 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:SZHNPBOXIY65JVJBSECHFZEXSZOODSRL",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 440926208,
+      "pub": "2026-04-15T15:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717036_ANi_Always_a_Catch_-_03_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Always a Catch /  溜掉的大鱼比不上自己钓到的鱼 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:964ed785d7463dd4d521910472e497965ce1ca2b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 440926208,
+      "pub": "2026/04/15 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/964ed785d7463dd4d521910472e497965ce1ca2b",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 3
     },
@@ -103,6 +223,24 @@
       "episode": 3
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 03 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8039d1cdf0bcff9105136ea373f3c245ed2cec62",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 380549120,
+      "pub": "2026-04-15T15:30:41.606Z",
+      "page_url": "https://bangumi.moe/torrent/69dfaf2184f11a93b5268227",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 03 (B-Global 1920x1080 HEVC AAC MKV)",
@@ -128,6 +266,24 @@
       "torrent_url": "https://mikanime.tv/Download/20260415/8039d1cdf0bcff9105136ea373f3c245ed2cec62.torrent",
       "size": 362912160,
       "pub": "2026-04-15T23:30:36.121849",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 03 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8039d1cdf0bcff9105136ea373f3c245ed2cec62&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 362912153,
+      "pub": "2026/04/15 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/8039d1cdf0bcff9105136ea373f3c245ed2cec62",
       "score": 525,
       "quality": {
         "resolution": "1080p",
@@ -171,106 +327,6 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
-      },
-      "episode": 3
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:bf0dd1786ca59ee0c31e014ab40961c43d306bef&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 640145162,
-      "pub": "2026/04/16 14:13",
-      "page_url": "https://mikanani.me/Home/Episode/bf0dd1786ca59ee0c31e014ab40961c43d306bef",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:bf0dd1786ca59ee0c31e014ab40961c43d306bef&dn=%5BLoliHouse%5D%20Nigetsuri%20-%2003%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=610486243&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 610486243,
-      "pub": "1784225347856",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:X4G5C6DMUWPOBQY6AFFLICLBYQ6TA27P",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 610480128,
-      "pub": "2026-04-16T06:13:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/717065_LoliHouse_Nigetsuri_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Always a Catch - 溜掉的大魚比不上自己釣到的魚 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
-      "magnet": "magnet:?xt=urn:btih:964ed785d7463dd4d521910472e497965ce1ca2b&dn=%5BANi%5D%20%E6%BA%9C%E6%8E%89%E7%9A%84%E5%A4%A7%E9%AD%9A%E6%AF%94%E4%B8%8D%E4%B8%8A%E8%87%AA%E5%B7%B1%E9%87%A3%E5%88%B0%E7%9A%84%E9%AD%9A%20-%2003%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=440929905&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 440929905,
-      "pub": "1777373389532",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 03 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:8039d1cdf0bcff9105136ea373f3c245ed2cec62",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 380549120,
-      "pub": "2026-04-15T15:30:41.606Z",
-      "page_url": "https://bangumi.moe/torrent/69dfaf2184f11a93b5268227",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
       },
       "episode": 3
     }

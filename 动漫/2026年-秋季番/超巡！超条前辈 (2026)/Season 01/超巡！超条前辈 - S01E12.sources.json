@@ -10,6 +10,26 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9376ce324e21cd1e6809dadce15580d3cc6d981b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 910688256,
+      "pub": "2026-12-22T14:33:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/9376ce324e21cd1e6809dadce15580d3cc6d981b",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -31,84 +51,12 @@
     {
       "source": "mikan_cn",
       "season": 1,
-      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261222/9516f6135138fd51ebb509742a20b79ffcf0784e.torrent",
-      "size": 400346304,
-      "pub": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 超巡！超条前辈 / Choujun! Choujou-senpai - 12 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261222/69a80b07af99854790eb0350bcbd92bb75d14ba7.torrent",
-      "size": 740084928,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 超巡！超条前辈 / Choujun! Choujou-senpai - 12 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261222/0881689761fb4257847bb00ca9e32f68160cd3da.torrent",
-      "size": 400136608,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
       "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
       "magnet": "magnet:?xt=urn:btih:9376ce324e21cd1e6809dadce15580d3cc6d981b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 910688256,
       "pub": "2026/12/22 22:33",
-      "page_url": "https://mikanani.me/Home/Episode/9376ce324e21cd1e6809dadce15580d3cc6d981b",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:9376ce324e21cd1e6809dadce15580d3cc6d981b",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 910688256,
-      "pub": "2026-12-22T14:33:00.000Z",
       "page_url": "https://mikanani.me/Home/Episode/9376ce324e21cd1e6809dadce15580d3cc6d981b",
       "score": 640,
       "quality": {
@@ -160,6 +108,62 @@
       "episode": 12
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:9516f6135138fd51ebb509742a20b79ffcf0784e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 400346316,
+      "pub": "2026/12/22 22:31",
+      "page_url": "https://mikanani.me/Home/Episode/9516f6135138fd51ebb509742a20b79ffcf0784e",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261222/9516f6135138fd51ebb509742a20b79ffcf0784e.torrent",
+      "size": 400346304,
+      "pub": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Super Psychic Policeman Chojo / 超巡！超條前輩 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:SULPME2RHD6VD25VBF2CUIFXT76PA6CO",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 400346112,
+      "pub": "2026-12-22T14:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733216_ANi_Super_Psychic_Policeman_Chojo_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Gecko] Super Psychic Policeman Chojo - S01E12 (超巡！超条先輩; Choujun! Choujou-senpai) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][99CE5560]",
@@ -188,6 +192,130 @@
       "size": 776082432,
       "pub": "2026-12-22T15:38:01.501Z",
       "page_url": "https://bangumi.moe/torrent/6b2a9959992853e4c91298f3",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 超巡！超條前輩 / Choujun! Choujou-senpai - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:69a80b07af99854790eb0350bcbd92bb75d14ba7&dn=%5BDynamis+One%5D+Choujun%21+Choujou-senpai+-+12+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B1CD9EB8E%5D.mkv&xl=740125110&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 740125110,
+      "pub": "1797953873922",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 超巡！超条前辈 / Choujun! Choujou-senpai - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:69a80b07af99854790eb0350bcbd92bb75d14ba7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 740084940,
+      "pub": "2026/12/22 23:37",
+      "page_url": "https://mikanani.me/Home/Episode/69a80b07af99854790eb0350bcbd92bb75d14ba7",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 超巡！超条前辈 / Choujun! Choujou-senpai - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261222/69a80b07af99854790eb0350bcbd92bb75d14ba7.torrent",
+      "size": 740084928,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 超巡！超條前輩 / Choujun! Choujou-senpai - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:0881689761fb4257847bb00ca9e32f68160cd3da",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 419618816,
+      "pub": "2026-12-22T14:31:39.167Z",
+      "page_url": "https://bangumi.moe/torrent/6b2a89cb992853e4c910bdc6",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 超巡！超條前輩 / Choujun! Choujou-senpai - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:0881689761fb4257847bb00ca9e32f68160cd3da&dn=%5BDynamis+One%5D+Choujun%21+Choujou-senpai+-+12+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B681E8227%5D.mp4&xl=400182364&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 400182364,
+      "pub": "1797949893482",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 超巡！超条前辈 / Choujun! Choujou-senpai - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261222/0881689761fb4257847bb00ca9e32f68160cd3da.torrent",
+      "size": 400136608,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 超巡！超条前辈 / Choujun! Choujou-senpai - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:0881689761fb4257847bb00ca9e32f68160cd3da&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 400136601,
+      "pub": "2026/12/22 22:31",
+      "page_url": "https://mikanani.me/Home/Episode/0881689761fb4257847bb00ca9e32f68160cd3da",
       "score": 500,
       "quality": {
         "resolution": "1080p",

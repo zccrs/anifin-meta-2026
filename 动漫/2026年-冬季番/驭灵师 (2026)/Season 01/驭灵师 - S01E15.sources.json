@@ -84,23 +84,6 @@
       "episode": 15
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第15话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:00c72707f86b5af90f98bf0794fec6a4e1468d14&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC15%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "00c72707f86b5af90f98bf0794fec6a4e1468d14",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 19:11:31 -0000",
-      "page_url": "https://nyaa.si/download/2115548.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 15
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "驭灵师 第15话 凌家宝库？都是我的了！",
@@ -130,6 +113,23 @@
         "long_title": "凌家宝库？都是我的了！",
         "duration_ms": 1297000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第15话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:00c72707f86b5af90f98bf0794fec6a4e1468d14&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC15%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "00c72707f86b5af90f98bf0794fec6a4e1468d14",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:11:31 -0000",
+      "page_url": "https://nyaa.si/download/2115548.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 15
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

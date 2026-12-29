@@ -10,79 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  斗球女弹子 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260713/dd4441072b273116f467f95df5919c945d4d5a73.torrent",
-      "size": 548405248,
-      "pub": "2026-07-13T23:01:15.566436",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 2
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E02 REPACK 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:b0c064f809b109c211b983a0d5ccc57c702ef6f4&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E02%20REPACK%201080p%20AMZN%20WEB-DL%20DDP2.0%20H",
-      "infohash": "b0c064f809b109c211b983a0d5ccc57c702ef6f4",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 24 Jul 2026 15:40:46 -0000",
-      "page_url": "https://nyaa.si/download/2136822.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 2
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E02 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:ac3b490a39cc4a419c3101f4526e3c0ab224e5b9&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E02%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28H",
-      "infohash": "ac3b490a39cc4a419c3101f4526e3c0ab224e5b9",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 14 Jul 2026 13:00:39 -0000",
-      "page_url": "https://nyaa.si/download/2132434.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 斗球女弹子 / Honoo no Toukyuujo: Dodge Danko - 02 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260717/cc307d07615f34d374d754b0f4ed832f078fad6d.torrent",
-      "size": 744593792,
-      "pub": "2026-07-17T23:01:34.098934",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 2
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  鬥球女彈子 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -121,6 +48,62 @@
       "episode": 2
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  斗球女弹子 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260713/dd4441072b273116f467f95df5919c945d4d5a73.torrent",
+      "size": 548405248,
+      "pub": "2026-07-13T23:01:15.566436",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E02 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ac3b490a39cc4a419c3101f4526e3c0ab224e5b9&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E02%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28H",
+      "infohash": "ac3b490a39cc4a419c3101f4526e3c0ab224e5b9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 14 Jul 2026 13:00:39 -0000",
+      "page_url": "https://nyaa.si/download/2132434.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E02 REPACK 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b0c064f809b109c211b983a0d5ccc57c702ef6f4&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E02%20REPACK%201080p%20AMZN%20WEB-DL%20DDP2.0%20H",
+      "infohash": "b0c064f809b109c211b983a0d5ccc57c702ef6f4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 24 Jul 2026 15:40:46 -0000",
+      "page_url": "https://nyaa.si/download/2136822.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 02 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -130,6 +113,77 @@
       "size": 780789760,
       "pub": "2026-07-17T15:01:34.360Z",
       "page_url": "https://bangumi.moe/torrent/6a5a43cea9616b2639769105",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cc307d07615f34d374d754b0f4ed832f078fad6d&dn=%5BDynamis%20One%5D%20Honoo%20no%20Toukyuujo%3A%20Dodge%20Danko%20-%2002%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B112F97BB%5D.mkv&xl=744615633&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 744615633,
+      "pub": "1784300494824",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 斗球女弹子 / Honoo no Toukyuujo: Dodge Danko - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260717/cc307d07615f34d374d754b0f4ed832f078fad6d.torrent",
+      "size": 744593792,
+      "pub": "2026-07-17T23:01:34.098934",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 02 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:bac6478d51f4264bb77d0edb436aa859fc868447",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 574724096,
+      "pub": "2026-07-13T15:00:51.235Z",
+      "page_url": "https://bangumi.moe/torrent/6a54fda3a9616b263900ac77",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 02 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:bac6478d51f4264bb77d0edb436aa859fc868447&dn=%5BDynamis%20One%5D%20%E9%AC%A5%E7%90%83%E5%A5%B3%E5%BD%88%E5%AD%90%20-%2002%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B3DDF8FA3%5D.mp4&xl=548103497&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 548103497,
+      "pub": "1783954850841",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",

@@ -29,6 +29,25 @@
       "episode": 2
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Sirotan - S01E02 (しろたん; Shirotan) [ABEMA.WEB-DL 1080P AVC, AAC][489EE6B8]",
+      "magnet": "magnet:?xt=urn:btih:23f6ab6b0853907e28421775fab937a569bc24cf&dn=%5BGecko%5D%20Sirotan%20-%20S01E02%20%28%E3%81%97%E3%82%8D%E3%81%9F%E3%82%93%3B%20Shirotan%29%20%5BABEMA.WEB-DL%201080P%20AVC%2C%20AAC%5D%5B489EE6B8",
+      "infohash": "23f6ab6b0853907e28421775fab937a569bc24cf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 10 Oct 2026 07:31:53 -0000",
+      "page_url": "https://nyaa.si/download/2171882.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 2
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[黒ネズミたち] 海豹小白 2026 / Shirotan - 02 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -60,25 +79,6 @@
       "quality": {
         "resolution": "1080p",
         "group": "ToonsHub"
-      },
-      "episode": 2
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Gecko] Sirotan - S01E02 (しろたん; Shirotan) [ABEMA.WEB-DL 1080P AVC, AAC][489EE6B8]",
-      "magnet": "magnet:?xt=urn:btih:23f6ab6b0853907e28421775fab937a569bc24cf&dn=%5BGecko%5D%20Sirotan%20-%20S01E02%20%28%E3%81%97%E3%82%8D%E3%81%9F%E3%82%93%3B%20Shirotan%29%20%5BABEMA.WEB-DL%201080P%20AVC%2C%20AAC%5D%5B489EE6B8",
-      "infohash": "23f6ab6b0853907e28421775fab937a569bc24cf",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 10 Oct 2026 07:31:53 -0000",
-      "page_url": "https://nyaa.si/download/2171882.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
       },
       "episode": 2
     }

@@ -10,14 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "dmhy",
+      "source": "anime_garden",
       "season": 2,
-      "release_title": "[喵萌奶茶屋&LoliHouse] 相反的你和我 / Seihantai na Kimi to Boku - 13 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:KZ7Q6BGPEKEXNUVZQTT2YK4NWTKIVOHN&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][HEVC 10bit][简繁日内封]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:MRCVJXNWF7NW35FUJVZ4LYLUC4KFUIV4",
       "infohash": "",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Sat, 18 Jul 2026 17:33:54 +0800",
+      "size": 311951360,
+      "pub": "2026-10-07T18:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728494_SweetSub_Seihantai_na_Kimi_to_Boku_25_WebRip_1080P_HEVC_10bit.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -25,7 +26,28 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "subtitles": "中文",
-        "group": "喵萌奶茶屋&LoliHouse"
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][HEVC 10bit][简繁日内封]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:644554ddb62fdb6df4b44d73c5e17417145a22bc&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 311951360,
+      "pub": "2026/10/08 02:02",
+      "page_url": "https://mikanani.me/Home/Episode/644554ddb62fdb6df4b44d73c5e17417145a22bc",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
       },
       "episode": 13
     },
@@ -52,12 +74,242 @@
     {
       "source": "dmhy",
       "season": 2,
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][HEVC 10bit][简繁日内封]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:MRCVJXNWF7NW35FUJVZ4LYLUC4KFUIV4&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 08 Oct 2026 02:02:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/728494_SweetSub_Seihantai_na_Kimi_to_Boku_25_WebRip_1080P_HEVC_10bit.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 相反的你和我 / Seihantai na Kimi to Boku - 13 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:KZ7Q6BGPEKEXNUVZQTT2YK4NWTKIVOHN&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 18 Jul 2026 17:33:54 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][HEVC 10bit][简繁日内封]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:644554ddb62fdb6df4b44d73c5e17417145a22bc&dn=%5BSweetSub%5D%5B%E6%AD%A3%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E4%B8%8E%E6%88%91%5D%5BSeihantai%20na%20Kimi%20to%20Boku%5D%5B25%5D%5BWebRip%5D%5B1080P%5D%5BHEVC%2010bit%5D%5B%E7%AE%80%E7%B9%81",
+      "infohash": "644554ddb62fdb6df4b44d73c5e17417145a22bc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 07 Oct 2026 18:02:45 -0000",
+      "page_url": "https://nyaa.si/download/2170995.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][AVC 8bit][简日双语]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:KGRWJCUPDVJBRP3X7YMW7LMQQCMH2D6R",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 460324864,
+      "pub": "2026-10-05T02:52:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728295_SweetSub_Seihantai_na_Kimi_to_Boku_25_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][AVC 8bit][简日双语]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:51a3648a8f1d5218bf77fe196fad9080987d0fd1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 460324864,
+      "pub": "2026/10/05 10:52",
+      "page_url": "https://mikanani.me/Home/Episode/51a3648a8f1d5218bf77fe196fad9080987d0fd1",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][AVC 8bit][繁日双语]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:9f8e29dc2cb020cbd12f8915aa4c9571af0d2cd3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 460115148,
+      "pub": "2026/10/05 10:53",
+      "page_url": "https://mikanani.me/Home/Episode/9f8e29dc2cb020cbd12f8915aa4c9571af0d2cd3",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你與我][Seihantai na Kimi to Boku][25][WebRip][1080P][AVC 8bit][繁日雙語]（檢索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:T6HCTXBMWAQMXUJPREK2UTEVOGXQ2LGT",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 460114944,
+      "pub": "2026-10-05T02:53:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728297_SweetSub_Seihantai_na_Kimi_to_Boku_25_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
       "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][13][WebRip][1080P][AVC 8bit][简日双语]（检索用：相反的你和我）",
       "magnet": "magnet:?xt=urn:btih:OV7TR3GHEOYV77AKN2J2UIKUXBDWMXB5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 1,
       "pub": "Mon, 06 Jul 2026 21:14:29 +0800",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][AVC 8bit][简日双语]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:KGRWJCUPDVJBRP3X7YMW7LMQQCMH2D6R&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 05 Oct 2026 10:52:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/728295_SweetSub_Seihantai_na_Kimi_to_Boku_25_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你與我][Seihantai na Kimi to Boku][25][WebRip][1080P][AVC 8bit][繁日雙語]（檢索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:T6HCTXBMWAQMXUJPREK2UTEVOGXQ2LGT&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 05 Oct 2026 10:53:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/728297_SweetSub_Seihantai_na_Kimi_to_Boku_25_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][AVC 8bit][简日双语]（检索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:51a3648a8f1d5218bf77fe196fad9080987d0fd1&dn=%5BSweetSub%5D%5B%E6%AD%A3%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E4%B8%8E%E6%88%91%5D%5BSeihantai%20na%20Kimi%20to%20Boku%5D%5B25%5D%5BWebRip%5D%5B1080P%5D%5BAVC%208bit%5D%5B%E7%AE%80%E6%97%A5%E5%8F%8C%E8%AF%AD",
+      "infohash": "51a3648a8f1d5218bf77fe196fad9080987d0fd1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 05 Oct 2026 02:56:30 -0000",
+      "page_url": "https://nyaa.si/download/2169968.torrent",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[SweetSub][正相反的你與我][Seihantai na Kimi to Boku][25][WebRip][1080P][AVC 8bit][繁日雙語]（檢索用：相反的你和我）",
+      "magnet": "magnet:?xt=urn:btih:9f8e29dc2cb020cbd12f8915aa4c9571af0d2cd3&dn=%5BSweetSub%5D%5B%E6%AD%A3%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E8%88%87%E6%88%91%5D%5BSeihantai%20na%20Kimi%20to%20Boku%5D%5B25%5D%5BWebRip%5D%5B1080P%5D%5BAVC%208bit%5D%5B%E7%B9%81%E6%97%A5%E9%9B%99%E8%AA%9E",
+      "infohash": "9f8e29dc2cb020cbd12f8915aa4c9571af0d2cd3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 05 Oct 2026 02:56:49 -0000",
+      "page_url": "https://nyaa.si/download/2169969.torrent",
       "score": 690,
       "quality": {
         "resolution": "1080p",
@@ -108,6 +360,63 @@
       "episode": 13
     },
     {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi] 相反的你和我 第二季 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:f93caa9d504eaedbe75daafb7b44abbc64dafb15&dn=%5BANi%5D%20%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E5%92%8C%E6%88%91%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2013%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=352653751&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 352653751,
+      "pub": "1783265846124",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[ANi] You and I Are Polar Opposites S02 /  相反的你和我 第二季 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f93caa9d504eaedbe75daafb7b44abbc64dafb15&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 352636108,
+      "pub": "2026/07/05 16:31",
+      "page_url": "https://mikanani.me/Home/Episode/f93caa9d504eaedbe75daafb7b44abbc64dafb15",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[ANi] You and I Are Polar Opposites S02 / 相反的你和我 第二季 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:7E6KVHKQJ2XNXZ25VL5XWRFLXRSNV6YV",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 352635904,
+      "pub": "2026-07-05T08:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/722120_ANi_You_and_I_Are_Polar_Opposites_S02_-_13_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
       "source": "dmhy",
       "season": 2,
       "release_title": "[ANi] You and I Are Polar Opposites S02 /  相反的你和我 第二季 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -123,6 +432,79 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ANi] You and I Are Polar Opposites S02 /  相反的你和我 第二季 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f93caa9d504eaedbe75daafb7b44abbc64dafb15&dn=%5BANi%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02%20/%20%20%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E5%92%8C%E6%88%91%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2013%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D",
+      "infohash": "f93caa9d504eaedbe75daafb7b44abbc64dafb15",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jul 2026 08:31:05 -0000",
+      "page_url": "https://nyaa.si/download/2128626.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[樱桃花字幕组]正相反的你和我 Seihantai na Kimi to Boku - 25 [1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:dc4c514f198448a2c9d53fede73e54fc92036fe0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 214119219,
+      "pub": "2026/11/01 00:02",
+      "page_url": "https://mikanani.me/Home/Episode/dc4c514f198448a2c9d53fede73e54fc92036fe0",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "樱桃花字幕组"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[樱桃花字幕组]正相反的你和我 Seihantai na Kimi to Boku - 25 [1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:3RGFCTYZQREKFSOVH7W6OPSU7SJAG37A",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 214118400,
+      "pub": "2026-10-31T16:11:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/730089_Seihantai_na_Kimi_to_Boku_-_25_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "樱桃花字幕组"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[樱桃花字幕组]正相反的你和我 Seihantai na Kimi to Boku - 25 [1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:3RGFCTYZQREKFSOVH7W6OPSU7SJAG37A&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 01 Nov 2026 00:11:22 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/730089_Seihantai_na_Kimi_to_Boku_-_25_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "樱桃花字幕组"
       },
       "episode": 13
     },
@@ -146,95 +528,71 @@
       "episode": 13
     },
     {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "【极影字幕·毁片党】完全相反的你和我 第25集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:3032f641512e6b643e29c7f8c08b8cc916547854&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 241298309,
+      "pub": "2026/10/04 21:32",
+      "page_url": "https://mikanani.me/Home/Episode/3032f641512e6b643e29c7f8c08b8cc916547854",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "【极影字幕·毁片党】完全相反的你和我 第25集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:GAZPMQKRFZVWIPRJY74MBC4MZELFI6CU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 230162432,
+      "pub": "2026-10-04T13:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728265_25_GB_CN_AV1_opus_1080p.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "【极影字幕·毁片党】完全相反的你和我 第25集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:GAZPMQKRFZVWIPRJY74MBC4MZELFI6CU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=http%3A%2F%2Fipv4announce.sktorrent.eu%3A6969%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dhitechnical.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.waaa.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F004430.xyz%3A443%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Ft.213891.xyz%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.7471.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.leechshield.link%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 04 Oct 2026 21:31:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/728265_25_GB_CN_AV1_opus_1080p.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
+      },
+      "episode": 13
+    },
+    {
       "source": "nyaa",
       "season": 2,
-      "release_title": "You and I Are Polar Opposites S02E13 Christmas Eve 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Seihantai na Kimi to Boku 2nd Season, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:345e45fa14c03a773c737b45e74aab3d21825ef9&dn=You%20and%20I%20Are%20Polar%20Opposites%20S02E13%20Christmas%20Eve%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20",
-      "infohash": "345e45fa14c03a773c737b45e74aab3d21825ef9",
+      "release_title": "You and I Are Polar Opposites S02E13 Christmas Eve 1080p CR WEB-DL AAC2.0 H.264-VARYG (Seihantai na Kimi to Boku 2nd Season, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3c1df91bc78afe5f17ad1a3577b9d88e6f189ff6&dn=You%20and%20I%20Are%20Polar%20Opposites%20S02E13%20Christmas%20Eve%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-",
+      "infohash": "3c1df91bc78afe5f17ad1a3577b9d88e6f189ff6",
       "torrent_url": "",
       "size": 0,
-      "pub": "Mon, 26 Oct 2026 21:08:32 -0000",
-      "page_url": "https://nyaa.si/download/2179161.torrent",
+      "pub": "Sun, 04 Oct 2026 08:33:56 -0000",
+      "page_url": "https://nyaa.si/download/2169504.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL"
-      },
-      "episode": 13
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[ToonsHub] You and I Are Polar Opposites S02E13 1080p CR WEB-DL MULTi AAC2.0 H.264 (Seihantai na Kimi to Boku, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:39ee8375847fa9e1e19da122d5c95e204d02a391&dn=%5BToonsHub%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02E13%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.2",
-      "infohash": "39ee8375847fa9e1e19da122d5c95e204d02a391",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 25 Oct 2026 08:32:26 -0000",
-      "page_url": "https://nyaa.si/download/2178429.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 13
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[AnoZu] You and I Are Polar Opposites S02E13 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Seihantai na Kimi to Boku 2nd Season",
-      "magnet": "magnet:?xt=urn:btih:25e229a5f764a0c621b131715853394b5ea3070d&dn=%5BAnoZu%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02E13%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20",
-      "infohash": "25e229a5f764a0c621b131715853394b5ea3070d",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 18 Oct 2026 08:35:23 -0000",
-      "page_url": "https://nyaa.si/download/2175513.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "AnoZu"
-      },
-      "episode": 13
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[Yameii] You and I Are Polar Opposites - S02E13 [English Dub] [CR WEB-DL 1080p H264 AAC] [05B03613] (Seihantai na Kimi to Boku Season 2 | S2)",
-      "magnet": "magnet:?xt=urn:btih:878036ccf31e14e4587ca48e9235560ff8473235&dn=%5BYameii%5D%20You%20and%20I%20Are%20Polar%20Opposites%20-%20S02E13%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H",
-      "infohash": "878036ccf31e14e4587ca48e9235560ff8473235",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 18 Oct 2026 08:34:43 -0000",
-      "page_url": "https://nyaa.si/download/2175512.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Yameii"
-      },
-      "episode": 13
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[ToonsHub] You and I Are Polar Opposites S02E13 1080p CR WEB-DL DUAL AAC2.0 H.264 (Seihantai na Kimi to Boku, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:8d5b090a6914a04ae7168c9932349cd08a08fd36&dn=%5BToonsHub%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02E13%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.26",
-      "infohash": "8d5b090a6914a04ae7168c9932349cd08a08fd36",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 18 Oct 2026 08:34:25 -0000",
-      "page_url": "https://nyaa.si/download/2175510.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
       },
       "episode": 13
     },
@@ -259,6 +617,24 @@
     {
       "source": "nyaa",
       "season": 2,
+      "release_title": "You and I Are Polar Opposites S02E13 Christmas Eve 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Seihantai na Kimi to Boku 2nd Season, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:345e45fa14c03a773c737b45e74aab3d21825ef9&dn=You%20and%20I%20Are%20Polar%20Opposites%20S02E13%20Christmas%20Eve%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20",
+      "infohash": "345e45fa14c03a773c737b45e74aab3d21825ef9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 26 Oct 2026 21:08:32 -0000",
+      "page_url": "https://nyaa.si/download/2179161.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
       "release_title": "[AnoZu] You and I Are Polar Opposites S02E13 1080p CR WEB-DL AAC 2.0 H.264 | Seihantai na Kimi to Boku 2nd Season",
       "magnet": "magnet:?xt=urn:btih:345b76b3b318ccb85887532171ee290155d6045b&dn=%5BAnoZu%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02E13%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Sei",
       "infohash": "345b76b3b318ccb85887532171ee290155d6045b",
@@ -266,6 +642,25 @@
       "size": 0,
       "pub": "Sun, 04 Oct 2026 08:35:50 -0000",
       "page_url": "https://nyaa.si/download/2169508.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[AnoZu] You and I Are Polar Opposites S02E13 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Seihantai na Kimi to Boku 2nd Season",
+      "magnet": "magnet:?xt=urn:btih:25e229a5f764a0c621b131715853394b5ea3070d&dn=%5BAnoZu%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02E13%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20",
+      "infohash": "25e229a5f764a0c621b131715853394b5ea3070d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Oct 2026 08:35:23 -0000",
+      "page_url": "https://nyaa.si/download/2175513.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -297,6 +692,44 @@
     {
       "source": "nyaa",
       "season": 2,
+      "release_title": "[ToonsHub] You and I Are Polar Opposites S02E13 1080p CR WEB-DL DUAL AAC2.0 H.264 (Seihantai na Kimi to Boku, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8d5b090a6914a04ae7168c9932349cd08a08fd36&dn=%5BToonsHub%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02E13%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.26",
+      "infohash": "8d5b090a6914a04ae7168c9932349cd08a08fd36",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Oct 2026 08:34:25 -0000",
+      "page_url": "https://nyaa.si/download/2175510.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] You and I Are Polar Opposites S02E13 1080p CR WEB-DL MULTi AAC2.0 H.264 (Seihantai na Kimi to Boku, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:39ee8375847fa9e1e19da122d5c95e204d02a391&dn=%5BToonsHub%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02E13%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.2",
+      "infohash": "39ee8375847fa9e1e19da122d5c95e204d02a391",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 25 Oct 2026 08:32:26 -0000",
+      "page_url": "https://nyaa.si/download/2178429.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
       "release_title": "[ToonsHub] You and I Are Polar Opposites S02E13 1080p NF WEB-DL AAC2.0 H.264 (Seihantai na Kimi to Boku, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:cfac6c8775a28434526f37a20b7ba7773b69b5cc&dn=%5BToonsHub%5D%20You%20and%20I%20Are%20Polar%20Opposites%20S02E13%201080p%20NF%20WEB-DL%20AAC2.0%20H.264%20%28Se",
       "infohash": "cfac6c8775a28434526f37a20b7ba7773b69b5cc",
@@ -316,170 +749,31 @@
     {
       "source": "nyaa",
       "season": 2,
-      "release_title": "You and I Are Polar Opposites S02E13 Christmas Eve 1080p CR WEB-DL AAC2.0 H.264-VARYG (Seihantai na Kimi to Boku 2nd Season, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:3c1df91bc78afe5f17ad1a3577b9d88e6f189ff6&dn=You%20and%20I%20Are%20Polar%20Opposites%20S02E13%20Christmas%20Eve%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-",
-      "infohash": "3c1df91bc78afe5f17ad1a3577b9d88e6f189ff6",
+      "release_title": "[Yameii] You and I Are Polar Opposites - S02E13 [English Dub] [CR WEB-DL 1080p H264 AAC] [05B03613] (Seihantai na Kimi to Boku Season 2 | S2)",
+      "magnet": "magnet:?xt=urn:btih:878036ccf31e14e4587ca48e9235560ff8473235&dn=%5BYameii%5D%20You%20and%20I%20Are%20Polar%20Opposites%20-%20S02E13%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H",
+      "infohash": "878036ccf31e14e4587ca48e9235560ff8473235",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sun, 04 Oct 2026 08:33:56 -0000",
-      "page_url": "https://nyaa.si/download/2169504.torrent",
+      "pub": "Sun, 18 Oct 2026 08:34:43 -0000",
+      "page_url": "https://nyaa.si/download/2175512.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 13
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[Yameii] You and I Are Polar Opposites - S02E13 [English Dub] [CR WEB-DL 720p H264 AAC] [6966E041] (Seihantai na Kimi to Boku Season 2 | S2)",
-      "magnet": "magnet:?xt=urn:btih:2e5bd9cf7bb5c7d6d56cefcf22c451491e91570b&dn=%5BYameii%5D%20You%20and%20I%20Are%20Polar%20Opposites%20-%20S02E13%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H2",
-      "infohash": "2e5bd9cf7bb5c7d6d56cefcf22c451491e91570b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 18 Oct 2026 08:35:40 -0000",
-      "page_url": "https://nyaa.si/download/2175514.torrent",
-      "score": 200,
-      "quality": {
-        "resolution": "720p",
         "media": "WEB-DL",
         "group": "Yameii"
       },
       "episode": 13
     },
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][HEVC 10bit][简繁日内封]（检索用：相反的你和我）",
-      "magnet": "magnet:?xt=urn:btih:644554ddb62fdb6df4b44d73c5e17417145a22bc&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 311951360,
-      "pub": "2026/10/08 02:02",
-      "page_url": "https://mikanani.me/Home/Episode/644554ddb62fdb6df4b44d73c5e17417145a22bc",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "SweetSub"
-      },
-      "episode": 13
-    },
-    {
-      "source": "anime_garden",
-      "season": 2,
-      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][HEVC 10bit][简繁日内封]（检索用：相反的你和我）",
-      "magnet": "magnet:?xt=urn:btih:MRCVJXNWF7NW35FUJVZ4LYLUC4KFUIV4",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 311951360,
-      "pub": "2026-10-07T18:02:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/728494_SweetSub_Seihantai_na_Kimi_to_Boku_25_WebRip_1080P_HEVC_10bit.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "SweetSub"
-      },
-      "episode": 13
-    },
-    {
-      "source": "dmhy",
-      "season": 2,
-      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][HEVC 10bit][简繁日内封]（检索用：相反的你和我）",
-      "magnet": "magnet:?xt=urn:btih:MRCVJXNWF7NW35FUJVZ4LYLUC4KFUIV4&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Thu, 08 Oct 2026 02:02:44 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/728494_SweetSub_Seihantai_na_Kimi_to_Boku_25_WebRip_1080P_HEVC_10bit.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "SweetSub"
-      },
-      "episode": 13
-    },
-    {
       "source": "nyaa",
       "season": 2,
-      "release_title": "[SweetSub][正相反的你与我][Seihantai na Kimi to Boku][25][WebRip][1080P][HEVC 10bit][简繁日内封]（检索用：相反的你和我）",
-      "magnet": "magnet:?xt=urn:btih:644554ddb62fdb6df4b44d73c5e17417145a22bc&dn=%5BSweetSub%5D%5B%E6%AD%A3%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E4%B8%8E%E6%88%91%5D%5BSeihantai%20na%20Kimi%20to%20Boku%5D%5B25%5D%5BWebRip%5D%5B1080P%5D%5BHEVC%2010bit%5D%5B%E7%AE%80%E7%B9%81",
-      "infohash": "644554ddb62fdb6df4b44d73c5e17417145a22bc",
+      "release_title": "【极影字幕·毁片党】完全相反的你和我 第25集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:3032f641512e6b643e29c7f8c08b8cc916547854&dn=%E3%80%90%E6%9E%81%E5%BD%B1%E5%AD%97%E5%B9%95%C2%B7%E6%AF%81%E7%89%87%E5%85%9A%E3%80%91%E5%AE%8C%E5%85%A8%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E5%92%8C%E6%88%91%20%E7%AC%AC25%E9%9B%86%20GB_CN%20AV1_opus%201080p",
+      "infohash": "3032f641512e6b643e29c7f8c08b8cc916547854",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 07 Oct 2026 18:02:45 -0000",
-      "page_url": "https://nyaa.si/download/2170995.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "SweetSub"
-      },
-      "episode": 13
-    },
-    {
-      "source": "anibt",
-      "season": 2,
-      "release_title": "[ANi] 相反的你和我 第二季 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
-      "magnet": "magnet:?xt=urn:btih:f93caa9d504eaedbe75daafb7b44abbc64dafb15&dn=%5BANi%5D%20%E7%9B%B8%E5%8F%8D%E7%9A%84%E4%BD%A0%E5%92%8C%E6%88%91%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2013%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=352653751&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 352653751,
-      "pub": "1783265846124",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 13
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[樱桃花字幕组]正相反的你和我 Seihantai na Kimi to Boku - 25 [1080p][简日内嵌]",
-      "magnet": "magnet:?xt=urn:btih:dc4c514f198448a2c9d53fede73e54fc92036fe0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 214119219,
-      "pub": "2026/11/01 00:02",
-      "page_url": "https://mikanani.me/Home/Episode/dc4c514f198448a2c9d53fede73e54fc92036fe0",
-      "score": 590,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "樱桃花字幕组"
-      },
-      "episode": 13
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "【极影字幕·毁片党】完全相反的你和我 第25集 GB_CN AV1_opus 1080p",
-      "magnet": "magnet:?xt=urn:btih:3032f641512e6b643e29c7f8c08b8cc916547854&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 241298309,
-      "pub": "2026/10/04 21:32",
-      "page_url": "https://mikanani.me/Home/Episode/3032f641512e6b643e29c7f8c08b8cc916547854",
+      "pub": "Sun, 04 Oct 2026 13:33:37 -0000",
+      "page_url": "https://nyaa.si/download/2169572.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -502,6 +796,168 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 相反的你和我 第二季 / Seihantai na Kimi to Boku 2nd Season - 13 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:26e511a66b22829a2402d2c0fb73f4e9efb499ca&dn=%5BDynamis+One%5D+Seihantai+na+Kimi+to+Boku+2nd+Season+-+13+%28CR+1920x1080+AVC+AAC+MKV%29+%5BD6E51170%5D.mkv&xl=957072966&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 957072966,
+      "pub": "1791102657173",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 相反的你和我 第二季 / Seihantai na Kimi to Boku 2nd Season - 13 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:26e511a66b22829a2402d2c0fb73f4e9efb499ca&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 957035315,
+      "pub": "2026/10/04 16:30",
+      "page_url": "https://mikanani.me/Home/Episode/26e511a66b22829a2402d2c0fb73f4e9efb499ca",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 相反的你和我 第二季 / Seihantai na Kimi to Boku 2nd Season - 13 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a5a94b4707f0482bf41c492812b63e5bfe2fe0e8",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 880457728,
+      "pub": "2026-07-05T08:31:00.414Z",
+      "page_url": "https://bangumi.moe/torrent/6a4a1644a9616b26390f0c11",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 相反的你和我 第二季 / Seihantai na Kimi to Boku 2nd Season - 13 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a5a94b4707f0482bf41c492812b63e5bfe2fe0e8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 839699660,
+      "pub": "2026/07/05 16:31",
+      "page_url": "https://mikanani.me/Home/Episode/a5a94b4707f0482bf41c492812b63e5bfe2fe0e8",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 相反的你和我 第二季 / Seihantai na Kimi to Boku 2nd Season - 13 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:5e5cc9863f429c3a8609c9faac4569476cc392ee",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 797400064,
+      "pub": "2026-07-08T08:30:54.081Z",
+      "page_url": "https://bangumi.moe/torrent/6a4e0abea9616b263965e3b1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 相反的你和我 第二季 / Seihantai na Kimi to Boku 2nd Season - 13 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:5e5cc9863f429c3a8609c9faac4569476cc392ee&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 760427315,
+      "pub": "2026/07/08 16:30",
+      "page_url": "https://mikanani.me/Home/Episode/5e5cc9863f429c3a8609c9faac4569476cc392ee",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 相反的你和我 第二季 / Seihantai na Kimi to Boku 2nd Season - 13 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:1e4072e2f29d636ffa038c544e5752035c461d41",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 369485824,
+      "pub": "2026-07-05T08:30:56.100Z",
+      "page_url": "https://bangumi.moe/torrent/6a4a1640a9616b26390f0bad",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 相反的你和我 第二季 / Seihantai na Kimi to Boku 2nd Season - 13 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:1e4072e2f29d636ffa038c544e5752035c461d41&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 352426393,
+      "pub": "2026/07/05 16:30",
+      "page_url": "https://mikanani.me/Home/Episode/1e4072e2f29d636ffa038c544e5752035c461d41",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Yameii] You and I Are Polar Opposites - S02E13 [English Dub] [CR WEB-DL 720p H264 AAC] [6966E041] (Seihantai na Kimi to Boku Season 2 | S2)",
+      "magnet": "magnet:?xt=urn:btih:2e5bd9cf7bb5c7d6d56cefcf22c451491e91570b&dn=%5BYameii%5D%20You%20and%20I%20Are%20Polar%20Opposites%20-%20S02E13%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H2",
+      "infohash": "2e5bd9cf7bb5c7d6d56cefcf22c451491e91570b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Oct 2026 08:35:40 -0000",
+      "page_url": "https://nyaa.si/download/2175514.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
       },
       "episode": 13
     },

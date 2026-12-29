@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  鬥球女彈子 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:a67891aa591e3696b046ceea7b01ebefe5c68f9e&dn=%5BANi%5D%20%E9%AC%A5%E7%90%83%E5%A5%B3%E5%BD%88%E5%AD%90%20-%2006%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=511824988&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511824988,
+      "pub": "1786374051642",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 6
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  斗球女弹子 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -18,6 +37,25 @@
       "torrent_url": "https://mikanime.tv/Download/20260810/a67891aa591e3696b046ceea7b01ebefe5c68f9e.torrent",
       "size": 511809952,
       "pub": "2026-08-10T23:00:51.354811",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Hono no Tokyujo Dodge Danko / 鬥球女彈子 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:UZ4JDKSZDY3JNMCGZ3VHWAPL57S4ND46",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511809536,
+      "pub": "2026-08-10T15:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724595_ANi_Hono_no_Tokyujo_Dodge_Danko_-_06_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -43,6 +81,42 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:d54465f3baa8a523de1c511b220c02afb06f1736",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781115392,
+      "pub": "2026-08-14T15:00:54.719Z",
+      "page_url": "https://bangumi.moe/torrent/6a7f2da69605d5c6904681ed",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:d54465f3baa8a523de1c511b220c02afb06f1736&dn=%5BDynamis%20One%5D%20Honoo%20no%20Toukyuujo%3A%20Dodge%20Danko%20-%2006%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B4A2F9339%5D.mkv&xl=744932003&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 744932003,
+      "pub": "1786719655178",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 6
     },
@@ -81,53 +155,33 @@
       "episode": 6
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 06 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:8351c8c67b9928804bf7f156738dfc94da741ed6",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 536649728,
+      "pub": "2026-08-10T15:00:57.644Z",
+      "page_url": "https://bangumi.moe/torrent/6a79e7a99605d5c690c25858",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
       "source": "anibt",
       "season": 1,
-      "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  鬥球女彈子 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:a67891aa591e3696b046ceea7b01ebefe5c68f9e&dn=%5BANi%5D%20%E9%AC%A5%E7%90%83%E5%A5%B3%E5%BD%88%E5%AD%90%20-%2006%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=511824988&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 06 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:8351c8c67b9928804bf7f156738dfc94da741ed6&dn=%5BDynamis%20One%5D%20%E9%AC%A5%E7%90%83%E5%A5%B3%E5%BD%88%E5%AD%90%20-%2006%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5BD9CC3FD8%5D.mp4&xl=511785691&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 511824988,
-      "pub": "1786374051642",
+      "size": 511785691,
+      "pub": "1786374058086",
       "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 6
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] Hono no Tokyujo Dodge Danko / 鬥球女彈子 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:UZ4JDKSZDY3JNMCGZ3VHWAPL57S4ND46",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 511809536,
-      "pub": "2026-08-10T15:00:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/724595_ANi_Hono_no_Tokyujo_Dodge_Danko_-_06_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 6
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 06 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:d54465f3baa8a523de1c511b220c02afb06f1736",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 781115392,
-      "pub": "2026-08-14T15:00:54.719Z",
-      "page_url": "https://bangumi.moe/torrent/6a7f2da69605d5c6904681ed",
       "score": 500,
       "quality": {
         "resolution": "1080p",

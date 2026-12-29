@@ -10,61 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] MAO摩绪 - 19 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260809/0802bad836d06eb51170edb788eac61a62a76271.torrent",
-      "size": 532047456,
-      "pub": "2026-08-09T03:04:00",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 19
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] MAO /  MAO 摩绪 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260810/96afeecd9cfa712dc3fc51eb74ca28f303130cb1.torrent",
-      "size": 414606944,
-      "pub": "2026-08-10T12:00:53.307886",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 19
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 摩绪 / Mao - 19 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260808/0daed0b26b0631edb23fdbc32c24bda016392bc3.torrent",
-      "size": 258998272,
-      "pub": "2026-08-08T23:45:38.991859",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 19
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] MAO摩绪 - 19 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -95,6 +40,26 @@
       "size": 532047462,
       "pub": "2026/08/09 03:04",
       "page_url": "https://mikanani.me/Home/Episode/0802bad836d06eb51170edb788eac61a62a76271",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 19
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] MAO摩绪 - 19 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260809/0802bad836d06eb51170edb788eac61a62a76271.torrent",
+      "size": 532047456,
+      "pub": "2026-08-09T03:04:00",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -147,6 +112,62 @@
       "episode": 19
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] MAO /  MAO 摩绪 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:96afeecd9cfa712dc3fc51eb74ca28f303130cb1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 414606950,
+      "pub": "2026/08/10 12:00",
+      "page_url": "https://mikanani.me/Home/Episode/96afeecd9cfa712dc3fc51eb74ca28f303130cb1",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 19
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] MAO /  MAO 摩绪 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260810/96afeecd9cfa712dc3fc51eb74ca28f303130cb1.torrent",
+      "size": 414606944,
+      "pub": "2026-08-10T12:00:53.307886",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] MAO / MAO 摩緒 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:S2X65TM47JYS3Q74KHVXJSRI6MBRGDFR",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 414606336,
+      "pub": "2026-08-10T04:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724572_ANi_MAO_MAO_-_19_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 19
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 摩绪 / Mao - 19 (B-Global 1920x1080 HEVC AAC MKV)",
@@ -160,6 +181,113 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 19 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260808/0daed0b26b0631edb23fdbc32c24bda016392bc3.torrent",
+      "size": 258998272,
+      "pub": "2026-08-08T23:45:38.991859",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 19 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0daed0b26b0631edb23fdbc32c24bda016392bc3&dn=%5BDynamis%20One%5D%20Mao%20-%2019%20(B-Global%201920x1080%20HEVC%20AAC%20MKV)%20%5B64CB0E89%5D.mkv&xl=258959813&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 258959813,
+      "pub": "1786203939486",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 19 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:498299f03caa52fd020615ec570b2e7c9ca30670",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 836165632,
+      "pub": "2026-08-13T15:31:14.558Z",
+      "page_url": "https://bangumi.moe/torrent/6a7de3429605d5c69026cda4",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 19 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:498299f03caa52fd020615ec570b2e7c9ca30670&dn=%5BDynamis%20One%5D%20Mao%20-%2019%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B16F8D1EB%5D.mkv&xl=797427235&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 797427235,
+      "pub": "1786635074971",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 19 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:8f26fa0d400bafc4ffd312c97f76114455774e6d",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 434749440,
+      "pub": "2026-08-10T04:00:54.501Z",
+      "page_url": "https://bangumi.moe/torrent/6a794cf69605d5c690b34860",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] MAO 摩緒 / Mao - 19 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:8f26fa0d400bafc4ffd312c97f76114455774e6d&dn=%5BDynamis%20One%5D%20MAO%20%E6%91%A9%E7%B7%92%20-%2019%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5BFD32AE4C%5D.mp4&xl=414610520&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 414610520,
+      "pub": "1786334454899",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 19

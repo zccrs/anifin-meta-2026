@@ -10,64 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 自称恶役大小姐的婚约者观察记录。 / Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku. - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260510/3777bd1311b60cdf43620bf178e235f52a534917.torrent",
-      "size": 632186496,
-      "pub": "2026-05-10T11:41:00",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 6
-    },
-    {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[LoliHouse] 自称恶役大小姐的婚约者观察记录。 / Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku. - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:G5332EYRWYGN6Q3CBPYXRYRV6UVFGSIX&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 10 May 2026 11:41:22 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/718583_LoliHouse_Jishou_Akuyaku_Reijou_na_Konyakusha_no_Kansatsu_Kiroku_-_06_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 6
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "An Observation Log of My Fiancee Who Calls Herself a Villainess S01E06 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku., Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:b7c4cb81d90b45fefb4035e9ac10c2acd08f0f32&dn=An%20Observation%20Log%20of%20My%20Fiancee%20Who%20Calls%20Herself%20a%20Villainess%20S01E06%201080p%20CR%20",
-      "infohash": "b7c4cb81d90b45fefb4035e9ac10c2acd08f0f32",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 22 May 2026 13:03:20 -0000",
-      "page_url": "https://nyaa.si/download/2112664.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 6
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] 自称恶役大小姐的婚约者观察记录。 / Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku. - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -77,6 +19,26 @@
       "size": 632201717,
       "pub": "1784224552354",
       "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 自称恶役大小姐的婚约者观察记录。 / Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku. - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260510/3777bd1311b60cdf43620bf178e235f52a534917.torrent",
+      "size": 632186496,
+      "pub": "2026-05-10T11:41:00",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -131,6 +93,27 @@
       "episode": 6
     },
     {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 自称恶役大小姐的婚约者观察记录。 / Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku. - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:G5332EYRWYGN6Q3CBPYXRYRV6UVFGSIX&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 10 May 2026 11:41:22 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/718583_LoliHouse_Jishou_Akuyaku_Reijou_na_Konyakusha_no_Kansatsu_Kiroku_-_06_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[LoliHouse] 自称恶役大小姐的婚约者观察记录。 / Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku. - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -152,6 +135,23 @@
       "episode": 6
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "An Observation Log of My Fiancee Who Calls Herself a Villainess S01E06 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku., Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b7c4cb81d90b45fefb4035e9ac10c2acd08f0f32&dn=An%20Observation%20Log%20of%20My%20Fiancee%20Who%20Calls%20Herself%20a%20Villainess%20S01E06%201080p%20CR%20",
+      "infohash": "b7c4cb81d90b45fefb4035e9ac10c2acd08f0f32",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 May 2026 13:03:20 -0000",
+      "page_url": "https://nyaa.si/download/2112664.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 6
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 自称恶役千金的未婚妻观察纪录。 / Jisho Akuyaku - 06 (CR 1920x1080 AVC AAC MKV)",
@@ -161,6 +161,60 @@
       "size": 1395864371,
       "pub": "2026/05/08 21:01",
       "page_url": "https://mikanani.me/Home/Episode/89b8f5ba57f4d1b776715d11cd0cf47522389463",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 自稱惡役千金的未婚妻觀察紀錄。 / Jisho Akuyaku - 06 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:89b8f5ba57f4d1b776715d11cd0cf47522389463&dn=%5BDynamis%20One%5D%20Jisho%20Akuyaku%20-%2006%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B1A4E68E8%5D.mkv&xl=1390798817&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1390798817,
+      "pub": "1778245279061",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 自称恶役千金的未婚妻观察纪录。 / Jisho Akuyaku - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7ae264056584c9d7baa77f20751a2834b20d2395&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 746061824,
+      "pub": "2026/05/13 23:00",
+      "page_url": "https://mikanani.me/Home/Episode/7ae264056584c9d7baa77f20751a2834b20d2395",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 自稱惡役千金的未婚妻觀察紀錄。 / Jisho Akuyaku - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7ae264056584c9d7baa77f20751a2834b20d2395&dn=%5BDynamis%20One%5D%20Jisho%20Akuyaku%20-%2006%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B7FD2815C%5D.mkv&xl=746059924&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 746059924,
+      "pub": "1778684459600",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",

@@ -10,6 +10,26 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] Keroro军曹☆ / KERORO☆ / ケロロ军曹☆ / Keroro Gunsou S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:5b02d60c5447a8ea452278e981049967926515c1",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 959971328,
+      "pub": "2026-12-05T01:02:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/5b02d60c5447a8ea452278e981049967926515c1",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] Keroro军曹☆ / KERORO☆ / ケロロ军曹☆ / Keroro Gunsou S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -29,21 +49,6 @@
       "episode": 10
     },
     {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "【萌物百科字幕组】[Keroro_军曹][10][1280x720][GB][MP4]",
-      "magnet": "magnet:?xt=urn:btih:X7QYMTYFZAROWI4PHJYFCEOUIEVAUB4O&dn=%5B_______%5D%5BKeroro___%5D%5B10%5D%5B1280x720%5D%5BGB%5D%5BMP4%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Sun, 01 Jun 2014 22:00:13 +0800",
-      "score": 0,
-      "quality": {
-        "group": "萌物百科字幕组"
-      },
-      "episode": 10
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] Keroro军曹☆ / KERORO☆ / ケロロ军曹☆ / Keroro Gunsou S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -52,26 +57,6 @@
       "torrent_url": "",
       "size": 959971328,
       "pub": "2026/12/05 09:02",
-      "page_url": "https://mikanani.me/Home/Episode/5b02d60c5447a8ea452278e981049967926515c1",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 10
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[Nix-Raws] Keroro军曹☆ / KERORO☆ / ケロロ军曹☆ / Keroro Gunsou S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:5b02d60c5447a8ea452278e981049967926515c1",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 959971328,
-      "pub": "2026-12-05T01:02:00.000Z",
       "page_url": "https://mikanani.me/Home/Episode/5b02d60c5447a8ea452278e981049967926515c1",
       "score": 640,
       "quality": {
@@ -104,6 +89,25 @@
       "episode": 10
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Sgt Frog / KERORO 軍曹☆ - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:2DCZCB5V7WNLZ6NSLPMKIVSQZABL63DX",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 448790528,
+      "pub": "2026-12-05T01:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732134_ANi_Sgt_Frog_KERORO_-_10_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Sgt Frog /  KERORO 军曹☆ - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -113,6 +117,25 @@
       "size": 448790528,
       "pub": "2026/12/05 09:01",
       "page_url": "https://mikanani.me/Home/Episode/d0c59107b5fd9abcf9b25bd8a45650c802bf6c77",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Sgt Frog / KERORO 軍曹☆ - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:d0c59107b5fd9abcf9b25bd8a45650c802bf6c77&dn=%5BANi%5D%20KERORO%20%E8%BB%8D%E6%9B%B9%E2%98%86%20-%2010%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=448753625&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 448753625,
+      "pub": "1796432482892",
+      "page_url": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -156,6 +179,111 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] KERORO 軍曹☆ / Keroro Gunsou☆ - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:eb81ce3ded70990ad2260e9d099f3cb0e4c3b297&dn=%5BDynamis+One%5D+Keroro+Gunsou%E2%98%86+-+10+%28CR+1920x1080+AVC+AAC+MKV%29+%5B06F1AED3%5D.mkv&xl=959860803&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 959860803,
+      "pub": "1796432533831",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] KERORO 军曹☆ / Keroro Gunsou☆ - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a7071e2a84150bb75c049f4d732a6b509e811854&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 750780416,
+      "pub": "2026/12/08 20:31",
+      "page_url": "https://mikanani.me/Home/Episode/a7071e2a84150bb75c049f4d732a6b509e811854",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] KERORO 軍曹☆ / Keroro Gunsou☆ - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a7071e2a84150bb75c049f4d732a6b509e811854&dn=%5BDynamis+One%5D+Keroro+Gunsou%E2%98%86+-+10+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B5B572B0F%5D.mkv&xl=750745958&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 750745958,
+      "pub": "1796733063929",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] KERORO 軍曹☆ / Keroro Gunsou☆ - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7aa0f33cbcd9bee20d965eca0fb8158486b6666d&dn=%5BDynamis+One%5D+Keroro+Gunsou%E2%98%86+-+10+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BE707CB34%5D.mp4&xl=448712596&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 448712596,
+      "pub": "1796432434003",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] KERORO 军曹☆ / Keroro Gunsou☆ - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7aa0f33cbcd9bee20d965eca0fb8158486b6666d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 448685670,
+      "pub": "2026/12/05 09:00",
+      "page_url": "https://mikanani.me/Home/Episode/7aa0f33cbcd9bee20d965eca0fb8158486b6666d",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【萌物百科字幕组】[Keroro_军曹][10][1280x720][GB][MP4]",
+      "magnet": "magnet:?xt=urn:btih:X7QYMTYFZAROWI4PHJYFCEOUIEVAUB4O&dn=%5B_______%5D%5BKeroro___%5D%5B10%5D%5B1280x720%5D%5BGB%5D%5BMP4%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 01 Jun 2014 22:00:13 +0800",
+      "score": 0,
+      "quality": {
+        "group": "萌物百科字幕组"
       },
       "episode": 10
     }

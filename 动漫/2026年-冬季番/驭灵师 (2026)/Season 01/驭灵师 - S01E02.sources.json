@@ -84,40 +84,6 @@
       "episode": 2
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第2话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:c85989a81da49fead788be4d32382b342aa00ff1&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "c85989a81da49fead788be4d32382b342aa00ff1",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 18:53:46 -0000",
-      "page_url": "https://nyaa.si/download/2115524.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 2
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第02话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:507e7c4022f681bc9917bf66b15684c6434cfff5&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC02%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "507e7c4022f681bc9917bf66b15684c6434cfff5",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 26 Feb 2026 04:10:13 -0000",
-      "page_url": "https://nyaa.si/download/2080091.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 2
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "驭灵师 第2话 妥妥演技派",
@@ -147,6 +113,40 @@
         "long_title": "妥妥演技派",
         "duration_ms": 1157416
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第02话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:507e7c4022f681bc9917bf66b15684c6434cfff5&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC02%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "507e7c4022f681bc9917bf66b15684c6434cfff5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 26 Feb 2026 04:10:13 -0000",
+      "page_url": "https://nyaa.si/download/2080091.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第2话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:c85989a81da49fead788be4d32382b342aa00ff1&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "c85989a81da49fead788be4d32382b342aa00ff1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 18:53:46 -0000",
+      "page_url": "https://nyaa.si/download/2115524.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

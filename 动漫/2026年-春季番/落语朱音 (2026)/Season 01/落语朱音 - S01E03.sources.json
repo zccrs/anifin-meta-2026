@@ -10,6 +10,24 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:XHAC5P764BV75PJMSZUIYD6MXUDRSPC2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 468713472,
+      "pub": "2026-08-04T18:04:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724221_04_Akane-banashi_03_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 3
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][简日双语]",
@@ -27,6 +45,24 @@
       "episode": 3
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:b9c02ebffee06bfebd2c96688c0fccbd07193c5a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 468713472,
+      "pub": "2026/08/05 02:04",
+      "page_url": "https://mikanani.me/Home/Episode/b9c02ebffee06bfebd2c96688c0fccbd07193c5a",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 3
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][简日双语]",
@@ -35,6 +71,42 @@
       "torrent_url": "https://acg.rip/t/359998.torrent",
       "size": 468688896,
       "pub": "Tue, 04 Aug 2026 11:04:23 -0700",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][繁日双语]",
+      "magnet": "magnet:?xt=urn:btih:10fced1978d9f11eb65efeb4c84f89da7102f6f7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 468503756,
+      "pub": "2026/08/05 02:04",
+      "page_url": "https://mikanani.me/Home/Episode/10fced1978d9f11eb65efeb4c84f89da7102f6f7",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落語 / 落語朱音 / Akane-banashi][03][1080p][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:CD6O2GLY3HYR5NS6722MQT4J3JYQF5XX",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 468503552,
+      "pub": "2026-08-04T18:04:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724222_04_Akane-banashi_03_1080p.html",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -97,60 +169,6 @@
       "episode": 3
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][简日双语]",
-      "magnet": "magnet:?xt=urn:btih:b9c02ebffee06bfebd2c96688c0fccbd07193c5a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 468713472,
-      "pub": "2026/08/05 02:04",
-      "page_url": "https://mikanani.me/Home/Episode/b9c02ebffee06bfebd2c96688c0fccbd07193c5a",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "喵萌奶茶屋"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][简日双语]",
-      "magnet": "magnet:?xt=urn:btih:XHAC5P764BV75PJMSZUIYD6MXUDRSPC2",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 468713472,
-      "pub": "2026-08-04T18:04:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/724221_04_Akane-banashi_03_1080p.html",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "喵萌奶茶屋"
-      },
-      "episode": 3
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][繁日双语]",
-      "magnet": "magnet:?xt=urn:btih:10fced1978d9f11eb65efeb4c84f89da7102f6f7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 468503756,
-      "pub": "2026/08/05 02:04",
-      "page_url": "https://mikanani.me/Home/Episode/10fced1978d9f11eb65efeb4c84f89da7102f6f7",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "喵萌奶茶屋"
-      },
-      "episode": 3
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][03][1080p][简日双语]",
@@ -178,6 +196,25 @@
       "size": 413558374,
       "pub": "2026/04/19 00:32",
       "page_url": "https://mikanani.me/Home/Episode/77018bf670680d7e3f8eed7b3a12d9278818f474",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Akanebanashi / 朱音落語 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:O4AYX5TQNAGX4P4O5V5TUEWZE6EBR5DU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 413557760,
+      "pub": "2026-04-18T16:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717266_ANi_Akanebanashi_-_03_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -216,6 +253,60 @@
       "size": 821925888,
       "pub": "2026-04-18T16:04:16.641Z",
       "page_url": "https://bangumi.moe/torrent/69e3ab8084f11a93b56e3357",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 朱音落語 / Akane-banashi - 03 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:5751ec9415f30d09edfbd6015933b861a660e284&dn=%5BDynamis%20One%5D%20Akane-banashi%20-%2003%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5BA89D90B9%5D.mkv&xl=783851424&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ftracker1.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 783851424,
+      "pub": "1776528250972",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 朱音落語 / Akane-banashi - 03 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:c9388c9312c17503d8f5cf896541d40e2011ef49",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 433354752,
+      "pub": "2026-04-18T16:32:12.797Z",
+      "page_url": "https://bangumi.moe/torrent/69e3b20c84f11a93b56ec2e8",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 朱音落語 / Akane-banashi - 03 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:c9388c9312c17503d8f5cf896541d40e2011ef49&dn=%5BDynamis%20One%5D%20%E6%9C%B1%E9%9F%B3%E8%90%BD%E8%AA%9E%20-%2003%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B96BEC1E2%5D.mp4&xl=413282637&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ftracker1.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 413282637,
+      "pub": "1776529927942",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",

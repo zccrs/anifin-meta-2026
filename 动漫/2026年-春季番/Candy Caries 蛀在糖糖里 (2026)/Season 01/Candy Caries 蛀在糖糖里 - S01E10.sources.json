@@ -47,6 +47,25 @@
       "episode": 10
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Candy Caries - CANDY CARIES 蛀在糖糖裡 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:ad69b1ef1b36d7c76896e56091b520dd1de68411&dn=%5BANi%5D%20CANDY%20CARIES%20%E8%9B%80%E5%9C%A8%E7%B3%96%E7%B3%96%E8%A3%A1%20-%2010%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=81535522&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 81535522,
+      "pub": "1781714108370",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Gecko] Candy Caries - S01E10 (キャンディーカリエス) [CTHP.WEB-DL 1080P AVC, AAC, D-SUB][7ED4394B]",
@@ -104,6 +123,42 @@
       "episode": 10
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] CANDY CARIES 蛀在糖糖裡 / Candy Caries - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:4516246acdeb77a59e6a8a0b83a7fe85cdb77274&dn=%5BDynamis%20One%5D%20Candy%20Caries%20-%2010%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B318328D4%5D.mkv&xl=97757541&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 97757541,
+      "pub": "1781999440669",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] CANDY CARIES 蛀在糖糖里 / Candy Caries - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:4516246acdeb77a59e6a8a0b83a7fe85cdb77274&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 97727283,
+      "pub": "2026/06/21 07:50",
+      "page_url": "https://mikanani.me/Home/Episode/4516246acdeb77a59e6a8a0b83a7fe85cdb77274",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] CANDY CARIES 蛀在糖糖里 / Candy Caries - 10 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -123,32 +178,31 @@
     {
       "source": "anibt",
       "season": 1,
-      "release_title": "[ANi] Candy Caries - CANDY CARIES 蛀在糖糖裡 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
-      "magnet": "magnet:?xt=urn:btih:ad69b1ef1b36d7c76896e56091b520dd1de68411&dn=%5BANi%5D%20CANDY%20CARIES%20%E8%9B%80%E5%9C%A8%E7%B3%96%E7%B3%96%E8%A3%A1%20-%2010%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=81535522&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "release_title": "[黒ネズミたち] CANDY CARIES 蛀在糖糖裡 / Candy Caries - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2e5c81a52cacf35aa2c0d4c7b04d29a39d5fa877&dn=%5BDynamis%20One%5D%20CANDY%20CARIES%20%E8%9B%80%E5%9C%A8%E7%B3%96%E7%B3%96%E8%A3%A1%20-%2010%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5BBFF66AA6%5D.mp4&xl=80892837&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 81535522,
-      "pub": "1781714108370",
+      "size": 80892837,
+      "pub": "1781712028871",
       "page_url": "",
-      "score": 600,
+      "score": 500,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
+        "group": "黒ネズミたち"
       },
       "episode": 10
     },
     {
-      "source": "anibt",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[黒ネズミたち] CANDY CARIES 蛀在糖糖裡 / Candy Caries - 10 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:4516246acdeb77a59e6a8a0b83a7fe85cdb77274&dn=%5BDynamis%20One%5D%20Candy%20Caries%20-%2010%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B318328D4%5D.mkv&xl=97757541&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "release_title": "[黒ネズミたち] CANDY CARIES 蛀在糖糖里 / Candy Caries - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2e5c81a52cacf35aa2c0d4c7b04d29a39d5fa877&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 97757541,
-      "pub": "1781999440669",
-      "page_url": "",
+      "size": 80845209,
+      "pub": "2026/06/18 00:00",
+      "page_url": "https://mikanani.me/Home/Episode/2e5c81a52cacf35aa2c0d4c7b04d29a39d5fa877",
       "score": 500,
       "quality": {
         "resolution": "1080p",

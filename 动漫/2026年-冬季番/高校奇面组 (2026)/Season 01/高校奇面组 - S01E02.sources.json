@@ -29,6 +29,25 @@
       "episode": 2
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] High School Kimengumi / 高校！奇面組 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:L4GNCBL5TI2SD3JSV6ICHXSQZCLULSU7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 358927360,
+      "pub": "2026-01-16T16:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711245_ANi_High_School_Kimengumi_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[ANi] High School Kimengumi /  高校！奇面組 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -65,42 +84,6 @@
       "episode": 2
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Bird] High School! Kimengumi - 02 (1080p) [10910EAF]",
-      "magnet": "magnet:?xt=urn:btih:d979ad7cb775f8edb573a5f662359d709fdf5834&dn=%5BBird%5D%20High%20School%21%20Kimengumi%20-%2002%20%281080p%29%20%5B10910EAF%5D",
-      "infohash": "d979ad7cb775f8edb573a5f662359d709fdf5834",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 20 May 2025 05:53:49 -0000",
-      "page_url": "https://nyaa.si/download/1973601.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Bird"
-      },
-      "episode": 2
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] High School Kimengumi / 高校！奇面組 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:L4GNCBL5TI2SD3JSV6ICHXSQZCLULSU7",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 358927360,
-      "pub": "2026-01-16T16:02:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/711245_ANi_High_School_Kimengumi_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 2
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 高校！奇面组 / High School! Kimengumi (2026) - 02 (ABEMA 1920x1080 AVC AAC MP4)",
@@ -115,6 +98,41 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 高校！奇面组 / High School! Kimengumi (2026) - 02 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:f16307a7de23bb6a93ea622a3b130fb2ac81ec53",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 358717440,
+      "pub": "2026-01-16T16:09:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/f16307a7de23bb6a93ea622a3b130fb2ac81ec53",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Bird] High School! Kimengumi - 02 (1080p) [10910EAF]",
+      "magnet": "magnet:?xt=urn:btih:d979ad7cb775f8edb573a5f662359d709fdf5834&dn=%5BBird%5D%20High%20School%21%20Kimengumi%20-%2002%20%281080p%29%20%5B10910EAF%5D",
+      "infohash": "d979ad7cb775f8edb573a5f662359d709fdf5834",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 20 May 2025 05:53:49 -0000",
+      "page_url": "https://nyaa.si/download/1973601.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Bird"
       },
       "episode": 2
     }

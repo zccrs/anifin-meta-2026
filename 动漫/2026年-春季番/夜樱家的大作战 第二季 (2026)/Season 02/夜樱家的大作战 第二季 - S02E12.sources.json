@@ -10,6 +10,65 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[LoliHouse] 夜樱家的大作战 / Yozakura-san Chi no Daisakusen - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:JO6KR6XMXLIE73WTXQ4LFMMWBURKMIEY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 23 Jun 2024 22:30:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/672694_LoliHouse_Yozakura-san_Chi_no_Daisakusen_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[LoliHouse] 夜樱家的大作战 / Yozakura-san Chi no Daisakusen - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:4bbca8faecbad04feed3bc38b2b1960d22a62098&dn=%5BLoliHouse%5D%20%E5%A4%9C%E6%A8%B1%E5%AE%B6%E7%9A%84%E5%A4%A7%E4%BD%9C%E6%88%98%20/%20Yozakura-san%20Chi%20no%20Daisakusen%20-%2012%20%5BWebRip%201080p%20HEVC-10b",
+      "infohash": "4bbca8faecbad04feed3bc38b2b1960d22a62098",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Jun 2024 14:30:47 -0000",
+      "page_url": "https://nyaa.si/download/1837196.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Doomdos] - 夜樱家的大作战 - 第12话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:7cb2d13b1adeca769e850aa537d2f7f94a1fb124&dn=%5BDoomdos%5D%20-%20%E5%A4%9C%E6%A8%B1%E5%AE%B6%E7%9A%84%E5%A4%A7%E4%BD%9C%E6%88%98%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "7cb2d13b1adeca769e850aa537d2f7f94a1fb124",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 20 Sep 2024 10:01:13 -0000",
+      "page_url": "https://nyaa.si/download/1875709.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
       "source": "bilibili",
       "season": 2,
       "release_title": "【夜樱家的大作战 第二季 第2部分】第12话",
@@ -47,7 +106,9 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili"
+      "bilibili",
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

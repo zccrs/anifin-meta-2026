@@ -10,133 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[Judas] Yasei no Last Boss ga Arawareta! (A Wild Last Boss Appeared!) - S02E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:2b7b49f9a6d1e17a856257b59ff299142ae34ba7&dn=%5BJudas%5D%20Yasei%20no%20Last%20Boss%20ga%20Arawareta%21%20%28A%20Wild%20Last%20Boss%20Appeared%21%29%20-%20S02E10%20%5B",
-      "infohash": "2b7b49f9a6d1e17a856257b59ff299142ae34ba7",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 28 Nov 2026 15:58:42 -0000",
-      "page_url": "https://nyaa.si/download/2191357.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "Judas"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[Nix-Raws] 野生的大魔王出现了！ / 野生的大魔王出现了！ / 野生のラスボスが现れた！ / Yasei no Last Boss ga Arawareta S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:e804be3efdaf4a58926f939bde1574096856927c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1181116006,
-      "pub": "2026/11/28 21:32",
-      "page_url": "https://mikanani.me/Home/Episode/e804be3efdaf4a58926f939bde1574096856927c",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[AnoZu] A Wild Last Boss Appeared! S02E10 1080p CR WEB-DL AAC 2.0 H.264 | Yasei no Last Boss ga Arawareta! 2nd Season",
-      "magnet": "magnet:?xt=urn:btih:e09f1b22c0819823b1e2f7acb24bcb606e602ab8&dn=%5BAnoZu%5D%20A%20Wild%20Last%20Boss%20Appeared%21%20S02E10%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Yasei%20",
-      "infohash": "e09f1b22c0819823b1e2f7acb24bcb606e602ab8",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 28 Nov 2026 14:04:48 -0000",
-      "page_url": "https://nyaa.si/download/2191280.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "AnoZu"
-      },
-      "episode": 10
-    },
-    {
-      "source": "acg_rip",
-      "season": 2,
-      "release_title": "[黒ネズミたち] 野生的大魔王出現了！第二季 / Yasei no Last Boss ga Arawareta! 2nd Season - 10 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/368720.torrent",
-      "size": 1204371456,
-      "pub": "Sat, 28 Nov 2026 05:32:28 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[黒ネズミたち] 野生的大魔王出现了！第二季 / Yasei no Last Boss ga Arawareta! 2nd Season - 10 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261128/9b197b976fb1f3dd57aea9d7792b6f1c69323fa1.torrent",
-      "size": 1181116032,
-      "pub": "2026-11-28T21:32:33.454018",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[黒ネズミたち] 野生的大魔王出现了！第二季 / Yasei no Last Boss ga Arawareta! 2nd Season - 10 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:9b197b976fb1f3dd57aea9d7792b6f1c69323fa1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1181116006,
-      "pub": "2026/11/28 21:32",
-      "page_url": "https://mikanani.me/Home/Episode/9b197b976fb1f3dd57aea9d7792b6f1c69323fa1",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[Ironclad] Yasei no Last Boss ga Arawareta! - S02E10 [WEB.1080p.AV1] | A Wild Last Boss Appeared! (Multi-Subs) (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:e80a4c93ce75f15464a0a7e97f2e921cda0f2631&dn=%5BIronclad%5D%20Yasei%20no%20Last%20Boss%20ga%20Arawareta%21%20-%20S02E10%20%5BWEB.1080p.AV1%5D%20%7C%20A%20Wild%20La",
-      "infohash": "e80a4c93ce75f15464a0a7e97f2e921cda0f2631",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 28 Nov 2026 19:43:45 -0000",
-      "page_url": "https://nyaa.si/download/2191482.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Ironclad"
-      },
-      "episode": 10
-    },
-    {
       "source": "anibt",
       "season": 2,
       "release_title": "[LoliHouse] 野生的大魔王出现了！ / 野生的最终BOSS出现了！ / Yasei no Last Boss ga Arawareta! - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -202,6 +75,27 @@
     {
       "source": "dmhy",
       "season": 2,
+      "release_title": "[LoliHouse] 野生的大魔王出现了！ / 野生的最终BOSS出现了！ / Yasei no Last Boss ga Arawareta! - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:DESKIADIQFYI4O7CX6MQAQJTYL73QUMB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 30 Nov 2025 00:27:47 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/708165_LoliHouse_BOSS_Yasei_no_Last_Boss_ga_Arawareta%21_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
       "release_title": "[LoliHouse] 野生的大魔王出现了！ / 野生的最终BOSS出现了！ / Yasei no Last Boss ga Arawareta! - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
       "magnet": "magnet:?xt=urn:btih:ZRU2KIBN5XUVWXBU4RT5N4JW7UQWY7CA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
       "infohash": "",
@@ -209,6 +103,27 @@
       "size": 1,
       "pub": "Sat, 28 Nov 2026 23:37:37 +0800",
       "page_url": "http://share.dmhy.org/topics/view/731758_LoliHouse_BOSS_Yasei_no_Last_Boss_ga_Arawareta%21_-_22_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[LoliHouse] 野生的大魔王出现了！ / 野生的最终BOSS出现了！ / Yasei no Last Boss ga Arawareta! - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:1924a4006881708e3be2bf99004133c2ffb85181&dn=%5BLoliHouse%5D%20%E9%87%8E%E7%94%9F%E7%9A%84%E5%A4%A7%E9%AD%94%E7%8E%8B%E5%87%BA%E7%8E%B0%E4%BA%86%EF%BC%81%20/%20%E9%87%8E%E7%94%9F%E7%9A%84%E6%9C%80%E7%BB%88BOSS%E5%87%BA%E7%8E%B0%E4%BA%86%EF%BC%81%20/%20Yasei%20no%20Last%20Boss%20ga%20Arawareta%21%20-%2010%20%5B",
+      "infohash": "1924a4006881708e3be2bf99004133c2ffb85181",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 29 Nov 2025 16:27:47 -0000",
+      "page_url": "https://nyaa.si/download/2048045.torrent",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -242,6 +157,25 @@
       "episode": 10
     },
     {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Judas] Yasei no Last Boss ga Arawareta! (A Wild Last Boss Appeared!) - S02E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:2b7b49f9a6d1e17a856257b59ff299142ae34ba7&dn=%5BJudas%5D%20Yasei%20no%20Last%20Boss%20ga%20Arawareta%21%20%28A%20Wild%20Last%20Boss%20Appeared%21%29%20-%20S02E10%20%5B",
+      "infohash": "2b7b49f9a6d1e17a856257b59ff299142ae34ba7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Nov 2026 15:58:42 -0000",
+      "page_url": "https://nyaa.si/download/2191357.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 10
+    },
+    {
       "source": "anibt",
       "season": 2,
       "release_title": "[Nix-Raws] 野生的大魔王出现了！ / 野生的大魔王出現了！ / 野生のラスボスが現れた！ / Yasei no Last Boss ga Arawareta S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -258,6 +192,67 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Nix-Raws] 野生的大魔王出现了！ / 野生的大魔王出现了！ / 野生のラスボスが现れた！ / Yasei no Last Boss ga Arawareta S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:e804be3efdaf4a58926f939bde1574096856927c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1181116006,
+      "pub": "2026/11/28 21:32",
+      "page_url": "https://mikanani.me/Home/Episode/e804be3efdaf4a58926f939bde1574096856927c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[Nix-Raws] 野生的大魔王出现了！ / 野生的大魔王出现了！ / 野生のラスボスが现れた！ / Yasei no Last Boss ga Arawareta S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:e804be3efdaf4a58926f939bde1574096856927c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1181115392,
+      "pub": "2026-11-28T13:32:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/e804be3efdaf4a58926f939bde1574096856927c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[Prejudice-Studio] 野生的大魔王出现了! Yasei no Last Boss ga Arawareta! - 10 [Bilibili WEB-DL 1080P AVC 8bit AAC MP4][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:4TZ5GANDIC27V2CVGZNLBS6XOZ546AMN&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fshubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.rer.lol%3A6969%2Fannounce&tr=https%3A%2F%2F3.tracker.eu.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeblog.cn%3A443%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Ftorrent.hificode.in%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=https%3A%2F%2Ftr.abir.ga%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.expli.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2F4.tracker.eu.org%3A443%2Fannounce&tr=http%3A%2F%2Fopen.trackerlist.xyz%3A80%2Fannounce&tr=http%3A%2F%2Fipv4.rer.lol%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.jdx3.org%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%3A80%2Fannounce&tr=https%3A%2F%2F2.tracker.eu.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%3A443%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 29 Nov 2025 21:33:02 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/708134_Prejudice-Studio_%21_Yasei_no_Last_Boss_ga_Arawareta%21_-_10_Bilibili_WEB-DL_1080P_AVC_8bit_AAC_MP4.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
       },
       "episode": 10
     },
@@ -283,6 +278,101 @@
     {
       "source": "anime_garden",
       "season": 2,
+      "release_title": "[ANi] Yasei no Last Boss ga Arawareta / 野生的大魔王出現了！ - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:OS4L6RBJILDM6TTBDBLPRPIGXFVGTFCU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 582798336,
+      "pub": "2026-11-28T13:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731747_ANi_Yasei_no_Last_Boss_ga_Arawareta_-_22_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi] Yasei no Last Boss ga Arawareta / 野生的大魔王出現了！ - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:74b8bf442942c6cf4e611856f8bd06b96a699454&dn=%5BANi%5D%20%E9%87%8E%E7%94%9F%E7%9A%84%E5%A4%A7%E9%AD%94%E7%8E%8B%E5%87%BA%E7%8F%BE%E4%BA%86%EF%BC%81%20-%2022%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=582784732&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 582784732,
+      "pub": "1795872651593",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[ANi] A Wild Last Boss Appeared /  野生的大魔王出現了！ - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:6C4UWEDNNL36H4KR24X2A4KFKCBOWQXF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Fbtn-prod.ghostchu-services.top%2Ftracker%2Fannounce&tr=https%3A%2F%2Fsparkle.ghostchu-services.top%2Ftracker%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 29 Nov 2025 22:01:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/708135_ANi_A_Wild_Last_Boss_Appeared_-_10_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[ANi] Yasei no Last Boss ga Arawareta /  野生的大魔王出現了！ - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:OS4L6RBJILDM6TTBDBLPRPIGXFVGTFCU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 28 Nov 2026 21:30:51 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731747_ANi_Yasei_no_Last_Boss_ga_Arawareta_-_22_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[AnoZu] A Wild Last Boss Appeared! S02E10 1080p CR WEB-DL AAC 2.0 H.264 | Yasei no Last Boss ga Arawareta! 2nd Season",
+      "magnet": "magnet:?xt=urn:btih:e09f1b22c0819823b1e2f7acb24bcb606e602ab8&dn=%5BAnoZu%5D%20A%20Wild%20Last%20Boss%20Appeared%21%20S02E10%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Yasei%20",
+      "infohash": "e09f1b22c0819823b1e2f7acb24bcb606e602ab8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Nov 2026 14:04:48 -0000",
+      "page_url": "https://nyaa.si/download/2191280.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
       "release_title": "[黒ネズミたち] 野生的大魔王出現了！第二季 / Yasei no Last Boss ga Arawareta! 2nd Season - 10 (CR 1920x1080 AVC AAC MKV)",
       "magnet": "magnet:?xt=urn:btih:9b197b976fb1f3dd57aea9d7792b6f1c69323fa1",
       "infohash": "",
@@ -295,6 +385,110 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 野生的大魔王出現了！第二季 / Yasei no Last Boss ga Arawareta! 2nd Season - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9b197b976fb1f3dd57aea9d7792b6f1c69323fa1&dn=%5BDynamis+One%5D+Yasei+no+Last+Boss+ga+Arawareta%21+2nd+Season+-+10+%28CR+1920x1080+AVC+AAC+MKV%29+%5B9C109308%5D.mkv&xl=1204371560&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1204371560,
+      "pub": "1795872748928",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "acg_rip",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 野生的大魔王出現了！第二季 / Yasei no Last Boss ga Arawareta! 2nd Season - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/368720.torrent",
+      "size": 1204371456,
+      "pub": "Sat, 28 Nov 2026 05:32:28 -0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 野生的大魔王出现了！第二季 / Yasei no Last Boss ga Arawareta! 2nd Season - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261128/9b197b976fb1f3dd57aea9d7792b6f1c69323fa1.torrent",
+      "size": 1181116032,
+      "pub": "2026-11-28T21:32:33.454018",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 野生的大魔王出现了！第二季 / Yasei no Last Boss ga Arawareta! 2nd Season - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9b197b976fb1f3dd57aea9d7792b6f1c69323fa1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1181116006,
+      "pub": "2026/11/28 21:32",
+      "page_url": "https://mikanani.me/Home/Episode/9b197b976fb1f3dd57aea9d7792b6f1c69323fa1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Doomdos] - 野生的大魔王出现了！ - 第10话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:62164531a942557dea8a5653c80d460ab23de25b&dn=%5BDoomdos%5D%20-%20%E9%87%8E%E7%94%9F%E7%9A%84%E5%A4%A7%E9%AD%94%E7%8E%8B%E5%87%BA%E7%8E%B0%E4%BA%86%EF%BC%81%20-%20%E7%AC%AC10%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "62164531a942557dea8a5653c80d460ab23de25b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 29 Nov 2025 19:39:19 -0000",
+      "page_url": "https://nyaa.si/download/2048177.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Ironclad] Yasei no Last Boss ga Arawareta! - S02E10 [WEB.1080p.AV1] | A Wild Last Boss Appeared! (Multi-Subs) (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:e80a4c93ce75f15464a0a7e97f2e921cda0f2631&dn=%5BIronclad%5D%20Yasei%20no%20Last%20Boss%20ga%20Arawareta%21%20-%20S02E10%20%5BWEB.1080p.AV1%5D%20%7C%20A%20Wild%20La",
+      "infohash": "e80a4c93ce75f15464a0a7e97f2e921cda0f2631",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Nov 2026 19:43:45 -0000",
+      "page_url": "https://nyaa.si/download/2191482.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Ironclad"
       },
       "episode": 10
     },

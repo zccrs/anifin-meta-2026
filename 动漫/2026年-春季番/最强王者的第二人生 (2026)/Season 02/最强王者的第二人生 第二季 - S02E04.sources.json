@@ -10,25 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[ToonsHub] The Beginning After the End S02E04 1080p CR WEB-DL MULTi AAC2.0 H.264 (Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:7c2b2374d3cf4a34a936363ffacec7d2feef4a55&dn=%5BToonsHub%5D%20The%20Beginning%20After%20the%20End%20S02E04%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264",
-      "infohash": "7c2b2374d3cf4a34a936363ffacec7d2feef4a55",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 13 May 2026 16:27:41 -0000",
-      "page_url": "https://nyaa.si/download/2109480.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 4
-    },
-    {
       "source": "anime_garden",
       "season": 2,
       "release_title": "[ANi] The Beginning After the End / 終末起點 第 2 季 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -81,6 +62,43 @@
         "resolution": "1080p",
         "subtitles": "中文",
         "group": "猎户压制部"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[猎户压制部] 三岁开始做王者 第二季 / Saikyou no Ousama, Nidome no Jinsei wa Nani o Suru S2 [04] [1080p] [简日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:773NS2HH6SIVKUSZXHAGDDITKH5DBMMN",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 346238976,
+      "pub": "2026-04-26T14:51:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717833_Saikyou_no_Ousama_Nidome_no_Jinsei_wa_Nani_o_Suru_S2_04_1080p_2026_4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] The Beginning After the End S02E04 1080p CR WEB-DL MULTi AAC2.0 H.264 (Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7c2b2374d3cf4a34a936363ffacec7d2feef4a55&dn=%5BToonsHub%5D%20The%20Beginning%20After%20the%20End%20S02E04%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264",
+      "infohash": "7c2b2374d3cf4a34a936363ffacec7d2feef4a55",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 13 May 2026 16:27:41 -0000",
+      "page_url": "https://nyaa.si/download/2109480.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
       },
       "episode": 4
     }

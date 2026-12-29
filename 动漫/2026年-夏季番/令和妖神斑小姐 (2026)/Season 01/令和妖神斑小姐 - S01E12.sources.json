@@ -12,6 +12,25 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[ASW] Reiwa no Dara-san - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:818b93b91c706c209fbc9491c8db663b81cd4132&dn=%5BASW%5D%20Reiwa%20no%20Dara-san%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "818b93b91c706c209fbc9491c8db663b81cd4132",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 17 Sep 2026 13:13:20 -0000",
+      "page_url": "https://nyaa.si/download/2162527.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Judas] Reiwa no Dara-san (Dara-san of Reiwa) - S01E12 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
       "magnet": "magnet:?xt=urn:btih:55bfff82eb6f96d4755cd000b8ba646ab9fdd702&dn=%5BJudas%5D%20Reiwa%20no%20Dara-san%20%28Dara-san%20of%20Reiwa%29%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5B",
       "infohash": "55bfff82eb6f96d4755cd000b8ba646ab9fdd702",
@@ -29,21 +48,62 @@
       "episode": 12
     },
     {
-      "source": "nyaa",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[ASW] Reiwa no Dara-san - 12 [1080p HEVC x265 10Bit][AAC]",
-      "magnet": "magnet:?xt=urn:btih:818b93b91c706c209fbc9491c8db663b81cd4132&dn=%5BASW%5D%20Reiwa%20no%20Dara-san%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
-      "infohash": "818b93b91c706c209fbc9491c8db663b81cd4132",
+      "release_title": "[Nix-Raws] 令和的斑小姐 / 令和のダラさん / Reiwa no Dara-san S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9cfad0378c2f4baead2697d69c13e2868da6b67e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 17 Sep 2026 13:13:20 -0000",
-      "page_url": "https://nyaa.si/download/2162527.torrent",
-      "score": 685,
+      "size": 1503238553,
+      "pub": "2026/09/17 20:35",
+      "page_url": "https://mikanani.me/Home/Episode/9cfad0378c2f4baead2697d69c13e2868da6b67e",
+      "score": 640,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "ASW"
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 令和的斑小姐 / 令和のダラさん / Reiwa no Dara-san S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9cfad0378c2f4baead2697d69c13e2868da6b67e",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-09-17T12:35:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/9cfad0378c2f4baead2697d69c13e2868da6b67e",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 令和的斑小姐 / 令和のダラさん / Reiwa no Dara-san S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9cfad0378c2f4baead2697d69c13e2868da6b67e&dn=%5BNix-Raws%5D%20Reiwa%20no%20Dara-san%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1478696064&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1478696064,
+      "pub": "1789648508716",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
       },
       "episode": 12
     },
@@ -67,6 +127,60 @@
       "episode": 12
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[爱恋&漫猫字幕组][7月新番][令和妖神斑小姐][Reiwa no Dara-san][12][1080p][MP4][BIG5][繁中]",
+      "magnet": "magnet:?xt=urn:btih:a426257054e342432d93005cd51e3b39c314ec2a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 336771153,
+      "pub": "2026/10/05 16:02",
+      "page_url": "https://mikanani.me/Home/Episode/a426257054e342432d93005cd51e3b39c314ec2a",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "爱恋&漫猫字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[爱恋&漫猫字幕组][7月新番][令和妖神斑小姐][Reiwa no Dara-san][12][1080p][MP4][GB][简中]",
+      "magnet": "magnet:?xt=urn:btih:84aea1be0328ef5aff7366370a66d0408afb1941&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 336655810,
+      "pub": "2026/10/05 16:03",
+      "page_url": "https://mikanani.me/Home/Episode/84aea1be0328ef5aff7366370a66d0408afb1941",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "爱恋&漫猫字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[爱恋&漫猫字幕组][7月新番][令和妖神斑小姐][Reiwa no Dara-san][12][1080p][MP4][GB][简中]",
+      "magnet": "magnet:?xt=urn:btih:QSXKDPQDFDXVV73TMY3QUZWQICFPWGKB",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 321073152,
+      "pub": "2026-10-05T08:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728310_7_Reiwa_no_Dara-san_12_1080p_MP4_GB.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "爱恋&漫猫字幕组"
+      },
+      "episode": 12
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[爱恋&漫猫字幕组][7月新番][令和妖神斑小姐][Reiwa no Dara-san][12][1080p][MP4][GB][简中]",
@@ -81,6 +195,25 @@
         "resolution": "1080p",
         "subtitles": "中文",
         "group": "爱恋&漫猫字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Reiwa no Darasan / 令和妖神斑小姐 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:1f11d580dd45423775cabb74cd8a52159df708d7&dn=%5BANi%5D%20%E4%BB%A4%E5%92%8C%E5%A6%96%E7%A5%9E%E6%96%91%E5%B0%8F%E5%A7%90%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=370507870&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 370507870,
+      "pub": "1789648250309",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 12
     },
@@ -106,11 +239,49 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Reiwa no Darasan /  令和妖神斑小姐 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:1f11d580dd45423775cabb74cd8a52159df708d7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 370461900,
+      "pub": "2026/09/17 20:30",
+      "page_url": "https://mikanani.me/Home/Episode/1f11d580dd45423775cabb74cd8a52159df708d7",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Reiwa no Darasan /  令和妖神斑小姐 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
       "magnet": "",
       "infohash": "",
       "torrent_url": "https://mikanime.tv/Download/20260917/1f11d580dd45423775cabb74cd8a52159df708d7.torrent",
       "size": 370461888,
       "pub": "2026-09-17T20:30:48.426129",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Reiwa no Darasan / 令和妖神斑小姐 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:D4I5LAG5IVBDO5OKXN2M3CSSCWO7OCGX",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 370461696,
+      "pub": "2026-09-17T12:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727230_ANi_Reiwa_no_Darasan_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -160,6 +331,25 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[ANi] Reiwa no Darasan /  令和妖神斑小姐 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:1f11d580dd45423775cabb74cd8a52159df708d7&dn=%5BANi%5D%20Reiwa%20no%20Darasan%20/%20%20%E4%BB%A4%E5%92%8C%E5%A6%96%E7%A5%9E%E6%96%91%E5%B0%8F%E5%A7%90%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D%5BMP4%5D",
+      "infohash": "1f11d580dd45423775cabb74cd8a52159df708d7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 17 Sep 2026 12:30:48 -0000",
+      "page_url": "https://nyaa.si/download/2162467.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Erai-raws] Reiwa no Dara-san - 12 [1080p CR WEB-DL AVC AAC][MultiSub][F15B1397]",
       "magnet": "magnet:?xt=urn:btih:4d06167d6a118d4a8d512136f8a4aa1776c5b0b5&dn=%5BErai-raws%5D%20Reiwa%20no%20Dara-san%20-%2012%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BF15B1397%5D",
       "infohash": "4d06167d6a118d4a8d512136f8a4aa1776c5b0b5",
@@ -173,6 +363,62 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[TV版&无修版] 令和的斑小姐 - EP12 [简／繁] (1080p H.264 AAC SRTx2) {令和妖神斑小姐 | 令和のダラさん | Dara-san of the Reiwa Era}",
+      "magnet": "magnet:?xt=urn:btih:4d14c5138b1f1519b5a02b1a9ee2a49b690ba171&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 2362232012,
+      "pub": "2026/09/17 22:41",
+      "page_url": "https://mikanani.me/Home/Episode/4d14c5138b1f1519b5a02b1a9ee2a49b690ba171",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "TV版&无修版"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[TV版&无修版] 令和的斑小姐 - EP12 [简／繁] (1080p H.264 AAC SRTx2) {令和妖神斑小姐 | 令和のダラさん | Dara-san of the Reiwa Era}",
+      "magnet": "magnet:?xt=urn:btih:4d14c5138b1f1519b5a02b1a9ee2a49b690ba171",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 2362231808,
+      "pub": "2026-09-17T14:41:41.134Z",
+      "page_url": "https://bangumi.moe/torrent/6aabfc259605d5c690ebfc69",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "TV版&无修版"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[愛戀&漫貓字幕組][7月新番][令和妖神斑小姐][Reiwa no Dara-san][12][1080p][MP4][BIG5][繁中]",
+      "magnet": "magnet:?xt=urn:btih:UQTCK4CU4NBEGLMTABONKHR3HHBRJ3BK",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 321178624,
+      "pub": "2026-10-05T08:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728309_7_Reiwa_no_Dara-san_12_1080p_MP4_BIG5.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "愛戀&漫貓字幕組"
       },
       "episode": 12
     },
@@ -191,25 +437,6 @@
         "resolution": "1080p",
         "subtitles": "中文",
         "group": "愛戀&漫貓字幕組"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] Dara-san of the Reiwa Era S01E12 1080p CR WEB-DL AAC2.0 H.264 (Reiwa no Dara-san, Multi-Subs, Uncensored)",
-      "magnet": "magnet:?xt=urn:btih:4564439ef7499a31f72148134fcb280bb0c5d877&dn=%5BToonsHub%5D%20Dara-san%20of%20the%20Reiwa%20Era%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Reiwa%20",
-      "infohash": "4564439ef7499a31f72148134fcb280bb0c5d877",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 17 Sep 2026 12:50:15 -0000",
-      "page_url": "https://nyaa.si/download/2162505.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
       },
       "episode": 12
     },
@@ -283,6 +510,187 @@
       "quality": {
         "resolution": "1080p",
         "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Dara-san of the Reiwa Era S01E12 1080p CR WEB-DL AAC2.0 H.264 (Reiwa no Dara-san, Multi-Subs, Uncensored)",
+      "magnet": "magnet:?xt=urn:btih:4564439ef7499a31f72148134fcb280bb0c5d877&dn=%5BToonsHub%5D%20Dara-san%20of%20the%20Reiwa%20Era%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Reiwa%20",
+      "infohash": "4564439ef7499a31f72148134fcb280bb0c5d877",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 17 Sep 2026 12:50:15 -0000",
+      "page_url": "https://nyaa.si/download/2162505.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐 / Reiwa no Dara-san - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6d4cb3c1c8ed003caa2114576442110c9e6acc5e",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 986992640,
+      "pub": "2026-09-17T12:31:31.362Z",
+      "page_url": "https://bangumi.moe/torrent/6aabdda39605d5c690e8b6dd",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐 / Reiwa no Dara-san - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6d4cb3c1c8ed003caa2114576442110c9e6acc5e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 941306675,
+      "pub": "2026/09/17 20:31",
+      "page_url": "https://mikanani.me/Home/Episode/6d4cb3c1c8ed003caa2114576442110c9e6acc5e",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐 / Reiwa no Dara-san - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6d4cb3c1c8ed003caa2114576442110c9e6acc5e&dn=%5BDynamis+One%5D+Reiwa+no+Dara-san+-+12+%28CR+1920x1080+AVC+AAC+MKV%29+%5B5346F157%5D.mkv&xl=941265342&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 941265342,
+      "pub": "1789648292667",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐（放送版） / Reiwa no Dara-san (On-air version) - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cfb2ce223e3facbd3129e2d947587f04e4e67175",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781691904,
+      "pub": "2026-09-17T14:01:06.941Z",
+      "page_url": "https://bangumi.moe/torrent/6aabf2a29605d5c690eaeecb",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐（放送版） / Reiwa no Dara-san (On-air version) - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cfb2ce223e3facbd3129e2d947587f04e4e67175&dn=%5BDynamis+One%5D+Reiwa+no+Dara-san+%28On-air+version%29+-+12+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B7EEEE06E%5D.mkv&xl=745482645&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745482645,
+      "pub": "1789653669103",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐（放送版） / Reiwa no Dara-san (On-air version) - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cfb2ce223e3facbd3129e2d947587f04e4e67175&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745432678,
+      "pub": "2026/09/17 22:01",
+      "page_url": "https://mikanani.me/Home/Episode/cfb2ce223e3facbd3129e2d947587f04e4e67175",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐 / Reiwa no Dara-san - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:f5d6a09c92ee2ada6ac202dddad3690738ad8477",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 388465664,
+      "pub": "2026-09-17T12:30:51.791Z",
+      "page_url": "https://bangumi.moe/torrent/6aabdd7b9605d5c690e8b197",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐 / Reiwa no Dara-san - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:f5d6a09c92ee2ada6ac202dddad3690738ad8477&dn=%5BDynamis+One%5D+%E4%BB%A4%E5%92%8C%E5%A6%96%E7%A5%9E%E6%96%91%E5%B0%8F%E5%A7%90+-+12+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B4DCF207D%5D.mp4&xl=370473975&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 370473975,
+      "pub": "1789648253670",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 令和妖神斑小姐 / Reiwa no Dara-san - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:f5d6a09c92ee2ada6ac202dddad3690738ad8477&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 370461900,
+      "pub": "2026/09/17 20:30",
+      "page_url": "https://mikanani.me/Home/Episode/f5d6a09c92ee2ada6ac202dddad3690738ad8477",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 12
     },
@@ -372,177 +780,6 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 令和的斑小姐 / 令和のダラさん / Reiwa no Dara-san S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:9cfad0378c2f4baead2697d69c13e2868da6b67e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1503238553,
-      "pub": "2026/09/17 20:35",
-      "page_url": "https://mikanani.me/Home/Episode/9cfad0378c2f4baead2697d69c13e2868da6b67e",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[Nix-Raws] 令和的斑小姐 / 令和のダラさん / Reiwa no Dara-san S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:9cfad0378c2f4baead2697d69c13e2868da6b67e",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1503238144,
-      "pub": "2026-09-17T12:35:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/9cfad0378c2f4baead2697d69c13e2868da6b67e",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[Nix-Raws] 令和的斑小姐 / 令和のダラさん / Reiwa no Dara-san S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:9cfad0378c2f4baead2697d69c13e2868da6b67e&dn=%5BNix-Raws%5D%20Reiwa%20no%20Dara-san%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1478696064&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1478696064,
-      "pub": "1789648508716",
-      "page_url": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[爱恋&漫猫字幕组][7月新番][令和妖神斑小姐][Reiwa no Dara-san][12][1080p][MP4][BIG5][繁中]",
-      "magnet": "magnet:?xt=urn:btih:a426257054e342432d93005cd51e3b39c314ec2a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 336771153,
-      "pub": "2026/10/05 16:02",
-      "page_url": "https://mikanani.me/Home/Episode/a426257054e342432d93005cd51e3b39c314ec2a",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "爱恋&漫猫字幕组"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Reiwa no Darasan / 令和妖神斑小姐 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:1f11d580dd45423775cabb74cd8a52159df708d7&dn=%5BANi%5D%20%E4%BB%A4%E5%92%8C%E5%A6%96%E7%A5%9E%E6%96%91%E5%B0%8F%E5%A7%90%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=370507870&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 370507870,
-      "pub": "1789648250309",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ANi] Reiwa no Darasan /  令和妖神斑小姐 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:1f11d580dd45423775cabb74cd8a52159df708d7&dn=%5BANi%5D%20Reiwa%20no%20Darasan%20/%20%20%E4%BB%A4%E5%92%8C%E5%A6%96%E7%A5%9E%E6%96%91%E5%B0%8F%E5%A7%90%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D%5BMP4%5D",
-      "infohash": "1f11d580dd45423775cabb74cd8a52159df708d7",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 17 Sep 2026 12:30:48 -0000",
-      "page_url": "https://nyaa.si/download/2162467.torrent",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[TV版&无修版] 令和的斑小姐 - EP12 [简／繁] (1080p H.264 AAC SRTx2) {令和妖神斑小姐 | 令和のダラさん | Dara-san of the Reiwa Era}",
-      "magnet": "magnet:?xt=urn:btih:4d14c5138b1f1519b5a02b1a9ee2a49b690ba171&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 2362232012,
-      "pub": "2026/09/17 22:41",
-      "page_url": "https://mikanani.me/Home/Episode/4d14c5138b1f1519b5a02b1a9ee2a49b690ba171",
-      "score": 570,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "subtitles": "中文",
-        "group": "TV版&无修版"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[愛戀&漫貓字幕組][7月新番][令和妖神斑小姐][Reiwa no Dara-san][12][1080p][MP4][BIG5][繁中]",
-      "magnet": "magnet:?xt=urn:btih:UQTCK4CU4NBEGLMTABONKHR3HHBRJ3BK",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 321178624,
-      "pub": "2026-10-05T08:02:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/728309_7_Reiwa_no_Dara-san_12_1080p_MP4_BIG5.html",
-      "score": 570,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "愛戀&漫貓字幕組"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 令和妖神斑小姐 / Reiwa no Dara-san - 12 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:6d4cb3c1c8ed003caa2114576442110c9e6acc5e",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 986992640,
-      "pub": "2026-09-17T12:31:31.362Z",
-      "page_url": "https://bangumi.moe/torrent/6aabdda39605d5c690e8b6dd",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
       },
       "episode": 12
     }

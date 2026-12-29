@@ -27,23 +27,6 @@
       "episode": 20
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第20话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:8fad03f373d3cc97772ca748474898726f7411d8&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC20%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "8fad03f373d3cc97772ca748474898726f7411d8",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 22 Apr 2026 04:07:58 -0000",
-      "page_url": "https://nyaa.si/download/2101217.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 20
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第20话 利来，利往！",
@@ -73,6 +56,23 @@
         "long_title": "利来，利往！",
         "duration_ms": 445000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第20话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:8fad03f373d3cc97772ca748474898726f7411d8&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC20%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "8fad03f373d3cc97772ca748474898726f7411d8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 22 Apr 2026 04:07:58 -0000",
+      "page_url": "https://nyaa.si/download/2101217.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 20
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

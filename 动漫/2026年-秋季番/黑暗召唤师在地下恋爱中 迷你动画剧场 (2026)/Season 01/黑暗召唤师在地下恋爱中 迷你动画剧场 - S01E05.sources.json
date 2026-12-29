@@ -10,22 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 黑暗召唤师在地下恋爱中 迷你动画剧场 - 05 [AMZN][1080P][RAW][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/367204.torrent",
-      "size": 0,
-      "pub": "Sat, 07 Nov 2026 23:55:03 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 5
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 黑暗召唤师在地下恋爱中 迷你动画剧场 - 05 [AMZN][1080P][RAW][MKV]",
@@ -35,6 +19,22 @@
       "size": 408138104,
       "pub": "1794124501321",
       "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
+      },
+      "episode": 5
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[ToonsHub] 黑暗召唤师在地下恋爱中 迷你动画剧场 - 05 [AMZN][1080P][RAW][MKV]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/367204.torrent",
+      "size": 0,
+      "pub": "Sat, 07 Nov 2026 23:55:03 -0800",
       "score": 500,
       "quality": {
         "resolution": "1080p",

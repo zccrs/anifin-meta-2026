@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[黒ネズミたち] 最强王者的第二人生 第二季 / TBATE Season 2 - 02 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260409/8aa1302ed820761f399c8337258eed4493a71fec.torrent",
-      "size": 483393536,
-      "pub": "2026-04-09T00:45:38.41977",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 2
-    },
-    {
       "source": "anime_garden",
       "season": 2,
       "release_title": "[ANi] The Beginning After the End S02 / 終末起點 第二季 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -78,6 +61,23 @@
         "resolution": "1080p",
         "subtitles": "中文",
         "group": "猎户压制部"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 最强王者的第二人生 第二季 / TBATE Season 2 - 02 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260409/8aa1302ed820761f399c8337258eed4493a71fec.torrent",
+      "size": 483393536,
+      "pub": "2026-04-09T00:45:38.41977",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
       },
       "episode": 2
     },

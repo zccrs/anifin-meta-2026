@@ -10,97 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] DARK MOON THE BLOOD ALTAR S01E04 1080p BILI WEB-DL AAC2.0 H.265 (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:9b0a45fa9513afbaa628936b23401f401efc4ac8&dn=%5BToonsHub%5D%20DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28DARK",
-      "infohash": "9b0a45fa9513afbaa628936b23401f401efc4ac8",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 30 Jan 2026 16:30:50 -0000",
-      "page_url": "https://nyaa.si/download/2070724.torrent",
-      "score": 575,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 4
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] DARK MOON THE BLOOD ALTAR S01E04 1080p CR WEB-DL MULTi AAC2.0 H.264 (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:449dba8de85b4c25c8ab0f9574cb23edd9da40a8&dn=%5BToonsHub%5D%20DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28",
-      "infohash": "449dba8de85b4c25c8ab0f9574cb23edd9da40a8",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 30 Jan 2026 16:52:33 -0000",
-      "page_url": "https://nyaa.si/download/2070756.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 4
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] DARK MOON THE BLOOD ALTAR S01E04 1080p CR WEB-DL DUAL AAC2.0 H.264 (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:1a66b6a8fc4ddedf69186c1ad7c80d930bfc45b5&dn=%5BToonsHub%5D%20DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28D",
-      "infohash": "1a66b6a8fc4ddedf69186c1ad7c80d930bfc45b5",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 30 Jan 2026 16:45:32 -0000",
-      "page_url": "https://nyaa.si/download/2070753.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 4
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "DARK MOON THE BLOOD ALTAR S01E04 Blood Moon-Night of the Total Eclipse-1080p CR WEB-DL MULTi AAC2.0 H 264-VARYG (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:e7a32e08373202bcdcbc829f0f774bfa6767d6e9&dn=DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%20Blood%20Moon-Night%20of%20the%20Total%20Eclipse-1080p%20CR%20",
-      "infohash": "e7a32e08373202bcdcbc829f0f774bfa6767d6e9",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 30 Jan 2026 16:43:02 -0000",
-      "page_url": "https://nyaa.si/download/2070750.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 4
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "DARK MOON THE BLOOD ALTAR S01E04 Blood Moon-Night of the Total Eclipse-1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Dual-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:4b706bb3ca6d61c0d0a29a3ee447e8916588b6f7&dn=DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%20Blood%20Moon-Night%20of%20the%20Total%20Eclipse-1080p%20CR%20",
-      "infohash": "4b706bb3ca6d61c0d0a29a3ee447e8916588b6f7",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 30 Jan 2026 16:34:25 -0000",
-      "page_url": "https://nyaa.si/download/2070735.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL"
-      },
-      "episode": 4
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] DARK MOON -黑之月: 月之神坛- / DARK MOON: THE BLOOD ALTAR - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：月之祭坛)",
@@ -141,6 +50,97 @@
       "episode": 4
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] DARK MOON THE BLOOD ALTAR S01E04 1080p BILI WEB-DL AAC2.0 H.265 (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:9b0a45fa9513afbaa628936b23401f401efc4ac8&dn=%5BToonsHub%5D%20DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28DARK",
+      "infohash": "9b0a45fa9513afbaa628936b23401f401efc4ac8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 30 Jan 2026 16:30:50 -0000",
+      "page_url": "https://nyaa.si/download/2070724.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "DARK MOON THE BLOOD ALTAR S01E04 Blood Moon-Night of the Total Eclipse-1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4b706bb3ca6d61c0d0a29a3ee447e8916588b6f7&dn=DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%20Blood%20Moon-Night%20of%20the%20Total%20Eclipse-1080p%20CR%20",
+      "infohash": "4b706bb3ca6d61c0d0a29a3ee447e8916588b6f7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 30 Jan 2026 16:34:25 -0000",
+      "page_url": "https://nyaa.si/download/2070735.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "DARK MOON THE BLOOD ALTAR S01E04 Blood Moon-Night of the Total Eclipse-1080p CR WEB-DL MULTi AAC2.0 H 264-VARYG (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e7a32e08373202bcdcbc829f0f774bfa6767d6e9&dn=DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%20Blood%20Moon-Night%20of%20the%20Total%20Eclipse-1080p%20CR%20",
+      "infohash": "e7a32e08373202bcdcbc829f0f774bfa6767d6e9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 30 Jan 2026 16:43:02 -0000",
+      "page_url": "https://nyaa.si/download/2070750.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] DARK MOON THE BLOOD ALTAR S01E04 1080p CR WEB-DL DUAL AAC2.0 H.264 (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1a66b6a8fc4ddedf69186c1ad7c80d930bfc45b5&dn=%5BToonsHub%5D%20DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28D",
+      "infohash": "1a66b6a8fc4ddedf69186c1ad7c80d930bfc45b5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 30 Jan 2026 16:45:32 -0000",
+      "page_url": "https://nyaa.si/download/2070753.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] DARK MOON THE BLOOD ALTAR S01E04 1080p CR WEB-DL MULTi AAC2.0 H.264 (DARK MOON: Kuro no Tsuki - Tsuki no Saidan, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:449dba8de85b4c25c8ab0f9574cb23edd9da40a8&dn=%5BToonsHub%5D%20DARK%20MOON%20THE%20BLOOD%20ALTAR%20S01E04%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28",
+      "infohash": "449dba8de85b4c25c8ab0f9574cb23edd9da40a8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 30 Jan 2026 16:52:33 -0000",
+      "page_url": "https://nyaa.si/download/2070756.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] DARK MOON -黑之月: 月之祭坛- / Dark Moon: Tsuki no Saidan - 04 (B-Global 1920x1080 HEVC AAC MKV)",
@@ -154,6 +154,59 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] DARK MOON：月之神壇 / Dark Moon: Tsuki no Saidan - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:b9892478e11f761598115b9639e761576886e214",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 618742784,
+      "pub": "2026-01-30T16:38:58.936Z",
+      "page_url": "https://bangumi.moe/torrent/697cdea221e3ebbdf9db842a",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] DARK MOON: 月之神壇 / Dark Moon: Tsuki no Saidan - 04 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7ae9029920caad39697d5d6495483f100ee87fc0",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 281857024,
+      "pub": "2026-01-30T16:31:14.269Z",
+      "page_url": "https://bangumi.moe/torrent/697cdcd221e3ebbdf9db6000",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] DARK MOON：月之神壇 / Dark Moon: Tsuki no Saidan - 04 (ABEMA 1280x720 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:0c35f866d190649f69f2a0fd556dfb5496bc06e2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 404602880,
+      "pub": "2026-01-30T15:33:01.627Z",
+      "page_url": "https://bangumi.moe/torrent/697ccf2d21e3ebbdf9da3f72",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
         "group": "黒ネズミたち"
       },
       "episode": 4

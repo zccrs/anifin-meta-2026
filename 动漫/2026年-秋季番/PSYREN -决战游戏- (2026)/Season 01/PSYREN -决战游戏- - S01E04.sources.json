@@ -10,65 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261027/f6a8bbd1c50e487efa99e725640dd2f1b43e684b.torrent",
-      "size": 747844416,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 4
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/366300.torrent",
-      "size": 0,
-      "pub": "Mon, 26 Oct 2026 23:39:00 -0700",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 4
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～决战游戏～ / PSYREN -サイレン / PSYREN S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261106/ebd26d7dbb8118173a3bc7bf806ed6c9409a41b3.torrent",
-      "size": 972029952,
-      "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 4
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -78,6 +19,26 @@
       "size": 747852044,
       "pub": "1793083302854",
       "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261027/f6a8bbd1c50e487efa99e725640dd2f1b43e684b.torrent",
+      "size": 747844416,
+      "pub": "",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -132,6 +93,26 @@
       "episode": 4
     },
     {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/366300.torrent",
+      "size": 0,
+      "pub": "Mon, 26 Oct 2026 23:39:00 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～決戰遊戲～ / PSYREN -サイレン / PSYREN S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -141,6 +122,65 @@
       "size": 972043125,
       "pub": "1793943117979",
       "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～决战游戏～ / PSYREN -サイレン / PSYREN S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:ebd26d7dbb8118173a3bc7bf806ed6c9409a41b3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 972029952,
+      "pub": "2026-11-06T05:32:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/ebd26d7dbb8118173a3bc7bf806ed6c9409a41b3",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～决战游戏～ / PSYREN -サイレン / PSYREN S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261106/ebd26d7dbb8118173a3bc7bf806ed6c9409a41b3.torrent",
+      "size": 972029952,
+      "pub": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～决战游戏～ / PSYREN -サイレン / PSYREN S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:ebd26d7dbb8118173a3bc7bf806ed6c9409a41b3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 972029952,
+      "pub": "2026/11/06 13:32",
+      "page_url": "https://mikanani.me/Home/Episode/ebd26d7dbb8118173a3bc7bf806ed6c9409a41b3",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -178,6 +218,96 @@
       "size": 1019256832,
       "pub": "2026-10-26T14:30:54.403Z",
       "page_url": "https://bangumi.moe/torrent/6adf641e992853e4c9dcb285",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] PSYREN ～決戰遊戲～ / Psyren - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e85d2007de9b7e07e429a1512c78fe020d3c6aa6&dn=%5BDynamis+One%5D+Psyren+-+04+%28CR+1920x1080+AVC+AAC+MKV%29+%5B1E1A643D%5D.mkv&xl=972037568&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 972037568,
+      "pub": "1793025054350",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] PSYREN ～决战游戏～ / Psyren - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e85d2007de9b7e07e429a1512c78fe020d3c6aa6&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 972029952,
+      "pub": "2026/10/26 22:30",
+      "page_url": "https://mikanani.me/Home/Episode/e85d2007de9b7e07e429a1512c78fe020d3c6aa6",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] PSYREN ～決戰遊戲～ / Psyren - 04 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8603c6a50a26bf0638c9a6b7aaf071162b63bad0",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 782121984,
+      "pub": "2026-10-26T17:18:44.687Z",
+      "page_url": "https://bangumi.moe/torrent/6adf8b74992853e4c9e16811",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] PSYREN ～決戰遊戲～ / Psyren - 04 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8603c6a50a26bf0638c9a6b7aaf071162b63bad0&dn=%5BDynamis+One%5D+Psyren+-+04+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BFB7F6EA8%5D.mkv&xl=745889512&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745889512,
+      "pub": "1793035125888",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] PSYREN ～决战游戏～ / Psyren - 04 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8603c6a50a26bf0638c9a6b7aaf071162b63bad0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745852108,
+      "pub": "2026/10/27 01:18",
+      "page_url": "https://mikanani.me/Home/Episode/8603c6a50a26bf0638c9a6b7aaf071162b63bad0",
       "score": 500,
       "quality": {
         "resolution": "1080p",

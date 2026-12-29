@@ -12,6 +12,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第1话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:3a34cced9381663671107fc727248da9b0d48c21&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC1%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "3a34cced9381663671107fc727248da9b0d48c21",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:25:40 -0000",
+      "page_url": "https://nyaa.si/download/2115557.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[ToonsHub] The Other Side of Deep Space S01E01 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:c436ce901401e207b4493f76599e5db14f791110&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E01%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
       "infohash": "c436ce901401e207b4493f76599e5db14f791110",
@@ -25,6 +42,54 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深空彼岸 第1话 被抛弃的旧术",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-01-16",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2714194",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1260560
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 2714194,
+        "cid": 39357911005,
+        "bvid": "BV1JLraBoEjV",
+        "season_id": 73968,
+        "title": "1",
+        "long_title": "被抛弃的旧术",
+        "duration_ms": 1260560
+      }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第1话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:f7947f5fa701b84d69262b81ea5beff119073046&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC1%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "f7947f5fa701b84d69262b81ea5beff119073046",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:21:22 -0000",
+      "page_url": "https://nyaa.si/download/2115556.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 1
     },
@@ -59,71 +124,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 深空彼岸 - 第1话 - [4K]",
-      "magnet": "magnet:?xt=urn:btih:3a34cced9381663671107fc727248da9b0d48c21&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC1%E8%AF%9D%20-%20%5B4K%5D",
-      "infohash": "3a34cced9381663671107fc727248da9b0d48c21",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 19:25:40 -0000",
-      "page_url": "https://nyaa.si/download/2115557.torrent",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "Doomdos"
-      },
-      "episode": 1
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 深空彼岸 - 第1话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:f7947f5fa701b84d69262b81ea5beff119073046&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC1%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "f7947f5fa701b84d69262b81ea5beff119073046",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 19:21:22 -0000",
-      "page_url": "https://nyaa.si/download/2115556.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 1
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "深空彼岸 第1话 被抛弃的旧术",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2026-01-16",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep2714194",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1260560
-      },
-      "episode": 1,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 1,
-        "ep_id": 2714194,
-        "cid": 39357911005,
-        "bvid": "BV1JLraBoEjV",
-        "season_id": 73968,
-        "title": "1",
-        "long_title": "被抛弃的旧术",
-        "duration_ms": 1260560
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

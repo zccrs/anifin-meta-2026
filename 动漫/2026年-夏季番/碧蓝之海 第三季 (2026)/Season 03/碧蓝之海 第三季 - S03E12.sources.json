@@ -10,6 +10,40 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "【4K超清】碧蓝之海 第三季 第12话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1W2hz6AEye",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "4K超清",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 70448,
+        "duration_ms": 1843000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1W2hz6AEye",
+        "title": "【4K超清】碧蓝之海 第三季 第12话",
+        "long_title": "",
+        "duration_ms": 1843000,
+        "author": "晓月の诗",
+        "play": 70448
+      }
+    },
+    {
       "source": "nyaa",
       "season": 3,
       "release_title": "[DKB] Grand Blue - S03E12 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
@@ -68,6 +102,46 @@
       "episode": 12
     },
     {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[Nix-Raws] GRAND BLUE 碧蓝之海 3 / ぐらんぶる Season 3 / Grand Blue S03E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:2600f39d3e9537eb593642a6fada4a37d62919ea",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 951267328,
+      "pub": "2026-09-21T16:23:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/2600f39d3e9537eb593642a6fada4a37d62919ea",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[Nix-Raws] GRAND BLUE 碧蓝之海 3 / ぐらんぶる Season 3 / Grand Blue S03E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:2600f39d3e9537eb593642a6fada4a37d62919ea&dn=%5BNix-Raws%5D%20Grand%20Blue%20S03%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=951246286&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 951246286,
+      "pub": "1790007807385",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
       "source": "mikan_cn",
       "season": 3,
       "release_title": "[Nix-Raws] GRAND BLUE碧蓝之海 第三季 / ぐらんぶる Season 3 / Grand Blue S03E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
@@ -103,6 +177,65 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[Nix-Raws] GRAND BLUE碧蓝之海 第三季 / ぐらんぶる Season 3 / Grand Blue S03E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:c699356d3ddeddbd7c2bb044a986af9384451e0b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 726767616,
+      "pub": "2026-09-22T10:09:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/c699356d3ddeddbd7c2bb044a986af9384451e0b",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[Nix-Raws] GRAND BLUE碧蓝之海 第三季 / ぐらんぶる Season 3 / Grand Blue S03E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:c699356d3ddeddbd7c2bb044a986af9384451e0b&dn=%5BNix-Raws%5D%20Grand%20Blue%20S03%20%5BCATCHPLAY%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=726742967&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 726742967,
+      "pub": "1790071781070",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[綠茶字幕組] 碧藍之海 第三季 / Grand Blue S3 [12][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:YIH3XZR2B4PJW6MYY7EMXHBSVM5VUCDU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 472907776,
+      "pub": "2026-10-09T12:48:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728591_Grand_Blue_S3_12_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
       },
       "episode": 12
     },
@@ -144,6 +277,25 @@
       "episode": 12
     },
     {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[綠茶字幕組] 碧藍之海 第三季 / Grand Blue S3 [12][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:c20fbbe63a0f1e9b7998c7c8cb9c32ab3b5a0874&dn=%5BStudio%20GreenTea%5D%20Grand%20Blue%20S3%20%5B12%5D%5BWebRip%5D%5BHEVC-10bit%201080p%20AAC%5D%5BJPTC%5D.mp4&xl=472874032&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.004430.xyz%3A1337%2Fannounce&tr=udp%3A%2F%2Ftorrents.tmtime.dev%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fbittorrent-tracker.e-n-c-r-y-p-t.net%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 472874032,
+      "pub": "1791550088960",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 12
+    },
+    {
       "source": "mikan_cn",
       "season": 3,
       "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简日内嵌]",
@@ -163,6 +315,44 @@
       "episode": 12
     },
     {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:5UBFCA464LEFRA3ZQBCXXD2NVREDKTZ7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 472802304,
+      "pub": "2026-10-09T12:48:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728592_Grand_Blue_S3_12_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:ed0251039ee2c858837980457b8f4dac48354f3f&dn=%5BStudio%20GreenTea%5D%20Grand%20Blue%20S3%20%5B12%5D%5BWebRip%5D%5BHEVC-10bit%201080p%20AAC%5D%5BJPSC%5D.mp4&xl=472796674&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.004430.xyz%3A1337%2Fannounce&tr=udp%3A%2F%2Ftorrents.tmtime.dev%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fbittorrent-tracker.e-n-c-r-y-p-t.net%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 472796674,
+      "pub": "1791550091912",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
       "source": "mikan_cn",
       "season": 3,
       "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简繁日内封]",
@@ -172,6 +362,82 @@
       "size": 456235417,
       "pub": "2026/10/18 23:49",
       "page_url": "https://mikanani.me/Home/Episode/423a7fc5a8b70627c5ea93f7289eafd472fe70ec",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:II5H7RNIW4DCPRPKSP3SRHVP2RZP44HM",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 456235008,
+      "pub": "2026-10-18T15:49:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/729201_Grand_Blue_S3_12_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:423a7fc5a8b70627c5ea93f7289eafd472fe70ec&dn=%5BStudio%20GreenTea%5D%20Grand%20Blue%20S3%20%5B12%5D%5BWebRip%5D%5BHEVC-10bit%201080p%20AAC%20ASSx2%5D.mkv&xl=456227084&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2F208.67.16.113%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fwepzone.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.auctor.tv%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.004430.xyz%3A1337%2Fannounce&tr=udp%3A%2F%2Ftorrents.tmtime.dev%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fbittorrent-tracker.e-n-c-r-y-p-t.net%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 456227084,
+      "pub": "1792338545106",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 3,
+      "release_title": "[綠茶字幕組] 碧藍之海 第三季 / Grand Blue S3 [12][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:YIH3XZR2B4PJW6MYY7EMXHBSVM5VUCDU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 09 Oct 2026 20:48:21 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/728591_Grand_Blue_S3_12_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 3,
+      "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:5UBFCA464LEFRA3ZQBCXXD2NVREDKTZ7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 09 Oct 2026 20:48:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/728592_Grand_Blue_S3_12_WebRip_1080p.html",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -219,15 +485,15 @@
       "episode": 12
     },
     {
-      "source": "dmhy",
+      "source": "nyaa",
       "season": 3,
       "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简日内嵌]",
-      "magnet": "magnet:?xt=urn:btih:5UBFCA464LEFRA3ZQBCXXD2NVREDKTZ7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce",
-      "infohash": "",
+      "magnet": "magnet:?xt=urn:btih:ed0251039ee2c858837980457b8f4dac48354f3f&dn=%5B%E7%BB%BF%E8%8C%B6%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E7%A2%A7%E8%93%9D%E4%B9%8B%E6%B5%B7%20%E7%AC%AC%E4%B8%89%E5%AD%A3%20/%20Grand%20Blue%20S3%20%5B12%5D%5BWebRip%5D%5B1080p%5D%5B%E7%AE%80%E6%97%A5%E5%86%85%E5%B5%8C%5D",
+      "infohash": "ed0251039ee2c858837980457b8f4dac48354f3f",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Fri, 09 Oct 2026 20:48:33 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/728592_Grand_Blue_S3_12_WebRip_1080p.html",
+      "size": 0,
+      "pub": "Fri, 09 Oct 2026 12:48:31 -0000",
+      "page_url": "https://nyaa.si/download/2171552.torrent",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -238,21 +504,21 @@
       "episode": 12
     },
     {
-      "source": "dmhy",
+      "source": "nyaa",
       "season": 3,
-      "release_title": "[綠茶字幕組] 碧藍之海 第三季 / Grand Blue S3 [12][WebRip][1080p][繁日內嵌]",
-      "magnet": "magnet:?xt=urn:btih:YIH3XZR2B4PJW6MYY7EMXHBSVM5VUCDU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce",
-      "infohash": "",
+      "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:423a7fc5a8b70627c5ea93f7289eafd472fe70ec&dn=%5B%E7%BB%BF%E8%8C%B6%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E7%A2%A7%E8%93%9D%E4%B9%8B%E6%B5%B7%20%E7%AC%AC%E4%B8%89%E5%AD%A3%20/%20Grand%20Blue%20S3%20%5B12%5D%5BWebRip%5D%5B1080p%5D%5B%E7%AE%80%E7%B9%81%E6%97%A5%E5%86%85%E5%B0%81%5D",
+      "infohash": "423a7fc5a8b70627c5ea93f7289eafd472fe70ec",
       "torrent_url": "",
-      "size": 1,
-      "pub": "Fri, 09 Oct 2026 20:48:21 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/728591_Grand_Blue_S3_12_WebRip_1080p.html",
+      "size": 0,
+      "pub": "Sun, 18 Oct 2026 15:49:15 -0000",
+      "page_url": "https://nyaa.si/download/2175816.torrent",
       "score": 640,
       "quality": {
         "resolution": "1080p",
         "media": "WEB-DL",
         "subtitles": "中文",
-        "group": "綠茶字幕組"
+        "group": "绿茶字幕组"
       },
       "episode": 12
     },
@@ -293,6 +559,23 @@
       "episode": 12
     },
     {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "【极影字幕·毁片党】碧蓝之海3 Grand Blue Dreaming! S3 第12集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:3DDOMCM4NLOEHN2JXFVRH32THE4W5DVC",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 350748672,
+      "pub": "2026-09-22T21:24:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727616_3_Grand_Blue_Dreaming%21_S3_12_GB_CN_AV1_opus_1080p.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
+      },
+      "episode": 12
+    },
+    {
       "source": "dmhy",
       "season": 3,
       "release_title": "【极影字幕·毁片党】碧蓝之海3 Grand Blue Dreaming! S3 第12集 GB_CN AV1_opus 1080p",
@@ -312,25 +595,6 @@
     {
       "source": "nyaa",
       "season": 3,
-      "release_title": "[ToonsHub] Grand Blue Dreaming S03E12 1080p AMZN WEB-DL DDP2.0 H.264 (Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:39a1ea2f0164abaade41b28c67d7e1d567dcd65d&dn=%5BToonsHub%5D%20Grand%20Blue%20Dreaming%20S03E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Multi-Subs",
-      "infohash": "39a1ea2f0164abaade41b28c67d7e1d567dcd65d",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 24 Sep 2026 16:27:38 -0000",
-      "page_url": "https://nyaa.si/download/2165737.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 3,
       "release_title": "Grand Blue Dreaming S03E12 Back in Okinawa B-Side 1080p CR WEB-DL AAC2.0 H.264-VARYG (Grand Blue Season 3, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:60268489ff55a7b913e4e91d146ca763434bfabc&dn=Grand%20Blue%20Dreaming%20S03E12%20Back%20in%20Okinawa%20B-Side%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-V",
       "infohash": "60268489ff55a7b913e4e91d146ca763434bfabc",
@@ -343,25 +607,6 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 3,
-      "release_title": "[ToonsHub] Grand Blue Dreaming S03E12 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:0de740c0a140af3e3a82519ddddb9eeeb4fd84dd&dn=%5BToonsHub%5D%20Grand%20Blue%20Dreaming%20S03E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
-      "infohash": "0de740c0a140af3e3a82519ddddb9eeeb4fd84dd",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 21 Sep 2026 15:34:06 -0000",
-      "page_url": "https://nyaa.si/download/2164612.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
       },
       "episode": 12
     },
@@ -387,6 +632,61 @@
     {
       "source": "nyaa",
       "season": 3,
+      "release_title": "[ToonsHub] Grand Blue Dreaming S03E12 1080p AMZN WEB-DL DDP2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:39a1ea2f0164abaade41b28c67d7e1d567dcd65d&dn=%5BToonsHub%5D%20Grand%20Blue%20Dreaming%20S03E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Multi-Subs",
+      "infohash": "39a1ea2f0164abaade41b28c67d7e1d567dcd65d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 24 Sep 2026 16:27:38 -0000",
+      "page_url": "https://nyaa.si/download/2165737.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 3,
+      "release_title": "[ToonsHub] Grand Blue Dreaming S03E12 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:0de740c0a140af3e3a82519ddddb9eeeb4fd84dd&dn=%5BToonsHub%5D%20Grand%20Blue%20Dreaming%20S03E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "0de740c0a140af3e3a82519ddddb9eeeb4fd84dd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 21 Sep 2026 15:34:06 -0000",
+      "page_url": "https://nyaa.si/download/2164612.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 3,
+      "release_title": "【极影字幕·毁片党】碧蓝之海3 Grand Blue Dreaming! S3 第12集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:d8c6e6099c6adc43b749b96b13ef5339396e8ea2&dn=%E3%80%90%E6%9E%81%E5%BD%B1%E5%AD%97%E5%B9%95%C2%B7%E6%AF%81%E7%89%87%E5%85%9A%E3%80%91%E7%A2%A7%E8%93%9D%E4%B9%8B%E6%B5%B73%20Grand%20Blue%20Dreaming%21%20S3%20%E7%AC%AC12%E9%9B%86%20GB_CN%20AV1_opus%201080p",
+      "infohash": "d8c6e6099c6adc43b749b96b13ef5339396e8ea2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Sep 2026 21:25:45 -0000",
+      "page_url": "https://nyaa.si/download/2165096.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 3,
       "release_title": "[sam] Grand Blue Dreaming - S03E12 (WEB 1080p HEVC x265 10-bit EAC-3)",
       "magnet": "magnet:?xt=urn:btih:7be9408ac40be87870b2d0153408f67d8e1dbd68&dn=%5Bsam%5D%20Grand%20Blue%20Dreaming%20-%20S03E12%20%28WEB%201080p%20HEVC%20x265%2010-bit%20EAC-3%29",
       "infohash": "7be9408ac40be87870b2d0153408f67d8e1dbd68",
@@ -403,116 +703,22 @@
       "episode": 12
     },
     {
-      "source": "anime_garden",
+      "source": "dmhy",
       "season": 3,
-      "release_title": "[Nix-Raws] GRAND BLUE 碧蓝之海 3 / ぐらんぶる Season 3 / Grand Blue S03E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:2600f39d3e9537eb593642a6fada4a37d62919ea",
+      "release_title": "【极影字幕社】★ 碧蓝之海 Grand Blue （烦塔西~☆）第12集 GB_CN 720p HEVC MP4",
+      "magnet": "magnet:?xt=urn:btih:JVUICOREND7KSJO6AC3WJ6HMXICAKODW&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2F91.218.230.81%3A6969%2Fannounce&tr=http%3A%2F%2Fagusiq-torrents.pl%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.artvid.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%2Fannounce&tr=http%3A%2F%2Fgrifon.info%2Fannounce&tr=http%3A%2F%2Fipv4.tracker.harry.lu%2Fannounce&tr=http%3A%2F%2Fmgtracker.org%3A2710%2Fannounce&tr=http%3A%2F%2Fmgtracker.org%3A6969%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.miotracker.com%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=http%3A%2F%2Fretracker.mgts.by%2Fannounce&tr=http%3A%2F%2Fretracker.telecom.by%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.comicat.org%3A2015%2Fannounce&tr=http%3A%2F%2Ftracker.devil-torrents.pl%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%2Fannounce&tr=http%3A%2F%2Ftracker.filetracker.pl%3A8089%2Fannounce&tr=http%3A%2F%2Ftracker.grepler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.kisssub.org%3A2015%2Fannounce&tr=http%3A%2F%2Ftracker.kuroy.me%3A5944%2Fannounce&tr=http%3A%2F%2Ftracker.mg64.net%3A6881%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftracker.sktorrent.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Ftracker.tlm-project.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.torrentyorg.pl%2Fannounce&tr=http%3A%2F%2Ftracker.vanitycore.co%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker1.wasabii.com.tw%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker2.wasabii.com.tw%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 951267328,
-      "pub": "2026-09-21T16:23:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/2600f39d3e9537eb593642a6fada4a37d62919ea",
-      "score": 640,
+      "size": 1,
+      "pub": "Fri, 05 Oct 2018 17:03:03 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/500700_Grand_Blue_12_GB_CN_720p_HEVC_MP4.html",
+      "score": 225,
       "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
+        "resolution": "720p",
+        "video_codec": "HEVC",
+        "group": "极影字幕社"
       },
       "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 3,
-      "release_title": "[Nix-Raws] GRAND BLUE 碧蓝之海 3 / ぐらんぶる Season 3 / Grand Blue S03E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:2600f39d3e9537eb593642a6fada4a37d62919ea&dn=%5BNix-Raws%5D%20Grand%20Blue%20S03%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=951246286&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 951246286,
-      "pub": "1790007807385",
-      "page_url": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anime_garden",
-      "season": 3,
-      "release_title": "[綠茶字幕組] 碧藍之海 第三季 / Grand Blue S3 [12][WebRip][1080p][繁日內嵌]",
-      "magnet": "magnet:?xt=urn:btih:YIH3XZR2B4PJW6MYY7EMXHBSVM5VUCDU",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 472907776,
-      "pub": "2026-10-09T12:48:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/728591_Grand_Blue_S3_12_WebRip_1080p.html",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "綠茶字幕組"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 3,
-      "release_title": "[绿茶字幕组] 碧蓝之海 第三季 / Grand Blue S3 [12][WebRip][1080p][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:423a7fc5a8b70627c5ea93f7289eafd472fe70ec&dn=%5B%E7%BB%BF%E8%8C%B6%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E7%A2%A7%E8%93%9D%E4%B9%8B%E6%B5%B7%20%E7%AC%AC%E4%B8%89%E5%AD%A3%20/%20Grand%20Blue%20S3%20%5B12%5D%5BWebRip%5D%5B1080p%5D%5B%E7%AE%80%E7%B9%81%E6%97%A5%E5%86%85%E5%B0%81%5D",
-      "infohash": "423a7fc5a8b70627c5ea93f7289eafd472fe70ec",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 18 Oct 2026 15:49:15 -0000",
-      "page_url": "https://nyaa.si/download/2175816.torrent",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "绿茶字幕组"
-      },
-      "episode": 12
-    },
-    {
-      "source": "bilibili",
-      "season": 3,
-      "release_title": "【4K超清】碧蓝之海 第三季 第12话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1W2hz6AEye",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "4K超清",
-        "platform": "bilibili",
-        "up": "晓月の诗",
-        "play": 70448,
-        "duration_ms": 1843000
-      },
-      "episode": 12,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 12,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1W2hz6AEye",
-        "title": "【4K超清】碧蓝之海 第三季 第12话",
-        "long_title": "",
-        "duration_ms": 1843000,
-        "author": "晓月の诗",
-        "play": 70448
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

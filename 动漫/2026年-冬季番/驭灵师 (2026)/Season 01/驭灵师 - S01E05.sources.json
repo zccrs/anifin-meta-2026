@@ -84,40 +84,6 @@
       "episode": 5
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第5话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:e13afa8eb5ef1c81475533129e23864eac8b1ca2&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC5%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "e13afa8eb5ef1c81475533129e23864eac8b1ca2",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 18:57:31 -0000",
-      "page_url": "https://nyaa.si/download/2115528.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 5
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第05话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:f88749c294abf8783f9bce532d7b254bdfa4a497&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC05%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "f88749c294abf8783f9bce532d7b254bdfa4a497",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 12 Mar 2026 03:18:55 -0000",
-      "page_url": "https://nyaa.si/download/2085205.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 5
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "驭灵师 第5话 遇见你是我的缘",
@@ -147,6 +113,40 @@
         "long_title": "遇见你是我的缘",
         "duration_ms": 1305791
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第05话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:f88749c294abf8783f9bce532d7b254bdfa4a497&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC05%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "f88749c294abf8783f9bce532d7b254bdfa4a497",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 12 Mar 2026 03:18:55 -0000",
+      "page_url": "https://nyaa.si/download/2085205.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第5话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:e13afa8eb5ef1c81475533129e23864eac8b1ca2&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC5%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "e13afa8eb5ef1c81475533129e23864eac8b1ca2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 18:57:31 -0000",
+      "page_url": "https://nyaa.si/download/2115528.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 5
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

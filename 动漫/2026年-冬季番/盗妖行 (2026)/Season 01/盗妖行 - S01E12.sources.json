@@ -27,23 +27,6 @@
       "episode": 12
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第12话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:ae7543cc4914a4e526246f63bc518389fb711562&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "ae7543cc4914a4e526246f63bc518389fb711562",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 28 Mar 2026 00:31:58 -0000",
-      "page_url": "https://nyaa.si/download/2090843.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 12
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第12话 留个念想！",
@@ -73,6 +56,23 @@
         "long_title": "留个念想！",
         "duration_ms": 422000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第12话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:ae7543cc4914a4e526246f63bc518389fb711562&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "ae7543cc4914a4e526246f63bc518389fb711562",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Mar 2026 00:31:58 -0000",
+      "page_url": "https://nyaa.si/download/2090843.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

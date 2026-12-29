@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 鐵旅！meet with 鐵道少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:CI32SI2FUDD2ZTCU3A2FA2OAFVBO4BZ7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 348127232,
+      "pub": "2026-12-17T16:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732960_ANi_meet_with_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi]  铁旅！meet with 铁道少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -18,6 +37,25 @@
       "torrent_url": "https://mikanime.tv/Download/20261218/1237a92345a0c7accc54d8345069c02d42ee073f.torrent",
       "size": 348127232,
       "pub": "2026-12-18T00:01:23.178471",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] 鐵旅！meet with 鐵道少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:1237a92345a0c7accc54d8345069c02d42ee073f&dn=%5BANi%5D%20%E9%90%B5%E6%97%85%EF%BC%81meet%20with%20%E9%90%B5%E9%81%93%E5%B0%91%E5%A5%B3%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=348093881&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 348093881,
+      "pub": "1797523283061",
+      "page_url": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -64,44 +102,6 @@
       "episode": 11
     },
     {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] 鐵旅！meet with 鐵道少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:CI32SI2FUDD2ZTCU3A2FA2OAFVBO4BZ7",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 348127232,
-      "pub": "2026-12-17T16:01:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/732960_ANi_meet_with_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] 鐵旅！meet with 鐵道少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:1237a92345a0c7accc54d8345069c02d42ee073f&dn=%5BANi%5D%20%E9%90%B5%E6%97%85%EF%BC%81meet%20with%20%E9%90%B5%E9%81%93%E5%B0%91%E5%A5%B3%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=348093881&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 348093881,
-      "pub": "1797523283061",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[ANi]  鐵旅！meet with 鐵道少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -130,6 +130,24 @@
       "size": 783296512,
       "pub": "2026-12-21T00:13:02.427Z",
       "page_url": "https://bangumi.moe/torrent/6b286f0e992853e4c9c9f991",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鐵旅！meet with 鐵道少女 / Tetsuryou! Meet with Tetsudou Musume - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:1ceb517a47463943ca42c880fb2dbca2bcf755f7&dn=%5BDynamis+One%5D+Tetsuryou%21+Meet+with+Tetsudou+Musume+-+11+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B4D50A6C3%5D.mkv&xl=747009299&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 747009299,
+      "pub": "1797811975150",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",

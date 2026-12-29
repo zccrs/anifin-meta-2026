@@ -10,14 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
+      "source": "anibt",
       "season": 1,
-      "release_title": "[ANi] Kujima Why Sing When You Can Warble /  库吉马唱歌的家 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
+      "release_title": "[ANi] Kujima Why Sing When You Can Warble - 庫吉馬唱歌的家 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:e34ef5e88e7e1048b733f2dd0064fce6a8899925&dn=%5BANi%5D%20%E5%BA%AB%E5%90%89%E9%A6%AC%E5%94%B1%E6%AD%8C%E7%9A%84%E5%AE%B6%20-%2002%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=405485050&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
       "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260416/e34ef5e88e7e1048b733f2dd0064fce6a8899925.torrent",
-      "size": 405484352,
-      "pub": "2026-04-16T22:01:52.995364",
+      "torrent_url": "",
+      "size": 405485050,
+      "pub": "1777373376180",
+      "page_url": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -30,30 +31,12 @@
     {
       "source": "mikan_cn",
       "season": 1,
-      "release_title": "[黒ネズミたち] 库吉马唱歌的家 / Kujima Utaeba Ie Hororo - 02 (CR 1920x1080 AVC AAC MKV)",
+      "release_title": "[ANi] Kujima Why Sing When You Can Warble /  库吉马唱歌的家 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
       "magnet": "",
       "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260416/6029b867dc25f06353aa760b0ef7a7162bc547d7.torrent",
-      "size": 811807552,
-      "pub": "2026-04-16T22:01:44.036228",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 2
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Kujima Why Sing When You Can Warble - 庫吉馬唱歌的家 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
-      "magnet": "magnet:?xt=urn:btih:e34ef5e88e7e1048b733f2dd0064fce6a8899925&dn=%5BANi%5D%20%E5%BA%AB%E5%90%89%E9%A6%AC%E5%94%B1%E6%AD%8C%E7%9A%84%E5%AE%B6%20-%2002%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=405485050&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 405485050,
-      "pub": "1777373376180",
-      "page_url": "",
+      "torrent_url": "https://mikanime.tv/Download/20260416/e34ef5e88e7e1048b733f2dd0064fce6a8899925.torrent",
+      "size": 405484352,
+      "pub": "2026-04-16T22:01:52.995364",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -92,6 +75,59 @@
       "size": 851222528,
       "pub": "2026-04-16T14:01:47.725Z",
       "page_url": "https://bangumi.moe/torrent/69e0ebcb84f11a93b53d4d7b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 库吉马唱歌的家 / Kujima Utaeba Ie Hororo - 02 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260416/6029b867dc25f06353aa760b0ef7a7162bc547d7.torrent",
+      "size": 811807552,
+      "pub": "2026-04-16T22:01:44.036228",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 庫吉馬唱歌的家 / Kujima Utaeba Ie Hororo - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c3e04adbfa9e4719c597158589e07f8352829cae",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 782530560,
+      "pub": "2026-04-20T16:30:36.199Z",
+      "page_url": "https://bangumi.moe/torrent/69e654ac84f11a93b5a2c2d4",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 庫吉馬唱歌的家 / Kujima Utaeba Ie Hororo - 02 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9dfb72d73ec32b5b9323e37f8067ad57d3c0ff7b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 424955904,
+      "pub": "2026-04-16T14:01:46.883Z",
+      "page_url": "https://bangumi.moe/torrent/69e0ebca84f11a93b53d4d6b",
       "score": 500,
       "quality": {
         "resolution": "1080p",

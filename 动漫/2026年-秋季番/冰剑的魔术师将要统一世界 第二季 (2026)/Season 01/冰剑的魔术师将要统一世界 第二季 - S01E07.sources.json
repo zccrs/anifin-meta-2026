@@ -10,14 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
+      "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] 冰剑的魔术师将要统一世界II / Hyouken no Majutsushi ga Sekai o Suberu II - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
+      "magnet": "magnet:?xt=urn:btih:30851e900910aa34c6ef6f0652dce7df704b6e27&dn=%5BLoliHouse%5D%20Hyouken%20no%20Majutsushi%20ga%20Sekai%20o%20Suberu%20II%20-%2007%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=598868431&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
       "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261120/30851e900910aa34c6ef6f0652dce7df704b6e27.torrent",
-      "size": 598841728,
-      "pub": "",
+      "torrent_url": "",
+      "size": 598868431,
+      "pub": "1795165794625",
+      "page_url": "",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -32,107 +33,6 @@
     {
       "source": "mikan_cn",
       "season": 1,
-      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261120/8728b0f33a167f3588ae6166d9edab1fd2fa59c7.torrent",
-      "size": 333447168,
-      "pub": "",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261120/18805b2faa24c3b9f57ae079cb2b7f6d72c8deca.torrent",
-      "size": 993211200,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261125/c714a059f4b50fa758d06860b5a4618f609a382c.torrent",
-      "size": 763468160,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261120/9b8465ca2c7a6a07aafcfe590fe6e4b0ea50e786.torrent",
-      "size": 481086656,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[神楽坂 まひろ] 冰剑的魔术师将要统一世界 / Hyouken no Majutsushi ga Sekai wo Suberu - 07 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:cfb3cb3efa29a4da288a76e91882b268b4d2a6a9&dn=%5B%E7%A5%9E%E6%A5%BD%E5%9D%82%20%E3%81%BE%E3%81%B2%E3%82%8D%5D%20%E5%86%B0%E5%89%91%E7%9A%84%E9%AD%94%E6%9C%AF%E5%B8%88%E5%B0%86%E8%A6%81%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%20/%20Hyouken%20no%20Majutsushi%20ga%20Sekai%20wo%20Suberu%20-%2007%20%28CR%201920x",
-      "infohash": "cfb3cb3efa29a4da288a76e91882b268b4d2a6a9",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 16 Feb 2023 19:01:24 -0000",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "神楽坂 まひろ"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[神楽坂 まひろ] 冰剑的魔术师将要统一世界 / Hyouken no Majutsushi ga Sekai wo Suberu - 07 (B-Global 3840x2160 HEVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:4ec5d125ffa515e1b776283b55c37d2ecde17e47&dn=%5B%E7%A5%9E%E6%A5%BD%E5%9D%82%20%E3%81%BE%E3%81%B2%E3%82%8D%5D%20%E5%86%B0%E5%89%91%E7%9A%84%E9%AD%94%E6%9C%AF%E5%B8%88%E5%B0%86%E8%A6%81%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%20/%20Hyouken%20no%20Majutsushi%20ga%20Sekai%20wo%20Suberu%20-%2007%20%28B-Global",
-      "infohash": "4ec5d125ffa515e1b776283b55c37d2ecde17e47",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 16 Feb 2023 17:30:36 -0000",
-      "score": 25,
-      "quality": {
-        "video_codec": "HEVC",
-        "group": "神楽坂 まひろ"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
       "release_title": "[LoliHouse] 冰剑的魔术师将要统一世界II / Hyouken no Majutsushi ga Sekai o Suberu II - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
       "magnet": "magnet:?xt=urn:btih:30851e900910aa34c6ef6f0652dce7df704b6e27&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
@@ -140,6 +40,26 @@
       "size": 598841753,
       "pub": "2026/11/20 17:08",
       "page_url": "https://mikanani.me/Home/Episode/30851e900910aa34c6ef6f0652dce7df704b6e27",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 冰剑的魔术师将要统一世界II / Hyouken no Majutsushi ga Sekai o Suberu II - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261120/30851e900910aa34c6ef6f0652dce7df704b6e27.torrent",
+      "size": 598841728,
+      "pub": "",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -233,6 +153,340 @@
       "episode": 7
     },
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8728b0f33a167f3588ae6166d9edab1fd2fa59c7&dn=%5BDynamis+One%5D+Hyouken+no+Majutsushi+ga+Sekai+wo+Suberu+II+-+07+%28B-Global+1920x1080+HEVC+AAC+MKV%29+%5B97A79421%5D.mkv&xl=333469714&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 333469714,
+      "pub": "1795107517017",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261120/8728b0f33a167f3588ae6166d9edab1fd2fa59c7.torrent",
+      "size": 333447168,
+      "pub": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8728b0f33a167f3588ae6166d9edab1fd2fa59c7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 333447168,
+      "pub": "2026/11/20 00:58",
+      "page_url": "https://mikanani.me/Home/Episode/8728b0f33a167f3588ae6166d9edab1fd2fa59c7",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:18805b2faa24c3b9f57ae079cb2b7f6d72c8deca",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1041434624,
+      "pub": "2026-11-19T17:00:53.539Z",
+      "page_url": "https://bangumi.moe/torrent/6aff2b45992853e4c9931507",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261120/18805b2faa24c3b9f57ae079cb2b7f6d72c8deca.torrent",
+      "size": 993211200,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:18805b2faa24c3b9f57ae079cb2b7f6d72c8deca&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 993211187,
+      "pub": "2026/11/20 01:00",
+      "page_url": "https://mikanani.me/Home/Episode/18805b2faa24c3b9f57ae079cb2b7f6d72c8deca",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:18805b2faa24c3b9f57ae079cb2b7f6d72c8deca&dn=%5BDynamis+One%5D+Hyouken+no+Majutsushi+ga+Sekai+wo+Suberu+II+-+07+%28CR+1920x1080+AVC+AAC+MKV%29+%5BC8A48225%5D.mkv&xl=993192917&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 993192917,
+      "pub": "1795107653995",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c714a059f4b50fa758d06860b5a4618f609a382c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 800556032,
+      "pub": "2026-11-24T18:36:04.543Z",
+      "page_url": "https://bangumi.moe/torrent/6b05d914992853e4c966e691",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c714a059f4b50fa758d06860b5a4618f609a382c&dn=%5BDynamis+One%5D+Hyouken+no+Majutsushi+ga+Sekai+wo+Suberu+II+-+07+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BA22CDE91%5D.mkv&xl=763469753&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 763469753,
+      "pub": "1795545365438",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c714a059f4b50fa758d06860b5a4618f609a382c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 763468185,
+      "pub": "2026/11/25 02:36",
+      "page_url": "https://mikanani.me/Home/Episode/c714a059f4b50fa758d06860b5a4618f609a382c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261125/c714a059f4b50fa758d06860b5a4618f609a382c.torrent",
+      "size": 763468160,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9b8465ca2c7a6a07aafcfe590fe6e4b0ea50e786",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 504501248,
+      "pub": "2026-11-19T16:58:56.631Z",
+      "page_url": "https://bangumi.moe/torrent/6aff2ad0992853e4c9930322",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9b8465ca2c7a6a07aafcfe590fe6e4b0ea50e786&dn=%5BDynamis+One%5D+Hyouken+no+Majutsushi+ga+Sekai+wo+Suberu+II+-+07+%28Baha+1920x1080+AVC+AAC+MP4%29+%5B873BDD82%5D.mp4&xl=481132156&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 481132156,
+      "pub": "1795107536341",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9b8465ca2c7a6a07aafcfe590fe6e4b0ea50e786&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 481086668,
+      "pub": "2026/11/20 00:59",
+      "page_url": "https://mikanani.me/Home/Episode/9b8465ca2c7a6a07aafcfe590fe6e4b0ea50e786",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 07 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261120/9b8465ca2c7a6a07aafcfe590fe6e4b0ea50e786.torrent",
+      "size": 481086656,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[神楽坂 まひろ] 冰剑的魔术师将要统一世界 / Hyouken no Majutsushi ga Sekai wo Suberu - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:Z6Z4WPX2FGSNUKEKO3URRAVSNC2NFJVJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 17 Feb 2023 03:01:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/631501_Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_-_07_CR_1920x1080_AVC_AAC_MKV.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "神楽坂 まひろ"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[神楽坂 まひろ] 冰剑的魔术师将要统一世界 / Hyouken no Majutsushi ga Sekai wo Suberu - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cfb3cb3efa29a4da288a76e91882b268b4d2a6a9&dn=%5B%E7%A5%9E%E6%A5%BD%E5%9D%82%20%E3%81%BE%E3%81%B2%E3%82%8D%5D%20%E5%86%B0%E5%89%91%E7%9A%84%E9%AD%94%E6%9C%AF%E5%B8%88%E5%B0%86%E8%A6%81%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%20/%20Hyouken%20no%20Majutsushi%20ga%20Sekai%20wo%20Suberu%20-%2007%20%28CR%201920x",
+      "infohash": "cfb3cb3efa29a4da288a76e91882b268b4d2a6a9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 16 Feb 2023 19:01:24 -0000",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "神楽坂 まひろ"
+      },
+      "episode": 7
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[神楽坂 まひろ] 冰剑的魔术师将要统一世界 / Hyouken no Majutsushi ga Sekai wo Suberu - 07 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:J3C5CJP7UUK6DN3WFA5VLQ35F3G6C7SH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 17 Feb 2023 01:30:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/631484_Hyouken_no_Majutsushi_ga_Sekai_wo_Suberu_-_07_B-Global_3840x2160_HEVC_AAC_MKV.html",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "神楽坂 まひろ"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[神楽坂 まひろ] 冰剑的魔术师将要统一世界 / Hyouken no Majutsushi ga Sekai wo Suberu - 07 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:4ec5d125ffa515e1b776283b55c37d2ecde17e47&dn=%5B%E7%A5%9E%E6%A5%BD%E5%9D%82%20%E3%81%BE%E3%81%B2%E3%82%8D%5D%20%E5%86%B0%E5%89%91%E7%9A%84%E9%AD%94%E6%9C%AF%E5%B8%88%E5%B0%86%E8%A6%81%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%20/%20Hyouken%20no%20Majutsushi%20ga%20Sekai%20wo%20Suberu%20-%2007%20%28B-Global",
+      "infohash": "4ec5d125ffa515e1b776283b55c37d2ecde17e47",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 16 Feb 2023 17:30:36 -0000",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "神楽坂 まひろ"
+      },
+      "episode": 7
+    },
+    {
       "source": "bilibili",
       "season": 1,
       "release_title": "『冰剑的魔术师将要统一世界 第二季』第7话",
@@ -269,6 +523,7 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
       "anime_garden",
       "bilibili",
       "dmhy",

@@ -10,6 +10,41 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K简中】暗机 DARK MACHINE 第11话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1LLU2zbEKZ",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "4K简中",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 573,
+        "duration_ms": 2277000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1LLU2zbEKZ",
+        "title": "【4K简中】暗机 DARK MACHINE 第11话",
+        "long_title": "",
+        "duration_ms": 2277000,
+        "author": "樱眠未醒",
+        "play": 573
+      }
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -82,6 +117,27 @@
       "size": 1,
       "pub": "Wed, 23 Dec 2026 15:29:05 +0800",
       "page_url": "http://share.dmhy.org/topics/view/733267_LoliHouse_DARK_MACHINE_DARK_MACHINE_THE_ANIMATION_-_11_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:a4698a6aa5254ea6fda2e4af29d2a1c09b9349be&dn=%5BLoliHouse%5D%20%E6%9A%97%E6%9C%BA%20DARK%20MACHINE%20/%20DARK%20MACHINE%20THE%20ANIMATION%20-%2011%20%5BWebRip%201080p%20HEVC",
+      "infohash": "a4698a6aa5254ea6fda2e4af29d2a1c09b9349be",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 23 Dec 2026 07:29:05 -0000",
+      "page_url": "https://nyaa.si/download/2200316.torrent",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -210,6 +266,25 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[ANi] DARK MACHINE THE ANIMATION /  闇機 DARK MACHINE - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f2a10b0504d2e4771a3a162c1f4955d9b7f14767&dn=%5BANi%5D%20DARK%20MACHINE%20THE%20ANIMATION%20/%20%20%E9%97%87%E6%A9%9F%20DARK%20MACHINE%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BA",
+      "infohash": "f2a10b0504d2e4771a3a162c1f4955d9b7f14767",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Dec 2026 18:26:06 -0000",
+      "page_url": "https://nyaa.si/download/2200213.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Erai-raws] Dark Machine the Animation - 11 [1080p CR WEB-DL AVC AAC][MultiSub][018BECB6]",
       "magnet": "magnet:?xt=urn:btih:f30671e30244086fb008c410ccbe6e668c31f0e3&dn=%5BErai-raws%5D%20Dark%20Machine%20the%20Animation%20-%2011%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B",
       "infohash": "f30671e30244086fb008c410ccbe6e668c31f0e3",
@@ -247,6 +322,24 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "DARK MACHINE THE ANIMATION S01E11 SUBFRENCH 1080p CR WEB-DL AAC2.0 H.264-Tsundere-Raws (VOSTFR)",
+      "magnet": "magnet:?xt=urn:btih:125985b6f5bfd07cf0e57cb9914a3bec64e6d328&dn=DARK%20MACHINE%20THE%20ANIMATION%20S01E11%20SUBFRENCH%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-Tsunder",
+      "infohash": "125985b6f5bfd07cf0e57cb9914a3bec64e6d328",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Dec 2026 17:58:47 -0000",
+      "page_url": "https://nyaa.si/download/2200199.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[AnoZu] DARK MACHINE THE ANIMATION S01E11 1080p CR WEB-DL AAC 2.0 H.264 | Dark Machine: The Animation",
       "magnet": "magnet:?xt=urn:btih:8dc9ed84658cf390b64474745b7f63bf9be76d43&dn=%5BAnoZu%5D%20DARK%20MACHINE%20THE%20ANIMATION%20S01E11%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Dark%20M",
       "infohash": "8dc9ed84658cf390b64474745b7f63bf9be76d43",
@@ -266,6 +359,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[SubsPlease] Dark Machine - The Animation - 11 (1080p) [A41DFBD1].mkv",
+      "magnet": "magnet:?xt=urn:btih:0daca4fe27ada18fb4733b0fddf8451ce19dceb0&dn=%5BSubsPlease%5D%20Dark%20Machine%20-%20The%20Animation%20-%2011%20%281080p%29%20%5BA41DFBD1%5D.mkv",
+      "infohash": "0daca4fe27ada18fb4733b0fddf8451ce19dceb0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Dec 2026 17:57:20 -0000",
+      "page_url": "https://nyaa.si/download/2200195.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[ToonsHub] DARK MACHINE THE ANIMATION S01E11 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:ce12641031e8c1e417b10c429647698184b22101&dn=%5BToonsHub%5D%20DARK%20MACHINE%20THE%20ANIMATION%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi",
       "infohash": "ce12641031e8c1e417b10c429647698184b22101",
@@ -279,23 +389,6 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[SubsPlease] Dark Machine - The Animation - 11 (1080p) [A41DFBD1].mkv",
-      "magnet": "magnet:?xt=urn:btih:0daca4fe27ada18fb4733b0fddf8451ce19dceb0&dn=%5BSubsPlease%5D%20Dark%20Machine%20-%20The%20Animation%20-%2011%20%281080p%29%20%5BA41DFBD1%5D.mkv",
-      "infohash": "0daca4fe27ada18fb4733b0fddf8451ce19dceb0",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 22 Dec 2026 17:57:20 -0000",
-      "page_url": "https://nyaa.si/download/2200195.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "group": "SubsPlease"
       },
       "episode": 11
     },
@@ -393,6 +486,24 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "DARK MACHINE THE ANIMATION S01E11 SUBFRENCH 720p CR WEB-DL AAC2.0 H.264-Tsundere-Raws (VOSTFR)",
+      "magnet": "magnet:?xt=urn:btih:fda1fadd920b367c94cd8162539045c7ffb8dabd&dn=DARK%20MACHINE%20THE%20ANIMATION%20S01E11%20SUBFRENCH%20720p%20CR%20WEB-DL%20AAC2.0%20H.264-Tsundere",
+      "infohash": "fda1fadd920b367c94cd8162539045c7ffb8dabd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Dec 2026 17:58:46 -0000",
+      "page_url": "https://nyaa.si/download/2200198.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[SubsPlease] Dark Machine - The Animation - 11 (720p) [F780E073].mkv",
       "magnet": "magnet:?xt=urn:btih:0859d452a993354d5589de4ef7e8a3e55aae04a0&dn=%5BSubsPlease%5D%20Dark%20Machine%20-%20The%20Animation%20-%2011%20%28720p%29%20%5BF780E073%5D.mkv",
       "infohash": "0859d452a993354d5589de4ef7e8a3e55aae04a0",
@@ -423,62 +534,6 @@
         "group": "SubsPlease"
       },
       "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:a4698a6aa5254ea6fda2e4af29d2a1c09b9349be&dn=%5BLoliHouse%5D%20%E6%9A%97%E6%9C%BA%20DARK%20MACHINE%20/%20DARK%20MACHINE%20THE%20ANIMATION%20-%2011%20%5BWebRip%201080p%20HEVC",
-      "infohash": "a4698a6aa5254ea6fda2e4af29d2a1c09b9349be",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 23 Dec 2026 07:29:05 -0000",
-      "page_url": "https://nyaa.si/download/2200316.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K简中】暗机 DARK MACHINE 第11话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1LLU2zbEKZ",
-      "score": 1070,
-      "quality": {
-        "resolution": "2160p",
-        "subtitles": "中文",
-        "group": "4K简中",
-        "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 573,
-        "duration_ms": 2277000
-      },
-      "episode": 11,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 11,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1LLU2zbEKZ",
-        "title": "【4K简中】暗机 DARK MACHINE 第11话",
-        "long_title": "",
-        "duration_ms": 2277000,
-        "author": "樱眠未醒",
-        "play": 573
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 乐乐便利店 - 第09话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:b8e43abd3cb6b06b80caed4769513c9fa96da4da&dn=%5BDoomdos%5D%20-%20%E4%B9%90%E4%B9%90%E4%BE%BF%E5%88%A9%E5%BA%97%20-%20%E7%AC%AC09%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "b8e43abd3cb6b06b80caed4769513c9fa96da4da",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 28 Mar 2026 00:37:43 -0000",
-      "page_url": "https://nyaa.si/download/2090849.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 9
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "乐乐便利店 第9话 龙与虎（下）",
@@ -56,6 +39,23 @@
         "long_title": "龙与虎（下）",
         "duration_ms": 555000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 乐乐便利店 - 第09话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:b8e43abd3cb6b06b80caed4769513c9fa96da4da&dn=%5BDoomdos%5D%20-%20%E4%B9%90%E4%B9%90%E4%BE%BF%E5%88%A9%E5%BA%97%20-%20%E7%AC%AC09%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "b8e43abd3cb6b06b80caed4769513c9fa96da4da",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Mar 2026 00:37:43 -0000",
+      "page_url": "https://nyaa.si/download/2090849.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 9
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

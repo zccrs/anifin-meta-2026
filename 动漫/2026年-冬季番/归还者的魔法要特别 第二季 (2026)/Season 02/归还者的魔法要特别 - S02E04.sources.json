@@ -10,6 +10,48 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[LoliHouse] 归还者的魔法要特别 / 重生者的魔法一定要特别 / Kikansha no Mahou wa Tokubetsu desu - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:26AY6CVMMZFIF2TH5DJGD4HJBY4SX3BB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 29 Oct 2023 02:09:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/655011_LoliHouse_Kikansha_no_Mahou_wa_Tokubetsu_desu_-_04_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[LoliHouse] 归还者的魔法要特别 / 重生者的魔法一定要特别 / Kikansha no Mahou wa Tokubetsu desu - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:d7818f0aac664a82ea67e8d261f0e90e392bec21&dn=%5BLoliHouse%5D%20%E5%BD%92%E8%BF%98%E8%80%85%E7%9A%84%E9%AD%94%E6%B3%95%E8%A6%81%E7%89%B9%E5%88%AB%20/%20%E9%87%8D%E7%94%9F%E8%80%85%E7%9A%84%E9%AD%94%E6%B3%95%E4%B8%80%E5%AE%9A%E8%A6%81%E7%89%B9%E5%88%AB%20/%20Kikansha%20no%20Mahou%20wa%20Tokubetsu%20desu%20-%2004%20%5B",
+      "infohash": "d7818f0aac664a82ea67e8d261f0e90e392bec21",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Oct 2023 18:09:52 -0000",
+      "page_url": "https://nyaa.si/download/1735495.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
       "source": "mikan_cn",
       "season": 2,
       "release_title": "[Nix-Raws] 重生者的魔法一定要特别 第二季 / 帰还者の魔法は特别です 第2期 / Kikansha no Mahou wa Tokubetsu desu S02E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -76,7 +118,9 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "mikan_cn"
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

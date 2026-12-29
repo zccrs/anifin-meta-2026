@@ -27,23 +27,6 @@
       "episode": 30
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第30话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:22acf2a45b94d050bc399739046451c58772ddd4&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC30%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "22acf2a45b94d050bc399739046451c58772ddd4",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 04:54:59 -0000",
-      "page_url": "https://nyaa.si/download/2115237.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 30
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第30话 这不是我的台词吗？",
@@ -73,6 +56,23 @@
         "long_title": "这不是我的台词吗？",
         "duration_ms": 440000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第30话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:22acf2a45b94d050bc399739046451c58772ddd4&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC30%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "22acf2a45b94d050bc399739046451c58772ddd4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 04:54:59 -0000",
+      "page_url": "https://nyaa.si/download/2115237.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 30
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

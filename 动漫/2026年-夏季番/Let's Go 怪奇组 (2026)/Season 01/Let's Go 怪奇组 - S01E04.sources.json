@@ -30,24 +30,6 @@
       "episode": 4
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "Lets go KAIKIGUMI S01E04 Mystery 4 1080p CR WEB-DL AAC2.0 H.264-VARYG (Let's Go Kaiki-gumi, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:7b42f58e28380fa1fcfc01cecfc59310e0aa6f92&dn=Lets%20go%20KAIKIGUMI%20S01E04%20Mystery%204%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28Let%27s%20Go%20",
-      "infohash": "7b42f58e28380fa1fcfc01cecfc59310e0aa6f92",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 26 Jul 2026 08:32:49 -0000",
-      "page_url": "https://nyaa.si/download/2137638.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL"
-      },
-      "episode": 4
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 出发吧怪奇组 / レッツゴー怪奇组 / Lets Go Kaikigumi S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -88,6 +70,24 @@
       "episode": 4
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Lets go KAIKIGUMI S01E04 Mystery 4 1080p CR WEB-DL AAC2.0 H.264-VARYG (Let's Go Kaiki-gumi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7b42f58e28380fa1fcfc01cecfc59310e0aa6f92&dn=Lets%20go%20KAIKIGUMI%20S01E04%20Mystery%204%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28Let%27s%20Go%20",
+      "infohash": "7b42f58e28380fa1fcfc01cecfc59310e0aa6f92",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Jul 2026 08:32:49 -0000",
+      "page_url": "https://nyaa.si/download/2137638.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 4
+    },
+    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 04 (CR 1920x1080 AVC AAC MKV)",
@@ -97,6 +97,60 @@
       "size": 1460288512,
       "pub": "2026-07-26T08:31:25.473Z",
       "page_url": "https://bangumi.moe/torrent/6a65c5dda9616b263989be1f",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:23199fb03c024a6a3fc5394197ab7fe9814249ff&dn=%5BDynamis%20One%5D%20Let's%20Go%20Kaiki-gumi%20-%2004%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B8687FB96%5D.mkv&xl=1356494299&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1356494299,
+      "pub": "1785054685665",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 04 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fbc1ba87b084fa1b29e81b64eb822300c7ae9754",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 784555008,
+      "pub": "2026-07-30T17:01:05.354Z",
+      "page_url": "https://bangumi.moe/torrent/6a6b8351a9616b263917d488",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 04 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fbc1ba87b084fa1b29e81b64eb822300c7ae9754&dn=%5BDynamis%20One%5D%20Let's%20Go%20Kaiki-gumi%20-%2004%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5BAE54CC57%5D.mkv&xl=748205579&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 748205579,
+      "pub": "1785430865518",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",

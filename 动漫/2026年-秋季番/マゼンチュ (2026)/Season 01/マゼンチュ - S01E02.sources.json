@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ToonsHub] マゼンチュ / Mazenchu - 02 [AMZN][1080P][RAW][MKV]",
-      "magnet": "magnet:?xt=urn:btih:0843aebbf28e7718166eee3db5333317f702533c&dn=Mazenchu.S01E02.1080p.AMZN.WEB-DL.JPN.DDP2.0.H.264-ToonsHub.mkv&xl=42703423&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2FAFD0EF09_17925771309.mkv",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 42703423,
-      "pub": "1792577137566",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 2
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Gecko] Mazenchu - S01E02 (マゼンチュ) [TVER.WEB-DL 1080P AVC, AAC][D9170C2B]",
@@ -42,6 +25,23 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Gecko"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ToonsHub] マゼンチュ / Mazenchu - 02 [AMZN][1080P][RAW][MKV]",
+      "magnet": "magnet:?xt=urn:btih:0843aebbf28e7718166eee3db5333317f702533c&dn=Mazenchu.S01E02.1080p.AMZN.WEB-DL.JPN.DDP2.0.H.264-ToonsHub.mkv&xl=42703423&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2FAFD0EF09_17925771309.mkv",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 42703423,
+      "pub": "1792577137566",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
       },
       "episode": 2
     }

@@ -29,6 +29,25 @@
       "episode": 3
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[CicakRumah] PANDOROBO - S01E03 (パンどろぼう; Pan Dorobou) [AMZN.WEB-DL 1080P AVC, EAC3, M-SUB][C2A766A6]",
+      "magnet": "magnet:?xt=urn:btih:2815314a0cce3f8286fd4e6028010aaef3e6ba5e&dn=%5BCicakRumah%5D%20PANDOROBO%20-%20S01E03%20%28%E3%83%91%E3%83%B3%E3%81%A9%E3%82%8D%E3%81%BC%E3%81%86%3B%20Pan%20Dorobou%29%20%5BAMZN.WEB-DL%201080P%20AVC%2C%20EA",
+      "infohash": "2815314a0cce3f8286fd4e6028010aaef3e6ba5e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 25 Oct 2026 02:59:59 -0000",
+      "page_url": "https://nyaa.si/download/2178354.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "CicakRumah"
+      },
+      "episode": 3
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 03 [AMZN][1080P][JP][MKV]",
@@ -64,21 +83,20 @@
       "episode": 3
     },
     {
-      "source": "nyaa",
+      "source": "anibt",
       "season": 1,
-      "release_title": "[CicakRumah] PANDOROBO - S01E03 (パンどろぼう; Pan Dorobou) [AMZN.WEB-DL 1080P AVC, EAC3, M-SUB][C2A766A6]",
-      "magnet": "magnet:?xt=urn:btih:2815314a0cce3f8286fd4e6028010aaef3e6ba5e&dn=%5BCicakRumah%5D%20PANDOROBO%20-%20S01E03%20%28%E3%83%91%E3%83%B3%E3%81%A9%E3%82%8D%E3%81%BC%E3%81%86%3B%20Pan%20Dorobou%29%20%5BAMZN.WEB-DL%201080P%20AVC%2C%20EA",
-      "infohash": "2815314a0cce3f8286fd4e6028010aaef3e6ba5e",
+      "release_title": "[黒ネズミたち] 麵包小偷 / Pan Dorobou - 03 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c3d3766d4c5a2597a5f156ed0fc2b80993bedf69&dn=%5BDynamis+One%5D+Pan+Dorobou+-+03+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BF353BF36%5D.mkv&xl=283650198&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 25 Oct 2026 02:59:59 -0000",
-      "page_url": "https://nyaa.si/download/2178354.torrent",
-      "score": 550,
+      "size": 283650198,
+      "pub": "1792378841804",
+      "page_url": "",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "CicakRumah"
+        "group": "黒ネズミたち"
       },
       "episode": 3
     }

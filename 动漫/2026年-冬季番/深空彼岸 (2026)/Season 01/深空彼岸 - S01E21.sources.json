@@ -12,6 +12,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第21话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:e84fc275ec487496bad04ddc2cf6f21e4e8db4ae&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC21%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "e84fc275ec487496bad04ddc2cf6f21e4e8db4ae",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 21:51:51 -0000",
+      "page_url": "https://nyaa.si/download/2115656.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 21
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[ToonsHub] The Other Side of Deep Space S01E21 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:c1910bbef277f0005000a5708698b38c0e508a80&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E21%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
       "infohash": "c1910bbef277f0005000a5708698b38c0e508a80",
@@ -25,6 +42,54 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 21
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深空彼岸 第21话 内景地水太深",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-22",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2714214",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1092000
+      },
+      "episode": 21,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 21,
+        "ep_id": 2714214,
+        "cid": 38398461384,
+        "bvid": "BV1ggLE6VEVB",
+        "season_id": 73968,
+        "title": "21",
+        "long_title": "内景地水太深",
+        "duration_ms": 1092000
+      }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第21话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:fab37a1067dc46b7af32a68dfcf87f86823847b3&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC21%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "fab37a1067dc46b7af32a68dfcf87f86823847b3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 21:47:46 -0000",
+      "page_url": "https://nyaa.si/download/2115655.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 21
     },
@@ -59,71 +124,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 21
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 深空彼岸 - 第21话 - [4K]",
-      "magnet": "magnet:?xt=urn:btih:e84fc275ec487496bad04ddc2cf6f21e4e8db4ae&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC21%E8%AF%9D%20-%20%5B4K%5D",
-      "infohash": "e84fc275ec487496bad04ddc2cf6f21e4e8db4ae",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 21:51:51 -0000",
-      "page_url": "https://nyaa.si/download/2115656.torrent",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "Doomdos"
-      },
-      "episode": 21
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 深空彼岸 - 第21话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:fab37a1067dc46b7af32a68dfcf87f86823847b3&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC21%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "fab37a1067dc46b7af32a68dfcf87f86823847b3",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 21:47:46 -0000",
-      "page_url": "https://nyaa.si/download/2115655.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 21
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "深空彼岸 第21话 内景地水太深",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2026-05-22",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep2714214",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1092000
-      },
-      "episode": 21,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 21,
-        "ep_id": 2714214,
-        "cid": 38398461384,
-        "bvid": "BV1ggLE6VEVB",
-        "season_id": 73968,
-        "title": "21",
-        "long_title": "内景地水太深",
-        "duration_ms": 1092000
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

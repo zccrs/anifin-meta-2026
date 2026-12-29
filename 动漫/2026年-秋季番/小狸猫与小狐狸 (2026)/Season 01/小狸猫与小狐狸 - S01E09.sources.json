@@ -67,24 +67,6 @@
       "episode": 9
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 小狸貓和小狐狸 / Tanuki to Kitsune - 09 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "magnet:?xt=urn:btih:dcd07b9ac70be4112d4382d6e32c5a08b2bfff7d&dn=%5BDynamis+One%5D+Tanuki+to+Kitsune+-+09+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BB0128F0D%5D.mp4&xl=12951443&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 12951443,
-      "pub": "1795905021219",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 9
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Gecko] Tanuki and Kitsune (2026) - S01E09 (タヌキとキツネ; Tanuki to Kitsune (TV)) [YTB.WEB-DL 1080P AVC, Opus][1118991B]",
@@ -100,6 +82,24 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Gecko"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 小狸貓和小狐狸 / Tanuki to Kitsune - 09 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:dcd07b9ac70be4112d4382d6e32c5a08b2bfff7d&dn=%5BDynamis+One%5D+Tanuki+to+Kitsune+-+09+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BB0128F0D%5D.mp4&xl=12951443&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 12951443,
+      "pub": "1795905021219",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 9
     }

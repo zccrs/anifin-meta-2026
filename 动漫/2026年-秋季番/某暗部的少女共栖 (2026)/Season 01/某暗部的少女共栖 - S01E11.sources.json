@@ -10,6 +10,103 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K修复】某暗部的少女共栖 第11话（双语字幕）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1yVS7zcEgV",
+      "score": 1320,
+      "quality": {
+        "resolution": "2160p",
+        "group": "4K修复",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 655,
+        "duration_ms": 2327000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1yVS7zcEgV",
+        "title": "【4K修复】某暗部的少女共栖 第11话（双语字幕）",
+        "long_title": "",
+        "duration_ms": 2327000,
+        "author": "樱眠未醒",
+        "play": 655
+      }
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:3d106828e0a4dbacc33fefdc5ce20f8dcc9da897&dn=%5BLoliHouse%5D%20Toaru%20Anbu%20no%20Item%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=559943259&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 559943259,
+      "pub": "1798219807449",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:HUIGQKHAUTN2ZQZ757OFZYQPRXGJ3KEX",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 559939584,
+      "pub": "2026-12-25T17:25:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733410_LoliHouse_Toaru_Anbu_no_Item_-_11_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:3d106828e0a4dbacc33fefdc5ce20f8dcc9da897&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 559939584,
+      "pub": "2026/12/26 01:25",
+      "page_url": "https://mikanani.me/Home/Episode/3d106828e0a4dbacc33fefdc5ce20f8dcc9da897",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -27,6 +124,272 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:3d106828e0a4dbacc33fefdc5ce20f8dcc9da897&dn=%5BLoliHouse%5D%20%E6%9F%90%E6%9A%97%E9%83%A8%E7%9A%84%E5%B0%91%E5%A5%B3%E5%85%B1%E6%A0%96%20/%20Toaru%20Anbu%20no%20Item%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85",
+      "infohash": "3d106828e0a4dbacc33fefdc5ce20f8dcc9da897",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Dec 2026 17:25:40 -0000",
+      "page_url": "https://nyaa.si/download/2201056.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[NEST] 某暗部的少女共栖 / とある暗部の少女共栖 / A Certain Dark Item - 11 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:901e2ab7ceae6310ba8772753ab03a6f869f46f3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 901775360,
+      "pub": "2026-12-26T12:27:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/901e2ab7ceae6310ba8772753ab03a6f869f46f3",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "NEST"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NEST] 某暗部的少女共栖 / とある暗部の少女共栖 / A Certain Dark Item - 11 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:901e2ab7ceae6310ba8772753ab03a6f869f46f3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 901775360,
+      "pub": "2026/12/26 20:27",
+      "page_url": "https://mikanani.me/Home/Episode/901e2ab7ceae6310ba8772753ab03a6f869f46f3",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "NEST"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[NEST] 某暗部的少女共栖 / とある暗部の少女共棲 / A Certain Dark Item - 11 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:901e2ab7ceae6310ba8772753ab03a6f869f46f3&dn=%5BNEST%5D%20A%20Certain%20Dark%20Side's%20Item%20-%2011%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D.mkv&xl=901774562&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=udp%3A%2F%2F104.238.198.186%3A8000%2Fannounce&tr=udp%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Frhodiumsurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.ex.ua%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.prq.to%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 901774562,
+      "pub": "1798288032434",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "NEST"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 某暗部的少女共栖 / 暗部共生少女 / とある暗部の少女共栖 / Toaru Anbu no Shoujo Kyousei S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:725d5bea9292cb57f85f8d8ed8c626a8fc70272c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 890870169,
+      "pub": "2026/12/25 23:34",
+      "page_url": "https://mikanani.me/Home/Episode/725d5bea9292cb57f85f8d8ed8c626a8fc70272c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 某暗部的少女共栖 / 暗部共生少女 / とある暗部の少女共栖 / Toaru Anbu no Shoujo Kyousei S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:725d5bea9292cb57f85f8d8ed8c626a8fc70272c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 890869760,
+      "pub": "2026-12-25T15:34:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/725d5bea9292cb57f85f8d8ed8c626a8fc70272c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 某暗部的少女共栖 / 暗部共生少女 / とある暗部の少女共棲 / Toaru Anbu no Shoujo Kyousei S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:725d5bea9292cb57f85f8d8ed8c626a8fc70272c&dn=%5BNix-Raws%5D%20Toaru%20Anbu%20no%20Shoujo%20Kyousei%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=890827768&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 890827768,
+      "pub": "1798212890767",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Toaru Anbu no Shoujo Kyousei ITEM / 暗部共生少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:7f0afa827c7c0fdd2e738a8849cae026de702694&dn=%5BANi%5D%20%E6%9A%97%E9%83%A8%E5%85%B1%E7%94%9F%E5%B0%91%E5%A5%B3%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=438214240&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 438214240,
+      "pub": "1798212645641",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Toaru Anbu no Shoujo Kyousei ITEM /  暗部共生少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:7f0afa827c7c0fdd2e738a8849cae026de702694&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 438199910,
+      "pub": "2026/12/25 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/7f0afa827c7c0fdd2e738a8849cae026de702694",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Toaru Anbu no Shoujo Kyousei ITEM / 暗部共生少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:P4FPVAT4PQH52LTTRKEETSXAE3PHAJUU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 438199296,
+      "pub": "2026-12-25T15:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733399_ANi_Toaru_Anbu_no_Shoujo_Kyousei_ITEM_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【极影字幕·毁片党】某暗部的少女共栖 第11集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:0f583d193dbf0a07305eec6313775e070085e261&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 269274316,
+      "pub": "2026/12/26 12:02",
+      "page_url": "https://mikanani.me/Home/Episode/0f583d193dbf0a07305eec6313775e070085e261",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【极影字幕·毁片党】某暗部的少女共栖 第11集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:B5MD2GJ5X4FAOMC65RRRG526A4AILYTB",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 269274112,
+      "pub": "2026-12-26T04:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733427_11_GB_CN_AV1_opus_1080p.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【极影字幕·毁片党】某暗部的少女共栖 第11集 (换OPED整活版=w=) GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:bba4b520c43d95498eef8f1bf6bd40e958eb7989&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 244223836,
+      "pub": "2026/12/26 15:40",
+      "page_url": "https://mikanani.me/Home/Episode/bba4b520c43d95498eef8f1bf6bd40e958eb7989",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【极影字幕·毁片党】某暗部的少女共栖 第11集 (换OPED整活版=w=) GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:XOSLKIGEHWKUTDXPR4N7NPKA5FMOW6MJ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 232888320,
+      "pub": "2026-12-26T07:39:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733432_11_OPED_w_GB_CN_AV1_opus_1080p.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "极影字幕·毁片党"
       },
       "episode": 11
     },
@@ -65,158 +428,32 @@
       "episode": 11
     },
     {
-      "source": "anibt",
+      "source": "nyaa",
       "season": 1,
-      "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:3d106828e0a4dbacc33fefdc5ce20f8dcc9da897&dn=%5BLoliHouse%5D%20Toaru%20Anbu%20no%20Item%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=559943259&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
+      "release_title": "【极影字幕·毁片党】某暗部的少女共栖 第11集 (换OPED整活版=w=) GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:bba4b520c43d95498eef8f1bf6bd40e958eb7989&dn=%E3%80%90%E6%9E%81%E5%BD%B1%E5%AD%97%E5%B9%95%C2%B7%E6%AF%81%E7%89%87%E5%85%9A%E3%80%91%E6%9F%90%E6%9A%97%E9%83%A8%E7%9A%84%E5%B0%91%E5%A5%B3%E5%85%B1%E6%A0%96%20%E7%AC%AC11%E9%9B%86%20%28%E6%8D%A2OPED%E6%95%B4%E6%B4%BB%E7%89%88%3Dw%3D%29%20GB_CN%20AV1_opus%201080p",
+      "infohash": "bba4b520c43d95498eef8f1bf6bd40e958eb7989",
       "torrent_url": "",
-      "size": 559943259,
-      "pub": "1798219807449",
-      "page_url": "",
-      "score": 875,
+      "size": 0,
+      "pub": "Sat, 26 Dec 2026 07:40:18 -0000",
+      "page_url": "https://nyaa.si/download/2201206.torrent",
+      "score": 550,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:3d106828e0a4dbacc33fefdc5ce20f8dcc9da897&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 559939584,
-      "pub": "2026/12/26 01:25",
-      "page_url": "https://mikanani.me/Home/Episode/3d106828e0a4dbacc33fefdc5ce20f8dcc9da897",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:HUIGQKHAUTN2ZQZ757OFZYQPRXGJ3KEX",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 559939584,
-      "pub": "2026-12-25T17:25:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733410_LoliHouse_Toaru_Anbu_no_Item_-_11_WebRip_1080p_HEVC-10bit_AAC_END.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
+        "group": "极影字幕·毁片党"
       },
       "episode": 11
     },
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:3d106828e0a4dbacc33fefdc5ce20f8dcc9da897&dn=%5BLoliHouse%5D%20%E6%9F%90%E6%9A%97%E9%83%A8%E7%9A%84%E5%B0%91%E5%A5%B3%E5%85%B1%E6%A0%96%20/%20Toaru%20Anbu%20no%20Item%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85",
-      "infohash": "3d106828e0a4dbacc33fefdc5ce20f8dcc9da897",
+      "release_title": "【极影字幕·毁片党】某暗部的少女共栖 第11集 GB_CN AV1_opus 1080p",
+      "magnet": "magnet:?xt=urn:btih:0f583d193dbf0a07305eec6313775e070085e261&dn=%E3%80%90%E6%9E%81%E5%BD%B1%E5%AD%97%E5%B9%95%C2%B7%E6%AF%81%E7%89%87%E5%85%9A%E3%80%91%E6%9F%90%E6%9A%97%E9%83%A8%E7%9A%84%E5%B0%91%E5%A5%B3%E5%85%B1%E6%A0%96%20%E7%AC%AC11%E9%9B%86%20GB_CN%20AV1_opus%201080p",
+      "infohash": "0f583d193dbf0a07305eec6313775e070085e261",
       "torrent_url": "",
       "size": 0,
-      "pub": "Fri, 25 Dec 2026 17:25:40 -0000",
-      "page_url": "https://nyaa.si/download/2201056.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[NEST] 某暗部的少女共栖 / とある暗部の少女共栖 / A Certain Dark Item - 11 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:901e2ab7ceae6310ba8772753ab03a6f869f46f3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 901775360,
-      "pub": "2026/12/26 20:27",
-      "page_url": "https://mikanani.me/Home/Episode/901e2ab7ceae6310ba8772753ab03a6f869f46f3",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "NEST"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 某暗部的少女共栖 / 暗部共生少女 / とある暗部の少女共栖 / Toaru Anbu no Shoujo Kyousei S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:725d5bea9292cb57f85f8d8ed8c626a8fc70272c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 890870169,
-      "pub": "2026/12/25 23:34",
-      "page_url": "https://mikanani.me/Home/Episode/725d5bea9292cb57f85f8d8ed8c626a8fc70272c",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ANi] Toaru Anbu no Shoujo Kyousei ITEM / 暗部共生少女 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:7f0afa827c7c0fdd2e738a8849cae026de702694&dn=%5BANi%5D%20%E6%9A%97%E9%83%A8%E5%85%B1%E7%94%9F%E5%B0%91%E5%A5%B3%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=438214240&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 438214240,
-      "pub": "1798212645641",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "【极影字幕·毁片党】某暗部的少女共栖 第11集 GB_CN AV1_opus 1080p",
-      "magnet": "magnet:?xt=urn:btih:0f583d193dbf0a07305eec6313775e070085e261&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 269274316,
-      "pub": "2026/12/26 12:02",
-      "page_url": "https://mikanani.me/Home/Episode/0f583d193dbf0a07305eec6313775e070085e261",
+      "pub": "Sat, 26 Dec 2026 04:02:18 -0000",
+      "page_url": "https://nyaa.si/download/2201187.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -243,38 +480,145 @@
       "episode": 11
     },
     {
-      "source": "bilibili",
+      "source": "anibt",
       "season": 1,
-      "release_title": "【4K修复】某暗部的少女共栖 第11话（双语字幕）",
-      "magnet": "",
+      "release_title": "[黒ネズミたち] 暗部共生少女 / Toaru Anbu no Item - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9c6bba285a8e52499f198143c242cb4f5980b23d&dn=%5BDynamis+One%5D+Toaru+Anbu+no+Item+-+11+%28B-Global+1920x1080+HEVC+AAC+MKV%29+%5B0344E0AA%5D.mkv&xl=371835147&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1yVS7zcEgV",
-      "score": 1320,
+      "size": 371835147,
+      "pub": "1798212697314",
+      "page_url": "",
+      "score": 525,
       "quality": {
-        "resolution": "2160p",
-        "group": "4K修复",
-        "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 655,
-        "duration_ms": 2327000
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
       },
-      "episode": 11,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 11,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1yVS7zcEgV",
-        "title": "【4K修复】某暗部的少女共栖 第11话（双语字幕）",
-        "long_title": "",
-        "duration_ms": 2327000,
-        "author": "樱眠未醒",
-        "play": 655
-      }
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 暗部共生少女 / Toaru Anbu no Item - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9c6bba285a8e52499f198143c242cb4f5980b23d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 371825049,
+      "pub": "2026/12/25 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/9c6bba285a8e52499f198143c242cb4f5980b23d",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 暗部共生少女 / Toaru Anbu no Item - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:32f247291b9ab780c79c0d6529c11f2edd3999cd",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 459348992,
+      "pub": "2026-12-25T15:31:30.950Z",
+      "page_url": "https://bangumi.moe/torrent/6b2e8c52992853e4c992f7c4",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 暗部共生少女 / Toaru Anbu no Item - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:32f247291b9ab780c79c0d6529c11f2edd3999cd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 438095052,
+      "pub": "2026/12/25 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/32f247291b9ab780c79c0d6529c11f2edd3999cd",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 暗部共生少女 / Toaru Anbu no Item - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:32f247291b9ab780c79c0d6529c11f2edd3999cd&dn=%5BDynamis+One%5D+Toaru+Anbu+no+Item+-+11+%28Baha+1920x1080+AVC+AAC+MP4%29+%5BDCC3D395%5D.mp4&xl=438065600&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 438065600,
+      "pub": "1798212684632",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 暗部共生少女 / Toaru Anbu no Item - 11 (ABEMA 854x480 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cb022b7d8f46313c640815b6f7d827210fd912fa",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 193420288,
+      "pub": "2026-12-26T03:09:35.837Z",
+      "page_url": "https://bangumi.moe/torrent/6b2f2fef992853e4c9a87834",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 暗部共生少女 / Toaru Anbu no Item - 11 (ABEMA 854x480 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cb022b7d8f46313c640815b6f7d827210fd912fa&dn=%5BDynamis+One%5D+Toaru+Anbu+no+Item+-+11+%28ABEMA+854x480+AVC+AAC+MKV%29+%5B04E79870%5D.mkv&xl=184459732&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 184459732,
+      "pub": "1798254575527",
+      "page_url": "",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 暗部共生少女 / Toaru Anbu no Item - 11 (ABEMA 854x480 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cb022b7d8f46313c640815b6f7d827210fd912fa&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 184444518,
+      "pub": "2026/12/26 11:09",
+      "page_url": "https://mikanani.me/Home/Episode/cb022b7d8f46313c640815b6f7d827210fd912fa",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

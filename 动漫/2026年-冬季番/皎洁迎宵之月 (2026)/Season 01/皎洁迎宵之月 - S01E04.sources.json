@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 04 (ABEMA 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260201/2f897174319af0afc9aa58433dc4531a074adc0f.torrent",
-      "size": 749207552,
-      "pub": "2026-02-01T22:04:51.549545",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 4
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 皎潔深宵之月 / Uruwashi no Yoi no Tsuki - 04 (ABEMA 1920x1080 AVC AAC MP4)",
@@ -54,6 +37,23 @@
       "size": 784733184,
       "pub": "2026-02-01T08:02:27.706Z",
       "page_url": "https://bangumi.moe/torrent/697f0893e98ea826c7a61abd",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 04 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260201/2f897174319af0afc9aa58433dc4531a074adc0f.torrent",
+      "size": 749207552,
+      "pub": "2026-02-01T22:04:51.549545",
       "score": 500,
       "quality": {
         "resolution": "1080p",

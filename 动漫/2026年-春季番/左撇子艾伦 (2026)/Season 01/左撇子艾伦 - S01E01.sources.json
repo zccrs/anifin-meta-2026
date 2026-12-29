@@ -10,6 +10,44 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Eren the Southpaw - 左撇子艾倫 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:f519d19932012f627e253bb4ec66ae28c89ea9cd&dn=%5BANi%5D%20%E5%B7%A6%E6%92%87%E5%AD%90%E8%89%BE%E5%80%AB%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=539541021&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 539541021,
+      "pub": "1777373461617",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Eren the Southpaw / 左撇子艾倫 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:6UM5DGJSAEXWE7RFHO2OYZVOFDEJ5KON",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 539492352,
+      "pub": "2026-04-07T16:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/716432_ANi_Eren_the_Southpaw_-_01_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi] Eren the Southpaw /  左撇子艾伦 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -18,6 +56,25 @@
       "torrent_url": "https://mikanime.tv/Download/20260408/f519d19932012f627e253bb4ec66ae28c89ea9cd.torrent",
       "size": 539492352,
       "pub": "2026-04-08T00:02:18.79583",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Eren the Southpaw /  左撇子艾伦 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f519d19932012f627e253bb4ec66ae28c89ea9cd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 539492352,
+      "pub": "2026/04/08 00:02",
+      "page_url": "https://mikanani.me/Home/Episode/f519d19932012f627e253bb4ec66ae28c89ea9cd",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -64,6 +121,42 @@
       "episode": 1
     },
     {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 左撇子艾倫 / Hidarikiki no Eren - 01 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7a4588ad8758422563ef14cba0054e90c24f1ba9",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1653562368,
+      "pub": "2026-04-07T16:02:39.041Z",
+      "page_url": "https://bangumi.moe/torrent/69d52a9f84f11a93b5592871",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 左撇子艾伦 / Hidarikiki no Eren - 01 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7a4588ad8758422563ef14cba0054e90c24f1ba9&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/04/08 00:02",
+      "page_url": "https://mikanani.me/Home/Episode/7a4588ad8758422563ef14cba0054e90c24f1ba9",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 左撇子艾伦 / Hidarikiki no Eren - 01 (CR 1920x1080 AVC AAC MKV)",
@@ -81,72 +174,69 @@
       "episode": 1
     },
     {
-      "source": "anibt",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "[ANi] Eren the Southpaw - 左撇子艾倫 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
-      "magnet": "magnet:?xt=urn:btih:f519d19932012f627e253bb4ec66ae28c89ea9cd&dn=%5BANi%5D%20%E5%B7%A6%E6%92%87%E5%AD%90%E8%89%BE%E5%80%AB%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=539541021&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "release_title": "[黒ネズミたち] 左撇子艾倫 / Hidarikiki no Eren - 01 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fbdc7b8eb9aa1f043abc2ad6125732ba5ac7cf49",
       "infohash": "",
       "torrent_url": "",
-      "size": 539541021,
-      "pub": "1777373461617",
-      "page_url": "",
-      "score": 600,
+      "size": 828437504,
+      "pub": "2026-04-12T18:33:49.453Z",
+      "page_url": "https://bangumi.moe/torrent/69dbe58d84f11a93b5dc4689",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
+        "group": "黒ネズミたち"
       },
       "episode": 1
     },
     {
       "source": "mikan_cn",
       "season": 1,
-      "release_title": "[ANi] Eren the Southpaw /  左撇子艾伦 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:f519d19932012f627e253bb4ec66ae28c89ea9cd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "release_title": "[黒ネズミたち] 左撇子艾伦 / Hidarikiki no Eren - 01 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fbdc7b8eb9aa1f043abc2ad6125732ba5ac7cf49&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 539492352,
-      "pub": "2026/04/08 00:02",
-      "page_url": "https://mikanani.me/Home/Episode/f519d19932012f627e253bb4ec66ae28c89ea9cd",
-      "score": 600,
+      "size": 790102016,
+      "pub": "2026/04/13 02:33",
+      "page_url": "https://mikanani.me/Home/Episode/fbdc7b8eb9aa1f043abc2ad6125732ba5ac7cf49",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
+        "group": "黒ネズミたち"
       },
       "episode": 1
     },
     {
       "source": "anime_garden",
       "season": 1,
-      "release_title": "[ANi] Eren the Southpaw / 左撇子艾倫 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:6UM5DGJSAEXWE7RFHO2OYZVOFDEJ5KON",
+      "release_title": "[黒ネズミたち] 左撇子艾倫 / Hidarikiki no Eren - 01 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:5d1f91f934b77e2613ced703629f8bda8a7004ea",
       "infohash": "",
       "torrent_url": "",
-      "size": 539492352,
-      "pub": "2026-04-07T16:02:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/716432_ANi_Eren_the_Southpaw_-_01_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
+      "size": 565527552,
+      "pub": "2026-04-07T16:03:49.602Z",
+      "page_url": "https://bangumi.moe/torrent/69d52ae584f11a93b5592e59",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
+        "group": "黒ネズミたち"
       },
       "episode": 1
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[黒ネズミたち] 左撇子艾倫 / Hidarikiki no Eren - 01 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:7a4588ad8758422563ef14cba0054e90c24f1ba9",
+      "release_title": "[黒ネズミたち] 左撇子艾伦 / Hidarikiki no Eren - 01 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:5d1f91f934b77e2613ced703629f8bda8a7004ea&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
-      "size": 1653562368,
-      "pub": "2026-04-07T16:02:39.041Z",
-      "page_url": "https://bangumi.moe/torrent/69d52a9f84f11a93b5592871",
+      "size": 539282636,
+      "pub": "2026/04/08 00:03",
+      "page_url": "https://mikanani.me/Home/Episode/5d1f91f934b77e2613ced703629f8bda8a7004ea",
       "score": 500,
       "quality": {
         "resolution": "1080p",

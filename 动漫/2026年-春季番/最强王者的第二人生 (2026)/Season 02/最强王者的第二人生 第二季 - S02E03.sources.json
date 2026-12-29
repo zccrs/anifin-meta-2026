@@ -10,25 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 2,
-      "release_title": "[ToonsHub] The Beginning After the End S02E03 1080p CR WEB-DL MULTi AAC2.0 H.264 (Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?, Multi-Audio, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:7d0b0b9963b379f1bce0b2f98bf39203c4c3371f&dn=%5BToonsHub%5D%20The%20Beginning%20After%20the%20End%20S02E03%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264",
-      "infohash": "7d0b0b9963b379f1bce0b2f98bf39203c4c3371f",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 06 May 2026 17:37:17 -0000",
-      "page_url": "https://nyaa.si/download/2106907.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 3
-    },
-    {
       "source": "anime_garden",
       "season": 2,
       "release_title": "[ANi] 終末起點 第 2 季 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -80,6 +61,25 @@
         "resolution": "1080p",
         "subtitles": "中文",
         "group": "猎户压制部"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] The Beginning After the End S02E03 1080p CR WEB-DL MULTi AAC2.0 H.264 (Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru?, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7d0b0b9963b379f1bce0b2f98bf39203c4c3371f&dn=%5BToonsHub%5D%20The%20Beginning%20After%20the%20End%20S02E03%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264",
+      "infohash": "7d0b0b9963b379f1bce0b2f98bf39203c4c3371f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 06 May 2026 17:37:17 -0000",
+      "page_url": "https://nyaa.si/download/2106907.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
       },
       "episode": 3
     }

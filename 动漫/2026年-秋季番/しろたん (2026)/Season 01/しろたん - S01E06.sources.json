@@ -29,24 +29,6 @@
       "episode": 6
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 海豹小白 2026 / Shirotan - 06 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:8263b3b30f9f11e09a0f9e1e0a70fe0ab0c708ed&dn=%5BDynamis+One%5D+Shirotan+-+06+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B0D53062B%5D.mkv&xl=31589741&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 31589741,
-      "pub": "1794036630152",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 6
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Gecko] Sirotan - S01E06 (しろたん; Shirotan) [ABEMA.WEB-DL 1080P AVC, AAC][F46666B4]",
@@ -62,6 +44,24 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Gecko"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 海豹小白 2026 / Shirotan - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8263b3b30f9f11e09a0f9e1e0a70fe0ab0c708ed&dn=%5BDynamis+One%5D+Shirotan+-+06+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B0D53062B%5D.mkv&xl=31589741&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 31589741,
+      "pub": "1794036630152",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 6
     }

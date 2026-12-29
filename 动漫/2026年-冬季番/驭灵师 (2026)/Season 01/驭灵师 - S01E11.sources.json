@@ -84,40 +84,6 @@
       "episode": 11
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第11话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:d89572202e92b9b597108157fd65ee9e1dc1f031&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC11%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "d89572202e92b9b597108157fd65ee9e1dc1f031",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 19:05:16 -0000",
-      "page_url": "https://nyaa.si/download/2115544.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 驭灵师 - 第11话 - [1080P].mp4",
-      "magnet": "magnet:?xt=urn:btih:4d6f05055b71ec23af17bd4f6234c2015014e602&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC11%E8%AF%9D%20-%20%5B1080P%5D.mp4",
-      "infohash": "4d6f05055b71ec23af17bd4f6234c2015014e602",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 23 Apr 2026 04:08:16 -0000",
-      "page_url": "https://nyaa.si/download/2101715.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 11
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "驭灵师 第11话 黑白双洁",
@@ -147,6 +113,40 @@
         "long_title": "黑白双洁",
         "duration_ms": 1238000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第11话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:4d6f05055b71ec23af17bd4f6234c2015014e602&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC11%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "4d6f05055b71ec23af17bd4f6234c2015014e602",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 23 Apr 2026 04:08:16 -0000",
+      "page_url": "https://nyaa.si/download/2101715.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第11话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:d89572202e92b9b597108157fd65ee9e1dc1f031&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC11%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "d89572202e92b9b597108157fd65ee9e1dc1f031",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:05:16 -0000",
+      "page_url": "https://nyaa.si/download/2115544.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

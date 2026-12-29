@@ -27,23 +27,6 @@
       "episode": 8
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 搜神记 - 第8话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:03145e6ca173a3e764444ce740a67dbeac8d5d61&dn=%5BDoomdos%5D%20-%20%E6%90%9C%E7%A5%9E%E8%AE%B0%20-%20%E7%AC%AC8%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "03145e6ca173a3e764444ce740a67dbeac8d5d61",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 19 Jul 2026 01:22:22 -0000",
-      "page_url": "https://nyaa.si/download/2134611.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 8
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "搜神记 第8话 蜃珠惊梦",
@@ -73,6 +56,23 @@
         "long_title": "蜃珠惊梦",
         "duration_ms": 1211000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 搜神记 - 第8话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:03145e6ca173a3e764444ce740a67dbeac8d5d61&dn=%5BDoomdos%5D%20-%20%E6%90%9C%E7%A5%9E%E8%AE%B0%20-%20%E7%AC%AC8%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "03145e6ca173a3e764444ce740a67dbeac8d5d61",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 Jul 2026 01:22:22 -0000",
+      "page_url": "https://nyaa.si/download/2134611.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

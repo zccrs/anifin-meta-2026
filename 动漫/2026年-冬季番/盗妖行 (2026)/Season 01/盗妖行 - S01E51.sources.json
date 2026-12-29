@@ -27,23 +27,6 @@
       "episode": 51
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 盗妖行 - 第51话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:f5df6ed4788520a5d1384418f26b395bde79916d&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC51%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "f5df6ed4788520a5d1384418f26b395bde79916d",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 06 Aug 2026 01:03:56 -0000",
-      "page_url": "https://nyaa.si/download/2142525.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 51
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "盗妖行 第51话 彼此彼此，失敬失敬",
@@ -73,6 +56,23 @@
         "long_title": "彼此彼此，失敬失敬",
         "duration_ms": 432000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第51话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:f5df6ed4788520a5d1384418f26b395bde79916d&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC51%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "f5df6ed4788520a5d1384418f26b395bde79916d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 06 Aug 2026 01:03:56 -0000",
+      "page_url": "https://nyaa.si/download/2142525.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 51
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

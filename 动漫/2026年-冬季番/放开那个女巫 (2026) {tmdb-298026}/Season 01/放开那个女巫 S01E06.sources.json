@@ -27,23 +27,6 @@
       "episode": 6
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 放开那个女巫 - 第6话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:5b7183cd0c8b0625471c2c5d9efa9494f97f22e8&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC6%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "5b7183cd0c8b0625471c2c5d9efa9494f97f22e8",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 19:19:31 -0000",
-      "page_url": "https://nyaa.si/download/2115555.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 6
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "放开那个女巫 第6话 星星之火，人民路线响起一声枪声",
@@ -73,6 +56,23 @@
         "long_title": "星星之火，人民路线响起一声枪声",
         "duration_ms": 1495000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 放开那个女巫 - 第6话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:5b7183cd0c8b0625471c2c5d9efa9494f97f22e8&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC6%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "5b7183cd0c8b0625471c2c5d9efa9494f97f22e8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:19:31 -0000",
+      "page_url": "https://nyaa.si/download/2115555.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 6
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

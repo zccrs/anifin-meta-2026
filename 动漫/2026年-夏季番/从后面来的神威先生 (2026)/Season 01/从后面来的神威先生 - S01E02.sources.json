@@ -10,6 +10,27 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 正后方的神威 / 從後面來的神威先生 / うしろの正面カムイさん / Ushiro no Shoumen Kamui-san - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:aa7d11a8d9588b07a1dc8c19e422fb006f4aee13&dn=%5BLoliHouse%5D%20Ushiro%20no%20Shoumen%20Kamui-san%20-%2002%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=702905247&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 702905247,
+      "pub": "1784969014412",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[LoliHouse] 正后方的神威 / 從後面來的神威先生 / うしろの正面カムイさん / Ushiro no Shoumen Kamui-san - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -33,11 +54,53 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 正后方的神威 / 从后面来的神威先生 / うしろの正面カムイさん / Ushiro no Shoumen Kamui-san - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:aa7d11a8d9588b07a1dc8c19e422fb006f4aee13&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 702860492,
+      "pub": "2026/07/25 16:40",
+      "page_url": "https://mikanani.me/Home/Episode/aa7d11a8d9588b07a1dc8c19e422fb006f4aee13",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 正后方的神威 / 从后面来的神威先生 / うしろの正面カムイさん / Ushiro no Shoumen Kamui-san - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
       "magnet": "",
       "infohash": "",
       "torrent_url": "https://mikanime.tv/Download/20260725/aa7d11a8d9588b07a1dc8c19e422fb006f4aee13.torrent",
       "size": 702860480,
       "pub": "2026-07-25T16:40:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 正后方的神威 / 從後面來的神威先生 / うしろの正面カムイさん / Ushiro no Shoumen Kamui-san - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:VJ6RDKGZLCFQPIO4RQM6IIX3ABXUV3QT",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 702860288,
+      "pub": "2026-07-25T08:40:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/723452_LoliHouse_Ushiro_no_Shoumen_Kamui-san_-_02_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -98,6 +161,63 @@
       "torrent_url": "https://mikanime.tv/Download/20260711/df2a0d882ff0ff2069c006eedc07965bdc6a2256.torrent",
       "size": 534878624,
       "pub": "2026-07-11T00:31:36.83301",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] KAMUI Hes Behind You /  从后面来的神威先生 [年龄限制版] - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:df2a0d882ff0ff2069c006eedc07965bdc6a2256&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 534878617,
+      "pub": "2026/07/11 00:31",
+      "page_url": "https://mikanani.me/Home/Episode/df2a0d882ff0ff2069c006eedc07965bdc6a2256",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] KAMUI Hes Behind You / 從後面來的神威先生 [年齡限制版] - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:34VA3CBP6D7SA2OAA3XNYB4WLPOGUISW",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 534878208,
+      "pub": "2026-07-10T16:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/722456_ANi_KAMUI_Hes_Behind_You_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] KAMUI Hes Behind You - 從後面來的神威先生 [年齡限制版] - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:df2a0d882ff0ff2069c006eedc07965bdc6a2256&dn=%5BANi%5D%20%E5%BE%9E%E5%BE%8C%E9%9D%A2%E4%BE%86%E7%9A%84%E7%A5%9E%E5%A8%81%E5%85%88%E7%94%9F%20%5B%E5%B9%B4%E9%BD%A1%E9%99%90%E5%88%B6%E7%89%88%5D%20-%2002%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=534858183&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 534858183,
+      "pub": "1783701331315",
+      "page_url": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -183,105 +303,6 @@
       "episode": 2
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Ironclad] Ushiro no Shoumen Kamui-san - S01E02 [WEB.1080p.AV1] | KAMUI: He's Behind You (Hardsubs, UNCENSORED) (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:2ffae4f7068f6f128e35c46898f7ceac126ccfe1&dn=%5BIronclad%5D%20Ushiro%20no%20Shoumen%20Kamui-san%20-%20S01E02%20%5BWEB.1080p.AV1%5D%20%7C%20KAMUI%3A%20He%27s%20Be",
-      "infohash": "2ffae4f7068f6f128e35c46898f7ceac126ccfe1",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 10 Jul 2026 19:27:30 -0000",
-      "page_url": "https://nyaa.si/download/2130732.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Ironclad"
-      },
-      "episode": 2
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 正后方的神威 / 從後面來的神威先生 / うしろの正面カムイさん / Ushiro no Shoumen Kamui-san - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:aa7d11a8d9588b07a1dc8c19e422fb006f4aee13&dn=%5BLoliHouse%5D%20Ushiro%20no%20Shoumen%20Kamui-san%20-%2002%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=702905247&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 702905247,
-      "pub": "1784969014412",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 正后方的神威 / 从后面来的神威先生 / うしろの正面カムイさん / Ushiro no Shoumen Kamui-san - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:aa7d11a8d9588b07a1dc8c19e422fb006f4aee13&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 702860492,
-      "pub": "2026/07/25 16:40",
-      "page_url": "https://mikanani.me/Home/Episode/aa7d11a8d9588b07a1dc8c19e422fb006f4aee13",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 正后方的神威 / 從後面來的神威先生 / うしろの正面カムイさん / Ushiro no Shoumen Kamui-san - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:VJ6RDKGZLCFQPIO4RQM6IIX3ABXUV3QT",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 702860288,
-      "pub": "2026-07-25T08:40:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/723452_LoliHouse_Ushiro_no_Shoumen_Kamui-san_-_02_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] KAMUI Hes Behind You /  从后面来的神威先生 [年龄限制版] - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:df2a0d882ff0ff2069c006eedc07965bdc6a2256&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 534878617,
-      "pub": "2026/07/11 00:31",
-      "page_url": "https://mikanani.me/Home/Episode/df2a0d882ff0ff2069c006eedc07965bdc6a2256",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 2
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 從後面來的神威先生 [年齡限制版] / Ushiro no Shoumen Kamui-san - 02 (Baha 1920x1080 AVC AAC MP4)",
@@ -296,6 +317,167 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從後面來的神威先生 [年齡限制版] / Ushiro no Shoumen Kamui-san - 02 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:b64325f05012cd2ccc7c3e55471c4c3e4bd5766b&dn=%5BDynamis%20One%5D%20%E5%BE%9E%E5%BE%8C%E9%9D%A2%E4%BE%86%E7%9A%84%E7%A5%9E%E5%A8%81%E5%85%88%E7%94%9F%20%5B%E5%B9%B4%E9%BD%A1%E9%99%90%E5%88%B6%E7%89%88%5D%20-%2002%20(Baha%201920x1080%20AVC%20AAC%20MP4)%20%5B598D4946%5D.mp4&xl=534150210&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 534150210,
+      "pub": "1783701056575",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从后面来的神威先生 [年龄限制版] / Ushiro no Shoumen Kamui-san - 02 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:b64325f05012cd2ccc7c3e55471c4c3e4bd5766b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 534144614,
+      "pub": "2026/07/11 00:30",
+      "page_url": "https://mikanani.me/Home/Episode/b64325f05012cd2ccc7c3e55471c4c3e4bd5766b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從後面來的神威先生（放送版） / Ushiro no Shoumen Kamui-san (On-air version) - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:eeefd996517fbf3c2b704a3a04b0a7e6a1710610",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 396382208,
+      "pub": "2026-07-13T17:00:45.365Z",
+      "page_url": "https://bangumi.moe/torrent/6a5519bda9616b2639034f35",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從後面來的神威先生 小劇場 / Ushiro no Shoumen Kamui-san Mini Anime Gekijou - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:1af635a52e7e68d5921f6fc82a39db6e5323277c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 395469824,
+      "pub": "2026-07-14T10:46:30.675Z",
+      "page_url": "https://bangumi.moe/torrent/6a561386a9616b26391a4c9b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從後面來的神威先生（放送版） / Ushiro no Shoumen Kamui-san (On-air version) - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:eeefd996517fbf3c2b704a3a04b0a7e6a1710610&dn=%5BDynamis%20One%5D%20Ushiro%20no%20Shoumen%20Kamui-san%20(On-air%20version)%20-%2002%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B36796DBA%5D.mkv&xl=378023871&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 378023871,
+      "pub": "1783962045612",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从后面来的神威先生（放送版） / Ushiro no Shoumen Kamui-san (On-air version) - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:eeefd996517fbf3c2b704a3a04b0a7e6a1710610&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 378011648,
+      "pub": "2026/07/14 01:00",
+      "page_url": "https://mikanani.me/Home/Episode/eeefd996517fbf3c2b704a3a04b0a7e6a1710610",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从后面来的神威先生 小剧场 / Ushiro no Shoumen Kamui-san Mini Anime Gekijou - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:1af635a52e7e68d5921f6fc82a39db6e5323277c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 377172787,
+      "pub": "2026/07/14 18:46",
+      "page_url": "https://mikanani.me/Home/Episode/1af635a52e7e68d5921f6fc82a39db6e5323277c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從後面來的神威先生 小劇場 / Ushiro no Shoumen Kamui-san Mini Anime Gekijou - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:1af635a52e7e68d5921f6fc82a39db6e5323277c&dn=%5BDynamis%20One%5D%20Ushiro%20no%20Shoumen%20Kamui-san%20Mini%20Anime%20Gekijou%20-%2002%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B1DD35F5A%5D.mkv&xl=377154585&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 377154585,
+      "pub": "1784026976769",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Ironclad] Ushiro no Shoumen Kamui-san - S01E02 [WEB.1080p.AV1] | KAMUI: He's Behind You (Hardsubs, UNCENSORED) (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:2ffae4f7068f6f128e35c46898f7ceac126ccfe1&dn=%5BIronclad%5D%20Ushiro%20no%20Shoumen%20Kamui-san%20-%20S01E02%20%5BWEB.1080p.AV1%5D%20%7C%20KAMUI%3A%20He%27s%20Be",
+      "infohash": "2ffae4f7068f6f128e35c46898f7ceac126ccfe1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 10 Jul 2026 19:27:30 -0000",
+      "page_url": "https://nyaa.si/download/2130732.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Ironclad"
       },
       "episode": 2
     }

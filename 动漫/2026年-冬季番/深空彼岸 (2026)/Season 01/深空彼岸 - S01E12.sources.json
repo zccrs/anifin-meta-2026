@@ -12,6 +12,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第12话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:889232330f0f2b575030bf9ed849064f00278dca&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "889232330f0f2b575030bf9ed849064f00278dca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 20:53:35 -0000",
+      "page_url": "https://nyaa.si/download/2115612.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[ToonsHub] The Other Side of Deep Space S01E12 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
       "magnet": "magnet:?xt=urn:btih:4b3c67ecff71bb5191f9129e09e8a04b618ad9d8&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E12%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
       "infohash": "4b3c67ecff71bb5191f9129e09e8a04b618ad9d8",
@@ -25,6 +42,54 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深空彼岸 第12话 道可道非常道",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-03-20",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2714205",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1075000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 2714205,
+        "cid": 36741449793,
+        "bvid": "BV1M7w7zQEot",
+        "season_id": 73968,
+        "title": "12",
+        "long_title": "道可道非常道",
+        "duration_ms": 1075000
+      }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第12话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:b5466d1c8ec4b1436fb919d7bb76865c376f4860&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "b5466d1c8ec4b1436fb919d7bb76865c376f4860",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 20:49:12 -0000",
+      "page_url": "https://nyaa.si/download/2115609.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 12
     },
@@ -59,71 +124,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 深空彼岸 - 第12话 - [4K]",
-      "magnet": "magnet:?xt=urn:btih:889232330f0f2b575030bf9ed849064f00278dca&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B4K%5D",
-      "infohash": "889232330f0f2b575030bf9ed849064f00278dca",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 20:53:35 -0000",
-      "page_url": "https://nyaa.si/download/2115612.torrent",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "Doomdos"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 深空彼岸 - 第12话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:b5466d1c8ec4b1436fb919d7bb76865c376f4860&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "b5466d1c8ec4b1436fb919d7bb76865c376f4860",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 29 May 2026 20:49:12 -0000",
-      "page_url": "https://nyaa.si/download/2115609.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 12
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "深空彼岸 第12话 道可道非常道",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2026-03-20",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep2714205",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1075000
-      },
-      "episode": 12,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 12,
-        "ep_id": 2714205,
-        "cid": 36741449793,
-        "bvid": "BV1M7w7zQEot",
-        "season_id": 73968,
-        "title": "12",
-        "long_title": "道可道非常道",
-        "duration_ms": 1075000
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -62,23 +62,6 @@
       "episode": 9
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 开拍啦！怪兽大电影 - 第9话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:f941457d49a16ae4e69590abfde68f22e01d8c7b&dn=%5BDoomdos%5D%20-%20%E5%BC%80%E6%8B%8D%E5%95%A6%EF%BC%81%E6%80%AA%E5%85%BD%E5%A4%A7%E7%94%B5%E5%BD%B1%20-%20%E7%AC%AC9%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "f941457d49a16ae4e69590abfde68f22e01d8c7b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 12 Jun 2026 04:05:56 -0000",
-      "page_url": "https://nyaa.si/download/2120762.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 9
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "开拍啦！怪兽大电影 第9话 就在这里结束吧",
@@ -108,6 +91,23 @@
         "long_title": "就在这里结束吧",
         "duration_ms": 1100000
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 开拍啦！怪兽大电影 - 第9话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:f941457d49a16ae4e69590abfde68f22e01d8c7b&dn=%5BDoomdos%5D%20-%20%E5%BC%80%E6%8B%8D%E5%95%A6%EF%BC%81%E6%80%AA%E5%85%BD%E5%A4%A7%E7%94%B5%E5%BD%B1%20-%20%E7%AC%AC9%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "f941457d49a16ae4e69590abfde68f22e01d8c7b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 12 Jun 2026 04:05:56 -0000",
+      "page_url": "https://nyaa.si/download/2120762.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 9
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

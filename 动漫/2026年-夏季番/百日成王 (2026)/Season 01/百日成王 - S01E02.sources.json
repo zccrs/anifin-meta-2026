@@ -12,6 +12,23 @@
     {
       "source": "nyaa",
       "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第2话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:7add84ad9478e0ae73ddfe63613c4ecb19ae3baa&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "7add84ad9478e0ae73ddfe63613c4ecb19ae3baa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 03 Jul 2026 04:18:55 -0000",
+      "page_url": "https://nyaa.si/download/2127579.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
       "release_title": "[Gecko] Crowned in a Hundred Days - S01E02 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][1FD92BF9]",
       "magnet": "magnet:?xt=urn:btih:fa285f2d051ac3dc6f94a901145989b5e05e713f&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E02%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
       "infohash": "fa285f2d051ac3dc6f94a901145989b5e05e713f",
@@ -46,40 +63,6 @@
       "episode": 2
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 百日成王 - 第2话 - [4K]",
-      "magnet": "magnet:?xt=urn:btih:7add84ad9478e0ae73ddfe63613c4ecb19ae3baa&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B4K%5D",
-      "infohash": "7add84ad9478e0ae73ddfe63613c4ecb19ae3baa",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 03 Jul 2026 04:18:55 -0000",
-      "page_url": "https://nyaa.si/download/2127579.torrent",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "Doomdos"
-      },
-      "episode": 2
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - 百日成王 - 第2话 - [1080p]",
-      "magnet": "magnet:?xt=urn:btih:cce809fb3545da04436804c63f9f5faaabc94a5a&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
-      "infohash": "cce809fb3545da04436804c63f9f5faaabc94a5a",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 03 Jul 2026 04:06:45 -0000",
-      "page_url": "https://nyaa.si/download/2127571.torrent",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "Doomdos"
-      },
-      "episode": 2
-    },
-    {
       "source": "bilibili",
       "season": 1,
       "release_title": "百日成王 第2话 原来学不会魔法竟因为是文盲",
@@ -109,6 +92,23 @@
         "long_title": "原来学不会魔法竟因为是文盲",
         "duration_ms": 809497
       }
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第2话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:cce809fb3545da04436804c63f9f5faaabc94a5a&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "cce809fb3545da04436804c63f9f5faaabc94a5a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 03 Jul 2026 04:06:45 -0000",
+      "page_url": "https://nyaa.si/download/2127571.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

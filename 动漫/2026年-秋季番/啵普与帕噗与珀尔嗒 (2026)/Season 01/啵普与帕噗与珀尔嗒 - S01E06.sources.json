@@ -29,24 +29,6 @@
       "episode": 6
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] Pop Pap Polters - 06 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:fe89702d5458126fb1fb3b9bcbc5dd41e640cbb1&dn=%5BDynamis+One%5D+Pop+Pap+Polters+-+06+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BB369157A%5D.mkv&xl=110326108&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 110326108,
-      "pub": "1794704736756",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 6
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Gecko] Pop Pap Polters - S01E06 (ポップパップポルターズ) [TVER.WEB-DL 1080P AVC, AAC][2C388F1D]",
@@ -62,6 +44,24 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Gecko"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Pop Pap Polters - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fe89702d5458126fb1fb3b9bcbc5dd41e640cbb1&dn=%5BDynamis+One%5D+Pop+Pap+Polters+-+06+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BB369157A%5D.mkv&xl=110326108&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 110326108,
+      "pub": "1794704736756",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 6
     }

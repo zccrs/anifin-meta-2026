@@ -29,6 +29,25 @@
       "episode": 5
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Pop Pap Polters - S01E05 (ポップパップポルターズ) [TVER.WEB-DL 1080P AVC, AAC][F09DC117]",
+      "magnet": "magnet:?xt=urn:btih:892544b479ec9d4e05600ef9342661096d73a68b&dn=%5BGecko%5D%20Pop%20Pap%20Polters%20-%20S01E05%20%28%E3%83%9D%E3%83%83%E3%83%97%E3%83%91%E3%83%83%E3%83%97%E3%83%9D%E3%83%AB%E3%82%BF%E3%83%BC%E3%82%BA%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BF09D",
+      "infohash": "892544b479ec9d4e05600ef9342661096d73a68b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 08 Nov 2026 01:06:59 -0000",
+      "page_url": "https://nyaa.si/download/2183676.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 5
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 啵普与帕噗与珀尔嗒 / Pop Pap Polters - 05 [AMZN][1080P][RAW][MKV]",
@@ -60,25 +79,6 @@
         "resolution": "1080p",
         "video_codec": "AVC",
         "group": "黒ネズミたち"
-      },
-      "episode": 5
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Gecko] Pop Pap Polters - S01E05 (ポップパップポルターズ) [TVER.WEB-DL 1080P AVC, AAC][F09DC117]",
-      "magnet": "magnet:?xt=urn:btih:892544b479ec9d4e05600ef9342661096d73a68b&dn=%5BGecko%5D%20Pop%20Pap%20Polters%20-%20S01E05%20%28%E3%83%9D%E3%83%83%E3%83%97%E3%83%91%E3%83%83%E3%83%97%E3%83%9D%E3%83%AB%E3%82%BF%E3%83%BC%E3%82%BA%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BF09D",
-      "infohash": "892544b479ec9d4e05600ef9342661096d73a68b",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 08 Nov 2026 01:06:59 -0000",
-      "page_url": "https://nyaa.si/download/2183676.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
       },
       "episode": 5
     }

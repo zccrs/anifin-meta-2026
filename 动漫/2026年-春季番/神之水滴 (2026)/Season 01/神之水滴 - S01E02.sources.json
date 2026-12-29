@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 02 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260423/595cedb3887cd5a80cdc8f6da458396dbd3c27ea.torrent",
-      "size": 751724160,
-      "pub": "2026-04-23T00:30:49.643863",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 2
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[ANi] The Drops of God / 神之雫 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -73,6 +56,41 @@
       "size": 783726592,
       "pub": "2026-04-17T15:37:16.281Z",
       "page_url": "https://bangumi.moe/torrent/69e253ac84f11a93b5565378",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260423/595cedb3887cd5a80cdc8f6da458396dbd3c27ea.torrent",
+      "size": 751724160,
+      "pub": "2026-04-23T00:30:49.643863",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 02 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:d0f91838897bad5d64918ed06b3429c5c4df3a18",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 389545984,
+      "pub": "2026-04-17T15:37:53.689Z",
+      "page_url": "https://bangumi.moe/torrent/69e253d184f11a93b556560d",
       "score": 500,
       "quality": {
         "resolution": "1080p",

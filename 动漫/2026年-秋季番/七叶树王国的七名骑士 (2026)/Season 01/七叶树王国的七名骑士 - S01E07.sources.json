@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 七叶树王国的七名骑士 / The Seven Knights of the Marronnier Kingdom - 07 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/367682.torrent",
-      "size": 0,
-      "pub": "Sat, 14 Nov 2026 15:02:15 +0000",
-      "page_url": "https://acg.rip/t/367682",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 7
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "七叶树王国的七名骑士「マロニエ王国の七人の骑士」The Seven Knights of the Marronnier Kingdom S01E07 1080p 日英双语-多国字幕",
@@ -88,6 +71,23 @@
       "score": 500,
       "quality": {
         "resolution": "1080p"
+      },
+      "episode": 7
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[ToonsHub] 七叶树王国的七名骑士 / The Seven Knights of the Marronnier Kingdom - 07 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/367682.torrent",
+      "size": 0,
+      "pub": "Sat, 14 Nov 2026 15:02:15 +0000",
+      "page_url": "https://acg.rip/t/367682",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
       },
       "episode": 7
     }

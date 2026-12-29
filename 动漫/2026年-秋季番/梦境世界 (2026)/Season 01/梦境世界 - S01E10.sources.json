@@ -44,24 +44,6 @@
       "episode": 10
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] Dreamland（日配版） / Dreamland (Japanese Dub) - 10 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:06e612f91e6299812278ecabcfe3e6fee5a2283a&dn=%5BDynamis+One%5D+Dreamland+%28Japanese+Dub%29+-+10+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B10F3E8A2%5D.mkv&xl=751249023&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 751249023,
-      "pub": "1797705831696",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 10
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] Dreamland（日配版） / Dreamland (Japanese Dub) - 10 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -71,6 +53,24 @@
       "size": 787742720,
       "pub": "2026-12-19T18:43:57.877Z",
       "page_url": "https://bangumi.moe/torrent/6b26d06d992853e4c992eb03",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Dreamland（日配版） / Dreamland (Japanese Dub) - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:06e612f91e6299812278ecabcfe3e6fee5a2283a&dn=%5BDynamis+One%5D+Dreamland+%28Japanese+Dub%29+-+10+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B10F3E8A2%5D.mkv&xl=751249023&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 751249023,
+      "pub": "1797705831696",
+      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",

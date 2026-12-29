@@ -28,24 +28,6 @@
       "episode": 9
     },
     {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 恐怖收集者 / Kyoufu Collector - 09 (CR 1920x1080 AVC AAC MKV) 【外挂大肥鱼翻译】",
-      "magnet": "magnet:?xt=urn:btih:KWX4J36ALDZEJYDULQUF4CEOHYF7ZSCO",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 992477184,
-      "pub": "2026-12-08T03:04:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/732351_Kyoufu_Collector_-_09_CR_1920x1080_AVC_AAC_MKV.html",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 9
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 恐怖收集者 / Kyoufu Collector - 09 (CR 1920x1080 AVC AAC MKV)",
@@ -55,6 +37,24 @@
       "size": 992477184,
       "pub": "2026/12/06 01:15",
       "page_url": "https://mikanani.me/Home/Episode/55afc4efc058f244e0745c285e088e3e0bfcc84e",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 恐怖收集者 / Kyoufu Collector - 09 (CR 1920x1080 AVC AAC MKV) 【外挂大肥鱼翻译】",
+      "magnet": "magnet:?xt=urn:btih:KWX4J36ALDZEJYDULQUF4CEOHYF7ZSCO",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 992477184,
+      "pub": "2026-12-08T03:04:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732351_Kyoufu_Collector_-_09_CR_1920x1080_AVC_AAC_MKV.html",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -94,8 +94,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "KAYGEZ",
-        "play": 6892,
+        "play": 6907,
         "duration_ms": 1746000
       },
       "episode": 9,
@@ -110,7 +111,7 @@
         "long_title": "",
         "duration_ms": 1746000,
         "author": "KAYGEZ",
-        "play": 6892
+        "play": 6907
       }
     }
   ],

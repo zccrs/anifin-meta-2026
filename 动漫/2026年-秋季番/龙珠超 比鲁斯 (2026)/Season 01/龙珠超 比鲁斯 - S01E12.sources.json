@@ -144,20 +144,19 @@
     {
       "source": "bilibili",
       "season": 1,
-      "release_title": "【龙珠超 比鲁斯】第12集 中文字幕",
+      "release_title": "【龙珠超 比鲁斯】第12集",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV12r27zcEij",
-      "score": 70,
+      "page_url": "https://www.bilibili.com/video/BV1qf27zUEdq",
+      "score": 0,
       "quality": {
-        "subtitles": "中文",
         "group": "B站",
         "platform": "bilibili",
         "up": "小柔追番",
-        "play": 8914,
+        "play": 25214,
         "duration_ms": 1994000
       },
       "episode": 12,
@@ -167,12 +166,12 @@
         "ep": 12,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV12r27zcEij",
-        "title": "【龙珠超 比鲁斯】第12集 中文字幕",
+        "bvid": "BV1qf27zUEdq",
+        "title": "【龙珠超 比鲁斯】第12集",
         "long_title": "",
         "duration_ms": 1994000,
         "author": "小柔追番",
-        "play": 8914
+        "play": 25214
       }
     }
   ],

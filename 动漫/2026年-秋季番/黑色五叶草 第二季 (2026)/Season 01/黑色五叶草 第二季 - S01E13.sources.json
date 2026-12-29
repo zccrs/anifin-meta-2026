@@ -98,12 +98,46 @@
         "group": "追新番字幕组"
       },
       "episode": 13
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【10月】黑色五叶草S2  第13話挿入歌｜花譜「アンサー」",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV16sSJzhEqj",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "____轩",
+        "play": 1435,
+        "duration_ms": 113000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV16sSJzhEqj",
+        "title": "【10月】黑色五叶草S2  第13話挿入歌｜花譜「アンサー」",
+        "long_title": "",
+        "duration_ms": 113000,
+        "author": "____轩",
+        "play": 1435
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

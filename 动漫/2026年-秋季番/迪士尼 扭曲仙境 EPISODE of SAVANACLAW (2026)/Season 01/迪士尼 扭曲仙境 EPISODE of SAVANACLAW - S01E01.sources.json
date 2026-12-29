@@ -23,8 +23,9 @@
       "quality": {
         "subtitles": "中文",
         "platform": "bilibili",
+        "group": "B站",
         "up": "無限の超電磁砲",
-        "play": 16,
+        "play": 64,
         "duration_ms": 1864000
       },
       "episode": 1,
@@ -39,7 +40,7 @@
         "long_title": "",
         "duration_ms": 1864000,
         "author": "無限の超電磁砲",
-        "play": 16
+        "play": 64
       }
     }
   ],

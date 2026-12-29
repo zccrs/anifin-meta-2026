@@ -160,6 +160,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『战斗之魂 Re 绝界之空』第11话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1dSUyz4Ewg",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "KAYGEZ",
+        "play": 3781,
+        "duration_ms": 1669000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1dSUyz4Ewg",
+        "title": "『战斗之魂 Re 绝界之空』第11话",
+        "long_title": "",
+        "duration_ms": 1669000,
+        "author": "KAYGEZ",
+        "play": 3781
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -168,6 +201,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

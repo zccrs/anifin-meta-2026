@@ -135,14 +135,14 @@
       "episode": 13
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 魔法★探险家 / MagicalExplorer Eroge no Yuujin Chara ni Tensei Shitakedo S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:6019bda20437585ee10b62e0d57d665a5f1226bc",
+      "magnet": "magnet:?xt=urn:btih:6019bda20437585ee10b62e0d57d665a5f1226bc&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 997720064,
-      "pub": "2026-12-19T16:32:00.000Z",
+      "pub": "2026/12/20 00:32",
       "page_url": "https://mikanani.me/Home/Episode/6019bda20437585ee10b62e0d57d665a5f1226bc",
       "score": 640,
       "quality": {
@@ -155,14 +155,14 @@
       "episode": 13
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 魔法★探险家 / MagicalExplorer Eroge no Yuujin Chara ni Tensei Shitakedo S01E13 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:6019bda20437585ee10b62e0d57d665a5f1226bc&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:6019bda20437585ee10b62e0d57d665a5f1226bc",
       "infohash": "",
       "torrent_url": "",
       "size": 997720064,
-      "pub": "2026/12/20 00:32",
+      "pub": "2026-12-19T16:32:00.000Z",
       "page_url": "https://mikanani.me/Home/Episode/6019bda20437585ee10b62e0d57d665a5f1226bc",
       "score": 640,
       "quality": {
@@ -305,19 +305,22 @@
     {
       "source": "bilibili",
       "season": 1,
-      "release_title": "『转生为成人游戏魔法探险家』第13话",
+      "release_title": "【4K简中】魔法★探险家 第13话",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1JgUjznEAU",
-      "score": 0,
+      "page_url": "https://www.bilibili.com/video/BV1HNUjz9ERD",
+      "score": 1070,
       "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "B站",
         "platform": "bilibili",
-        "up": "KAYGEZ",
-        "play": 70880,
-        "duration_ms": 1669000
+        "up": "樱眠未醒",
+        "play": 1671,
+        "duration_ms": 2327000
       },
       "episode": 13,
       "direct": true,
@@ -326,12 +329,12 @@
         "ep": 13,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV1JgUjznEAU",
-        "title": "『转生为成人游戏魔法探险家』第13话",
+        "bvid": "BV1HNUjz9ERD",
+        "title": "【4K简中】魔法★探险家 第13话",
         "long_title": "",
-        "duration_ms": 1669000,
-        "author": "KAYGEZ",
-        "play": 70880
+        "duration_ms": 2327000,
+        "author": "樱眠未醒",
+        "play": 1671
       }
     }
   ],

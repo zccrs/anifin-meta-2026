@@ -8,39 +8,7 @@
   "season": 1,
   "episode": 7,
   "default_index": 0,
-  "sources": [
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "狐妖小红娘 第7话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2015-09-18",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep69062",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1044834
-      },
-      "episode": 7,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 7,
-        "ep_id": 69062,
-        "cid": 4570326,
-        "bvid": "BV1Ds41117mj",
-        "season_id": 2543,
-        "title": "7",
-        "long_title": "",
-        "duration_ms": 1044834
-      }
-    }
-  ],
+  "sources": [],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",

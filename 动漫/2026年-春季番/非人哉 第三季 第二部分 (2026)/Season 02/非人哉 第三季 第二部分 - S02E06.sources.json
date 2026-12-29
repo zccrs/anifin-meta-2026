@@ -44,37 +44,6 @@
       "episode": 6
     },
     {
-      "source": "bilibili",
-      "season": 2,
-      "release_title": "非人哉 第三季 第6话 毛茸茸也要努力生活",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2025-08-19",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep1914193",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 402000
-      },
-      "episode": 6,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 6,
-        "ep_id": 1914193,
-        "cid": 35771846088,
-        "bvid": "BV1tqbbzQEEp",
-        "season_id": 101854,
-        "title": "6",
-        "long_title": "毛茸茸也要努力生活",
-        "duration_ms": 402000
-      }
-    },
-    {
       "source": "nyaa",
       "season": 2,
       "release_title": "[Doomdos] - 非人哉 第三季 - 第6话 - [1080p]",
@@ -130,6 +99,38 @@
       "score": 0,
       "quality": {},
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "非人哉 第三季 第6话 兄妹齐心错位见真情（中）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3648901",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 409000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 3648901,
+        "cid": 38605161871,
+        "bvid": "BV15cGR65Emi",
+        "season_id": 101854,
+        "title": "18",
+        "long_title": "兄妹齐心错位见真情（中）",
+        "duration_ms": 409000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

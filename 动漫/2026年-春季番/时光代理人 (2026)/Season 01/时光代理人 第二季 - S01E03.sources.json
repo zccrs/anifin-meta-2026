@@ -121,37 +121,6 @@
       "episode": 3
     },
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "时光代理人 第二季 第3话 两场葬礼",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2024-07-02",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep828789",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1553000
-      },
-      "episode": 3,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 3,
-        "ep_id": 828789,
-        "cid": 1203326424,
-        "bvid": "BV1Sh4y117W1",
-        "season_id": 39666,
-        "title": "3",
-        "long_title": "两场葬礼",
-        "duration_ms": 1553000
-      }
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Doomdos] - 时光代理人 英都篇 - 第03话 - [1080P].mp4",

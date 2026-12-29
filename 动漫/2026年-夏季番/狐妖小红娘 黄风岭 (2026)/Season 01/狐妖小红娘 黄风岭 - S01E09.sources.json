@@ -8,39 +8,7 @@
   "season": 1,
   "episode": 9,
   "default_index": 0,
-  "sources": [
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "狐妖小红娘 第9话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2015-10-16",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep72680",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 770104
-      },
-      "episode": 9,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 9,
-        "ep_id": 72680,
-        "cid": 4813691,
-        "bvid": "BV1ss411277g",
-        "season_id": 2543,
-        "title": "9",
-        "long_title": "",
-        "duration_ms": 770104
-      }
-    }
-  ],
+  "sources": [],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",

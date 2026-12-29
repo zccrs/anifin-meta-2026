@@ -10,37 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 6,
-      "release_title": "一人之下 第10话 道去人死 水干鱼终",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2016-09-09",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep95789",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1206333
-      },
-      "episode": 10,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 10,
-        "ep_id": 95789,
-        "cid": 10084569,
-        "bvid": "BV1gs411r7pW",
-        "season_id": 5050,
-        "title": "10",
-        "long_title": "道去人死 水干鱼终",
-        "duration_ms": 1206333
-      }
-    },
-    {
       "source": "nyaa",
       "season": 6,
       "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E10 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, M-SUB][FECBC861]",

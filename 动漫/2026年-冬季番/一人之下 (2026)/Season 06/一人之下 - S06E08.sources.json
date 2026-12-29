@@ -10,37 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 6,
-      "release_title": "一人之下 第8话 一点诚心，万缘俱息",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep95586",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1214250
-      },
-      "episode": 8,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 8,
-        "ep_id": 95586,
-        "cid": 9796522,
-        "bvid": "BV12s411k7at",
-        "season_id": 5050,
-        "title": "8",
-        "long_title": "一点诚心，万缘俱息",
-        "duration_ms": 1214250
-      }
-    },
-    {
       "source": "nyaa",
       "season": 6,
       "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E08 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, M-SUB][74AD5340]",

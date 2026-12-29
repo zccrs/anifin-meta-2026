@@ -44,37 +44,6 @@
       "episode": 11
     },
     {
-      "source": "bilibili",
-      "season": 2,
-      "release_title": "非人哉 第三季 第11话 瓦陶陶的吃播大作战",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2025-09-23",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep1914198",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 439360
-      },
-      "episode": 11,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 11,
-        "ep_id": 1914198,
-        "cid": 35771844948,
-        "bvid": "BV1GaHhzEEXT",
-        "season_id": 101854,
-        "title": "11",
-        "long_title": "瓦陶陶的吃播大作战",
-        "duration_ms": 439360
-      }
-    },
-    {
       "source": "nyaa",
       "season": 2,
       "release_title": "[Doomdos] - 非人哉 第三季 - 第11话 - [1080P].mp4",
@@ -147,6 +116,38 @@
       "score": 0,
       "quality": {},
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "非人哉 第三季 第11话 龙的内心历经几多难",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3648906",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 606000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 3648906,
+        "cid": 39136133340,
+        "bvid": "BV1bTE56zE69",
+        "season_id": 101854,
+        "title": "23",
+        "long_title": "龙的内心历经几多难",
+        "duration_ms": 606000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -42,37 +42,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
-    },
-    {
-      "source": "bilibili",
-      "season": 7,
-      "release_title": "全职法师Q版小剧场 第9话 09",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2017-01-07",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep100556",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 141504
-      },
-      "episode": 9,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 9,
-        "ep_id": 100556,
-        "cid": 12958575,
-        "bvid": "BV1Ds41187SZ",
-        "season_id": 5864,
-        "title": "9",
-        "long_title": "09",
-        "duration_ms": 141504
-      }
     }
   ]
 }

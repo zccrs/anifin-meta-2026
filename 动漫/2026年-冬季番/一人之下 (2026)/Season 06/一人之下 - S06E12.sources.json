@@ -10,37 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 6,
-      "release_title": "一人之下 第12话 欲求无上道，大众念天尊",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2016-09-25",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep96006",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 2629077
-      },
-      "episode": 12,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 12,
-        "ep_id": 96006,
-        "cid": 10417686,
-        "bvid": "BV1is411t7j6",
-        "season_id": 5050,
-        "title": "12",
-        "long_title": "欲求无上道，大众念天尊",
-        "duration_ms": 2629077
-      }
-    },
-    {
       "source": "nyaa",
       "season": 6,
       "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E12 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, SUB][359F46B3]",

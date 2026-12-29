@@ -42,37 +42,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
-    },
-    {
-      "source": "bilibili",
-      "season": 7,
-      "release_title": "全职法师Q版小剧场 第2话 02",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2017-01-07",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep100549",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 140608
-      },
-      "episode": 2,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 2,
-        "ep_id": 100549,
-        "cid": 12958533,
-        "bvid": "BV1Ds41187Dx",
-        "season_id": 5864,
-        "title": "2",
-        "long_title": "02",
-        "duration_ms": 140608
-      }
     }
   ]
 }

@@ -8,39 +8,7 @@
   "season": 1,
   "episode": 15,
   "default_index": 0,
-  "sources": [
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "狐妖小红娘 第15话 蜘蛛精登场！",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2016-01-15",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep82967",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 752084
-      },
-      "episode": 15,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 15,
-        "ep_id": 82967,
-        "cid": 5718696,
-        "bvid": "BV1vs411R7e3",
-        "season_id": 2543,
-        "title": "15",
-        "long_title": "蜘蛛精登场！",
-        "duration_ms": 752084
-      }
-    }
-  ],
+  "sources": [],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",

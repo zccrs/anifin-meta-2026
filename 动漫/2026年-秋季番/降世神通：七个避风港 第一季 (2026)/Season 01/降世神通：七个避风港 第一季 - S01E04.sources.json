@@ -8,39 +8,7 @@
   "season": 1,
   "episode": 4,
   "default_index": 0,
-  "sources": [
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "降世神通 第一季 第4话 虚子岛战士",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2023-04-21",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep746463",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1306080
-      },
-      "episode": 4,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 4,
-        "ep_id": 746463,
-        "cid": 25745820405,
-        "bvid": "BV1wv4y1E7k5",
-        "season_id": 41202,
-        "title": "4",
-        "long_title": "虚子岛战士",
-        "duration_ms": 1306080
-      }
-    }
-  ],
+  "sources": [],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",

@@ -8,39 +8,7 @@
   "season": 1,
   "episode": 5,
   "default_index": 0,
-  "sources": [
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "肥志百科 第5话 原来你是这样的柠檬",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2020-11-12",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep342992",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 355000
-      },
-      "episode": 5,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 5,
-        "ep_id": 342992,
-        "cid": 271987795,
-        "bvid": "BV1zy4y1z7Mc",
-        "season_id": 34569,
-        "title": "5",
-        "long_title": "原来你是这样的柠檬",
-        "duration_ms": 355000
-      }
-    }
-  ],
+  "sources": [],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",

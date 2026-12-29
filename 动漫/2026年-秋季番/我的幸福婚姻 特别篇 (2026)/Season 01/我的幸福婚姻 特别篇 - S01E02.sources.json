@@ -41,37 +41,6 @@
         "group": "ToonsHub"
       },
       "episode": 2
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "我的幸福婚姻 第2话 老爷这个人",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "2023-08-16",
-      "page_url": "https://www.bilibili.com/bangumi/play/ep766638",
-      "score": 500,
-      "quality": {
-        "platform": "bilibili",
-        "official": true,
-        "subtitles": "中文",
-        "duration_ms": 1421000
-      },
-      "episode": 2,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 2,
-        "ep_id": 766638,
-        "cid": 1234847499,
-        "bvid": "BV1494y167gk",
-        "season_id": 45492,
-        "title": "2",
-        "long_title": "老爷这个人",
-        "duration_ms": 1421000
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

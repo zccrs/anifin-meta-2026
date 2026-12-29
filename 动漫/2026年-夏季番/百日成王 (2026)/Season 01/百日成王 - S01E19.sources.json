@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/361640.torrent",
-      "size": 151026688,
-      "pub": "Mon, 24 Aug 2026 21:00:30 -0700",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 19
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260825/5c906a40d5a0f10da07699a532006657f895629d.torrent",
-      "size": 150994944,
-      "pub": "2026-08-25T12:00:31.8349",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 19
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ASW] Bai Ri Cheng Wang - 19 [1080p HEVC x265 10Bit][AAC]",
@@ -136,6 +102,40 @@
       "episode": 19
     },
     {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/361640.torrent",
+      "size": 151026688,
+      "pub": "Mon, 24 Aug 2026 21:00:30 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260825/5c906a40d5a0f10da07699a532006657f895629d.torrent",
+      "size": 150994944,
+      "pub": "2026-08-25T12:00:31.8349",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[SubsPlease] Bai Ri Cheng Wang - 19 (720p) [E0385453].mkv",
@@ -166,6 +166,42 @@
       "quality": {
         "resolution": "480p",
         "group": "SubsPlease"
+      },
+      "episode": 19
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第19话 - [4K BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:a5ca61f2349fa41ddd9f2ba86a681e76bbd9e507&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC19%E8%AF%9D%20-%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "a5ca61f2349fa41ddd9f2ba86a681e76bbd9e507",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 25 Aug 2026 04:03:32 -0000",
+      "page_url": "https://nyaa.si/download/2151133.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 19
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第19话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:71630501ff2ccc4112419d416fe41a67815ae079&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC19%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "71630501ff2ccc4112419d416fe41a67815ae079",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 25 Aug 2026 04:02:11 -0000",
+      "page_url": "https://nyaa.si/download/2151131.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
       },
       "episode": 19
     }

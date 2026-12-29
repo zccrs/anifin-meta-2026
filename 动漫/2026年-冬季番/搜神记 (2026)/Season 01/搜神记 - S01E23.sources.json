@@ -59,6 +59,54 @@
         "group": "GM-Team"
       },
       "episode": 23
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 搜神记 - 第23话 - [4K BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:c4ebc61b1ee75677b025f4ce593c3b07a7932aa5&dn=%5BDoomdos%5D%20-%20%E6%90%9C%E7%A5%9E%E8%AE%B0%20-%20%E7%AC%AC23%E8%AF%9D%20-%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "c4ebc61b1ee75677b025f4ce593c3b07a7932aa5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Aug 2026 01:06:41 -0000",
+      "page_url": "https://nyaa.si/download/2143806.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 23
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[GM-Team][国漫][搜神记][In Search of Gods][2026][23][HEVC][GB][4K]",
+      "magnet": "magnet:?xt=urn:btih:3f66ff8dfb406340e7fe19a3ecc3392d728f1058&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E6%90%9C%E7%A5%9E%E8%AE%B0%5D%5BIn%20Search%20of%20Gods%5D%5B2026%5D%5B23%5D%5BHEVC%5D%5BGB%5D%5B4K%5D",
+      "infohash": "3f66ff8dfb406340e7fe19a3ecc3392d728f1058",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Aug 2026 04:51:50 -0000",
+      "page_url": "https://nyaa.si/download/2143887.torrent",
+      "score": 1025,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "group": "GM-Team"
+      },
+      "episode": 23
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

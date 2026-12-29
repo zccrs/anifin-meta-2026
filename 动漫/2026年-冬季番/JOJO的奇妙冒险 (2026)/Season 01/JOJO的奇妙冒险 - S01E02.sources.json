@@ -46,24 +46,6 @@
       "episode": 2
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[沸班亚马制作组] 飙马野郎 JOJO的奇妙冒险 第二&第三赛段 - 02 [NF WebRip 1080p H265 Veryslow AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260927/541292c27f7216c5ab41780049ca8d0d9c7a3b74.torrent",
-      "size": 1181116032,
-      "pub": "2026-09-27T19:03:00",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "沸班亚马制作组"
-      },
-      "episode": 2
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[沸班亚马制作组] 飙马野郎 JOJO的奇妙冒险 第一赛段 - 02 [NF WebRip AI2160p H265 Veryslow AAC][简繁内封字幕]",
@@ -76,6 +58,24 @@
       "score": 1140,
       "quality": {
         "resolution": "2160p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[沸班亚马制作组] 飙马野郎 JOJO的奇妙冒险 第二&第三赛段 - 02 [NF WebRip 1080p H265 Veryslow AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260927/541292c27f7216c5ab41780049ca8d0d9c7a3b74.torrent",
+      "size": 1181116032,
+      "pub": "2026-09-27T19:03:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "沸班亚马制作组"
@@ -228,6 +228,24 @@
         "group": "极影字幕社"
       },
       "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[桜都字幕组] 飙马野郎 JOJO的奇妙冒险 / Steel Ball Run： JoJo no Kimyou na Bouken [02][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:694a2fa20f9097f156d3acf124733471773eb451&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E9%A3%99%E9%A9%AC%E9%87%8E%E9%83%8E%20JOJO%E7%9A%84%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9%20/%20Steel%20Ball%20Run%EF%BC%9A%20JoJo%20no%20Kimyou%20na%20Bouken%20%5B02%5D%5B1080P%5D%5B%E7%AE%80%E7%B9%81",
+      "infohash": "694a2fa20f9097f156d3acf124733471773eb451",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 27 Sep 2026 15:48:28 -0000",
+      "page_url": "https://nyaa.si/download/2166945.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -235,7 +253,8 @@
     "source": "public-rss",
     "sites": [
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

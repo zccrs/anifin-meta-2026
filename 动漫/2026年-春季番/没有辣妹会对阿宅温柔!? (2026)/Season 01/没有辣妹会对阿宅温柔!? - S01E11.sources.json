@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Otaku ni Yasashii Gal wa Inai!? - S01E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:5bd6b8f34792de73c12ea69919546d2654dc297d&dn=%5BDKB%5D%20Otaku%20ni%20Yasashii%20Gal%20wa%20Inai%21%3F%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Su",
+      "infohash": "5bd6b8f34792de73c12ea69919546d2654dc297d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 17 Jun 2026 19:40:16 -0000",
+      "page_url": "https://nyaa.si/download/2122731.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 11
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "【今晚月色真美】[没有辣妹会对阿宅温柔！？ / オタクに优しいギャルはいない!? / Otaku ni Yasashii Gal wa Inai!?][11][WEBrip][1080P][简日内嵌]",
@@ -42,25 +61,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "今晚月色真美"
-      },
-      "episode": 11
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[DKB] Otaku ni Yasashii Gal wa Inai!? - S01E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
-      "magnet": "magnet:?xt=urn:btih:5bd6b8f34792de73c12ea69919546d2654dc297d&dn=%5BDKB%5D%20Otaku%20ni%20Yasashii%20Gal%20wa%20Inai%21%3F%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Su",
-      "infohash": "5bd6b8f34792de73c12ea69919546d2654dc297d",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 17 Jun 2026 19:40:16 -0000",
-      "page_url": "https://nyaa.si/download/2122731.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "DKB"
       },
       "episode": 11
     },
@@ -137,12 +137,112 @@
         "media": "WEB-DL"
       },
       "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 哪里有温柔对待阿宅的辣妹!? / Otaku ni Yasashii Gyaru wa Inai!? - 11 [WebRip 1080p HEVC-10bit AAC][无中字]",
+      "magnet": "magnet:?xt=urn:btih:KZEPON37ZJGEVGEIFNJB6TVGKH637HRP",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 439457792,
+      "pub": "2026-06-18T05:50:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/721112_LoliHouse_%21_Otaku_ni_Yasashii_Gyaru_wa_Inai%21_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 哪里有温柔对待阿宅的辣妹!? / Otaku ni Yasashii Gyaru wa Inai!? - 11 [WebRip 1080p HEVC-10bit AAC][无中字]",
+      "magnet": "magnet:?xt=urn:btih:5648f7377fca4c4a98882b521f4ea651fdbf9e2f&dn=%5BLoliHouse%5D%20Otaku%20ni%20Yasashii%20Gal%20wa%20Inai%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D.mkv&xl=439420161&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 439420161,
+      "pub": "1784223356842",
+      "page_url": "",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【今晚月色真美】[没有辣妹会对阿宅温柔！？ / オタクに優しいギャルはいない!? / Otaku ni Yasashii Gal wa Inai!?][11][WEBrip][1080P][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:YK2TJZCK2IWUZ4R3VXQ24IJKYZTFDFNU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 334704640,
+      "pub": "2026-06-18T09:09:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/721117_%21_Otaku_ni_Yasashii_Gal_wa_Inai%21_11_WEBrip_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "【今晚月色真美】[没有辣妹会对阿宅温柔！？ / オタクに優しいギャルはいない!? / Otaku ni Yasashii Gal wa Inai!?][11][WEBrip][1080P][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:c2b534e44ad22d4cf23bade1ae212ac6665195b4&dn=%E3%80%90%E4%BB%8A%E6%99%9A%E6%9C%88%E8%89%B2%E7%9C%9F%E7%BE%8E%E3%80%91%5B%E6%B2%A1%E6%9C%89%E8%BE%A3%E5%A6%B9%E4%BC%9A%E5%AF%B9%E9%98%BF%E5%AE%85%E6%B8%A9%E6%9F%94%EF%BC%81%EF%BC%9F%20/%20%E3%82%AA%E3%82%BF%E3%82%AF%E3%81%AB%E5%84%AA%E3%81%97%E3%81%84%E3%82%AE%E3%83%A3%E3%83%AB%E3%81%AF%E3%81%84%E3%81%AA%E3%81%84%21%3F%20/%20Otaku%20ni%20Yasashii%20Gal%20wa%20Inai%21%3F%5D%5B11%5D%5B",
+      "infohash": "c2b534e44ad22d4cf23bade1ae212ac6665195b4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 18 Jun 2026 09:09:42 -0000",
+      "page_url": "https://nyaa.si/download/2122824.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "今晚月色真美"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 哪裡有溫柔對待阿宅的辣妹！？ / Otaku ni Yasashii Gal wa Inai!? - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:63f3fe34921bb1131bcb35a982c22ecf4c0442ba",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1016594432,
+      "pub": "2026-06-17T15:46:06.701Z",
+      "page_url": "https://bangumi.moe/torrent/6a32c13ea9616b26392e26a0",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

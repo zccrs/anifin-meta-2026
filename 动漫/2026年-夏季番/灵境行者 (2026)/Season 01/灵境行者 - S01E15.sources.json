@@ -26,13 +26,32 @@
         "group": "GM-Team"
       },
       "episode": 15
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[GM-Team][国漫][灵境行者][Spirit Realm Walker][2026][15][HEVC][GB][4K].mp4",
+      "magnet": "magnet:?xt=urn:btih:69942b17e4ff7164e1390920a0ee21cd92379df0&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E7%81%B5%E5%A2%83%E8%A1%8C%E8%80%85%5D%5BSpirit%20Realm%20Walker%5D%5B2026%5D%5B15%5D%5BHEVC%5D%5BGB%5D%5B4K%5D.mp4",
+      "infohash": "69942b17e4ff7164e1390920a0ee21cd92379df0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 02 Dec 2026 11:51:52 -0000",
+      "page_url": "https://nyaa.si/download/2192691.torrent",
+      "score": 1025,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "group": "GM-Team"
+      },
+      "episode": 15
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "dmhy"
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

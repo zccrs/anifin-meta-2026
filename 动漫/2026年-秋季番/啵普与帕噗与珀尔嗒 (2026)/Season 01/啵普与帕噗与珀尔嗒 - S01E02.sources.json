@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "work_id": "628676d4ee1f",
+  "title": "啵普与帕噗与珀尔嗒",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-秋季番/啵普与帕噗与珀尔嗒 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Pop Pap Polters - S01E02 (ポップパップポルターズ) [TVER.WEB-DL 1080P AVC, AAC][942B193F]",
+      "magnet": "magnet:?xt=urn:btih:afd563a68740df02811cac92d8e68057bb758cb5&dn=%5BGecko%5D%20Pop%20Pap%20Polters%20-%20S01E02%20%28%E3%83%9D%E3%83%83%E3%83%97%E3%83%91%E3%83%83%E3%83%97%E3%83%9D%E3%83%AB%E3%82%BF%E3%83%BC%E3%82%BA%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5B942B",
+      "infohash": "afd563a68740df02811cac92d8e68057bb758cb5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 11 Oct 2026 01:07:02 -0000",
+      "page_url": "https://nyaa.si/download/2172383.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

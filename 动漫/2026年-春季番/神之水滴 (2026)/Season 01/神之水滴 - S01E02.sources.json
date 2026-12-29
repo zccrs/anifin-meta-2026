@@ -1,1 +1,95 @@
-{"schema":1,"work_id":"2fe8e7fd2104","title":"神之水滴","year":"2026","tmdb":"306121","path":"动漫/2026年-春季番/神之水滴 (2026)","season":1,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 神之雫 / Kami no Shizuku - 02 (ABEMA 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260423/595cedb3887cd5a80cdc8f6da458396dbd3c27ea.torrent","size":751724160,"pub":"2026-04-23T00:30:49.643863","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "2fe8e7fd2104",
+  "title": "神之水滴",
+  "year": "2026",
+  "tmdb": "306121",
+  "path": "动漫/2026年-春季番/神之水滴 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260423/595cedb3887cd5a80cdc8f6da458396dbd3c27ea.torrent",
+      "size": 751724160,
+      "pub": "2026-04-23T00:30:49.643863",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] The Drops of God / 神之雫 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:CMMDXOVEHOXH3WTX3AROPRXW2NC47FSR",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 371824640,
+      "pub": "2026-04-17T15:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717185_ANi_The_Drops_of_God_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 02 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:595cedb3887cd5a80cdc8f6da458396dbd3c27ea",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 788277248,
+      "pub": "2026-04-22T16:30:49.614Z",
+      "page_url": "https://bangumi.moe/torrent/69e8f7b984f11a93b5d57488",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 02 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a6e3ea9b9390b2581ad8d3e9491cd4d5249ec384",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 783726592,
+      "pub": "2026-04-17T15:37:16.281Z",
+      "page_url": "https://bangumi.moe/torrent/69e253ac84f11a93b5565378",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anime_garden",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

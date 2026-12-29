@@ -48,23 +48,6 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 01 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260110/44c34418390edb295f0d3c326adae98c913e43e8.torrent",
-      "size": 302094752,
-      "pub": "2026-01-10T23:00:53.865655",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 1
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[沸班亚马制作组] 死亡账号 - 01 [BILIBILI WebRip 2160p HEVC OPUS][简繁内封字幕]",
@@ -102,12 +85,106 @@
         "group": "搬運"
       },
       "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 01 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260110/44c34418390edb295f0d3c326adae98c913e43e8.torrent",
+      "size": 302094752,
+      "pub": "2026-01-10T23:00:53.865655",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[沸班亚马制作组] 死亡账号 - 01 [BILIBILI WebRip 2160p HEVC OPUS][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:b6c2f7d6b935fcd97da425c56a6aa10c425c81b7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 826173030,
+      "pub": "2026/01/11 04:24",
+      "page_url": "https://mikanani.me/Home/Episode/b6c2f7d6b935fcd97da425c56a6aa10c425c81b7",
+      "score": 1165,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Dead Account /  死亡帐号 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:e7049ed3b0d4284d0fa6d409da9335ffa0b53a1b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 462631731,
+      "pub": "2026/01/10 23:02",
+      "page_url": "https://mikanani.me/Home/Episode/e7049ed3b0d4284d0fa6d409da9335ffa0b53a1b",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Dead Account / 死亡帳號 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:44CJ5U5Q2QUE2D5G2QE5VEZV76QLKOQ3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 462630912,
+      "pub": "2026-01-10T18:17:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/710794_ANi_Dead_Account_-_01_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 01 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:44c34418390edb295f0d3c326adae98c913e43e8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 302094745,
+      "pub": "2026/01/10 23:00",
+      "page_url": "https://mikanani.me/Home/Episode/44c34418390edb295f0d3c326adae98c913e43e8",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

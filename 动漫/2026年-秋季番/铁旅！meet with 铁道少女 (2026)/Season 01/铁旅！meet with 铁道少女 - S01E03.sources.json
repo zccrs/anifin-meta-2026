@@ -1,1 +1,170 @@
-{"schema":1,"work_id":"83b486936f94","title":"铁旅！meet with 铁道少女","year":"2026","tmdb":"302020","path":"动漫/2026年-秋季番/铁旅！meet with 铁道少女 (2026)","season":1,"episode":3,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi]  铁旅！meet with 铁道少女 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261023/00d58729e22aa4b8875ccf1677ba5af38adf3ae7.torrent","size":328204288,"pub":"2026-10-23T00:01:19.781292","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":3},{"source":"dmhy","season":1,"release_title":"[搬運][ANi] 鐵旅！meet with 鐵道少女 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"magnet:?xt=urn:btih:ADKYOKPCFKSLRB24Z4LHPOS26OFN6OXH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce","infohash":"00d58729e22aa4b8875ccf1677ba5af38adf3ae7","torrent_url":"","size":1,"pub":"Fri, 23 Oct 2026 10:39:14 +0800","score":550,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"搬運"},"episode":3},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 铁旅！meet with 铁道少女 / Tetsuryou! Meet with Tetsudou Musume - 03 (ABEMA 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261026/a412fb8c74b71dbcc4239c0608c0446318b90c66.torrent","size":746586112,"pub":"2026-10-26T00:30:44.312288","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":3}]}
+{
+  "schema": 1,
+  "work_id": "83b486936f94",
+  "title": "铁旅！meet with 铁道少女",
+  "year": "2026",
+  "tmdb": "302020",
+  "path": "动漫/2026年-秋季番/铁旅！meet with 铁道少女 (2026)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  铁旅！meet with 铁道少女 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261023/00d58729e22aa4b8875ccf1677ba5af38adf3ae7.torrent",
+      "size": 328204288,
+      "pub": "2026-10-23T00:01:19.781292",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[搬運][ANi] 鐵旅！meet with 鐵道少女 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ADKYOKPCFKSLRB24Z4LHPOS26OFN6OXH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "00d58729e22aa4b8875ccf1677ba5af38adf3ae7",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 23 Oct 2026 10:39:14 +0800",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "搬運"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 铁旅！meet with 铁道少女 / Tetsuryou! Meet with Tetsudou Musume - 03 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261026/a412fb8c74b71dbcc4239c0608c0446318b90c66.torrent",
+      "size": 746586112,
+      "pub": "2026-10-26T00:30:44.312288",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 鐵旅！meet with 鐵道少女 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ADKYOKPCFKSLRB24Z4LHPOS26OFN6OXH",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 328204288,
+      "pub": "2026-10-23T02:39:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/729487_ANi_meet_with_-_03_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] 鐵旅！meet with 鐵道少女 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:00d58729e22aa4b8875ccf1677ba5af38adf3ae7&dn=%5BANi%5D%20%E9%90%B5%E6%97%85%EF%BC%81meet%20with%20%E9%90%B5%E9%81%93%E5%B0%91%E5%A5%B3%20-%2003%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=328168565&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 328168565,
+      "pub": "1792684876363",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[搬運][ANi] 鐵旅！meet with 鐵道少女 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ADKYOKPCFKSLRB24Z4LHPOS26OFN6OXH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 23 Oct 2026 10:39:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/729487_ANi_meet_with_-_03_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "搬運"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鐵旅！meet with 鐵道少女 / Tetsuryou! Meet with Tetsudou Musume - 03 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:a412fb8c74b71dbcc4239c0608c0446318b90c66",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 782814208,
+      "pub": "2026-10-25T16:30:40.120Z",
+      "page_url": "https://bangumi.moe/torrent/6ade2eb0992853e4c9b8d9ad",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ToonsHub] 铁旅！meet with 铁道少女 / TETSURYO! Meet With Tetsudou Musume - 03 [AMZN][1080P][CHS&CHT&EN][MKV]",
+      "magnet": "magnet:?xt=urn:btih:d51fd5b10420793cd84576471f452eb9f946dff5&dn=TETSURYO.Meet.With.Tetsudou.Musume.S01E03.1080p.AMZN.WEB-DL.JPN.DDP2.0.H.264.MSubs-ToonsHub.mkv&xl=607297188&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2FEBBA1391_17926865053.mkv",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 607297188,
+      "pub": "1792686514981",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "anime_garden",
+      "dmhy",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

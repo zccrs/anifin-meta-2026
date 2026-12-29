@@ -116,12 +116,87 @@
         "resolution": "1080p"
       },
       "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[萌樱字幕组][金牌得主][第二季][09][Webrip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:9e8245b608b48c343249aae9d336f1d56196169a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 292133273,
+      "pub": "2026/04/04 22:49",
+      "page_url": "https://mikanani.me/Home/Episode/9e8245b608b48c343249aae9d336f1d56196169a",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "萌樱字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[萌樱字幕组][金牌得主][第二季][09][Webrip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:T2BELNQIWSGDIMSJVLU5GNXR2VQZMFU2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 292132864,
+      "pub": "2026-04-04T14:50:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/716193_09_Webrip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "萌樱字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[爱恋字幕社][1月新番][金牌得主 第二季][Medalist][09][1080p][MP4][GB][简中]",
+      "magnet": "magnet:?xt=urn:btih:2a53c1bd877e85491f3bfc9a48700fc4db027af8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 351251988,
+      "pub": "2026/04/10 23:59",
+      "page_url": "https://mikanani.me/Home/Episode/2a53c1bd877e85491f3bfc9a48700fc4db027af8",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "爱恋字幕社"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[愛戀字幕社][1月新番][金牌得主 第二季][Medalist][09][1080p][MP4][BIG5][繁中]",
+      "magnet": "magnet:?xt=urn:btih:IJFJGXB5M7FJAYLMD3UIMTPGJS6P3O3O",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 335020032,
+      "pub": "2026-04-10T15:59:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/716622_1_Medalist_09_1080p_MP4_BIG5.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "愛戀字幕社"
+      },
+      "episode": 9
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 05 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260207/5a993e880422c2449dfbe6cf4316d0618cdc1750.torrent",
-      "size": 293181856,
-      "pub": "2026-02-07T23:30:39.67763",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 5
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[ANi] Dead Account /  死亡帳號 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -44,12 +27,86 @@
         "group": "ANi"
       },
       "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 05 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260207/5a993e880422c2449dfbe6cf4316d0618cdc1750.torrent",
+      "size": 293181856,
+      "pub": "2026-02-07T23:30:39.67763",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Dead Account /  死亡帐号 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:d6107f09eb3dee2f2b47eedfa3841750016602b7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 440611635,
+      "pub": "2026/02/07 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/d6107f09eb3dee2f2b47eedfa3841750016602b7",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Dead Account / 死亡帳號 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:2YIH6CPLHXXC6K2H53P2HBAXKAAWMAVX",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 440610816,
+      "pub": "2026-02-07T15:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/712834_ANi_Dead_Account_-_05_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 05 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:5a993e880422c2449dfbe6cf4316d0618cdc1750",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 307410944,
+      "pub": "2026-02-07T15:30:43.962Z",
+      "page_url": "https://bangumi.moe/torrent/69875aa3e98ea826c747aa40",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

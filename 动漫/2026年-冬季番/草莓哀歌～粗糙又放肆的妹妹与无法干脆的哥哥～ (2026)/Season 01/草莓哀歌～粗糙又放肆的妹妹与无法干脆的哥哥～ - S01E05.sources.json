@@ -80,12 +80,49 @@
         "group": "黒ネズミたち"
       },
       "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 草莓哀歌~散漫嚣张的妹妹与无法释怀的哥哥~ / Ichigo Aika： Zatsu de Namaiki na Imouto to Warikirenai Ani [05][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:2d6617cc9a638c5ab008290d2977d9f441341868&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 73190604,
+      "pub": "2026/02/22 12:12",
+      "page_url": "https://mikanani.me/Home/Episode/2d6617cc9a638c5ab008290d2977d9f441341868",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 草莓哀歌~散漫嚣张的妹妹与无法释怀的哥哥~ / Ichigo Aika： Zatsu de Namaiki na Imouto to Warikirenai Ani [05][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:FVTBPTE2MOGFVMAIFEGSS56Z6RATIGDI",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 73190400,
+      "pub": "2026-02-22T04:12:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/713728_Ichigo_Aika_Zatsu_de_Namaiki_na_Imouto_to_Warikirenai_Ani_05_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 5
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

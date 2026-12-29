@@ -1,1 +1,57 @@
-{"schema":1,"work_id":"d14543446488","title":"盗妖行","year":"2026","tmdb":"","path":"动漫/2026年-冬季番/盗妖行 (2026)","season":1,"episode":8,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 盗妖行 / Aliens Among Immortals - 08 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260312/4f3b33cf458d1e3a33e81dc68a98ab1273555008.torrent","size":208771488,"pub":"2026-03-12T09:00:26.344918","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":8}]}
+{
+  "schema": 1,
+  "work_id": "d14543446488",
+  "title": "盗妖行",
+  "year": "2026",
+  "tmdb": "315088",
+  "path": "动漫/2026年-冬季番/盗妖行 (2026)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 盗妖行 / Aliens Among Immortals - 08 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260312/4f3b33cf458d1e3a33e81dc68a98ab1273555008.torrent",
+      "size": 208771488,
+      "pub": "2026-03-12T09:00:26.344918",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第08话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:053362f808b191ff8f3e6d774652ba7d125d818e&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC08%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "053362f808b191ff8f3e6d774652ba7d125d818e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 03:09:41 -0000",
+      "page_url": "https://nyaa.si/download/2084548.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 8
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

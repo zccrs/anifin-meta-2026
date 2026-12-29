@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 11 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260321/12a8ad0ba9778a893be793dbb345597b44132642.torrent",
-      "size": 380423360,
-      "pub": "2026-03-21T23:00:32.377548",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 11
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Judas] Dead Account - S01E11 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
@@ -265,6 +248,23 @@
       "episode": 11
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260321/12a8ad0ba9778a893be793dbb345597b44132642.torrent",
+      "size": 380423360,
+      "pub": "2026-03-21T23:00:32.377548",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[New-raws] Dead Account - 11 [1080p] [Bstation].mkv",
@@ -370,12 +370,69 @@
         "group": "SubsPlease"
       },
       "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Dead Account /  死亡帐号 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:64cb4bec5d5b5ba4d4e4ed8db83557b74449b3b5&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 610690662,
+      "pub": "2026/03/21 23:02",
+      "page_url": "https://mikanani.me/Home/Episode/64cb4bec5d5b5ba4d4e4ed8db83557b74449b3b5",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Dead Account / 死亡帳號 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:MTFUX3C5LNN2JVHE5WG3QNKXW5CETM5V",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 610690048,
+      "pub": "2026-03-21T15:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715378_ANi_Dead_Account_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:12a8ad0ba9778a893be793dbb345597b44132642",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 398857216,
+      "pub": "2026-03-21T15:00:37.702Z",
+      "page_url": "https://bangumi.moe/torrent/69beb29584f11a93b5b70e6a",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

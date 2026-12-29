@@ -50,25 +50,6 @@
       "episode": 10
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "【TSDM字幕组】[厄里斯的圣杯][Eris no Seihai][10][HEVC-10bit 1080p AAC][MKV][简繁日内封字幕]エリスの圣杯／厄里斯的圣杯",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260318/dc0adcc23948a362165eeac91ee42c707b59db70.torrent",
-      "size": 566650496,
-      "pub": "2026-03-18T19:29:00",
-      "score": 775,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "subtitles": "中文",
-        "group": "TSDM字幕组"
-      },
-      "episode": 10
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 厄里斯的圣杯 / Eris no Seihai - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -86,6 +67,25 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【TSDM字幕组】[厄里斯的圣杯][Eris no Seihai][10][HEVC-10bit 1080p AAC][MKV][简繁日内封字幕]エリスの圣杯／厄里斯的圣杯",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260318/dc0adcc23948a362165eeac91ee42c707b59db70.torrent",
+      "size": 566650496,
+      "pub": "2026-03-18T19:29:00",
+      "score": 775,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "TSDM字幕组"
       },
       "episode": 10
     },
@@ -432,12 +432,155 @@
         "group": "SubsPlease"
       },
       "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 厄里斯的圣杯 / Eris no Seihai - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:b62767240950fadab8587c93a4ad4f664b23b595&dn=%5BLoliHouse%5D%20Eris%20no%20Seihai%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=642601230&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 642601230,
+      "pub": "1784226329591",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 厄里斯的圣杯 / Eris no Seihai - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:b62767240950fadab8587c93a4ad4f664b23b595&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 642567372,
+      "pub": "2026/03/14 17:23",
+      "page_url": "https://mikanani.me/Home/Episode/b62767240950fadab8587c93a4ad4f664b23b595",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 厄里斯的圣杯 / Eris no Seihai - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:WYTWOJAJKD5NVOCYPSJ2JLKPMZFSHNMV",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 642567168,
+      "pub": "2026-03-14T09:23:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714940_LoliHouse_Eris_no_Seihai_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 厄里斯的圣杯 / Eris no Seihai - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:b62767240950fadab8587c93a4ad4f664b23b595&dn=%5BLoliHouse%5D%20%E5%8E%84%E9%87%8C%E6%96%AF%E7%9A%84%E5%9C%A3%E6%9D%AF%20/%20Eris%20no%20Seihai%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
+      "infohash": "b62767240950fadab8587c93a4ad4f664b23b595",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 14 Mar 2026 09:23:50 -0000",
+      "page_url": "https://nyaa.si/download/2085917.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【TSDM字幕组】[厄里斯的圣杯][Eris no Seihai][10][HEVC-10bit 1080p AAC][MKV][简繁日内封字幕]エリスの圣杯／厄里斯的圣杯",
+      "magnet": "magnet:?xt=urn:btih:dc0adcc23948a362165eeac91ee42c707b59db70&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 566650470,
+      "pub": "2026/03/18 19:29",
+      "page_url": "https://mikanani.me/Home/Episode/dc0adcc23948a362165eeac91ee42c707b59db70",
+      "score": 775,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "TSDM字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] The Holy Grail of Eris /  厄里斯的圣杯 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:e3c6579d7b464e612fcef5f481899ef5431ac761&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 399822028,
+      "pub": "2026/03/12 23:01",
+      "page_url": "https://mikanani.me/Home/Episode/e3c6579d7b464e612fcef5f481899ef5431ac761",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 厄里斯的圣杯 / Eris no Seihai - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cc39d89b2885c31e806ee0db179fd104f1d505cd",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 333645824,
+      "pub": "2026-03-12T15:00:44.093Z",
+      "page_url": "https://bangumi.moe/torrent/69b2d51c84f11a93b5dd4e5d",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

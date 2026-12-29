@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Crowned in a Hundred Days - S01E04 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][472E36B4]",
+      "magnet": "magnet:?xt=urn:btih:592cab2f0154cbca3af3f668ed3cde11a29d6e82&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E04%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
+      "infohash": "592cab2f0154cbca3af3f668ed3cde11a29d6e82",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 03 Jul 2026 04:07:00 -0000",
+      "page_url": "https://nyaa.si/download/2127572.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 4
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -29,19 +48,34 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Gecko] Crowned in a Hundred Days - S01E04 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][472E36B4]",
-      "magnet": "magnet:?xt=urn:btih:592cab2f0154cbca3af3f668ed3cde11a29d6e82&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E04%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
-      "infohash": "592cab2f0154cbca3af3f668ed3cde11a29d6e82",
+      "release_title": "[Doomdos] - 百日成王 - 第4话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:25051c29ad55199c5d4d956f739cd9d50777c2f9&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC4%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "25051c29ad55199c5d4d956f739cd9d50777c2f9",
       "torrent_url": "",
       "size": 0,
-      "pub": "Fri, 03 Jul 2026 04:07:00 -0000",
-      "page_url": "https://nyaa.si/download/2127572.torrent",
-      "score": 575,
+      "pub": "Fri, 03 Jul 2026 04:25:23 -0000",
+      "page_url": "https://nyaa.si/download/2127583.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第4话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:f2bf32ff8a36977edc01d781251662436b4eb0e9&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC4%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "f2bf32ff8a36977edc01d781251662436b4eb0e9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 03 Jul 2026 04:23:54 -0000",
+      "page_url": "https://nyaa.si/download/2127582.torrent",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "Doomdos"
       },
       "episode": 4
     }

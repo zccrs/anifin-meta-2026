@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas]  Ushiro no Shoumen Kamui-san (Kamui: He's behind you) [Uncensored] - S01E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:1a20f4c264ca2e8e9631c6683a07aba0b955d05f&dn=%5BJudas%5D%20%20Ushiro%20no%20Shoumen%20Kamui-san%20%28Kamui%3A%20He%27s%20behind%20you%29%20%5BUncensored%5D%20-%20S01",
+      "infohash": "1a20f4c264ca2e8e9631c6683a07aba0b955d05f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Sep 2026 22:54:35 -0000",
+      "page_url": "https://nyaa.si/download/2166197.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 10
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[ANi] Ushiro no Shoumen Kamuisan /  從後面來的神威先生 [年齡限制版] - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -42,42 +61,6 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ANi"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 从后面来的神威先生 [年龄限制版] / Ushiro no Shoumen Kamui-san - 10 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260905/79bf83c85e71cefa7da59eb3b1207fee9a577b22.torrent",
-      "size": 619498688,
-      "pub": "2026-09-05T00:31:28.282278",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Judas]  Ushiro no Shoumen Kamui-san (Kamui: He's behind you) [Uncensored] - S01E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:1a20f4c264ca2e8e9631c6683a07aba0b955d05f&dn=%5BJudas%5D%20%20Ushiro%20no%20Shoumen%20Kamui-san%20%28Kamui%3A%20He%27s%20behind%20you%29%20%5BUncensored%5D%20-%20S01",
-      "infohash": "1a20f4c264ca2e8e9631c6683a07aba0b955d05f",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Fri, 25 Sep 2026 22:54:35 -0000",
-      "page_url": "https://nyaa.si/download/2166197.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "Judas"
       },
       "episode": 10
     },
@@ -139,6 +122,23 @@
       "episode": 10
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 从后面来的神威先生 [年龄限制版] / Ushiro no Shoumen Kamui-san - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260905/79bf83c85e71cefa7da59eb3b1207fee9a577b22.torrent",
+      "size": 619498688,
+      "pub": "2026-09-05T00:31:28.282278",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Ironclad] Ushiro no Shoumen Kamui-san - S01E10 [WEB.1080p.AV1] | KAMUI: He's Behind You (Hardsubs, UNCENSORED) (Weekly)",
@@ -154,6 +154,81 @@
         "group": "Ironclad"
       },
       "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Ushiro no Shoumen Kamuisan /  從後面來的神威先生 [年齡限制版] - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:c21c674d93fbdf7a42db62fca31681437e123fca&dn=%5BANi%5D%20%E5%BE%9E%E5%BE%8C%E9%9D%A2%E4%BE%86%E7%9A%84%E7%A5%9E%E5%A8%81%E5%85%88%E7%94%9F%20%5B%E5%B9%B4%E9%BD%A1%E9%99%90%E5%88%B6%E7%89%88%5D%20-%2010%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=619516780&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 619516780,
+      "pub": "1788539494934",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Ushiro no Shoumen Kamuisan /  从后面来的神威先生 [年龄限制版] - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:c21c674d93fbdf7a42db62fca31681437e123fca&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 619498700,
+      "pub": "2026/09/05 00:31",
+      "page_url": "https://mikanani.me/Home/Episode/c21c674d93fbdf7a42db62fca31681437e123fca",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Ushiro no Shoumen Kamuisan / 從後面來的神威先生 [年齡限制版] - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:YIOGOTMT7PPXUQW3ML6KGFUBIN7BEP6K",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 619498496,
+      "pub": "2026-09-04T16:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726330_ANi_Ushiro_no_Shoumen_Kamuisan_-_10_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 從後面來的神威先生 [年齡限制版] / Ushiro no Shoumen Kamui-san - 10 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:79bf83c85e71cefa7da59eb3b1207fee9a577b22",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 649571328,
+      "pub": "2026-09-04T16:31:25.098Z",
+      "page_url": "https://bangumi.moe/torrent/6a9af25d9605d5c6901e545b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -161,6 +236,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

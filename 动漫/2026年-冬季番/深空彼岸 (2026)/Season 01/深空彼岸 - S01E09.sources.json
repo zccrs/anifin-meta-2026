@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Other Side of Deep Space S01E09 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:78cc14b17e5b2e0487979e07bdde5f2857f59e42&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E09%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
+      "infohash": "78cc14b17e5b2e0487979e07bdde5f2857f59e42",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 01 Mar 2026 03:02:02 -0000",
+      "page_url": "https://nyaa.si/download/2081214.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 深空彼岸 / The Other Side of Deep Space - 09 (B-Global Donghua 1920x816 HEVC AAC MKV)",
@@ -44,19 +63,51 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] The Other Side of Deep Space S01E09 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:78cc14b17e5b2e0487979e07bdde5f2857f59e42&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E09%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
-      "infohash": "78cc14b17e5b2e0487979e07bdde5f2857f59e42",
+      "release_title": "[Doomdos] - 深空彼岸 - 第9话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:e7ec6fc5658be08e14a33790cd059b364b4deef8&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC9%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "e7ec6fc5658be08e14a33790cd059b364b4deef8",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sun, 01 Mar 2026 03:02:02 -0000",
-      "page_url": "https://nyaa.si/download/2081214.torrent",
-      "score": 575,
+      "pub": "Fri, 29 May 2026 20:27:10 -0000",
+      "page_url": "https://nyaa.si/download/2115581.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第9话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:2eb470786876d75f1188019794909b4bc14ae996&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC9%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "2eb470786876d75f1188019794909b4bc14ae996",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 20:23:21 -0000",
+      "page_url": "https://nyaa.si/download/2115577.torrent",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "Doomdos"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第09话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:b6009d008fa767bcc769da0dd0e48e1bdfeed341&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC09%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "b6009d008fa767bcc769da0dd0e48e1bdfeed341",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 27 Feb 2026 04:17:16 -0000",
+      "page_url": "https://nyaa.si/download/2080479.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 9
     }

@@ -50,24 +50,6 @@
       "episode": 4
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Kunon the Sorcerer Can See /  魔术师库诺看得见一切 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260118/73adaa0c5b1039240f026e366c21c6c3ec70a1a1.torrent",
-      "size": 379060224,
-      "pub": "2026-01-18T22:01:34.403104",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 4
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 魔术师库诺看得见一切 / Majutsushi Kunon wa Mieteiru - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -87,14 +69,134 @@
         "group": "LoliHouse"
       },
       "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kunon the Sorcerer Can See /  魔术师库诺看得见一切 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260118/73adaa0c5b1039240f026e366c21c6c3ec70a1a1.torrent",
+      "size": 379060224,
+      "pub": "2026-01-18T22:01:34.403104",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔术师库诺看得见一切 / Majutsushi Kunon wa Mieteiru - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:387348a0e52335869b42c045bb570b9c740f7486&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 532781465,
+      "pub": "2026/01/19 00:39",
+      "page_url": "https://mikanani.me/Home/Episode/387348a0e52335869b42c045bb570b9c740f7486",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔术师库诺看得见一切 / Majutsushi Kunon wa Mieteiru - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:HBZURIHFEM2YNG2CYBC3WVYLTR2A65EG",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 532781056,
+      "pub": "2026-01-18T16:39:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711398_LoliHouse_Majutsushi_Kunon_wa_Mieteiru_-_04_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔术师库诺看得见一切 / Majutsushi Kunon wa Mieteiru - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:387348a0e52335869b42c045bb570b9c740f7486&dn=%5BLoliHouse%5D%20%E9%AD%94%E6%9C%AF%E5%B8%88%E5%BA%93%E8%AF%BA%E7%9C%8B%E5%BE%97%E8%A7%81%E4%B8%80%E5%88%87%20/%20Majutsushi%20Kunon%20wa%20Mieteiru%20-%2004%20%5BWebRip%201080p%20HEVC-10",
+      "infohash": "387348a0e52335869b42c045bb570b9c740f7486",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jan 2026 16:39:13 -0000",
+      "page_url": "https://nyaa.si/download/2066067.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kunon the Sorcerer Can See /  魔术师库诺看得见一切 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:73adaa0c5b1039240f026e366c21c6c3ec70a1a1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 379060224,
+      "pub": "2026/01/18 22:01",
+      "page_url": "https://mikanani.me/Home/Episode/73adaa0c5b1039240f026e366c21c6c3ec70a1a1",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔术师库诺看得见一切 / Majutsushi Kunon wa Mieteiru - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:496638a7175738caddff3f781ae2e5837c445fc1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 950009856,
+      "pub": "2026/01/18 22:11",
+      "page_url": "https://mikanani.me/Home/Episode/496638a7175738caddff3f781ae2e5837c445fc1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

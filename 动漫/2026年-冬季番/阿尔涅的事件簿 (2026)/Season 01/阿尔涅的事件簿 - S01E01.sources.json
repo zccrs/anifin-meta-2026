@@ -50,25 +50,6 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[沸班亚马制作组] 阿尔涅的事件簿 - 01 [CR WebRip 1080p HEVC OPUS][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260107/bb4b32098b6d8372bb3c25f6ba07eba62cdfda91.torrent",
-      "size": 285317536,
-      "pub": "2026-01-07T05:12:00",
-      "score": 665,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "沸班亚马制作组"
-      },
-      "episode": 1
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[喵萌奶茶屋&LoliHouse] 阿尔涅的事件簿 / 阿尔涅事件簿 / Arne no Jikenbo - 01 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -106,6 +87,25 @@
         "video_codec": "HEVC",
         "subtitles": "中文",
         "group": "云歌字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[沸班亚马制作组] 阿尔涅的事件簿 - 01 [CR WebRip 1080p HEVC OPUS][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260107/bb4b32098b6d8372bb3c25f6ba07eba62cdfda91.torrent",
+      "size": 285317536,
+      "pub": "2026-01-07T05:12:00",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
       },
       "episode": 1
     },
@@ -182,14 +182,192 @@
         "group": "樱桃花字幕组"
       },
       "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 阿尔涅的事件簿 / 阿尔涅事件簿 / Arne no Jikenbo - 01 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:12e91df18f391856fee6b333843b3d08c7b95741&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 333866598,
+      "pub": "2026/01/25 18:10",
+      "page_url": "https://mikanani.me/Home/Episode/12e91df18f391856fee6b333843b3d08c7b95741",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 阿尔涅的事件簿 / 阿尔涅事件簿 / Arne no Jikenbo - 01 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:CLUR34MPHEMFN7XGWMZYIOZ5BDD3SV2B",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 333865984,
+      "pub": "2026-01-25T10:10:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711934_LoliHouse_Arne_no_Jikenbo_-_01_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 阿尔涅的事件簿 / 阿尔涅事件簿 / Arne no Jikenbo - 01 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:12e91df18f391856fee6b333843b3d08c7b95741&dn=%5B%E5%96%B5%E8%90%8C%E5%A5%B6%E8%8C%B6%E5%B1%8B%26LoliHouse%5D%20%E9%98%BF%E5%B0%94%E6%B6%85%E7%9A%84%E4%BA%8B%E4%BB%B6%E7%B0%BF%20/%20%E9%98%BF%E5%B0%94%E6%B6%85%E4%BA%8B%E4%BB%B6%E7%B0%BF%20/%20Arne%20no%20Jikenbo%20-%2001%20%5BWebRip%201080p%20HEVC-10b",
+      "infohash": "12e91df18f391856fee6b333843b3d08c7b95741",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 25 Jan 2026 10:10:58 -0000",
+      "page_url": "https://nyaa.si/download/2068903.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[云歌字幕组][阿尔涅的事件簿][01][HEVC][x265 10bit][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:585dcfe986695e62323089802193ae7eb548d63d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 330616012,
+      "pub": "2026/01/17 14:54",
+      "page_url": "https://mikanani.me/Home/Episode/585dcfe986695e62323089802193ae7eb548d63d",
+      "score": 775,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "云歌字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[沸班亚马制作组] 阿尔涅的事件簿 - 01 [CR WebRip 1080p HEVC OPUS][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:bb4b32098b6d8372bb3c25f6ba07eba62cdfda91&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 285317529,
+      "pub": "2026/01/07 05:12",
+      "page_url": "https://mikanani.me/Home/Episode/bb4b32098b6d8372bb3c25f6ba07eba62cdfda91",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★01月新番★[阿尔涅的事件簿 / 阿尔涅事件簿 / Arne no Jikenbo][01][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:332ffacfde8a0d131b94c75a0373e10525bcb21f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 258578841,
+      "pub": "2026/01/09 00:12",
+      "page_url": "https://mikanani.me/Home/Episode/332ffacfde8a0d131b94c75a0373e10525bcb21f",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] The Case Book of Arne /  阿尔涅事件簿 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:6b617fd38c8378f8a867146e033e59390e1ad06c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 335858892,
+      "pub": "2026/01/07 01:31",
+      "page_url": "https://mikanani.me/Home/Episode/6b617fd38c8378f8a867146e033e59390e1ad06c",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[樱桃花字幕组]阿尔涅的事件簿 Arne no Jikenbo - 01 [1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:e47002371136b2b90e43469eca9da09bb4d7d876&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 275880345,
+      "pub": "2026/01/12 00:19",
+      "page_url": "https://mikanani.me/Home/Episode/e47002371136b2b90e43469eca9da09bb4d7d876",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "樱桃花字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 阿尔涅事件簿 / Arne no Jikenbo - 01 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c1c24ce95191b9f0fba9857c78863b0a19f05407",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 746166272,
+      "pub": "2026-01-07T01:00:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/c1c24ce95191b9f0fba9857c78863b0a19f05407",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

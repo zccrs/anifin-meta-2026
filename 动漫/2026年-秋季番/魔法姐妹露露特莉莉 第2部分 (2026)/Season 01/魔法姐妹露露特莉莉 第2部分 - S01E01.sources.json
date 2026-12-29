@@ -76,6 +76,54 @@
         "group": "Billion Meta Lab"
       },
       "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Mahō no Shimai Lulutto Lilly / 魔法姊妹露露特莉莉 [特別篇] - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:HGUKEPUY6VTRTTEWCM3SXKXIHPU3AT76",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1030854656,
+      "pub": "2026-10-03T10:11:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728172_ANi_Mah_no_Shimai_Lulutto_Lilly_-_01_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔法姊妹露露特莉莉 [特別篇] / Mahou no Shimai Lulutto Lilly [Special] - 01 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:d8a9d62bf13f73dc8f77c440acb878768e788fe7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1105953792,
+      "pub": "2026-10-03T10:37:16.354Z",
+      "page_url": "https://bangumi.moe/torrent/6ac0dadc992853e4c96d655b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anime_garden",
+      "dmhy",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

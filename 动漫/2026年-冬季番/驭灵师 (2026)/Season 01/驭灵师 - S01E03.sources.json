@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260228/137808f339713b975051bb7f4fe2fd5cf6fc5e3d.torrent",
-      "size": 352950688,
-      "pub": "2026-02-28T14:09:13.400358",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 3
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ToonsHub] B King S01E03 1080p BILI WEB-DL AAC2.0 H.265 (Yu Ling Shi, Multi-Subs)",
@@ -80,6 +63,57 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260228/137808f339713b975051bb7f4fe2fd5cf6fc5e3d.torrent",
+      "size": 352950688,
+      "pub": "2026-02-28T14:09:13.400358",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第3话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:9f783adc6db132b91774364019d3de986ce59a22&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC3%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "9f783adc6db132b91774364019d3de986ce59a22",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 18:55:02 -0000",
+      "page_url": "https://nyaa.si/download/2115525.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第03话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:2e467f63ab12cea3d14242790fa729bd68e0471e&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC03%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "2e467f63ab12cea3d14242790fa729bd68e0471e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 26 Feb 2026 04:10:16 -0000",
+      "page_url": "https://nyaa.si/download/2080092.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 3
     }

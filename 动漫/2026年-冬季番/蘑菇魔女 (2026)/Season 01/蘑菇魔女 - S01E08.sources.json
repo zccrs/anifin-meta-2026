@@ -50,24 +50,6 @@
       "episode": 8
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[绿茶字幕组] 蘑菇魔女 / Champignon no Majo [08][WebRip][1080p][简日内嵌]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260311/8a2b8e8d9d5c44c1d2c2fe665e9af3e11a13a57f.torrent",
-      "size": 570330944,
-      "pub": "2026-03-11T13:16:08.933",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "绿茶字幕组"
-      },
-      "episode": 8
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 蘑菇魔女 / シャンピニオンの魔女 / Champignon no Majo / Champignon Witch - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -104,6 +86,24 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 蘑菇魔女 / Champignon no Majo [08][WebRip][1080p][简日内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260311/8a2b8e8d9d5c44c1d2c2fe665e9af3e11a13a57f.torrent",
+      "size": 570330944,
+      "pub": "2026-03-11T13:16:08.933",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
       },
       "episode": 8
     },
@@ -363,12 +363,151 @@
         "group": "SubsPlease"
       },
       "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 蘑菇魔女 / シャンピニオンの魔女 / Champignon no Majo / Champignon Witch - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:596217033d5fcdedfde8761feeb43d5e3b436375&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 556793856,
+      "pub": "2026/02/20 19:09",
+      "page_url": "https://mikanani.me/Home/Episode/596217033d5fcdedfde8761feeb43d5e3b436375",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 蘑菇魔女 / シャンピニオンの魔女 / Champignon no Majo / Champignon Witch - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:LFRBOAZ5L7G637PIOYP65NB5LY5UGY3V",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 556793856,
+      "pub": "2026-02-20T11:09:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/713638_LoliHouse_Champignon_no_Majo_Champignon_Witch_-_08_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 蘑菇魔女 / シャンピニオンの魔女 / Champignon no Majo / Champignon Witch - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:596217033d5fcdedfde8761feeb43d5e3b436375&dn=%5BLoliHouse%5D%20%E8%98%91%E8%8F%87%E9%AD%94%E5%A5%B3%20/%20%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%94%E3%83%8B%E3%82%AA%E3%83%B3%E3%81%AE%E9%AD%94%E5%A5%B3%20/%20Champignon%20no%20Majo%20/%20Champignon%20Witch%20-%2008%20%5BWebR",
+      "infohash": "596217033d5fcdedfde8761feeb43d5e3b436375",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 20 Feb 2026 11:09:21 -0000",
+      "page_url": "https://nyaa.si/download/2078208.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 蘑菇魔女 / Champignon no Majo [08][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:8a2b8e8d9d5c44c1d2c2fe665e9af3e11a13a57f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 570330972,
+      "pub": "2026/03/11 13:16",
+      "page_url": "https://mikanani.me/Home/Episode/8a2b8e8d9d5c44c1d2c2fe665e9af3e11a13a57f",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 蘑菇魔女 / Champignon no Majo [08][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:VRDWABIJ2DA7ZPEXM2VPJCNFX3HIBPEL",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 543581184,
+      "pub": "2026-03-11T05:16:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714760_Champignon_no_Majo_08_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Champignon Witch /  蘑菇魔女 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:d9617692ef8d4afcf2f7977e3470460f2bf3096c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 397200588,
+      "pub": "2026/02/20 04:06",
+      "page_url": "https://mikanani.me/Home/Episode/d9617692ef8d4afcf2f7977e3470460f2bf3096c",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 蘑菇魔女 / Champignon no Majo - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:977d219a34047f0030346b9c31e766f03d25dcd2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1095216128,
+      "pub": "2026-02-19T20:12:16.472Z",
+      "page_url": "https://bangumi.moe/torrent/69976ea038b31e03ee7ef9f5",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

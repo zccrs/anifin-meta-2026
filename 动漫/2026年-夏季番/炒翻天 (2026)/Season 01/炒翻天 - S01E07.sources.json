@@ -228,6 +228,80 @@
         "group": "SubsPlease"
       },
       "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 铁锅料理王！ / 鉄锅のジャン！ / Tetsunabe no Jan S01E07 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:64a266d296553058007dfcdf7db9764c57e9f39a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/08/16 17:03",
+      "page_url": "https://mikanani.me/Home/Episode/64a266d296553058007dfcdf7db9764c57e9f39a",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 铁锅料理王！ / 鉄锅のジャン！ / Tetsunabe no Jan S01E07 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:64a266d296553058007dfcdf7db9764c57e9f39a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-08-16T09:03:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/64a266d296553058007dfcdf7db9764c57e9f39a",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "铁锅料理王「鉄锅のジャン！」Iron Wok Jan S01E07 1080p 多国字幕",
+      "magnet": "magnet:?xt=urn:btih:982b69419445b28685fbbe262c777011dabcb4ef&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/08/16 17:10",
+      "page_url": "https://mikanani.me/Home/Episode/982b69419445b28685fbbe262c777011dabcb4ef",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鐵鍋料理王 / Tetsunabe no Jan! - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e26b9463b8a7bdaccd9229fd06c3be2ffb954787",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 812205056,
+      "pub": "2026-08-16T09:01:32.097Z",
+      "page_url": "https://bangumi.moe/torrent/6a817c6c9605d5c690808e1d",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -235,6 +309,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

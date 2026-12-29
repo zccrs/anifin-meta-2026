@@ -75,25 +75,6 @@
     {
       "source": "anibt",
       "season": 1,
-      "release_title": "[ANi] Magical Explorer / 魔法★探險家 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:d2becce3f1818b80ee7ae62f738dd711a6bd5fec&dn=%5BANi%5D%20%E9%AD%94%E6%B3%95%E2%98%85%E6%8E%A2%E9%9A%AA%E5%AE%B6%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=456491400&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 456491400,
-      "pub": "1794069050253",
-      "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
-      "source": "anibt",
-      "season": 1,
       "release_title": "[Nix-Raws] 魔法★探险家 / MagicalExplorer Eroge no Yuujin Chara ni Tensei Shitakedo S01E07 [CR WEB-DL 1080p AVC AAC][简繁内封]",
       "magnet": "magnet:?xt=urn:btih:a973c5774374671df523e2378dfc613a91fefff4&dn=%5BNix-Raws%5D%20MagicalExplorer%20Eroge%20no%20Yuujin%20Chara%20ni%20Tensei%20Shitakedo%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1120967743&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
       "infohash": "",
@@ -108,6 +89,25 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "Nix-Raws"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Magical Explorer / 魔法★探險家 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:d2becce3f1818b80ee7ae62f738dd711a6bd5fec&dn=%5BANi%5D%20%E9%AD%94%E6%B3%95%E2%98%85%E6%8E%A2%E9%9A%AA%E5%AE%B6%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=456491400&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 456491400,
+      "pub": "1794069050253",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 7
     },
@@ -145,6 +145,48 @@
         "group": "黒ネズミたち"
       },
       "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔法★探险家 / Magical Explorer - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:e25dd473ad9375d5ece938426fc303c45992a849&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 644979097,
+      "pub": "2026/11/08 14:06",
+      "page_url": "https://mikanani.me/Home/Episode/e25dd473ad9375d5ece938426fc303c45992a849",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔法★探险家 / Magical Explorer - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:e25dd473ad9375d5ece938426fc303c45992a849&dn=%5BLoliHouse%5D%20%E9%AD%94%E6%B3%95%E2%98%85%E6%8E%A2%E9%99%A9%E5%AE%B6%20/%20Magical%20Explorer%20-%2007%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
+      "infohash": "e25dd473ad9375d5ece938426fc303c45992a849",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 08 Nov 2026 06:06:35 -0000",
+      "page_url": "https://nyaa.si/download/2183756.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -153,7 +195,9 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "dmhy"
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

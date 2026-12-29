@@ -198,6 +198,66 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 幻想水浒传 / Gensou Suikoden - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:47J5R4EQ5XZHE2YUPW6E4GAHPTA57PKZ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 595275776,
+      "pub": "2026-12-23T07:29:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733266_LoliHouse_Gensou_Suikoden_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 幻想水浒传 / Gensou Suikoden - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:e7d3d8f090edf2726b147dbc4e18077cc1dfbd59&dn=%5BLoliHouse%5D%20%E5%B9%BB%E6%83%B3%E6%B0%B4%E6%B5%92%E4%BC%A0%20/%20Gensou%20Suikoden%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
+      "infohash": "e7d3d8f090edf2726b147dbc4e18077cc1dfbd59",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 23 Dec 2026 07:29:03 -0000",
+      "page_url": "https://nyaa.si/download/2200315.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] The Anime「幻想水滸傳」 / Gensou Suikoden - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:00954fd287397f3a6a7cae04e64ae22eee4dc381",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 793236480,
+      "pub": "2026-12-22T18:31:47.863Z",
+      "page_url": "https://bangumi.moe/torrent/6b2ac213992853e4c917bc28",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -205,8 +265,10 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

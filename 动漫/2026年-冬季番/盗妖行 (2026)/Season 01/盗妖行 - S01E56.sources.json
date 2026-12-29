@@ -1,1 +1,58 @@
-{"schema":1,"work_id":"d14543446488","title":"盗妖行","year":"2026","tmdb":"","path":"动漫/2026年-冬季番/盗妖行 (2026)","season":1,"episode":56,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 盗妖行 / Aliens Among Immortals - 56 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260827/95dfa0de3960d0cf818f2181b47b5c2e6cc4f66c.torrent","size":268854880,"pub":"2026-08-27T09:00:43.256166","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":56}]}
+{
+  "schema": 1,
+  "work_id": "d14543446488",
+  "title": "盗妖行",
+  "year": "2026",
+  "tmdb": "315088",
+  "path": "动漫/2026年-冬季番/盗妖行 (2026)",
+  "season": 1,
+  "episode": 56,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 盗妖行 / Aliens Among Immortals - 56 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260827/95dfa0de3960d0cf818f2181b47b5c2e6cc4f66c.torrent",
+      "size": 268854880,
+      "pub": "2026-08-27T09:00:43.256166",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 56
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 盗妖行 - 第56话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:f23044b104ea9758eaac49f5b852c2872e32085b&dn=%5BDoomdos%5D%20-%20%E7%9B%97%E5%A6%96%E8%A1%8C%20-%20%E7%AC%AC56%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "f23044b104ea9758eaac49f5b852c2872e32085b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 25 Aug 2026 01:01:28 -0000",
+      "page_url": "https://nyaa.si/download/2151089.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 56
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

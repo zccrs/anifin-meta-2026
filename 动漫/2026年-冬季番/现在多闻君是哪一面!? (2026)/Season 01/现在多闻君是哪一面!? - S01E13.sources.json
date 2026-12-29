@@ -30,23 +30,6 @@
       "episode": 13
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 现在多闻君是哪一面！？ / Tamon-kun Ima Docchi!? - 13 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260327/87a10c2e4184a7a16270e2bec50bc39a931736e1.torrent",
-      "size": 306184192,
-      "pub": "2026-03-27T00:00:45.430708",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 13
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 现在的是哪一个多闻？！ / Tamon-kun Ima Docchi!? - 13 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -214,6 +197,23 @@
       "episode": 13
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 现在多闻君是哪一面！？ / Tamon-kun Ima Docchi!? - 13 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260327/87a10c2e4184a7a16270e2bec50bc39a931736e1.torrent",
+      "size": 306184192,
+      "pub": "2026-03-27T00:00:45.430708",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Tamon-kun Ima Docchi!? - 13 [720p CR WEB-DL AVC AAC][MultiSub][1EE9972F]",
@@ -268,12 +268,93 @@
         "group": "Erai-raws"
       },
       "episode": 13
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 现在的是哪一个多闻？！ / Tamon-kun Ima Docchi!? - 13 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:ddd9546c943f40d4301002f0ec07e099af2c5fae&dn=%5BLoliHouse%5D%20Tamon-kun%20Ima%20Docchi%20-%2013%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=531528698&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 531528698,
+      "pub": "1784225968645",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 现在的是哪一个多闻？！ / Tamon-kun Ima Docchi!? - 13 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:3XMVI3EUH5ANIMAQALYOYB7ATGXSYX5O",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 531522560,
+      "pub": "2026-03-27T01:49:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715708_LoliHouse_Tamon-kun_Ima_Docchi%21_-_13_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Tamons BSide / 現在的是哪一個多聞！？ - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:JTXSSVKAC4GDE2WXZPCXP4NCTYEK3UQE",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 395731968,
+      "pub": "2026-03-26T19:12:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715701_ANi_Tamons_BSide_-_13_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 现在多闻君是哪一面！？ / Tamon-kun Ima Docchi!? - 13 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:87a10c2e4184a7a16270e2bec50bc39a931736e1",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 321104896,
+      "pub": "2026-03-26T16:00:51.067Z",
+      "page_url": "https://bangumi.moe/torrent/69c5583384f11a93b531fe95",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

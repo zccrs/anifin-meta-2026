@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 3,
-      "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 12 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260624/d861f95d4641d126bd93960d3f250686f2566714.torrent",
-      "size": 1288490240,
-      "pub": "2026-06-24T22:01:14.26432",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 12
-    },
-    {
       "source": "nyaa",
       "season": 3,
       "release_title": "[DKB] Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou - S03E12 [1080p][END][HEVC x265 10bits][Multi-Subs][weekly]",
@@ -157,6 +140,23 @@
       "source": "mikan_cn",
       "season": 3,
       "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260624/d861f95d4641d126bd93960d3f250686f2566714.torrent",
+      "size": 1288490240,
+      "pub": "2026-06-24T22:01:14.26432",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 12 (CR 1920x1080 AVC AAC MKV)",
       "magnet": "magnet:?xt=urn:btih:d861f95d4641d126bd93960d3f250686f2566714&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -205,12 +205,49 @@
         "group": "Skymoon-Raws"
       },
       "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 轉生成自動販賣機的我今天也在迷宮徘徊 第三季 / Jihanki 3rd Season - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:d861f95d4641d126bd93960d3f250686f2566714&dn=%5BDynamis%20One%5D%20Jihanki%203rd%20Season%20-%2012%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5B64C40664%5D.mkv&xl=1329230097&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1329230097,
+      "pub": "1782309675264",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 轉生成自動販賣機的我今天也在迷宮徘徊 第三季 / Jihanki 3rd Season - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:8eddda312c7ca0e29b93969a117be30014afdea5&dn=%5BDynamis%20One%5D%20Jihanki%203rd%20Season%20-%2012%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B134B4886%5D.mkv&xl=745044208&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745044208,
+      "pub": "1782745262598",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
       "mikan_cn",
       "nyaa"
     ],

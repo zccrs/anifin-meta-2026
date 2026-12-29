@@ -10,58 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  极致软弱千金小姐，不小心答应了精明未婚夫的赌局 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261213/eec30ecf7ed5a9926057ec40d8720494c32d0796.torrent",
-      "size": 305450176,
-      "pub": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 极致软弱千金小姐，不小心答应了精明未婚夫的赌局 / Yowaki Max - 11 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261213/6bc3fbc9072aaf16481f18c10d320d04f68067be.torrent",
-      "size": 974861120,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 极致软弱千金小姐，不小心答应了精明未婚夫的赌局 / Yowaki Max - 11 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261213/7e85d8186fabf38c524b7c4db88f95437c8398de.torrent",
-      "size": 305450176,
-      "pub": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 11
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Nix-Raws] 极致软弱千金小姐 / Yowaki MAX Reijou Nano ni Ratsuwan Konyakusha-sama no Kake S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -78,6 +26,24 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  极致软弱千金小姐，不小心答应了精明未婚夫的赌局 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261213/eec30ecf7ed5a9926057ec40d8720494c32d0796.torrent",
+      "size": 305450176,
+      "pub": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 11
     },
@@ -119,6 +85,23 @@
       "episode": 11
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 极致软弱千金小姐，不小心答应了精明未婚夫的赌局 / Yowaki Max - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261213/6bc3fbc9072aaf16481f18c10d320d04f68067be.torrent",
+      "size": 974861120,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 极致软弱千金小姐，不小心答应了精明未婚夫的赌局 / Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé - 11 [CR][1080P][CHS&CHT&EN][MKV]",
@@ -132,6 +115,23 @@
       "quality": {
         "resolution": "1080p",
         "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 极致软弱千金小姐，不小心答应了精明未婚夫的赌局 / Yowaki Max - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261213/7e85d8186fabf38c524b7c4db88f95437c8398de.torrent",
+      "size": 305450176,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 11
     },
@@ -152,6 +152,83 @@
         "group": "黒ネズミたち"
       },
       "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 极致软弱千金小姐 / Yowaki MAX Reijou Nano ni Ratsuwan Konyakusha-sama no Kake S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:3fa3c21ece6d9f1740bc81af7a0722584eb654f2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 974756249,
+      "pub": "2026/12/13 22:35",
+      "page_url": "https://mikanani.me/Home/Episode/3fa3c21ece6d9f1740bc81af7a0722584eb654f2",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 极致软弱千金小姐 / Yowaki MAX Reijou Nano ni Ratsuwan Konyakusha-sama no Kake S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:3fa3c21ece6d9f1740bc81af7a0722584eb654f2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 974755840,
+      "pub": "2026-12-13T14:35:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/3fa3c21ece6d9f1740bc81af7a0722584eb654f2",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  极致软弱千金小姐，不小心答应了精明未婚夫的赌局 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:eec30ecf7ed5a9926057ec40d8720494c32d0796&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 305450188,
+      "pub": "2026/12/13 22:30",
+      "page_url": "https://mikanani.me/Home/Episode/eec30ecf7ed5a9926057ec40d8720494c32d0796",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 極致軟弱千金小姐，不小心答應了精明未婚夫的賭局 / Yowaki Max - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6bc3fbc9072aaf16481f18c10d320d04f68067be",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1022235648,
+      "pub": "2026-12-13T14:31:12.870Z",
+      "page_url": "https://bangumi.moe/torrent/6b1eac30992853e4c984465e",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -159,6 +236,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "anime_garden",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 07 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260328/222342355f2a40cd4646fd564b4b9021537c1442.torrent",
-      "size": 436207616,
-      "pub": "2026-03-28T11:00:41.841705",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 7
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ToonsHub] B King S01E07 1080p BILI WEB-DL AAC2.0 H.265 (Yu Ling Shi, Multi-Subs)",
@@ -80,6 +63,57 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 07 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260328/222342355f2a40cd4646fd564b4b9021537c1442.torrent",
+      "size": 436207616,
+      "pub": "2026-03-28T11:00:41.841705",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第7话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:a2bda28672c322b8c1237567b16f693695eaf862&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC7%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "a2bda28672c322b8c1237567b16f693695eaf862",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:00:24 -0000",
+      "page_url": "https://nyaa.si/download/2115536.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第07话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:67c452cd06124c19387fa7383438eae095882bb6&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC07%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "67c452cd06124c19387fa7383438eae095882bb6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 28 Mar 2026 00:43:04 -0000",
+      "page_url": "https://nyaa.si/download/2090853.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 7
     }

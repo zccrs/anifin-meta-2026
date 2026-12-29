@@ -44,6 +44,24 @@
         "group": "GM-Team"
       },
       "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 4,
+      "release_title": "[GM-Team][国漫][一念永恒 第4季][Yi Nian Yong Heng 4th Season][2026][25][AVC][GB][1080P]",
+      "magnet": "magnet:?xt=urn:btih:7b81c6cb55cb6648e688126680cf928a910ce21a&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E4%B8%80%E5%BF%B5%E6%B0%B8%E6%81%92%20%E7%AC%AC4%E5%AD%A3%5D%5BYi%20Nian%20Yong%20Heng%204th%20Season%5D%5B2026%5D%5B25%5D%5BAVC%5D%5BGB%5D%5B1080P%5D",
+      "infohash": "7b81c6cb55cb6648e688126680cf928a910ce21a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 23 Dec 2026 15:33:16 -0000",
+      "page_url": "https://nyaa.si/download/2200431.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GM-Team"
+      },
+      "episode": 25
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -51,7 +69,8 @@
     "source": "public-rss",
     "sites": [
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

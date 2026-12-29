@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Crowned in a Hundred Days - S01E15 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][E2061F67]",
+      "magnet": "magnet:?xt=urn:btih:bde592607ef93f69706208f31aff8469dba1fd64&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E15%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
+      "infohash": "bde592607ef93f69706208f31aff8469dba1fd64",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 11 Aug 2026 04:09:34 -0000",
+      "page_url": "https://nyaa.si/download/2144733.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 15
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 15 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -46,19 +65,36 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Gecko] Crowned in a Hundred Days - S01E15 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][E2061F67]",
-      "magnet": "magnet:?xt=urn:btih:bde592607ef93f69706208f31aff8469dba1fd64&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E15%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
-      "infohash": "bde592607ef93f69706208f31aff8469dba1fd64",
+      "release_title": "[Doomdos] - 百日成王 - 第15话 - [4K BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:5e210fe82d22d19202469a2e0e5830441fd5a571&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC15%E8%AF%9D%20-%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "5e210fe82d22d19202469a2e0e5830441fd5a571",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 11 Aug 2026 04:09:34 -0000",
-      "page_url": "https://nyaa.si/download/2144733.torrent",
-      "score": 575,
+      "pub": "Tue, 11 Aug 2026 04:06:28 -0000",
+      "page_url": "https://nyaa.si/download/2144730.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 15
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第15话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:b24e4a5037a3df8b8e1db56c00c6e125ff467d38&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC15%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "b24e4a5037a3df8b8e1db56c00c6e125ff467d38",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 11 Aug 2026 04:05:05 -0000",
+      "page_url": "https://nyaa.si/download/2144729.torrent",
+      "score": 550,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
         "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "Doomdos"
       },
       "episode": 15
     }

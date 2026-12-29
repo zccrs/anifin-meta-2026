@@ -26,13 +26,32 @@
         "group": "GM-Team"
       },
       "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[GM-Team][国漫][第一序列 第2季][The First Order 2rd Season][2026][03][AVC][GB][1080P]",
+      "magnet": "magnet:?xt=urn:btih:5cfa1874ce78c6e8c3840bde135ff09831baeb6a&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97%20%E7%AC%AC2%E5%AD%A3%5D%5BThe%20First%20Order%202rd%20Season%5D%5B2026%5D%5B03%5D%5BAVC%5D%5BGB%5D%5B1080P%5D",
+      "infohash": "5cfa1874ce78c6e8c3840bde135ff09831baeb6a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Dec 2026 16:04:57 -0000",
+      "page_url": "https://nyaa.si/download/2201014.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GM-Team"
+      },
+      "episode": 3
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "dmhy"
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -1,1 +1,75 @@
-{"schema":1,"work_id":"daca0eb033ba","title":"东京复仇者 三天战争篇","year":"2026","tmdb":"","path":"动漫/2026年-冬季番/东京复仇者 三天战争篇 (2026)","season":1,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[猎户压制部] 东京复仇者 三天战争篇 / Tokyo Revengers：Santen Sensou [02] [1080p] [简日内嵌] [2026年10月番]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261011/9f39f219e84acc9b666cad04446837ae7ce86c24.torrent","size":604388736,"pub":"2026-10-11T22:45:27.034","score":590,"quality":{"resolution":"1080p","subtitles":"中文","group":"猎户压制部"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "daca0eb033ba",
+  "title": "东京复仇者 三天战争篇",
+  "year": "2026",
+  "tmdb": "105009",
+  "path": "动漫/2026年-冬季番/东京复仇者 三天战争篇 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[猎户压制部] 东京复仇者 三天战争篇 / Tokyo Revengers：Santen Sensou [02] [1080p] [简日内嵌] [2026年10月番]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261011/9f39f219e84acc9b666cad04446837ae7ce86c24.torrent",
+      "size": 604388736,
+      "pub": "2026-10-11T22:45:27.034",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[猎户压制部] 东京复仇者 三天战争篇 / Tokyo Revengers：Santen Sensou [02] [1080p] [简日内嵌] [2026年10月番]",
+      "magnet": "magnet:?xt=urn:btih:9f39f219e84acc9b666cad04446837ae7ce86c24&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 604388720,
+      "pub": "2026/10/11 22:45",
+      "page_url": "https://mikanani.me/Home/Episode/9f39f219e84acc9b666cad04446837ae7ce86c24",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[猎户压制部] 东京复仇者 三天战争篇 / Tokyo Revengers：Santen Sensou [02] [1080p] [繁日内嵌] [2026年10月番]",
+      "magnet": "magnet:?xt=urn:btih:3f857e220c2c2ff0c1666ee2ab011a149b8e58ba&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 604158033,
+      "pub": "2026/10/11 22:45",
+      "page_url": "https://mikanani.me/Home/Episode/3f857e220c2c2ff0c1666ee2ab011a149b8e58ba",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

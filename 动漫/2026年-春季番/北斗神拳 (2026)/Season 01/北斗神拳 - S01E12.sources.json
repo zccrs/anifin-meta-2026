@@ -30,25 +30,6 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 北斗神拳 拳王军杂兵们的挽歌 / Hokuto no Ken: Kenougun Zako-tachi no Banka - 12 [WebRip 1080p HEVC-10bit AAC][无字幕][END]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260325/665b26ff2caefac353660b6afbccecf71cab176f.torrent",
-      "size": 227677312,
-      "pub": "2026-03-25T22:30:52.777",
-      "score": 785,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 北斗神拳 -FIST OF THE NORTH STAR- / Hokuto no Ken: FIST OF THE NORTH STAR - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：北斗之拳)",
@@ -65,6 +46,25 @@
         "video_codec": "HEVC",
         "media": "WEB-DL",
         "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 北斗神拳 拳王军杂兵们的挽歌 / Hokuto no Ken: Kenougun Zako-tachi no Banka - 12 [WebRip 1080p HEVC-10bit AAC][无字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260325/665b26ff2caefac353660b6afbccecf71cab176f.torrent",
+      "size": 227677312,
+      "pub": "2026-03-25T22:30:52.777",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
         "group": "LoliHouse"
       },
       "episode": 12
@@ -210,6 +210,27 @@
       "score": 50,
       "quality": {
         "group": "幻樱字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 北斗神拳 -FIST OF THE NORTH STAR- / Hokuto no Ken: FIST OF THE NORTH STAR - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：北斗之拳)",
+      "magnet": "magnet:?xt=urn:btih:3918f147cc87de0605fd3ce2294eea1a646600ed&dn=%5BLoliHouse%5D%20%E5%8C%97%E6%96%97%E7%A5%9E%E6%8B%B3%20-FIST%20OF%20THE%20NORTH%20STAR-%20/%20Hokuto%20no%20Ken%3A%20FIST%20OF%20THE%20NORTH%20STA",
+      "infohash": "3918f147cc87de0605fd3ce2294eea1a646600ed",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 13 Jun 2026 06:43:25 -0000",
+      "page_url": "https://nyaa.si/download/2121070.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
       },
       "episode": 12
     }

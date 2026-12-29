@@ -26,13 +26,33 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Pop Pap Polters - S01E09 (ポップパップポルターズ) [TVER.WEB-DL 1080P AVC, AAC][C5CEB21F]",
+      "magnet": "magnet:?xt=urn:btih:5c248f818b10c96485ee770a9d8e5df9a6d762ef&dn=%5BGecko%5D%20Pop%20Pap%20Polters%20-%20S01E09%20%28%E3%83%9D%E3%83%83%E3%83%97%E3%83%91%E3%83%83%E3%83%97%E3%83%9D%E3%83%AB%E3%82%BF%E3%83%BC%E3%82%BA%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BC5CE",
+      "infohash": "5c248f818b10c96485ee770a9d8e5df9a6d762ef",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Dec 2026 01:08:20 -0000",
+      "page_url": "https://nyaa.si/download/2194053.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 9
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt"
+      "anibt",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Crowned in a Hundred Days - S01E01 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][2FB6316C]",
+      "magnet": "magnet:?xt=urn:btih:ef1f9f62d2f751a48baff14f19d4bcb99963f48f&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E01%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
+      "infohash": "ef1f9f62d2f751a48baff14f19d4bcb99963f48f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 03 Jul 2026 04:03:33 -0000",
+      "page_url": "https://nyaa.si/download/2127565.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -29,19 +48,17 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Gecko] Crowned in a Hundred Days - S01E01 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][2FB6316C]",
-      "magnet": "magnet:?xt=urn:btih:ef1f9f62d2f751a48baff14f19d4bcb99963f48f&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E01%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
-      "infohash": "ef1f9f62d2f751a48baff14f19d4bcb99963f48f",
+      "release_title": "[Doomdos] - 百日成王 - 第1话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:dd36522a610725fa3e90bf93aa4662e89d7ee65d&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC1%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "dd36522a610725fa3e90bf93aa4662e89d7ee65d",
       "torrent_url": "",
       "size": 0,
-      "pub": "Fri, 03 Jul 2026 04:03:33 -0000",
-      "page_url": "https://nyaa.si/download/2127565.torrent",
-      "score": 575,
+      "pub": "Fri, 03 Jul 2026 04:05:23 -0000",
+      "page_url": "https://nyaa.si/download/2127568.torrent",
+      "score": 1000,
       "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
+        "resolution": "2160p",
+        "group": "Doomdos"
       },
       "episode": 1
     }

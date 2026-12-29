@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 08 (ABEMA 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260301/2c38c758658bc559f592c4cbf0fe820e2570bf44.torrent",
-      "size": 749522112,
-      "pub": "2026-03-01T22:02:32.225237",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 8
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ASW] Uruwashi no Yoi no Tsuki - 08 [1080p HEVC x265 10Bit][AAC]",
@@ -119,6 +102,23 @@
       "episode": 8
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 08 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260301/2c38c758658bc559f592c4cbf0fe820e2570bf44.torrent",
+      "size": 749522112,
+      "pub": "2026-03-01T22:02:32.225237",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Yameii] In the Clear Moonlit Dusk - S01E08 [English Dub] [CR WEB-DL 720p H264 AAC] [32AD247F] (Uruwashi no Yoi no Tsuki)",
@@ -135,12 +135,49 @@
         "group": "Yameii"
       },
       "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎潔深宵之月 / Uruwashi no Yoi no Tsuki - 08 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2c38c758658bc559f592c4cbf0fe820e2570bf44",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 785875968,
+      "pub": "2026-03-01T14:02:37.622Z",
+      "page_url": "https://bangumi.moe/torrent/69a446fd38b31e03ee7bfdf1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎潔深宵之月 / Uruwashi no Yoi no Tsuki - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:b40c549c4e78554f732e26d2bd296da380d413dd",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 776658944,
+      "pub": "2026-03-01T08:04:10.194Z",
+      "page_url": "https://bangumi.moe/torrent/69a3f2fa38b31e03ee75c773",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

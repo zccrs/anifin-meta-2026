@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "work_id": "1f922d2e6f58",
+  "title": "第一序列 第二季",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-秋季番/第一序列 第二季 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 第一序列 第二季 - S01E02 [4K BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:2f55037b7b5d999a1931d1e06b8847fb82a2046e&dn=%5BDoomdos%5D%20-%20%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%20S01E02%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "2f55037b7b5d999a1931d1e06b8847fb82a2046e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 17 Dec 2026 03:16:53 -0000",
+      "page_url": "https://nyaa.si/download/2198244.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 第一序列 第二季 - S01E02 [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:7df4d9b9e8542b8e4764145eceb57c09103e00f9&dn=%5BDoomdos%5D%20-%20%E7%AC%AC%E4%B8%80%E5%BA%8F%E5%88%97%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%20S01E02%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "7df4d9b9e8542b8e4764145eceb57c09103e00f9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 17 Dec 2026 03:12:03 -0000",
+      "page_url": "https://nyaa.si/download/2198243.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

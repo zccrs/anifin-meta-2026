@@ -44,13 +44,32 @@
         "group": "GM-Team"
       },
       "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 7,
+      "release_title": "[GM-Team][国漫][武动乾坤 第7季][Martial Universe 7th Season][2026][04][HEVC][GB][4K]",
+      "magnet": "magnet:?xt=urn:btih:477a8c79efc6be3a44623d212ac65d7ea1ff67d6&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E6%AD%A6%E5%8A%A8%E4%B9%BE%E5%9D%A4%20%E7%AC%AC7%E5%AD%A3%5D%5BMartial%20Universe%207th%20Season%5D%5B2026%5D%5B04%5D%5BHEVC%5D%5BGB%5D%5B4K%5D",
+      "infohash": "477a8c79efc6be3a44623d212ac65d7ea1ff67d6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Dec 2026 11:29:42 -0000",
+      "page_url": "https://nyaa.si/download/2193716.torrent",
+      "score": 1025,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "group": "GM-Team"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "dmhy"
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -260,12 +260,52 @@
         "group": "ToonsHub"
       },
       "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[ANi] The Beginning After the End / 終末起點 第 2 季 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:FRHSNUEVQOOHP2WIVW6NZM43GSKE3C45",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 559415296,
+      "pub": "2026-06-24T16:46:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/721497_ANi_The_Beginning_After_the_End_2_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi] The Beginning After the End - 終末起點 第 2 季 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:2c4f26d095839c77eac8adbcdcb39b34944d8b9d&dn=%5BANi%5D%20%E7%B5%82%E6%9C%AB%E8%B5%B7%E9%BB%9E%20%E7%AC%AC%202%20%E5%AD%A3%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=559389338&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 559389338,
+      "pub": "1782319992125",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

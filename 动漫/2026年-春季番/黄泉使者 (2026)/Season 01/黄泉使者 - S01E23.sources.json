@@ -50,25 +50,6 @@
       "episode": 23
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[NEST] 黄泉使者 / 黄泉のツガイ / Daemons of the Shadow Realm - 23 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260913/db7e44560721e88239bf1fff863325993b0896fc.torrent",
-      "size": 1503238528,
-      "pub": "2026-09-13T23:47:38.843088",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "NEST"
-      },
-      "episode": 23
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 黄泉使者 / Yomi no Tsugai - 23 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -143,6 +124,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "Judas"
+      },
+      "episode": 23
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NEST] 黄泉使者 / 黄泉のツガイ / Daemons of the Shadow Realm - 23 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260913/db7e44560721e88239bf1fff863325993b0896fc.torrent",
+      "size": 1503238528,
+      "pub": "2026-09-13T23:47:38.843088",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "NEST"
       },
       "episode": 23
     },
@@ -366,12 +366,212 @@
         "group": "Yameii"
       },
       "episode": 23
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 黄泉使者 / Yomi no Tsugai - 23 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:9d66fc5b5af3a084682cdc51e899ecdf984e257d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511296143,
+      "pub": "2026/09/13 09:44",
+      "page_url": "https://mikanani.me/Home/Episode/9d66fc5b5af3a084682cdc51e899ecdf984e257d",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 23
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 黄泉使者 / Yomi no Tsugai - 23 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:9d66fc5b5af3a084682cdc51e899ecdf984e257d&dn=%5BLoliHouse%5D%20Yomi%20no%20Tsugai%20-%2023%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20ASSx2%5D.mkv&xl=487610282&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 487610282,
+      "pub": "1789264186268",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 23
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 黄泉使者 / Yomi no Tsugai - 23 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:TVTPYW226OQII2BM3RI6RGPM36ME4JL5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 487587840,
+      "pub": "2026-09-13T01:44:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726910_LoliHouse_Yomi_no_Tsugai_-_23_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 23
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 黄泉使者 / Yomi no Tsugai - 23 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:9d66fc5b5af3a084682cdc51e899ecdf984e257d&dn=%5BLoliHouse%5D%20%E9%BB%84%E6%B3%89%E4%BD%BF%E8%80%85%20/%20Yomi%20no%20Tsugai%20-%2023%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
+      "infohash": "9d66fc5b5af3a084682cdc51e899ecdf984e257d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Sep 2026 01:44:32 -0000",
+      "page_url": "https://nyaa.si/download/2160455.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 23
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NEST] 黄泉使者 / 黄泉のツガイ / Daemons of the Shadow Realm - 23 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:db7e44560721e88239bf1fff863325993b0896fc&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/09/13 23:47",
+      "page_url": "https://mikanani.me/Home/Episode/db7e44560721e88239bf1fff863325993b0896fc",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "NEST"
+      },
+      "episode": 23
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 黄泉使者 / 黄泉のツガイ / Yomi no Tsugai S01E23 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:77e652fe57bbffc61677c1da0b67434353196068&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/09/13 00:05",
+      "page_url": "https://mikanani.me/Home/Episode/77e652fe57bbffc61677c1da0b67434353196068",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 23
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Yomi no Tsugai /  黄泉使者 - 23 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:54468a2a034f271a1737b9667292a24f582a8ac1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 424568422,
+      "pub": "2026/09/13 00:00",
+      "page_url": "https://mikanani.me/Home/Episode/54468a2a034f271a1737b9667292a24f582a8ac1",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 23
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[猎户压制部] 黄泉使者 / Yomi no Tsugai [23] [1080p] [繁日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:2572f671a0582c3bb16d28050ca5d62697639259&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 439772774,
+      "pub": "2026/09/13 21:48",
+      "page_url": "https://mikanani.me/Home/Episode/2572f671a0582c3bb16d28050ca5d62697639259",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 23
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] 黄泉双使 (黄泉使者) / Daemons of the Shadow Realm - 23 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:d30877c15e8633268c983a711b3959701ecea72c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 365323878,
+      "pub": "2026/09/13 02:44",
+      "page_url": "https://mikanani.me/Home/Episode/d30877c15e8633268c983a711b3959701ecea72c",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 23
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 黄泉的使者 / Yomi no Tsugai - 23 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:50495538a8b46f851200ef304fa60230cf5b9243",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 333215744,
+      "pub": "2026-09-12T16:00:45.855Z",
+      "page_url": "https://bangumi.moe/torrent/6aa5772d9605d5c69038d1b4",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 23
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

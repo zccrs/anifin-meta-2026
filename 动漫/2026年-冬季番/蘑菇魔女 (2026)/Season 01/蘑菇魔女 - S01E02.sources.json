@@ -50,24 +50,6 @@
       "episode": 2
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[绿茶字幕组] 蘑菇魔女 / Champignon no Majo [02][WebRip][1080p][简繁日内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260119/3efce31afde2496f9639b0a4272eeb76ca9b005f.torrent",
-      "size": 568747648,
-      "pub": "2026-01-19T21:25:00",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "绿茶字幕组"
-      },
-      "episode": 2
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 蘑菇魔女 / シャンピニオンの魔女 / Champignon no Majo / Champignon Witch - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -85,6 +67,24 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 蘑菇魔女 / Champignon no Majo [02][WebRip][1080p][简繁日内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260119/3efce31afde2496f9639b0a4272eeb76ca9b005f.torrent",
+      "size": 568747648,
+      "pub": "2026-01-19T21:25:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
       },
       "episode": 2
     },
@@ -163,14 +163,154 @@
         "group": "搬運"
       },
       "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 蘑菇魔女 / シャンピニオンの魔女 / Champignon no Majo / Champignon Witch - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:0491f1e3084d4b19d9d9c998d72df1102ff560c5&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 727921459,
+      "pub": "2026/01/13 20:48",
+      "page_url": "https://mikanani.me/Home/Episode/0491f1e3084d4b19d9d9c998d72df1102ff560c5",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 蘑菇魔女 / シャンピニオンの魔女 / Champignon no Majo / Champignon Witch - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:ASI7DYYIJVFRTWOZZGMNOLPRCAX7KYGF",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 727920640,
+      "pub": "2026-01-13T12:48:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711038_LoliHouse_Champignon_no_Majo_Champignon_Witch_-_02_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 蘑菇魔女 / シャンピニオンの魔女 / Champignon no Majo / Champignon Witch - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:0491f1e3084d4b19d9d9c998d72df1102ff560c5&dn=%5BLoliHouse%5D%20%E8%98%91%E8%8F%87%E9%AD%94%E5%A5%B3%20/%20%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%94%E3%83%8B%E3%82%AA%E3%83%B3%E3%81%AE%E9%AD%94%E5%A5%B3%20/%20Champignon%20no%20Majo%20/%20Champignon%20Witch%20-%2002%20%5BWebR",
+      "infohash": "0491f1e3084d4b19d9d9c998d72df1102ff560c5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 13 Jan 2026 12:48:31 -0000",
+      "page_url": "https://nyaa.si/download/2063621.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 蘑菇魔女 / Champignon no Majo [02][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:3efce31afde2496f9639b0a4272eeb76ca9b005f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 568747622,
+      "pub": "2026/01/19 21:25",
+      "page_url": "https://mikanani.me/Home/Episode/3efce31afde2496f9639b0a4272eeb76ca9b005f",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 蘑菇魔女 / Champignon no Majo [02][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:X3QXJSWLKQG7MDKLNF7SRSMYZGA5XK5E",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 526385152,
+      "pub": "2026-01-19T13:25:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711472_Champignon_no_Majo_02_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Champignon Witch /  蘑菇魔女 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:652ef0baf39ade44122800d87ded3bb7395cd8c7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 471230054,
+      "pub": "2026/01/09 03:57",
+      "page_url": "https://mikanani.me/Home/Episode/652ef0baf39ade44122800d87ded3bb7395cd8c7",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 蘑菇魔女 / Champignon no Majo - 02 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:50b4afc76e04d811204180c212b8e6141b954790&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1073741824,
+      "pub": "2026/01/09 02:14",
+      "page_url": "https://mikanani.me/Home/Episode/50b4afc76e04d811204180c212b8e6141b954790",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

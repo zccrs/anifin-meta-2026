@@ -85,12 +85,94 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 『你们先走我断后』，于是10年后我成为了传说 / Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita. - 10 [WebRip 1080p HEVC-10bit AAC][无中字]",
+      "magnet": "magnet:?xt=urn:btih:I7OVJ7EYOP6V5Q4KRPPKZNGDUKQO3NUA",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 530998272,
+      "pub": "2026-09-04T15:50:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726327_LoliHouse_10_Koko_wa_Ore_ni_Makasete_Saki_ni_Ike_to_Itte_kara_10-nen_ga_Tattara_Densetsu_ni_Natteita_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 『你们先走我断后』，于是10年后我成为了传说 / Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita. - 10 [WebRip 1080p HEVC-10bit AAC][无中字]",
+      "magnet": "magnet:?xt=urn:btih:47dd54fc9873fd5ec38a8bdeacb4c3a2a0edb680&dn=%5BLoliHouse%5D%20Kokoore%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D.mkv&xl=530983692&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 530983692,
+      "pub": "1788537301343",
+      "page_url": "",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 『你们先走我断后』，于是10年后我成为了传说 / Koko wa Ore ni Makasete Saki ni Ike to Ittekara S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9a528e9a0770df32efa53b627bc6139b69d98135",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-09-04T14:05:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/9a528e9a0770df32efa53b627bc6139b69d98135",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 說出這邊交給我你們先走以後十年過去成了傳說。 / Kokoore - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:33012b624c41101efc6b18672d91ff793747057e",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781629440,
+      "pub": "2026-09-10T13:30:51.009Z",
+      "page_url": "https://bangumi.moe/torrent/6aa2b10b9605d5c690ec1948",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

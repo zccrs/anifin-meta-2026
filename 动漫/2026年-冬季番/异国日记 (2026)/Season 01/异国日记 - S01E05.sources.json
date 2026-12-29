@@ -50,26 +50,6 @@
       "episode": 5
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[❀拨雪寻春❀] 异国日记 / 他国日记 / 违国日记 / Ikoku Nikki / Journal with Witch - 05 [WebRip][HEVC-10bit 1080p][简繁日内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260220/1389339c764329768a8463d53aec03e82762c35b.torrent",
-      "size": 179306496,
-      "pub": "2026-02-20T08:31:00",
-      "score": 825,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "❀拨雪寻春❀"
-      },
-      "episode": 5
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[喵萌奶茶屋&LoliHouse] 他国日记 / 异国日记 / Ikoku Nikki - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -87,6 +67,26 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 异国日记 / 他国日记 / 违国日记 / Ikoku Nikki / Journal with Witch - 05 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260220/1389339c764329768a8463d53aec03e82762c35b.torrent",
+      "size": 179306496,
+      "pub": "2026-02-20T08:31:00",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
       },
       "episode": 5
     },
@@ -224,12 +224,170 @@
         "group": "KawaSubs"
       },
       "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 他国日记 / 异国日记 / Ikoku Nikki - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:0146e789f588469c6dda164c44447bee7b8f5630&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 235929600,
+      "pub": "2026/02/19 20:54",
+      "page_url": "https://mikanani.me/Home/Episode/0146e789f588469c6dda164c44447bee7b8f5630",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 他国日记 / 异国日记 / Ikoku Nikki - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:AFDOPCPVRBDJY3O2CZGEIRD35Z5Y6VRQ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 235929600,
+      "pub": "2026-02-19T12:54:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/713576_LoliHouse_Ikoku_Nikki_-_05_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 他国日记 / 异国日记 / Ikoku Nikki - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:0146e789f588469c6dda164c44447bee7b8f5630&dn=%5B%E5%96%B5%E8%90%8C%E5%A5%B6%E8%8C%B6%E5%B1%8B%26LoliHouse%5D%20%E4%BB%96%E5%9B%BD%E6%97%A5%E8%AE%B0%20/%20%E5%BC%82%E5%9B%BD%E6%97%A5%E8%AE%B0%20/%20Ikoku%20Nikki%20-%2005%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80",
+      "infohash": "0146e789f588469c6dda164c44447bee7b8f5630",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 19 Feb 2026 12:54:22 -0000",
+      "page_url": "https://nyaa.si/download/2077895.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 异国日记 / 他国日记 / 违国日记 / Ikoku Nikki / Journal with Witch - 05 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:1389339c764329768a8463d53aec03e82762c35b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 179306496,
+      "pub": "2026/02/20 08:31",
+      "page_url": "https://mikanani.me/Home/Episode/1389339c764329768a8463d53aec03e82762c35b",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★01月新番★[他国日记 / 异国日记 / Ikoku Nikki][05][1080p][繁日双语]",
+      "magnet": "magnet:?xt=urn:btih:246817a34310360652a91995bcd7b47081509a48&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 169869312,
+      "pub": "2026/02/15 03:27",
+      "page_url": "https://mikanani.me/Home/Episode/246817a34310360652a91995bcd7b47081509a48",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Journal with Witch /  异国日记 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:c84c2636a9372ec3e0dab36cf4c4866e6b130be0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 212022067,
+      "pub": "2026/02/01 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/c84c2636a9372ec3e0dab36cf4c4866e6b130be0",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[云光字幕组] 他国日记 异国日记 Ikoku Nikki [05][简体双语][1080p]招募翻译",
+      "magnet": "magnet:?xt=urn:btih:f641d1dbe8a2e24f44258840724ad74aeafb25a1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 220410675,
+      "pub": "2026/02/16 12:31",
+      "page_url": "https://mikanani.me/Home/Episode/f641d1dbe8a2e24f44258840724ad74aeafb25a1",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "云光字幕组"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 異國日記 / Ikoku Nikki - 05 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:a076b2a29c4b85a57e8cd507108c8fdbf69fe8f5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 782614528,
+      "pub": "2026-02-06T17:30:41.726Z",
+      "page_url": "https://bangumi.moe/torrent/69862541e98ea826c7301fd0",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

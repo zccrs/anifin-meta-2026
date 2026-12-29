@@ -10,6 +10,24 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - Mahou Shoujo Lyrical Nanoha EXCEEDS Gun Blaze Vengeance - S01E12 [2160p IQ WEB-DL] [Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance]",
+      "magnet": "magnet:?xt=urn:btih:a84546651d4c07937e1e121fece845f9059cb153&dn=%5BDoomdos%5D%20-%20Mahou%20Shoujo%20Lyrical%20Nanoha%20EXCEEDS%20Gun%20Blaze%20Vengeance%20-%20S01E12%20%5B21",
+      "infohash": "a84546651d4c07937e1e121fece845f9059cb153",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 23 Nov 2026 11:33:34 -0000",
+      "page_url": "https://nyaa.si/download/2189614.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 魔法少女奈叶 EXCEEDS Gun Blaze Vengeance / Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][End]",
@@ -46,43 +64,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 魔法少女奈叶 EXCEEDS Gun Blaze Vengeance / Mahou Shoujo Lyrical Nanoha EXCEEDS Gun S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260920/df9373987d7fb701d9a8dd6c89118b3917482848.torrent",
-      "size": 1181116032,
-      "pub": "2026-09-20T01:06:00.097056",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - Mahou Shoujo Lyrical Nanoha EXCEEDS Gun Blaze Vengeance - S01E12 [2160p IQ WEB-DL] [Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance]",
-      "magnet": "magnet:?xt=urn:btih:a84546651d4c07937e1e121fece845f9059cb153&dn=%5BDoomdos%5D%20-%20Mahou%20Shoujo%20Lyrical%20Nanoha%20EXCEEDS%20Gun%20Blaze%20Vengeance%20-%20S01E12%20%5B21",
-      "infohash": "a84546651d4c07937e1e121fece845f9059cb153",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 23 Nov 2026 11:33:34 -0000",
-      "page_url": "https://nyaa.si/download/2189614.torrent",
-      "score": 1050,
-      "quality": {
-        "resolution": "2160p",
-        "media": "WEB-DL",
-        "group": "Doomdos"
       },
       "episode": 12
     },
@@ -161,6 +142,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 魔法少女奈叶 EXCEEDS Gun Blaze Vengeance / Mahou Shoujo Lyrical Nanoha EXCEEDS Gun S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260920/df9373987d7fb701d9a8dd6c89118b3917482848.torrent",
+      "size": 1181116032,
+      "pub": "2026-09-20T01:06:00.097056",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
       },
       "episode": 12
     },
@@ -417,12 +417,205 @@
         "group": "SubsPlease"
       },
       "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔法少女奈叶 EXCEEDS Gun Blaze Vengeance / Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][End]",
+      "magnet": "magnet:?xt=urn:btih:47e9e0c1f1a129f8684bcfec20d93dfcc45ab0c5&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 810643619,
+      "pub": "2026/09/20 17:53",
+      "page_url": "https://mikanani.me/Home/Episode/47e9e0c1f1a129f8684bcfec20d93dfcc45ab0c5",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔法少女奈叶 EXCEEDS Gun Blaze Vengeance / Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][End]",
+      "magnet": "magnet:?xt=urn:btih:I7U6BQPRUEU7Q2CLZ7WCBWJ57TCFVMGF",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 773114880,
+      "pub": "2026-09-20T09:53:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727437_LoliHouse_EXCEEDS_Gun_Blaze_Vengeance_Magical_Girl_Lyrical_Nanoha_EXCEEDS_Gun_Blaze_Vengeance_-_12_WebRip_1080p_HEVC-10bit_AAC_End.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔法少女奈叶 EXCEEDS Gun Blaze Vengeance / Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][End]",
+      "magnet": "magnet:?xt=urn:btih:47e9e0c1f1a129f8684bcfec20d93dfcc45ab0c5&dn=%5BLoliHouse%5D%20%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E5%A5%88%E5%8F%B6%20EXCEEDS%20Gun%20Blaze%20Vengeance%20/%20Magical%20Girl%20Lyrical%20Nanoha%20EXC",
+      "infohash": "47e9e0c1f1a129f8684bcfec20d93dfcc45ab0c5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Sep 2026 09:53:07 -0000",
+      "page_url": "https://nyaa.si/download/2163972.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 魔法少女奈叶 EXCEEDS Gun Blaze Vengeance / Mahou Shoujo Lyrical Nanoha EXCEEDS Gun S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:df9373987d7fb701d9a8dd6c89118b3917482848&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1181116006,
+      "pub": "2026/09/20 01:06",
+      "page_url": "https://mikanani.me/Home/Episode/df9373987d7fb701d9a8dd6c89118b3917482848",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[爱恋字幕社][7月新番][魔法少女奈叶EXCEEDS Gun Blaze Vengeance][Mahou Shoujo Lyrical Nanoha EXCEEDS Gun Blaze Vengeance][12][1080p][繁中]",
+      "magnet": "magnet:?xt=urn:btih:ae6f9a9061f3ad04d44bfa4e81ac41aaa719ff40&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 756180582,
+      "pub": "2026/09/25 00:45",
+      "page_url": "https://mikanani.me/Home/Episode/ae6f9a9061f3ad04d44bfa4e81ac41aaa719ff40",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "爱恋字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【澄空学园&动漫国字幕组】★07月新番[魔法少女奈叶 EXCEEDS 复仇枪焰][12][完][1080P][简体][MP4]",
+      "magnet": "magnet:?xt=urn:btih:31d00f3ae0bb7367fc72a54ed81dfaca9c20af31&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 682937548,
+      "pub": "2026/09/29 21:50",
+      "page_url": "https://mikanani.me/Home/Episode/31d00f3ae0bb7367fc72a54ed81dfaca9c20af31",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "澄空学园&动漫国字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  魔法少女奈叶 EXCEEDS Gun Blaze Vengeance - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f9704589a7f1172e3fad9eb8de57134f5a008ef5&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 672871219,
+      "pub": "2026/09/20 01:01",
+      "page_url": "https://mikanani.me/Home/Episode/f9704589a7f1172e3fad9eb8de57134f5a008ef5",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[愛戀字幕社][7月新番][魔法少女奈葉EXCEEDS Gun Blaze Vengeance][Mahou Shoujo Lyrical Nanoha EXCEEDS Gun Blaze Vengeance][12][1080p][繁中]",
+      "magnet": "magnet:?xt=urn:btih:VZXZVEDB6OWQJVCL7JHIDLCBVKTRT72A",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 721104896,
+      "pub": "2026-09-24T16:45:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727707_7_EXCEEDS_Gun_Blaze_Vengeance_Mahou_Shoujo_Lyrical_Nanoha_EXCEEDS_Gun_Blaze_Vengeance_12_1080p.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "愛戀字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【澄空學園&動漫國字幕組】★07月新番[魔法少女奈葉 EXCEEDS 復仇槍焰][12][完][1080P][繁體][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ZZMHCWPULPCMQLTEXKKVMX2MPRWXYZAZ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 682727424,
+      "pub": "2026-09-29T13:50:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727967_07_EXCEEDS_12_1080P_MP4.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "澄空學園&動漫國字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔法少女奈葉 EXCEEDS Gun Blaze Vengeance / Mahou Shoujo Lyrical Nanoha EXCEEDS - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7e108c766b614996b6daaf9fe408faa84e503fc9",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1224065024,
+      "pub": "2026-09-19T17:04:16.387Z",
+      "page_url": "https://bangumi.moe/torrent/6aaec0909605d5c69035c8ff",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

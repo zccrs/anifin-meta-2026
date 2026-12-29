@@ -109,6 +109,25 @@
       "episode": 7
     },
     {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [07][WebRip][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:3e70064c68994246bca405b63af84c3a09cdbf1c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 466721177,
+      "pub": "2026/11/30 19:46",
+      "page_url": "https://mikanani.me/Home/Episode/3e70064c68994246bca405b63af84c3a09cdbf1c",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 7
+    },
+    {
       "source": "anime_garden",
       "season": 2,
       "release_title": "[綠茶字幕組] 青之箱 第二季 / Ao no Hako S2 [07][WebRip][1080p][繁日內嵌]",
@@ -128,21 +147,23 @@
       "episode": 7
     },
     {
-      "source": "mikan_cn",
+      "source": "nyaa",
       "season": 2,
-      "release_title": "[绿茶字幕组] 青之箱 第二季 / Ao no Hako S2 [07][WebRip][1080p][繁日内嵌]",
-      "magnet": "magnet:?xt=urn:btih:3e70064c68994246bca405b63af84c3a09cdbf1c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 07 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:778243af8579f3512100abd1ce7c3270e462d4f5&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3%20Season%202%20/%20Ao%20no%20Hako%20%282026%29%20-%2007%20%5BWebRip%5D%5BHEVC-10bit%201",
+      "infohash": "778243af8579f3512100abd1ce7c3270e462d4f5",
       "torrent_url": "",
-      "size": 466721177,
-      "pub": "2026/11/30 19:46",
-      "page_url": "https://mikanani.me/Home/Episode/3e70064c68994246bca405b63af84c3a09cdbf1c",
-      "score": 640,
+      "size": 0,
+      "pub": "Wed, 09 Dec 2026 05:37:51 -0000",
+      "page_url": "https://nyaa.si/download/2195296.torrent",
+      "score": 825,
       "quality": {
         "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
         "media": "WEB-DL",
         "subtitles": "中文",
-        "group": "绿茶字幕组"
+        "group": "❀拨雪寻春❀"
       },
       "episode": 7
     }
@@ -154,7 +175,8 @@
       "anibt",
       "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

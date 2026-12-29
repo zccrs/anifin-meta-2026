@@ -10,24 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[ANi] Tefuda ga Ōme no Victoria /  奇招百出的維多利亞 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:CHGIY6SRVWM73GESJJLTXYXVXQB54DMR&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "11cc8c7a51ad99fd98924a573be2f5bc03de0d91",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Tue, 11 Aug 2026 23:00:44 +0800",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 6
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[DKB] Tefuda ga Oome no Victoria - S01E06 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
@@ -118,6 +100,24 @@
         "resolution": "1080p",
         "subtitles": "中文",
         "group": "爱恋字幕社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Tefuda ga Ōme no Victoria /  奇招百出的維多利亞 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:CHGIY6SRVWM73GESJJLTXYXVXQB54DMR&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "11cc8c7a51ad99fd98924a573be2f5bc03de0d91",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 11 Aug 2026 23:00:44 +0800",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 6
     },
@@ -302,13 +302,171 @@
         "group": "SubsPlease"
       },
       "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 奇招百出的维多利亚 / Tefuda ga Oome no Victoria - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:4a5bd4811a040a699054d84af82b3b9eb113ecae&dn=%5BLoliHouse%5D%20Tefuda%20ga%20Oome%20no%20Victoria%20-%2006%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=377432714&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 377432714,
+      "pub": "1786474259259",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 奇招百出的维多利亚 / Tefuda ga Oome no Victoria - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:4a5bd4811a040a699054d84af82b3b9eb113ecae&dn=%5BLoliHouse%5D%20%E5%A5%87%E6%8B%9B%E7%99%BE%E5%87%BA%E7%9A%84%E7%BB%B4%E5%A4%9A%E5%88%A9%E4%BA%9A%20/%20Tefuda%20ga%20Oome%20no%20Victoria%20-%2006%20%5BWebRip%201080p%20HEVC-10bit",
+      "infohash": "4a5bd4811a040a699054d84af82b3b9eb113ecae",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 11 Aug 2026 18:45:14 -0000",
+      "page_url": "https://nyaa.si/download/2144965.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 奇招百出的维多利亚 / 手札が多めのビクトリア / Tefuda ga Oume no Victoria S01E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:53f8fe4199c69743e465bf4832964fb31080da0b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/08/11 23:05",
+      "page_url": "https://mikanani.me/Home/Episode/53f8fe4199c69743e465bf4832964fb31080da0b",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 奇招百出的维多利亚 / 手札が多めのビクトリア / Tefuda ga Oume no Victoria S01E06 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:53f8fe4199c69743e465bf4832964fb31080da0b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-08-11T15:05:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/53f8fe4199c69743e465bf4832964fb31080da0b",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[爱恋字幕社][7月新番][奇招百出的维多利亚][Tefuda ga Oome no Victoria][06][1080P][MP4][GB][简中]",
+      "magnet": "magnet:?xt=urn:btih:1f09c54a938a597134f288cabc7264b898f26654&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 438608855,
+      "pub": "2026/08/24 09:13",
+      "page_url": "https://mikanani.me/Home/Episode/1f09c54a938a597134f288cabc7264b898f26654",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "爱恋字幕社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Tefuda ga Ōme no Victoria /  奇招百出的維多利亞 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:11cc8c7a51ad99fd98924a573be2f5bc03de0d91&dn=%5BANi%5D%20%E5%A5%87%E6%8B%9B%E7%99%BE%E5%87%BA%E7%9A%84%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%20-%2006%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=367659121&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 367659121,
+      "pub": "1786460445398",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[愛戀字幕社][7月新番][奇招百出的維多利亞][Tefuda ga Oome no Victoria][06][1080P][MP4][BIG5][繁中]",
+      "magnet": "magnet:?xt=urn:btih:44B5XYFW5T4FAMO7KYPRV3ASTID3POOE",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 418171904,
+      "pub": "2026-08-24T01:14:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725576_7_Tefuda_ga_Oome_no_Victoria_06_1080P_MP4_BIG5.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "愛戀字幕社"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 奇招百出的維多利亞 / Tefuda ga Oome no Victoria - 06 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:63fc9d191005c001485dc54f43da069b6528ec6b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 860743680,
+      "pub": "2026-08-11T15:01:51.713Z",
+      "page_url": "https://bangumi.moe/torrent/6a7b395f9605d5c690e441ed",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
+      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

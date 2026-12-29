@@ -27,13 +27,33 @@
         "group": "GM-Team"
       },
       "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[GM-Team][国漫][一斩苍穹][GuAn][2026][22][GB][4K HEVC 10Bit]",
+      "magnet": "magnet:?xt=urn:btih:e432eff9d210a0f3088028b7d77a6c638567fe45&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E4%B8%80%E6%96%A9%E8%8B%8D%E7%A9%B9%5D%5BGuAn%5D%5B2026%5D%5B22%5D%5BGB%5D%5B4K%20HEVC%2010Bit%5D",
+      "infohash": "e432eff9d210a0f3088028b7d77a6c638567fe45",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 15 Dec 2026 15:32:12 -0000",
+      "page_url": "https://nyaa.si/download/2197680.torrent",
+      "score": 1185,
+      "quality": {
+        "resolution": "2160p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "GM-Team"
+      },
+      "episode": 22
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "dmhy"
+      "dmhy",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -3,7 +3,7 @@
   "work_id": "ba912635d98c",
   "title": "身为悲剧始作俑者的最强邪恶BOSS女王为民竭心尽力。 第二季",
   "year": "2026",
-  "tmdb": "",
+  "tmdb": "213326",
   "path": "动漫/2026年-春季番/身为悲剧始作俑者的最强邪恶BOSS女王为民竭心尽力。 (2026)",
   "season": 2,
   "episode": 4,
@@ -47,6 +47,55 @@
         "group": "云歌字幕组&新Sub"
       },
       "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi] 成為悲劇元兇的最強異端，最後頭目女王為了人民犧牲奉獻 第二季 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:b7e48d38e7cf0bcb13011ac9e7a90c75a3cfedcb&dn=%5BANi%5D%20%E6%88%90%E7%82%BA%E6%82%B2%E5%8A%87%E5%85%83%E5%85%87%E7%9A%84%E6%9C%80%E5%BC%B7%E7%95%B0%E7%AB%AF%EF%BC%8C%E6%9C%80%E5%BE%8C%E9%A0%AD%E7%9B%AE%E5%A5%B3%E7%8E%8B%E7%82%BA%E4%BA%86%E4%BA%BA%E6%B0%91%E7%8A%A7%E7%89%B2%E5%A5%89%E7%8D%BB%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2004%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=362421330&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 362421330,
+      "pub": "1777383208224",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[ANi] 成為悲劇元兇的最強異端，最後頭目女王為了人民犧牲奉獻 第二季 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:W7SI2OHHZ4F4WEYBDLE6PKIMOWR473OL",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 362387456,
+      "pub": "2026-04-28T13:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717948_ANi_-_04_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "anime_garden",
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

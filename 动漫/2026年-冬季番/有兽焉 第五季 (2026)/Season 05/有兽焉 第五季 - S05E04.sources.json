@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 5,
+      "release_title": "[Gecko] Fabulous Beasts - S05E04 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC, SUB][7FE32F2E]",
+      "magnet": "magnet:?xt=urn:btih:0440a527877310b6561c107a49f761b321e9fe80&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S05E04%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%205th%20Season%29%20%5BBILI.WEB-DL%20108",
+      "infohash": "0440a527877310b6561c107a49f761b321e9fe80",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 09 Mar 2026 11:25:24 -0000",
+      "page_url": "https://nyaa.si/download/2084316.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 4
+    },
+    {
       "source": "mikan_cn",
       "season": 5,
       "release_title": "[黒ネズミたち] 有兽焉 第五季 / Fabulous Beasts 5th Season - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -29,19 +48,36 @@
     {
       "source": "nyaa",
       "season": 5,
-      "release_title": "[Gecko] Fabulous Beasts - S05E04 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC, SUB][7FE32F2E]",
-      "magnet": "magnet:?xt=urn:btih:0440a527877310b6561c107a49f761b321e9fe80&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S05E04%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%205th%20Season%29%20%5BBILI.WEB-DL%20108",
-      "infohash": "0440a527877310b6561c107a49f761b321e9fe80",
+      "release_title": "[Gecko] Fabulous Beasts - S05E04 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC][4FE69B57]",
+      "magnet": "magnet:?xt=urn:btih:8a86433ca6c871c336b1695086fec214c8295388&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S05E04%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%205th%20Season%29%20%5BBILI.WEB-DL%20108",
+      "infohash": "8a86433ca6c871c336b1695086fec214c8295388",
       "torrent_url": "",
       "size": 0,
-      "pub": "Mon, 09 Mar 2026 11:25:24 -0000",
-      "page_url": "https://nyaa.si/download/2084316.torrent",
+      "pub": "Fri, 06 Mar 2026 21:10:54 -0000",
+      "page_url": "https://nyaa.si/download/2083375.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Gecko"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 5,
+      "release_title": "[Doomdos] - 有兽焉 - 第52话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:2a8b78cc1a1577a8627c178610c23ad07eb3fd58&dn=%5BDoomdos%5D%20-%20%E6%9C%89%E5%85%BD%E7%84%89%20-%20%E7%AC%AC52%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "2a8b78cc1a1577a8627c178610c23ad07eb3fd58",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Mar 2026 05:43:31 -0000",
+      "page_url": "https://nyaa.si/download/2083142.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 4
     }

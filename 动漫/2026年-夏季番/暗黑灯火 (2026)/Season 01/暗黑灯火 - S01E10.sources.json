@@ -10,6 +10,24 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - BLACK TORCH - 10 [2160p IQ WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:e53386607d1436b7c76670926afce410898e2a34&dn=%5BDoomdos%5D%20-%20BLACK%20TORCH%20-%2010%20%5B2160p%20IQ%20WEB-DL%5D",
+      "infohash": "e53386607d1436b7c76670926afce410898e2a34",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 14:16:22 -0000",
+      "page_url": "https://nyaa.si/download/2157388.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 10
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] BLACK TORCH 暗黑灯火 - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -46,43 +64,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 暗黑灯火 / BLACK TORCH / BLACK TORCH S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260905/d1075608b3070505649fd918f48e61095e9ee2a7.torrent",
-      "size": 1503238528,
-      "pub": "2026-09-05T21:05:31.895046",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - BLACK TORCH - 10 [2160p IQ WEB-DL]",
-      "magnet": "magnet:?xt=urn:btih:e53386607d1436b7c76670926afce410898e2a34&dn=%5BDoomdos%5D%20-%20BLACK%20TORCH%20-%2010%20%5B2160p%20IQ%20WEB-DL%5D",
-      "infohash": "e53386607d1436b7c76670926afce410898e2a34",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 06 Sep 2026 14:16:22 -0000",
-      "page_url": "https://nyaa.si/download/2157388.torrent",
-      "score": 1050,
-      "quality": {
-        "resolution": "2160p",
-        "media": "WEB-DL",
-        "group": "Doomdos"
       },
       "episode": 10
     },
@@ -180,6 +161,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 暗黑灯火 / BLACK TORCH / BLACK TORCH S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260905/d1075608b3070505649fd918f48e61095e9ee2a7.torrent",
+      "size": 1503238528,
+      "pub": "2026-09-05T21:05:31.895046",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
       },
       "episode": 10
     },
@@ -513,12 +513,174 @@
         "group": "SubsPlease"
       },
       "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] BLACK TORCH 暗黑灯火 - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:452d51227d770a670ec6615ca5a38481ef8e7366&dn=%5BLoliHouse%5D%20BLACK%20TORCH%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=857672610&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 857672610,
+      "pub": "1789735434842",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] BLACK TORCH 暗黑灯火 - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:452d51227d770a670ec6615ca5a38481ef8e7366&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 857630310,
+      "pub": "2026/09/06 00:30",
+      "page_url": "https://mikanani.me/Home/Episode/452d51227d770a670ec6615ca5a38481ef8e7366",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] BLACK TORCH 暗黑灯火 - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:IUWVCIT5O4FGODWGMFOKLI4EQHXY443G",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 857629696,
+      "pub": "2026-09-05T16:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726414_LoliHouse_BLACK_TORCH_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] BLACK TORCH 暗黑灯火 - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:452d51227d770a670ec6615ca5a38481ef8e7366&dn=%5BLoliHouse%5D%20BLACK%20TORCH%20%E6%9A%97%E9%BB%91%E7%81%AF%E7%81%AB%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
+      "infohash": "452d51227d770a670ec6615ca5a38481ef8e7366",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:30:51 -0000",
+      "page_url": "https://nyaa.si/download/2156825.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 暗黑灯火 / BLACK TORCH / BLACK TORCH S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:d1075608b3070505649fd918f48e61095e9ee2a7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/09/05 21:05",
+      "page_url": "https://mikanani.me/Home/Episode/d1075608b3070505649fd918f48e61095e9ee2a7",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi]  BLACK TORCH 闇黑燈火 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ccdf368d3608151bfa8883d91ac2483068daf7c4&dn=%5BANi%5D%20BLACK%20TORCH%20%E9%97%87%E9%BB%91%E7%87%88%E7%81%AB%20-%2010%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=489911148&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 489911148,
+      "pub": "1788613268036",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] 暗黑灯火 / Black Torch - 10 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:bf16956417b0803b4fdf11a3a94be584c25b29f2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 408839782,
+      "pub": "2026/09/06 02:29",
+      "page_url": "https://mikanani.me/Home/Episode/bf16956417b0803b4fdf11a3a94be584c25b29f2",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] BLACK TORCH 闇黑燈火 / Black Torch - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:189e4a8efada2826264ed2da8f020f573c1d0b01",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1256276992,
+      "pub": "2026-09-05T13:01:28.044Z",
+      "page_url": "https://bangumi.moe/torrent/6a9c12a89605d5c6903ce317",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -29,40 +29,6 @@
       "episode": 10
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [10][1080P][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260308/ffce82fac290c541a3df445fcc0b0e22ab6e6b68.torrent",
-      "size": 376700928,
-      "pub": "2026-03-08T23:53:53.297",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 10
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [10][1080P][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/349313.torrent",
-      "size": 359252992,
-      "pub": "Sun, 08 Mar 2026 08:55:15 -0700",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 10
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 10 [WebRip 1080p HEVC-10bit AAC][无字幕]",
@@ -98,6 +64,40 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [10][1080P][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260308/ffce82fac290c541a3df445fcc0b0e22ab6e6b68.torrent",
+      "size": 376700928,
+      "pub": "2026-03-08T23:53:53.297",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [10][1080P][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/349313.torrent",
+      "size": 359252992,
+      "pub": "Sun, 08 Mar 2026 08:55:15 -0700",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
       },
       "episode": 10
     },
@@ -259,6 +259,138 @@
         "group": "SubsPlease"
       },
       "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 10 [WebRip 1080p HEVC-10bit AAC][无字幕]",
+      "magnet": "magnet:?xt=urn:btih:c56e950312441ae828a68bb1cace297da6499578&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 551792148,
+      "pub": "2026/03/04 16:16",
+      "page_url": "https://mikanani.me/Home/Episode/c56e950312441ae828a68bb1cace297da6499578",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashi Sugiru!! - 10 [WebRip 1080p HEVC-10bit AAC][无字幕]",
+      "magnet": "magnet:?xt=urn:btih:c56e950312441ae828a68bb1cace297da6499578&dn=%5BLoliHouse%5D%20%E9%AD%94%E7%8E%8B%E7%9A%84%E5%A5%B3%E5%84%BF%E5%A4%AA%E6%B8%A9%E6%9F%94%E4%BA%86%21%21%20/%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru%21%21%20-%2010%20%5BWebRip%201080p%20",
+      "infohash": "c56e950312441ae828a68bb1cace297da6499578",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 04 Mar 2026 08:16:55 -0000",
+      "page_url": "https://nyaa.si/download/2082260.torrent",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [10][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:ffce82fac290c541a3df445fcc0b0e22ab6e6b68&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 376700928,
+      "pub": "2026/03/08 23:53",
+      "page_url": "https://mikanani.me/Home/Episode/ffce82fac290c541a3df445fcc0b0e22ab6e6b68",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [10][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:ffce82fac290c541a3df445fcc0b0e22ab6e6b68&dn=%5BSakurato%5D%20Maou%20no%20Musume%20wa%20Yasashi%20Sugiru!!%20%5B10%5D%5BHEVC-10bit%201080P%20AAC%5D%5BCHS%26CHT%5D.mkv&xl=359253893&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=udp%3A%2F%2Ftracker.anm.li%3A16969%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.org%2Fannonuce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=udp%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 359253893,
+      "pub": "1784258734020",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  魔王的女儿太温柔了!! - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:61d377d35e49bc0bcb551507ea2b6f5d3daf7dd4&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 423939276,
+      "pub": "2026/03/10 21:01",
+      "page_url": "https://mikanani.me/Home/Episode/61d377d35e49bc0bcb551507ea2b6f5d3daf7dd4",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] 魔王的女兒太溫柔了!! - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:MHJXPU26JG6AXS2VCUD6UK3PLU6267OU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 423939072,
+      "pub": "2026-03-10T13:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714725_ANi_%21%21_-_10_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 魔王的女儿太温柔了!! / Maou no Musume wa Yasashisugiru!! - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:927c75313cc69e3f82f1663bd23a95b607303e06&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 840957952,
+      "pub": "2026/03/03 21:03",
+      "page_url": "https://mikanani.me/Home/Episode/927c75313cc69e3f82f1663bd23a95b607303e06",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -266,6 +398,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

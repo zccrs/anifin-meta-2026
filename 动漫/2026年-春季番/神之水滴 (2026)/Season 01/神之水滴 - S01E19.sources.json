@@ -29,23 +29,6 @@
       "episode": 19
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 19 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260814/bc2ae45e7781c2bc0a52313449e08e1f97de6bbd.torrent",
-      "size": 790836032,
-      "pub": "2026-08-14T23:31:10.215422",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 19
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[ANi] Kami no Shizuku /  神之雫 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -139,6 +122,23 @@
       "episode": 19
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 19 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260814/bc2ae45e7781c2bc0a52313449e08e1f97de6bbd.torrent",
+      "size": 790836032,
+      "pub": "2026-08-14T23:31:10.215422",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Yameii] The Drops of God - S01E19 [English Dub] [CR WEB-DL 720p H264 AAC] [8825BEE8] (Kami no Shizuku)",
@@ -155,12 +155,91 @@
         "group": "Yameii"
       },
       "episode": 19
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E19 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:5474991344c18c58fa0956ff48d1ebcac5784d0a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-08-14T15:33:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/5474991344c18c58fa0956ff48d1ebcac5784d0a",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E19 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:5474991344c18c58fa0956ff48d1ebcac5784d0a&dn=%5BNix-Raws%5D%20Kami%20no%20Shizuku%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1450792735&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1450792735,
+      "pub": "1786721626111",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Kami no Shizuku / 神之雫 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:M7WZ6IIJSPVVCDTJ3AQ7NDYPLSI7PVNZ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 419220480,
+      "pub": "2026-08-14T15:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/724873_ANi_Kami_no_Shizuku_-_19_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 19
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 19 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:bc2ae45e7781c2bc0a52313449e08e1f97de6bbd",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 829202432,
+      "pub": "2026-08-14T15:31:09.394Z",
+      "page_url": "https://bangumi.moe/torrent/6a7f34bd9605d5c6904741ff",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

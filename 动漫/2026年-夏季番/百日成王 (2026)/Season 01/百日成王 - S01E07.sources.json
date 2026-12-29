@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Crowned in a Hundred Days - S01E07 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][C3CBF66B]",
+      "magnet": "magnet:?xt=urn:btih:839fc0749e4f0e8e993cd68b825982c34a72df6c&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E07%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
+      "infohash": "839fc0749e4f0e8e993cd68b825982c34a72df6c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 14 Jul 2026 04:46:48 -0000",
+      "page_url": "https://nyaa.si/download/2132349.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 7
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 07 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -29,19 +48,34 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Gecko] Crowned in a Hundred Days - S01E07 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][C3CBF66B]",
-      "magnet": "magnet:?xt=urn:btih:839fc0749e4f0e8e993cd68b825982c34a72df6c&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E07%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
-      "infohash": "839fc0749e4f0e8e993cd68b825982c34a72df6c",
+      "release_title": "[Doomdos] - 百日成王 - 第7话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:de9ffdf051afd1a5bc362b8d0bd414eee1f2fcd5&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC7%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "de9ffdf051afd1a5bc362b8d0bd414eee1f2fcd5",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 14 Jul 2026 04:46:48 -0000",
-      "page_url": "https://nyaa.si/download/2132349.torrent",
-      "score": 575,
+      "pub": "Tue, 14 Jul 2026 04:05:10 -0000",
+      "page_url": "https://nyaa.si/download/2132331.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第7话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:d34bf0444d6b01df22e95efd69acbdf07e25cc42&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC7%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "d34bf0444d6b01df22e95efd69acbdf07e25cc42",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 14 Jul 2026 04:03:39 -0000",
+      "page_url": "https://nyaa.si/download/2132329.torrent",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "Doomdos"
       },
       "episode": 7
     }

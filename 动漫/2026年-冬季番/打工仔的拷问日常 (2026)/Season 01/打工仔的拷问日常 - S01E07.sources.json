@@ -50,24 +50,6 @@
       "episode": 7
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  打工仔的拷问日常 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260215/0f308e9ec8a3fb6056c6550937eaf0745bf71f0c.torrent",
-      "size": 291608992,
-      "pub": "2026-02-15T23:01:03.088301",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 打工仔的拷问日常 / Goumon Baito-kun no Nichijou - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -146,6 +128,24 @@
       "episode": 7
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  打工仔的拷问日常 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260215/0f308e9ec8a3fb6056c6550937eaf0745bf71f0c.torrent",
+      "size": 291608992,
+      "pub": "2026-02-15T23:01:03.088301",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "The Daily Life of a Part Time Torturer S01E07 1080p CR WEB-DL AAC2.0 H 264-VARYG (Goumon Baito-kun no Nichijou, Multi-Subs)",
@@ -178,12 +178,113 @@
         "group": "SubsPlease"
       },
       "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 打工仔的拷问日常 / Goumon Baito-kun no Nichijou - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:5e47d539c1793538aaf9f3dcd02fdc77e118fa9a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 381157376,
+      "pub": "2026/02/16 11:27",
+      "page_url": "https://mikanani.me/Home/Episode/5e47d539c1793538aaf9f3dcd02fdc77e118fa9a",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 打工仔的拷问日常 / Goumon Baito-kun no Nichijou - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:LZD5KOOBPE2TRKXZ6PONAL64O7QRR6U2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 381157376,
+      "pub": "2026-02-16T03:27:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/713379_LoliHouse_Goumon_Baito-kun_no_Nichijou_-_07_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 打工仔的拷问日常 / Goumon Baito-kun no Nichijou - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:5e47d539c1793538aaf9f3dcd02fdc77e118fa9a&dn=%5BLoliHouse%5D%20%E6%89%93%E5%B7%A5%E4%BB%94%E7%9A%84%E6%8B%B7%E9%97%AE%E6%97%A5%E5%B8%B8%20/%20Goumon%20Baito-kun%20no%20Nichijou%20-%2007%20%5BWebRip%201080p%20HEVC-10bi",
+      "infohash": "5e47d539c1793538aaf9f3dcd02fdc77e118fa9a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 16 Feb 2026 03:27:47 -0000",
+      "page_url": "https://nyaa.si/download/2076919.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  打工仔的拷问日常 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:0f308e9ec8a3fb6056c6550937eaf0745bf71f0c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 291608985,
+      "pub": "2026/02/15 23:01",
+      "page_url": "https://mikanani.me/Home/Episode/0f308e9ec8a3fb6056c6550937eaf0745bf71f0c",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 打工仔的拷问日常 / Goumon Baito-kun no Nichijou - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3bbc969d998b75bcb1deb2780011746fdaccadb1",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 257770496,
+      "pub": "2026-02-15T15:00:40.321Z",
+      "page_url": "https://bangumi.moe/torrent/6991df9838b31e03ee0e1348",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

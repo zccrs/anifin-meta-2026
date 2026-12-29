@@ -50,24 +50,6 @@
       "episode": 10
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[绿茶字幕组] 能帮我弄干净吗？ / Kirei ni Shite Moraemasu ka [10][WebRip][1080p][繁日内嵌]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260413/17984409748fabfba30dedd48cb7a63ae2fcec11.torrent",
-      "size": 554738624,
-      "pub": "2026-04-13T20:32:19.326",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "绿茶字幕组"
-      },
-      "episode": 10
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[黑白字幕组]可以帮忙洗干净吗？ / Kirei ni Shitemoraemasu ka [10] [webRip] [HEVC-8bit 1080P AAC] [繁日内嵌](检索:能帮我弄干净吗？/大姐姐的绮丽日常)",
@@ -106,6 +88,24 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "黑白字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 能帮我弄干净吗？ / Kirei ni Shite Moraemasu ka [10][WebRip][1080p][繁日内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260413/17984409748fabfba30dedd48cb7a63ae2fcec11.torrent",
+      "size": 554738624,
+      "pub": "2026-04-13T20:32:19.326",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
       },
       "episode": 10
     },
@@ -258,12 +258,132 @@
         "group": "Erai-raws"
       },
       "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黑白字幕组]可以帮忙洗干净吗？ / Kirei ni Shitemoraemasu ka [10] [webRip] [HEVC-8bit 1080P AAC] [繁日内嵌](检索:能帮我弄干净吗？/大姐姐的绮丽日常)",
+      "magnet": "magnet:?xt=urn:btih:48af86313c7e7120eada85bb23b64c1025eb8f70&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 272944332,
+      "pub": "2026/03/13 21:18",
+      "page_url": "https://mikanani.me/Home/Episode/48af86313c7e7120eada85bb23b64c1025eb8f70",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "黑白字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黑白字幕组]可以帮忙洗干净吗？ / Kirei ni Shitemoraemasu ka [10] [webRip] [HEVC-8bit 1080P AAC] [繁日内嵌](检索:能帮我弄干净吗？/大姐姐的绮丽日常)",
+      "magnet": "magnet:?xt=urn:btih:JCXYMMJ4PZYSB2W2QW5SHNSMCAS6XD3Q",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 272944128,
+      "pub": "2026-03-13T13:18:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714895_Kirei_ni_Shitemoraemasu_ka_10_webRip_HEVC-8bit_1080P_AAC.html",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "黑白字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黑白字幕组]可以帮忙洗干净吗？ / Kirei ni Shitemoraemasu ka [10] [webRip] [HEVC-8bit 1080P AAC] [简日内嵌](检索:能帮我弄干净吗？/大姐姐的绮丽日常)",
+      "magnet": "magnet:?xt=urn:btih:226a3e7fbb659e902a86387cfc597b5d6c445a45&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 272839475,
+      "pub": "2026/03/13 21:17",
+      "page_url": "https://mikanani.me/Home/Episode/226a3e7fbb659e902a86387cfc597b5d6c445a45",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "黑白字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 能帮我弄干净吗？ / Kirei ni Shite Moraemasu ka [10][WebRip][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:17984409748fabfba30dedd48cb7a63ae2fcec11&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 554738647,
+      "pub": "2026/04/13 20:32",
+      "page_url": "https://mikanani.me/Home/Episode/17984409748fabfba30dedd48cb7a63ae2fcec11",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 能幫我弄乾淨嗎？ / Kirei ni Shite Moraemasu ka [10][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:C6MEICLUR6V7XIYN5XKIZN5GHLRPZ3AR",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 529006592,
+      "pub": "2026-04-13T12:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/716844_Kirei_ni_Shite_Moraemasu_ka_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 可以幫忙洗乾淨嗎？ / Kirei ni Shitemoraemasu ka. - 10 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:56a0d51b285a9e5ee7fa830697e38cde8ffbbe17",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 783254528,
+      "pub": "2026-03-12T17:55:37.833Z",
+      "page_url": "https://bangumi.moe/torrent/69b2fe1984f11a93b5e01c07",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Gecko] Fabulous Beasts - S06E03 (有兽焉; You Shou Yan 6th Season) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][D0A74A94]",
+      "magnet": "magnet:?xt=urn:btih:158e8f65d4e862efa72710c6c3f0c6421838abe6&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S06E03%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%206th%20Season%29%20%5BBILI.WEB-DL%20108",
+      "infohash": "158e8f65d4e862efa72710c6c3f0c6421838abe6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 12 Aug 2026 18:43:12 -0000",
+      "page_url": "https://nyaa.si/download/2145419.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 3
+    },
+    {
       "source": "mikan_cn",
       "season": 6,
       "release_title": "[黒ネズミたち] 有兽焉 第六季 / Fabulous Beasts 6th Season - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -46,19 +65,18 @@
     {
       "source": "nyaa",
       "season": 6,
-      "release_title": "[Gecko] Fabulous Beasts - S06E03 (有兽焉; You Shou Yan 6th Season) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][D0A74A94]",
-      "magnet": "magnet:?xt=urn:btih:158e8f65d4e862efa72710c6c3f0c6421838abe6&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S06E03%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%206th%20Season%29%20%5BBILI.WEB-DL%20108",
-      "infohash": "158e8f65d4e862efa72710c6c3f0c6421838abe6",
+      "release_title": "[Doomdos] - 有兽焉 - 第63话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:e0e2e086b2a4ccd127b532bd6aa37275cbc2289d&dn=%5BDoomdos%5D%20-%20%E6%9C%89%E5%85%BD%E7%84%89%20-%20%E7%AC%AC63%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "e0e2e086b2a4ccd127b532bd6aa37275cbc2289d",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 12 Aug 2026 18:43:12 -0000",
-      "page_url": "https://nyaa.si/download/2145419.torrent",
-      "score": 575,
+      "pub": "Wed, 12 Aug 2026 02:09:25 -0000",
+      "page_url": "https://nyaa.si/download/2145067.torrent",
+      "score": 550,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
         "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "Doomdos"
       },
       "episode": 3
     }

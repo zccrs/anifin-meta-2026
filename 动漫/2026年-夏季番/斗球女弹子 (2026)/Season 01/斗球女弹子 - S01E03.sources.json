@@ -28,6 +28,25 @@
       "episode": 3
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E03 REPACK 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a82db69e47c1575d96c43eecf0dd5494aa262de0&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E03%20REPACK%201080p%20AMZN%20WEB-DL%20DDP2.0%20H",
+      "infohash": "a82db69e47c1575d96c43eecf0dd5494aa262de0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 21 Jul 2026 12:17:30 -0000",
+      "page_url": "https://nyaa.si/download/2135584.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 3
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 斗球女弹子 / Honoo no Toukyuujo: Dodge Danko - 03 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -62,21 +81,58 @@
       "episode": 3
     },
     {
-      "source": "nyaa",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E03 REPACK 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:a82db69e47c1575d96c43eecf0dd5494aa262de0&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E03%20REPACK%201080p%20AMZN%20WEB-DL%20DDP2.0%20H",
-      "infohash": "a82db69e47c1575d96c43eecf0dd5494aa262de0",
+      "release_title": "[ANi] Hono no Tokyujo Dodge Danko / 鬥球女彈子 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:4U4RMPQ4YIPXPTC635JCKCTYEHODOHHO",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 21 Jul 2026 12:17:30 -0000",
-      "page_url": "https://nyaa.si/download/2135584.torrent",
-      "score": 550,
+      "size": 619498496,
+      "pub": "2026-07-20T15:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/723161_ANi_Hono_no_Tokyujo_Dodge_Danko_-_03_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  鬥球女彈子 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:e539163e1cc21f77cc5edf52250a7821dc371cee&dn=%5BANi%5D%20%E9%AC%A5%E7%90%83%E5%A5%B3%E5%BD%88%E5%AD%90%20-%2003%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=619471346&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 619471346,
+      "pub": "1784559654976",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 03 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:adb133074363b7a0c9c88ea71e90d8a746dab1fe",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 781828096,
+      "pub": "2026-07-24T15:01:09.464Z",
+      "page_url": "https://bangumi.moe/torrent/6a637e35a9616b26395308d1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 3
     }
@@ -86,6 +142,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

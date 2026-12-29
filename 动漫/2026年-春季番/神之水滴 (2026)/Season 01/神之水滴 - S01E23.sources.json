@@ -10,42 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E23 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260911/7b3cde6550aa6a30df7b31a9ed649b6a3dc1e8eb.torrent",
-      "size": 1503238528,
-      "pub": "2026-09-11T23:35:29.593852",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 23
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 23 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260911/c92daf100a94159f78c4e885f0f16071cd9a1107.torrent",
-      "size": 793142912,
-      "pub": "2026-09-11T23:31:07.82239",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 23
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ASW] Kami no Shizuku - 23 [1080p HEVC x265 10Bit][AAC]",
@@ -61,6 +25,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 23
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E23 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260911/7b3cde6550aa6a30df7b31a9ed649b6a3dc1e8eb.torrent",
+      "size": 1503238528,
+      "pub": "2026-09-11T23:35:29.593852",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
       },
       "episode": 23
     },
@@ -269,6 +252,23 @@
       "episode": 23
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 23 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260911/c92daf100a94159f78c4e885f0f16071cd9a1107.torrent",
+      "size": 793142912,
+      "pub": "2026-09-11T23:31:07.82239",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 23
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Kami no Shizuku - 23 [720p CR WEB-DL AVC AAC][MultiSub][A321FABE]",
@@ -357,12 +357,91 @@
         "group": "SubsPlease"
       },
       "episode": 23
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E23 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:7b3cde6550aa6a30df7b31a9ed649b6a3dc1e8eb",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-09-11T15:35:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/7b3cde6550aa6a30df7b31a9ed649b6a3dc1e8eb",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 23
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E23 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:7b3cde6550aa6a30df7b31a9ed649b6a3dc1e8eb&dn=%5BNix-Raws%5D%20Kami%20no%20Shizuku%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1451055539&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1451055539,
+      "pub": "1789140923754",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 23
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Kami no Shizuku / 神之雫 - 23 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:JA7UMAGXSQ6HPJBYQH5IDJKSNU4HKRP3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 417437696,
+      "pub": "2026-09-11T15:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/726782_ANi_Kami_no_Shizuku_-_23_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 23
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 23 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c92daf100a94159f78c4e885f0f16071cd9a1107",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 831625216,
+      "pub": "2026-09-11T15:31:03.956Z",
+      "page_url": "https://bangumi.moe/torrent/6aa41eb79605d5c6901322d3",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 23
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

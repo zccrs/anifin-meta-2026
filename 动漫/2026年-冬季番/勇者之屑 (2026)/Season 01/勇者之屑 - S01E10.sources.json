@@ -50,24 +50,6 @@
       "episode": 10
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[离谱Sub] 勇者之屑 / 勇者のクズ / Yuusha no Kuzu [10][HEVC AAC][1080p][简繁日内封][招募翻校轴]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260413/7edc4193d529e266bb56f079f673a23bedca1256.torrent",
-      "size": 535172224,
-      "pub": "2026-04-13T01:12:55.079",
-      "score": 615,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "subtitles": "中文",
-        "group": "离谱Sub"
-      },
-      "episode": 10
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
@@ -85,6 +67,24 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 勇者之屑 / 勇者のクズ / Yuusha no Kuzu [10][HEVC AAC][1080p][简繁日内封][招募翻校轴]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260413/7edc4193d529e266bb56f079f673a23bedca1256.torrent",
+      "size": 535172224,
+      "pub": "2026-04-13T01:12:55.079",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
       },
       "episode": 10
     },
@@ -180,14 +180,175 @@
         "group": "猎户压制部"
       },
       "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
+      "magnet": "magnet:?xt=urn:btih:cd412f73844c389d52201faecff8ba5d4db7bbce&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 937552773,
+      "pub": "2026/03/18 19:21",
+      "page_url": "https://mikanani.me/Home/Episode/cd412f73844c389d52201faecff8ba5d4db7bbce",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
+      "magnet": "magnet:?xt=urn:btih:cd412f73844c389d52201faecff8ba5d4db7bbce&dn=%5BLoliHouse%5D%20Yuusha%20no%20Kuzu%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=894122153&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 894122153,
+      "pub": "1784226206347",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
+      "magnet": "magnet:?xt=urn:btih:ZVAS644EJQ4J2URAD6XM76F2LVG3PO6O",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 894119936,
+      "pub": "2026-03-18T11:21:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715194_LoliHouse_Yuusha_no_Kuzu_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
+      "magnet": "magnet:?xt=urn:btih:cd412f73844c389d52201faecff8ba5d4db7bbce&dn=%5BLoliHouse%5D%20%E5%8B%87%E8%80%85%E4%B9%8B%E6%B8%A3%20/%20Yuusha%20no%20Kuzu%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D%28%E6%A3%80%E7%B4%A2%E7%94%A8",
+      "infohash": "cd412f73844c389d52201faecff8ba5d4db7bbce",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 18 Mar 2026 11:21:54 -0000",
+      "page_url": "https://nyaa.si/download/2087442.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 勇者之屑 / 勇者のクズ / Yuusha no Kuzu [10][HEVC AAC][1080p][简繁日内封][招募翻校轴]",
+      "magnet": "magnet:?xt=urn:btih:7edc4193d529e266bb56f079f673a23bedca1256&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 535172218,
+      "pub": "2026/04/13 01:12",
+      "page_url": "https://mikanani.me/Home/Episode/7edc4193d529e266bb56f079f673a23bedca1256",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Scum of the Brave /  勇者之渣 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:8fe484cbd123defdd49710cb5a226f79eec93e95&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 498388172,
+      "pub": "2026/03/15 00:41",
+      "page_url": "https://mikanani.me/Home/Episode/8fe484cbd123defdd49710cb5a226f79eec93e95",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[猎户压制部] 勇者之屑 / Yuusha no Kuzu [10] [1080p] [简日内嵌] [2026年1月番]",
+      "magnet": "magnet:?xt=urn:btih:ab698fba3e500b1374f3825a8a94e960d9d1782c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 572941926,
+      "pub": "2026/03/20 23:13",
+      "page_url": "https://mikanani.me/Home/Episode/ab698fba3e500b1374f3825a8a94e960d9d1782c",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 勇者之渣 / Yuusha no Kuzu - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:080b965cd445a3715c0ef30f391b0bcfe2da5774",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1019644928,
+      "pub": "2026-03-14T17:07:51.161Z",
+      "page_url": "https://bangumi.moe/torrent/69b595e784f11a93b50e62d7",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

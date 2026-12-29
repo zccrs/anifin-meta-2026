@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 5,
+      "release_title": "[Gecko] Fabulous Beasts - S05E10 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC, SUB][657CAB3C]",
+      "magnet": "magnet:?xt=urn:btih:081b7491e516851f39f36254aa805769837a75d9&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S05E10%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%205th%20Season%29%20%5BBILI.WEB-DL%20108",
+      "infohash": "081b7491e516851f39f36254aa805769837a75d9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 Apr 2026 14:08:30 -0000",
+      "page_url": "https://nyaa.si/download/2100218.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 10
+    },
+    {
       "source": "mikan_cn",
       "season": 5,
       "release_title": "[黒ネズミたち] 有兽焉 第五季 / Fabulous Beasts 5th Season - 10 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -29,19 +48,17 @@
     {
       "source": "nyaa",
       "season": 5,
-      "release_title": "[Gecko] Fabulous Beasts - S05E10 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC, SUB][657CAB3C]",
-      "magnet": "magnet:?xt=urn:btih:081b7491e516851f39f36254aa805769837a75d9&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S05E10%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%205th%20Season%29%20%5BBILI.WEB-DL%20108",
-      "infohash": "081b7491e516851f39f36254aa805769837a75d9",
+      "release_title": "[Doomdos] - 有兽焉 - 第58话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:3c8dcac71e23b3bfd8362fdb8a818da689ad17e8&dn=%5BDoomdos%5D%20-%20%E6%9C%89%E5%85%BD%E7%84%89%20-%20%E7%AC%AC58%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "3c8dcac71e23b3bfd8362fdb8a818da689ad17e8",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sun, 19 Apr 2026 14:08:30 -0000",
-      "page_url": "https://nyaa.si/download/2100218.torrent",
-      "score": 550,
+      "pub": "Fri, 17 Apr 2026 04:48:55 -0000",
+      "page_url": "https://nyaa.si/download/2099106.torrent",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "Doomdos"
       },
       "episode": 10
     }

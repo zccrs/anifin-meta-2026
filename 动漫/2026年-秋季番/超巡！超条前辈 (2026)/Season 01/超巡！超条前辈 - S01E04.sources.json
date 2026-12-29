@@ -1,1 +1,196 @@
-{"schema":1,"work_id":"fb0dc233b1a7","title":"超巡！超条前辈","year":"2026","tmdb":"327765","path":"动漫/2026年-秋季番/超巡！超条前辈 (2026)","season":1,"episode":4,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261110/c51d30c6fb62a5d49a1a22c62e362756086daa48.torrent","size":928514048,"pub":"2026-11-10T22:49:07.87899","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":4},{"source":"mikan_cn","season":1,"release_title":"[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261027/33a272e8947796af82ea7d5383eb2b27f00aec3d.torrent","size":308700768,"pub":"2026-10-27T22:31:42.839737","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":4},{"source":"acg_rip","season":1,"release_title":"[ANi] Super Psychic Policeman Chojo /  超巡！超條前輩 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/366341.torrent","size":308660224,"pub":"Tue, 27 Oct 2026 07:31:38 -0700","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":4}]}
+{
+  "schema": 1,
+  "work_id": "fb0dc233b1a7",
+  "title": "超巡！超条前辈",
+  "year": "2026",
+  "tmdb": "327765",
+  "path": "动漫/2026年-秋季番/超巡！超条前辈 (2026)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261110/c51d30c6fb62a5d49a1a22c62e362756086daa48.torrent",
+      "size": 928514048,
+      "pub": "2026-11-10T22:49:07.87899",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261027/33a272e8947796af82ea7d5383eb2b27f00aec3d.torrent",
+      "size": 308700768,
+      "pub": "2026-10-27T22:31:42.839737",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超條前輩 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/366341.torrent",
+      "size": 308660224,
+      "pub": "Tue, 27 Oct 2026 07:31:38 -0700",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超條前輩 / 超巡！超条先輩 / Choujun Choujou Senpai S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:c51d30c6fb62a5d49a1a22c62e362756086daa48&dn=%5BNix-Raws%5D%20Choujun%20Choujou%20Senpai%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=928523697&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 928523697,
+      "pub": "1794322140437",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:c51d30c6fb62a5d49a1a22c62e362756086daa48&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 928514048,
+      "pub": "2026/11/10 22:49",
+      "page_url": "https://mikanani.me/Home/Episode/c51d30c6fb62a5d49a1a22c62e362756086daa48",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E04 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:c51d30c6fb62a5d49a1a22c62e362756086daa48",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 928514048,
+      "pub": "2026-11-10T14:49:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/c51d30c6fb62a5d49a1a22c62e362756086daa48",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Super Psychic Policeman Chojo /  超巡！超条前辈 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:33a272e8947796af82ea7d5383eb2b27f00aec3d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 308700774,
+      "pub": "2026/10/27 22:31",
+      "page_url": "https://mikanani.me/Home/Episode/33a272e8947796af82ea7d5383eb2b27f00aec3d",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Gecko] Super Psychic Policeman Chojo - S01E04 (超巡！超条先輩; Choujun! Choujou-senpai) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][EBAFA849]",
+      "magnet": "magnet:?xt=urn:btih:dd207b877939fccf32bd66d27cc3ada8ce97b853&dn=%5BGecko%5D+Super+Psychic+Policeman+Chojo+-+S01E04+%5BCTHP.WEB-DL+1080P+AVC%2C+AAC%2C+M-SUB%5D%5BEBAFA849%5D.mkv&xl=722689814&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=https%3A%2F%2Ftracker.anirena.com%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.anirena.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=wss%3A%2F%2Ftracker.btorrent.xyz%3A443&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Ff%2FcP5Z2w_noYcC3hGBdr4KEQaYZ2tghozbh4MNh0NWniV5nT6J9-KiwNU_RmKO9R8SSDYAMAAuPBwfoNKuZeybxCcyAnMkcDbXlgB5K7Zy6HVWwI886EQlB7cRMHWimGsRRVCP_piTJDMYtsc10v3gMt25uwRRhnYeTP82KYsj5QHXe7z0bJ_Rc-zxETJ355QtcoBbQEd3YBQ8POrVq5akU8c&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fd%2FN_eSUmRKZ27xj9MQHZPQRr77oBpYmg4cWjY2W5cBDa7OEHSj",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 722689814,
+      "pub": "1793174372451",
+      "page_url": "",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 超巡！超條前輩 / Choujun! Choujou-senpai - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cba3f6dcfdac5bab078a12d2efe99bdc5a9ef769",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 973423616,
+      "pub": "2026-10-27T14:31:10.182Z",
+      "page_url": "https://bangumi.moe/torrent/6ae0b5ae992853e4c9037a4e",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "anibt",
+      "anime_garden",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

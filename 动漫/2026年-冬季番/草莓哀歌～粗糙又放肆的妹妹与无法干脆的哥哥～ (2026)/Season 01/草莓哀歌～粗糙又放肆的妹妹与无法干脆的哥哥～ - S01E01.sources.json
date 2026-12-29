@@ -99,14 +99,89 @@
         "group": "KyokuSai"
       },
       "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 草莓哀歌~散漫嚣张的妹妹与无法释怀的哥哥~ / Ichigo Aika： Zatsu de Namaiki na Imouto to Warikirenai Ani [01][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:e95c223521b710a6ed832878dea4824868f6da2b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 76126617,
+      "pub": "2026/01/11 16:31",
+      "page_url": "https://mikanani.me/Home/Episode/e95c223521b710a6ed832878dea4824868f6da2b",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 草莓哀歌~散漫嚣张的妹妹与无法释怀的哥哥~ / Ichigo Aika： Zatsu de Namaiki na Imouto to Warikirenai Ani [01][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:5FOCENJBW4IKN3MDFB4N5JECJBUPNWRL",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 76126208,
+      "pub": "2026-01-11T08:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/710830_Ichigo_Aika_Zatsu_de_Namaiki_na_Imouto_to_Warikirenai_Ani_01_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[桜都字幕组] 草莓哀歌~散漫嚣张的妹妹与无法释怀的哥哥~ / Ichigo Aika： Zatsu de Namaiki na Imouto to Warikirenai Ani [01][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:e95c223521b710a6ed832878dea4824868f6da2b&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E8%8D%89%E8%8E%93%E5%93%80%E6%AD%8C~%E6%95%A3%E6%BC%AB%E5%9A%A3%E5%BC%A0%E7%9A%84%E5%A6%B9%E5%A6%B9%E4%B8%8E%E6%97%A0%E6%B3%95%E9%87%8A%E6%80%80%E7%9A%84%E5%93%A5%E5%93%A5~%20/%20Ichigo%20Aika%EF%BC%9A%20Zatsu%20de%20Namaiki%20na%20Imouto%20to%20Warik",
+      "infohash": "e95c223521b710a6ed832878dea4824868f6da2b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 11 Jan 2026 11:32:39 -0000",
+      "page_url": "https://nyaa.si/download/2062956.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[KyokuSai] イチゴ哀歌～雑で生イキな妹と割り切れない兄～ / Ichigo Aika: Zatsu de Namaiki na Imouto to Warikirenai Ani [01][720P][WEB-DL][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:4QZ6HEGPDDLMO7PRQHVZK7PIQM5RPTSD",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 257110016,
+      "pub": "2025-12-21T17:44:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/709552_KyokuSai_Ichigo_Aika_Zatsu_de_Namaiki_na_Imouto_to_Warikirenai_Ani_01_720P_WEB-DL_AVC_AAC.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "KyokuSai"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

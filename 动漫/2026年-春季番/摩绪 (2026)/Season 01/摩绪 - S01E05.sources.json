@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "work_id": "3567b2539d23",
+  "title": "摩绪",
+  "year": "2026",
+  "tmdb": "295999",
+  "path": "动漫/2026年-春季番/摩绪 (2026)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] MAO摩绪 - 05 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:48c9bd7df08a0c94352a355f4ed202f21e03a3ee&dn=%5BLoliHouse%5D%20MAO%20-%2005%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=701862447&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 701862447,
+      "pub": "1784224744697",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] MAO摩绪 - 05 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:JDE327PQRIGJINJKGVPU5UQC6IPAHI7O",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 701811712,
+      "pub": "2026-05-03T07:43:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/718221_LoliHouse_MAO_-_05_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[綠茶字幕組]「憑你也想討伐魔王？」被勇者小隊逐出隊伍，只好在王都自在過活 / Omae Gotoki ga Maou ni Kateru to Omou na [05][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:I7GJ46JRBOHGTVA2IISYL7WKVL6727ND",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 426246144,
+      "pub": "2026-02-27T06:39:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714017_Omae_Gotoki_ga_Maou_ni_Kateru_to_Omou_na_05_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] MAO / MAO 摩緒 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:XLIW4IC3N7SVAW5ZVOAWVQYTQN7CIFNK",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 523763712,
+      "pub": "2026-05-04T04:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/718264_ANi_MAO_MAO_-_05_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 05 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:188c3a0b3bc368c46734bb95ad770ee979357a77",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 352321536,
+      "pub": "2026-05-02T15:45:45.536Z",
+      "page_url": "https://bangumi.moe/torrent/69f61c2984f11a93b5cef43a",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "anime_garden"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

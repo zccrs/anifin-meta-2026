@@ -27,12 +27,70 @@
         "group": "ToonsHub"
       },
       "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[ANi] The Beginning After the End / 終末起點 第 2 季 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:A5LJT3OVFUKIKDUTLFIQU5SEB2RFHWSO",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 376228864,
+      "pub": "2026-04-22T16:46:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717607_ANi_The_Beginning_After_the_End_2_-_04_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi] The Beginning After the End - 終末起點 第 2 季 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:075699edd52d14850e9359510a76440ea253da4e&dn=%5BANi%5D%20%E7%B5%82%E6%9C%AB%E8%B5%B7%E9%BB%9E%20%E7%AC%AC%202%20%E5%AD%A3%20-%2004%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=376209743&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 376209743,
+      "pub": "1777372012478",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[猎户压制部] 终末起点 第二季 / Saikyou no Ousama, Nidome no Jinsei wa Nani o Suru S2 [04] [1080p] [繁日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:Q5HOPYVSWNADLXJAUS7BS5L6EMC6RVB4",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 346448896,
+      "pub": "2026-04-26T14:52:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717834_Saikyou_no_Ousama_Nidome_no_Jinsei_wa_Nani_o_Suru_S2_04_1080p_2026_4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

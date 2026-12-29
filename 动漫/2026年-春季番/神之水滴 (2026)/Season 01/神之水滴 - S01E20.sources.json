@@ -29,23 +29,6 @@
       "episode": 20
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 20 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260821/f988221373d344f46109d991d57258c81fe95e96.torrent",
-      "size": 980104000,
-      "pub": "2026-08-21T23:31:27.984122",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 20
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[ANi] Kami no Shizuku /  神之雫 - 20 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -139,6 +122,23 @@
       "episode": 20
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 20 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260821/f988221373d344f46109d991d57258c81fe95e96.torrent",
+      "size": 980104000,
+      "pub": "2026-08-21T23:31:27.984122",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 20
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Yameii] The Drops of God - S01E20 [English Dub] [CR WEB-DL 720p H264 AAC] [CF73261D] (Kami no Shizuku)",
@@ -155,12 +155,91 @@
         "group": "Yameii"
       },
       "episode": 20
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E20 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:4a9d7ee111e2eb13b5188282680caef6f11cf387&dn=%5BNix-Raws%5D%20Kami%20no%20Shizuku%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1445868858&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1445868858,
+      "pub": "1787326557782",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 20
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E20 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:4a9d7ee111e2eb13b5188282680caef6f11cf387",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1395863552,
+      "pub": "2026-08-21T15:36:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/4a9d7ee111e2eb13b5188282680caef6f11cf387",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 20
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Kami no Shizuku /  神之雫 - 20 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:d182718bdea12cb7413ca37f7defc6f9546da56f&dn=%5BANi%5D%20%E7%A5%9E%E4%B9%8B%E9%9B%AB%20-%2020%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=530485120&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 530485120,
+      "pub": "1787326252050",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 20
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 20 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:f988221373d344f46109d991d57258c81fe95e96",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1027729408,
+      "pub": "2026-08-21T15:31:27.710Z",
+      "page_url": "https://bangumi.moe/torrent/6a886f4f9605d5c690361d5b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 20
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

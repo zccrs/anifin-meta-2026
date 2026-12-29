@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Gecko] Fabulous Beasts - S06E04 (有兽焉; You Shou Yan 6th Season) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][5C297643]",
+      "magnet": "magnet:?xt=urn:btih:0df6c3be2f0ddb16f1600f557e2374d09fad46f2&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S06E04%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%206th%20Season%29%20%5BBILI.WEB-DL%20108",
+      "infohash": "0df6c3be2f0ddb16f1600f557e2374d09fad46f2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Aug 2026 02:29:48 -0000",
+      "page_url": "https://nyaa.si/download/2148265.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 4
+    },
+    {
       "source": "acg_rip",
       "season": 6,
       "release_title": "[黒ネズミたち] 有兽焉 第六季 / Fabulous Beasts 6th Season - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -46,19 +65,36 @@
     {
       "source": "nyaa",
       "season": 6,
-      "release_title": "[Gecko] Fabulous Beasts - S06E04 (有兽焉; You Shou Yan 6th Season) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][5C297643]",
-      "magnet": "magnet:?xt=urn:btih:0df6c3be2f0ddb16f1600f557e2374d09fad46f2&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S06E04%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%206th%20Season%29%20%5BBILI.WEB-DL%20108",
-      "infohash": "0df6c3be2f0ddb16f1600f557e2374d09fad46f2",
+      "release_title": "[Doomdos] - 有兽焉 - 第64话 - [4K BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:18b1fb51018bb7fb7d379e20e73f471a19c00593&dn=%5BDoomdos%5D%20-%20%E6%9C%89%E5%85%BD%E7%84%89%20-%20%E7%AC%AC64%E8%AF%9D%20-%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "18b1fb51018bb7fb7d379e20e73f471a19c00593",
       "torrent_url": "",
       "size": 0,
-      "pub": "Wed, 19 Aug 2026 02:29:48 -0000",
-      "page_url": "https://nyaa.si/download/2148265.torrent",
-      "score": 575,
+      "pub": "Fri, 21 Aug 2026 15:18:37 -0000",
+      "page_url": "https://nyaa.si/download/2149348.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Doomdos] - 有兽焉 - 第64话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:757cffb5cf036fdf3da82cc3fc64ca6839fa571d&dn=%5BDoomdos%5D%20-%20%E6%9C%89%E5%85%BD%E7%84%89%20-%20%E7%AC%AC64%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "757cffb5cf036fdf3da82cc3fc64ca6839fa571d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Aug 2026 02:02:14 -0000",
+      "page_url": "https://nyaa.si/download/2148261.torrent",
+      "score": 550,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
         "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "Doomdos"
       },
       "episode": 4
     }

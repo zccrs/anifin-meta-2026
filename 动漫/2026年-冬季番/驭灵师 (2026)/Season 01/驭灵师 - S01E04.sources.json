@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260307/812fbba99c39c251be856b33ec45715053fd0134.torrent",
-      "size": 306498752,
-      "pub": "2026-03-07T11:00:44.325367",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 4
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ToonsHub] B King S01E04 1080p BILI WEB-DL AAC2.0 H.265 (Yu Ling Shi, Multi-Subs)",
@@ -80,6 +63,57 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260307/812fbba99c39c251be856b33ec45715053fd0134.torrent",
+      "size": 306498752,
+      "pub": "2026-03-07T11:00:44.325367",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第4话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:3e35b3b11582e1fc1614188937e87a251262260f&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC4%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "3e35b3b11582e1fc1614188937e87a251262260f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 18:56:14 -0000",
+      "page_url": "https://nyaa.si/download/2115526.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第04话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:6f1022cbd3646cf78f719275c0e508dc492c0d64&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC04%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "6f1022cbd3646cf78f719275c0e508dc492c0d64",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Mar 2026 05:39:38 -0000",
+      "page_url": "https://nyaa.si/download/2082623.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 4
     }

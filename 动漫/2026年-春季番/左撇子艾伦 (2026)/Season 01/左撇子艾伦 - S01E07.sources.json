@@ -10,6 +10,44 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Hidarikiki no Eren - 07 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:b78b9f492eb3cbd42e885a1558654de128af3bcf&dn=%5BASW%5D%20Hidarikiki%20no%20Eren%20-%2007%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "b78b9f492eb3cbd42e885a1558654de128af3bcf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 19 May 2026 16:38:59 -0000",
+      "page_url": "https://nyaa.si/download/2111734.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Hidarikiki no Eren - 07 [1080p CR WEBRip HEVC AAC][MultiSub][182C3AFD]",
+      "magnet": "magnet:?xt=urn:btih:4c42a628a2e860406b5715f7fe9913f97ecce8f1&dn=%5BErai-raws%5D%20Hidarikiki%20no%20Eren%20-%2007%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B182C3AF",
+      "infohash": "4c42a628a2e860406b5715f7fe9913f97ecce8f1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 19 May 2026 18:53:52 -0000",
+      "page_url": "https://nyaa.si/download/2111791.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 7
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[ANi] Eren the Southpaw /  左撇子艾倫 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -60,44 +98,6 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ASW] Hidarikiki no Eren - 07 [1080p HEVC x265 10Bit][AAC]",
-      "magnet": "magnet:?xt=urn:btih:b78b9f492eb3cbd42e885a1558654de128af3bcf&dn=%5BASW%5D%20Hidarikiki%20no%20Eren%20-%2007%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
-      "infohash": "b78b9f492eb3cbd42e885a1558654de128af3bcf",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 19 May 2026 16:38:59 -0000",
-      "page_url": "https://nyaa.si/download/2111734.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "ASW"
-      },
-      "episode": 7
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Erai-raws] Hidarikiki no Eren - 07 [1080p CR WEBRip HEVC AAC][MultiSub][182C3AFD]",
-      "magnet": "magnet:?xt=urn:btih:4c42a628a2e860406b5715f7fe9913f97ecce8f1&dn=%5BErai-raws%5D%20Hidarikiki%20no%20Eren%20-%2007%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B182C3AF",
-      "infohash": "4c42a628a2e860406b5715f7fe9913f97ecce8f1",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 19 May 2026 18:53:52 -0000",
-      "page_url": "https://nyaa.si/download/2111791.torrent",
-      "score": 625,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "Erai-raws"
       },
       "episode": 7
     },
@@ -262,6 +262,81 @@
         "group": "SubsPlease"
       },
       "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Eren the Southpaw - 左撇子艾倫 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:1b683a866a1238d12dd2bc9a1617e5e536f3eb05&dn=%5BANi%5D%20%E5%B7%A6%E6%92%87%E5%AD%90%E8%89%BE%E5%80%AB%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=420298004&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 420298004,
+      "pub": "1779206781915",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Eren the Southpaw /  左撇子艾伦 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:1b683a866a1238d12dd2bc9a1617e5e536f3eb05&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 420269260,
+      "pub": "2026/05/20 00:02",
+      "page_url": "https://mikanani.me/Home/Episode/1b683a866a1238d12dd2bc9a1617e5e536f3eb05",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Eren the Southpaw / 左撇子艾倫 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:DNUDVBTKCI4NCLOSXSNBMF7F4U3PH2YF",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 420269056,
+      "pub": "2026-05-19T16:02:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/719293_ANi_Eren_the_Southpaw_-_07_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 左撇子艾倫 / Hidarikiki no Eren - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0f6135e48e797a6d39a96c7dda8dac6d422ce617",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1599875072,
+      "pub": "2026-05-27T08:23:43.735Z",
+      "page_url": "https://bangumi.moe/torrent/6a16aa0fa9616b26390d8e0b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -269,6 +344,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 3,
-      "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 07 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260513/33fcd3bd44e588c4cd454a74833e65aabd89d96c.torrent",
-      "size": 1181116032,
-      "pub": "2026-05-13T22:01:37.03063",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 7
-    },
-    {
       "source": "nyaa",
       "season": 3,
       "release_title": "Reborn as a Vending Machine I Now Wander the Dungeon S03E07 The Beginning of the End 1080p CR WEB-DL MULTi AAC2.0 H 264-VARYG (Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou, Multi-Audio, Multi-Subs)",
@@ -102,6 +85,23 @@
       "source": "mikan_cn",
       "season": 3,
       "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260513/33fcd3bd44e588c4cd454a74833e65aabd89d96c.torrent",
+      "size": 1181116032,
+      "pub": "2026-05-13T22:01:37.03063",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 07 (CR 1920x1080 AVC AAC MKV)",
       "magnet": "magnet:?xt=urn:btih:33fcd3bd44e588c4cd454a74833e65aabd89d96c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -150,12 +150,49 @@
         "group": "Skymoon-Raws"
       },
       "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 轉生成自動販賣機的我今天也在迷宮徘徊 第三季 / Jihanki 3rd Season - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:33fcd3bd44e588c4cd454a74833e65aabd89d96c&dn=%5BDynamis%20One%5D%20Jihanki%203rd%20Season%20-%2007%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5BB89CCD54%5D.mkv&xl=1233476340&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1233476340,
+      "pub": "1778680896905",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 轉生成自動販賣機的我今天也在迷宮徘徊 第三季 / Jihanki 3rd Season - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3f39289c039ef3d851efe7bdea19aec672e05cb6&dn=%5BDynamis%20One%5D%20Jihanki%203rd%20Season%20-%2007%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B52F223D1%5D.mkv&xl=745266184&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745266184,
+      "pub": "1779116474071",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
       "mikan_cn",
       "nyaa"
     ],

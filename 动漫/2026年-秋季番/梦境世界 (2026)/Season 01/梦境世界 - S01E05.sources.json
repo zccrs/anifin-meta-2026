@@ -132,6 +132,24 @@
         "group": "黒ネズミたち"
       },
       "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Dreamland（日配版） / Dreamland (Japanese Dub) - 05 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9a4eb2f56868906954aeb3f8b40054b01f9b16f5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1342177280,
+      "pub": "2026-11-14T18:01:03.907Z",
+      "page_url": "https://bangumi.moe/torrent/6af8a1df992853e4c9cb8bbd",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -139,6 +157,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "anime_garden",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

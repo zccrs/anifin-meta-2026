@@ -10,41 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Kirio Fanclub /  雾尾粉丝后援会 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260508/ad9500d767c5fc95d18726624b3dab0fbc59a292.torrent",
-      "size": 275670624,
-      "pub": "2026-05-08T00:01:12.056092",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 雾尾粉丝后援会 / Kirio Fanclub - 06 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260508/370bdbdcd1a951c08a9dbbc13bbd4c9d38534ad6.torrent",
-      "size": 747320128,
-      "pub": "2026-05-08T00:31:14.764415",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 6
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ASW] Kirio Fanclub - 06 [1080p HEVC x265 10Bit][AAC]",
@@ -60,6 +25,24 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "ASW"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kirio Fanclub /  雾尾粉丝后援会 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260508/ad9500d767c5fc95d18726624b3dab0fbc59a292.torrent",
+      "size": 275670624,
+      "pub": "2026-05-08T00:01:12.056092",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 6
     },
@@ -168,12 +151,106 @@
         "media": "WEB-DL"
       },
       "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 雾尾粉丝后援会 / Kirio Fanclub - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260508/370bdbdcd1a951c08a9dbbc13bbd4c9d38534ad6.torrent",
+      "size": 747320128,
+      "pub": "2026-05-08T00:31:14.764415",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Kirio Fanclub - 霧尾粉絲後援會 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:ad9500d767c5fc95d18726624b3dab0fbc59a292&dn=%5BANi%5D%20%E9%9C%A7%E5%B0%BE%E7%B2%89%E7%B5%B2%E5%BE%8C%E6%8F%B4%E6%9C%83%20-%2006%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=275722222&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 275722222,
+      "pub": "1778169980672",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kirio Fanclub /  雾尾粉丝后援会 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ad9500d767c5fc95d18726624b3dab0fbc59a292&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 275670630,
+      "pub": "2026/05/08 00:01",
+      "page_url": "https://mikanani.me/Home/Episode/ad9500d767c5fc95d18726624b3dab0fbc59a292",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Kirio Fanclub / 霧尾粉絲後援會 - 06 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:VWKQBV3HYX6JLUMHEZREWPNLB66FTIUS",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 275670016,
+      "pub": "2026-05-07T23:55:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/718453_ANi_Kirio_Fanclub_-_06_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 6
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 霧尾粉絲後援會 / Kirio Fanclub - 06 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:370bdbdcd1a951c08a9dbbc13bbd4c9d38534ad6",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 783600640,
+      "pub": "2026-05-07T16:31:14.410Z",
+      "page_url": "https://bangumi.moe/torrent/69fcbe52a9616b2639195278",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

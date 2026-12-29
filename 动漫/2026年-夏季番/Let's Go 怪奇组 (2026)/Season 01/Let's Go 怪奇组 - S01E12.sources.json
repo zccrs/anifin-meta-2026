@@ -101,12 +101,72 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 出发吧怪奇组 / レッツゴー怪奇组 / Lets Go Kaikigumi S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8d7b0f8669339452a53e19b5003bf5a8dbd4eb3f",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1181115392,
+      "pub": "2026-09-27T08:33:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/8d7b0f8669339452a53e19b5003bf5a8dbd4eb3f",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 出发吧怪奇组 / レッツゴー怪奇組 / Lets Go Kaikigumi S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8d7b0f8669339452a53e19b5003bf5a8dbd4eb3f&dn=%5BNix-Raws%5D%20Lets%20Go%20Kaikigumi%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1151868810&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1151868810,
+      "pub": "1790497996858",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Let's Go 怪奇組 / Let's Go Kaiki-gumi - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:451fd5415c828ca70b53ce2a0c689e3edacd15f6",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1234802688,
+      "pub": "2026-09-27T08:31:04.168Z",
+      "page_url": "https://bangumi.moe/torrent/6ab8d4489605d5c69051b120",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

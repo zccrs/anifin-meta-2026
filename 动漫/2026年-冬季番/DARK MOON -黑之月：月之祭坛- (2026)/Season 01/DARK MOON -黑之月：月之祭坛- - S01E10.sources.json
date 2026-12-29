@@ -99,6 +99,96 @@
         "group": "ToonsHub"
       },
       "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] DARK MOON -黑之月: 月之神坛- / DARK MOON: THE BLOOD ALTAR - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：月之祭坛)",
+      "magnet": "magnet:?xt=urn:btih:XNLP3WFK5RKGKESU35JEG7VJDZZNZIPI",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 473012224,
+      "pub": "2026-03-14T06:28:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714934_LoliHouse_DARK_MOON_-_-_DARK_MOON_THE_BLOOD_ALTAR_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] DARK MOON -黑之月: 月之神坛- / DARK MOON: THE BLOOD ALTAR - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：月之祭坛)",
+      "magnet": "magnet:?xt=urn:btih:bb56fdd8aaec54651254df52437ea91e72dca1e8&dn=%5BLoliHouse%5D%20DARK%20MOON%20THE%20BLOOD%20ALTAR%20-%2010%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=473005633&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 473005633,
+      "pub": "1784226336840",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] DARK MOON THE BLOOD ALTAR / DARK MOON： 月之神壇 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:R4SNSY455HYLXLMPUVKLMHL2A26YKBDN",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 332712960,
+      "pub": "2026-03-13T16:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714913_ANi_DARK_MOON_THE_BLOOD_ALTAR_DARK_MOON_-_10_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] DARK MOON -黑之月: 月之祭坛- / Dark Moon: Tsuki no Saidan - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:d139f26624ce4a339e09c560c9162eeeac74e209",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 279403520,
+      "pub": "2026-03-13T16:30:41.433Z",
+      "page_url": "https://bangumi.moe/torrent/69b43bb184f11a93b5f5f9e5",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "anime_garden",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

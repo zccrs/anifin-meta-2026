@@ -116,12 +116,50 @@
         "group": "Bird"
       },
       "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] High School Kimengumi / 高校！奇面組 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:CBSML6KKQTLAEQ4S6KXXKJF4RHUGRO3R",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 423833600,
+      "pub": "2026-02-28T01:56:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714067_ANi_High_School_Kimengumi_-_08_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 高校！奇面組 / High School! Kimengumi (2026) - 08 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:2b73241f24021dfd1ab7fb37f94d085798e6883d",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 758319104,
+      "pub": "2026-02-28T18:04:48.690Z",
+      "page_url": "https://bangumi.moe/torrent/69a32e4038b31e03ee666377",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

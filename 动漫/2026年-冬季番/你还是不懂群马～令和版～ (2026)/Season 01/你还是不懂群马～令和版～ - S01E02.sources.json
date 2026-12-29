@@ -26,6 +26,23 @@
       "episode": 2
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【4月新番】[你还是不懂群马 OMAGUN][02][GB_MP4][1080P]",
+      "magnet": "magnet:?xt=urn:btih:b86f8afd7b392ac2e4da16c9ea6471a9064d1c47&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 36490444,
+      "pub": "2018/04/15 00:34",
+      "page_url": "https://mikanani.me/Home/Episode/b86f8afd7b392ac2e4da16c9ea6471a9064d1c47",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "4月新番"
+      },
+      "episode": 2
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "【4月新番】[你还是不懂群马 OMAGUN][02][GB_MP4][1080P]",
@@ -42,15 +59,15 @@
       "episode": 2
     },
     {
-      "source": "mikan_cn",
+      "source": "nyaa",
       "season": 1,
       "release_title": "【4月新番】[你还是不懂群马 OMAGUN][02][GB_MP4][1080P]",
-      "magnet": "magnet:?xt=urn:btih:b86f8afd7b392ac2e4da16c9ea6471a9064d1c47&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
+      "magnet": "magnet:?xt=urn:btih:b86f8afd7b392ac2e4da16c9ea6471a9064d1c47&dn=%E3%80%904%E6%9C%88%E6%96%B0%E7%95%AA%E3%80%91%5B%E4%BD%A0%E8%BF%98%E6%98%AF%E4%B8%8D%E6%87%82%E7%BE%A4%E9%A9%AC%20OMAGUN%5D%5B02%5D%5BGB_MP4%5D%5B1080P%5D",
+      "infohash": "b86f8afd7b392ac2e4da16c9ea6471a9064d1c47",
       "torrent_url": "",
-      "size": 36490444,
-      "pub": "2018/04/15 00:34",
-      "page_url": "https://mikanani.me/Home/Episode/b86f8afd7b392ac2e4da16c9ea6471a9064d1c47",
+      "size": 0,
+      "pub": "Sat, 14 Apr 2018 16:29:22 -0000",
+      "page_url": "https://nyaa.si/download/1026662.torrent",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -64,7 +81,8 @@
     "source": "public-rss",
     "sites": [
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -30,41 +30,6 @@
       "episode": 7
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "【喵萌奶茶屋】★04月新番★[杀手青春 / KILL BLUE / Kill Ao][07][1080p][简日双语][2026夏季招新见详情]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260526/f90d0399b96b74dceda830ccbd153a7646b6ae56.torrent",
-      "size": 471230048,
-      "pub": "2026-05-26T21:48:00",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "喵萌奶茶屋"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] KILL BLUE /  杀手青春 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260523/20902dfa4f2140319c49ce2bfc78ca3db38d83aa.torrent",
-      "size": 492935584,
-      "pub": "2026-05-23T22:31:27.487737",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 7
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[喵萌奶茶屋&LoliHouse] 杀手青春 / KILL BLUE / Kill Ao - 07 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -82,6 +47,23 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[杀手青春 / KILL BLUE / Kill Ao][07][1080p][简日双语][2026夏季招新见详情]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260526/f90d0399b96b74dceda830ccbd153a7646b6ae56.torrent",
+      "size": 471230048,
+      "pub": "2026-05-26T21:48:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
       },
       "episode": 7
     },
@@ -122,6 +104,24 @@
       "episode": 7
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] KILL BLUE /  杀手青春 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260523/20902dfa4f2140319c49ce2bfc78ca3db38d83aa.torrent",
+      "size": 492935584,
+      "pub": "2026-05-23T22:31:27.487737",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Yameii] KILL BLUE - S01E07 [English Dub] [CR WEB-DL 1080p H264 AAC] [407AA5E4] (Kill Ao)",
@@ -156,12 +156,153 @@
         "group": "Yameii"
       },
       "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 杀手青春 / KILL BLUE / Kill Ao - 07 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:29586d72d5287c43628dee5b00060ad70ff50303&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 681668771,
+      "pub": "2026/05/26 22:25",
+      "page_url": "https://mikanani.me/Home/Episode/29586d72d5287c43628dee5b00060ad70ff50303",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 杀手青春 / KILL BLUE / Kill Ao - 07 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:FFMG24WVFB6EGYUN5ZNQABQK24H7KAYD",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 650117120,
+      "pub": "2026-05-26T14:25:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/719734_LoliHouse_KILL_BLUE_Kill_Ao_-_07_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 杀手青春 / KILL BLUE / Kill Ao - 07 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:29586d72d5287c43628dee5b00060ad70ff50303&dn=%5BNekomoe%20kissaten%26LoliHouse%5D%20KILL%20BLUE%20-%2007%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20ASSx2%5D.mkv&xl=650088410&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 650088410,
+      "pub": "1784223986652",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 杀手青春 / KILL BLUE / Kill Ao - 07 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:29586d72d5287c43628dee5b00060ad70ff50303&dn=%5B%E5%96%B5%E8%90%8C%E5%A5%B6%E8%8C%B6%E5%B1%8B%26LoliHouse%5D%20%E6%9D%80%E6%89%8B%E9%9D%92%E6%98%A5%20/%20KILL%20BLUE%20/%20Kill%20Ao%20-%2007%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B",
+      "infohash": "29586d72d5287c43628dee5b00060ad70ff50303",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 26 May 2026 14:25:49 -0000",
+      "page_url": "https://nyaa.si/download/2114221.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[杀手青春 / KILL BLUE / Kill Ao][07][1080p][简日双语][2026夏季招新见详情]",
+      "magnet": "magnet:?xt=urn:btih:f90d0399b96b74dceda830ccbd153a7646b6ae56&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 471230054,
+      "pub": "2026/05/26 21:48",
+      "page_url": "https://mikanani.me/Home/Episode/f90d0399b96b74dceda830ccbd153a7646b6ae56",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] KILL BLUE - 殺手青春 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:20902dfa4f2140319c49ce2bfc78ca3db38d83aa&dn=%5BANi%5D%20%E6%AE%BA%E6%89%8B%E9%9D%92%E6%98%A5%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=492954199&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 492954199,
+      "pub": "1779546983403",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 杀手青春 / Kill Ao - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:aecd3d1177dc088bc05fa5649558c9424b004893",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 315883520,
+      "pub": "2026-05-23T14:30:41.966Z",
+      "page_url": "https://bangumi.moe/torrent/6a11ba11a9616b2639a852e1",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

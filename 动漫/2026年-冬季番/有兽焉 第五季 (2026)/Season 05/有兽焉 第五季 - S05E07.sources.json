@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 5,
+      "release_title": "[Gecko] Fabulous Beasts - S05E07 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC, SUB][5D412778]",
+      "magnet": "magnet:?xt=urn:btih:91c3c3c9890fdc58be4c93797421b04a9cc4ce9b&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S05E07%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%205th%20Season%29%20%5BBILI.WEB-DL%20108",
+      "infohash": "91c3c3c9890fdc58be4c93797421b04a9cc4ce9b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 02 Apr 2026 09:43:09 -0000",
+      "page_url": "https://nyaa.si/download/2092940.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 7
+    },
+    {
       "source": "mikan_cn",
       "season": 5,
       "release_title": "[黒ネズミたち] 有兽焉 第五季 / Fabulous Beasts 5th Season - 07 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -29,19 +48,17 @@
     {
       "source": "nyaa",
       "season": 5,
-      "release_title": "[Gecko] Fabulous Beasts - S05E07 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC, SUB][5D412778]",
-      "magnet": "magnet:?xt=urn:btih:91c3c3c9890fdc58be4c93797421b04a9cc4ce9b&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S05E07%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%205th%20Season%29%20%5BBILI.WEB-DL%20108",
-      "infohash": "91c3c3c9890fdc58be4c93797421b04a9cc4ce9b",
+      "release_title": "[Doomdos] - 有兽焉 - 第55话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:38cf4ee6eb6bf90e87fc68ab3d4992dadcd68160&dn=%5BDoomdos%5D%20-%20%E6%9C%89%E5%85%BD%E7%84%89%20-%20%E7%AC%AC55%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "38cf4ee6eb6bf90e87fc68ab3d4992dadcd68160",
       "torrent_url": "",
       "size": 0,
-      "pub": "Thu, 02 Apr 2026 09:43:09 -0000",
-      "page_url": "https://nyaa.si/download/2092940.torrent",
-      "score": 550,
+      "pub": "Sat, 28 Mar 2026 00:47:19 -0000",
+      "page_url": "https://nyaa.si/download/2090855.torrent",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "Doomdos"
       },
       "episode": 7
     }

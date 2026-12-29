@@ -24,6 +24,35 @@
         "group": "ToonsHub"
       },
       "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Yuusanchi! from Yuuhachi - S01E02 (ゆうさんち！from 遊ハち; Yuusanchi! from Yuu-hachi) [TVER.WEB-DL 1080P AVC, AAC][852EF0AA]",
+      "magnet": "magnet:?xt=urn:btih:1cd04627359e562de112f058c2bd8f84b16a9e8b&dn=%5BGecko%5D%20Yuusanchi%21%20from%20Yuuhachi%20-%20S01E02%20%28%E3%82%86%E3%81%86%E3%81%95%E3%82%93%E3%81%A1%EF%BC%81from%20%E9%81%8A%E3%83%8F%E3%81%A1%3B%20Yuusanchi%21%20from%20Yuu-h",
+      "infohash": "1cd04627359e562de112f058c2bd8f84b16a9e8b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 09 Oct 2026 12:19:05 -0000",
+      "page_url": "https://nyaa.si/download/2171541.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 2
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

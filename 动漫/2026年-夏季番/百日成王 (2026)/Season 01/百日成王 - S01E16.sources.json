@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 16 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/360754.torrent",
-      "size": 182272000,
-      "pub": "Thu, 13 Aug 2026 21:16:57 -0700",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 16
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 16 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260814/d922a3b16ac2e272e13d9a97e74ce1a3cf863789.torrent",
-      "size": 182242512,
-      "pub": "2026-08-14T12:16:58.703038",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 16
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ASW] Bai Ri Cheng Wang - 16 [1080p HEVC x265 10Bit][AAC]",
@@ -97,6 +63,76 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 16
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 16 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/360754.torrent",
+      "size": 182272000,
+      "pub": "Thu, 13 Aug 2026 21:16:57 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 16
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 16 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260814/d922a3b16ac2e272e13d9a97e74ce1a3cf863789.torrent",
+      "size": 182242512,
+      "pub": "2026-08-14T12:16:58.703038",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 16
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第16话 - [4K BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:28a77e8c90de6882029d0f3f167a52bd4dada59e&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC16%E8%AF%9D%20-%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "28a77e8c90de6882029d0f3f167a52bd4dada59e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 28 Aug 2026 18:00:12 -0000",
+      "page_url": "https://nyaa.si/download/2152754.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 16
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第16话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:6fc244a9bad6c9b5e02bd1e2e804e24bfed84d44&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC16%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "6fc244a9bad6c9b5e02bd1e2e804e24bfed84d44",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 14 Aug 2026 04:03:45 -0000",
+      "page_url": "https://nyaa.si/download/2145993.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
       },
       "episode": 16
     }

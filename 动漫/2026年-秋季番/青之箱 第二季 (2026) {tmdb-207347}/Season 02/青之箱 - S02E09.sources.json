@@ -145,6 +145,27 @@
         "group": "绿茶字幕组"
       },
       "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[❀拨雪寻春❀] 青之箱 第二季 / アオのハコ Season 2 / Ao no Hako (2026) - 09 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:0f3140a2417f013458b2e91a837badbebba86ea3&dn=%5B%E2%9D%80%E6%8B%A8%E9%9B%AA%E5%AF%BB%E6%98%A5%E2%9D%80%5D%20%E9%9D%92%E4%B9%8B%E7%AE%B1%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20/%20%E3%82%A2%E3%82%AA%E3%81%AE%E3%83%8F%E3%82%B3%20Season%202%20/%20Ao%20no%20Hako%20%282026%29%20-%2009%20%5BWebRip%5D%5BHEVC-10bit%201",
+      "infohash": "0f3140a2417f013458b2e91a837badbebba86ea3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Dec 2026 17:08:57 -0000",
+      "page_url": "https://nyaa.si/download/2199612.torrent",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 9
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -154,7 +175,8 @@
       "anibt",
       "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

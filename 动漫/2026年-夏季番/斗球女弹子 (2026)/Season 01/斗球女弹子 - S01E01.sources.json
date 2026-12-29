@@ -28,23 +28,6 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 斗球女弹子 / Honoo no Toukyuujo: Dodge Danko - 01 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260710/f35c32dcba65d617b235256a3f16fbab31844871.torrent",
-      "size": 744593792,
-      "pub": "2026-07-10T15:58:03.547355",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 1
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E01 REPACK 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
@@ -81,12 +64,87 @@
         "group": "ToonsHub"
       },
       "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 斗球女弹子 / Honoo no Toukyuujo: Dodge Danko - 01 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260710/f35c32dcba65d617b235256a3f16fbab31844871.torrent",
+      "size": 744593792,
+      "pub": "2026-07-10T15:58:03.547355",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Flaming Dodgeball Girl Danko / 鬥球女彈子 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:BF3X7JCG7UMQLYX2VRD6VTHVCGDYOWTU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 596848640,
+      "pub": "2026-07-06T15:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/722208_ANi_Flaming_Dodgeball_Girl_Danko_-_01_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Flaming Dodgeball Girl Danko - 鬥球女彈子 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:09777fa446fd1905e2faac47eaccf51187875a74&dn=%5BANi%5D%20%E9%AC%A5%E7%90%83%E5%A5%B3%E5%BD%88%E5%AD%90%20-%2001%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=596847949&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 596847949,
+      "pub": "1783355204513",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 01 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:f35c32dcba65d617b235256a3f16fbab31844871",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 780737536,
+      "pub": "2026-07-10T07:58:04.159Z",
+      "page_url": "https://bangumi.moe/torrent/6a50a60ca9616b26399d803b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

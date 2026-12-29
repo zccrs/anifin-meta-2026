@@ -200,6 +200,74 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[ANi]  地狱模式 ～喜欢挑战特殊成就的玩家在废设定的异世界成为无双～ 2nd Season - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:b484dce1b83282df5a4ae13175597b77e5d82f18&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 517262540,
+      "pub": "2026/07/04 00:31",
+      "page_url": "https://mikanani.me/Home/Episode/b484dce1b83282df5a4ae13175597b77e5d82f18",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[ANi] 地獄模式 ～喜歡挑戰特殊成就的玩家在廢設定的異世界成為無雙～ 2nd Season - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:WSCNZYNYGKBN6WSK4EYXKWL3O7S5QLYY",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 517262336,
+      "pub": "2026-07-03T16:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/722000_ANi_2nd_Season_-_13_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 地獄模式 ～喜歡挑戰特殊成就的玩家在廢設定的異世界成為無雙～ 2nd Season / Hell Mode 2nd Season - 13 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:4c6a6cc8a76f9ea81af7847051db5c25ba59624a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 834561024,
+      "pub": "2026-07-06T16:30:50.857Z",
+      "page_url": "https://bangumi.moe/torrent/6a4bd83aa9616b2639360de8",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anime_garden",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

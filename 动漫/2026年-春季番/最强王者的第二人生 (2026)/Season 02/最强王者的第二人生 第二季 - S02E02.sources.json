@@ -1,1 +1,95 @@
-{"schema":1,"work_id":"1e68d70055cf","title":"最强王者的第二人生","year":"2026","tmdb":"","path":"动漫/2026年-春季番/最强王者的第二人生 (2026)","season":2,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":2,"release_title":"[黒ネズミたち] 最强王者的第二人生 第二季 / TBATE Season 2 - 02 (B-Global 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260409/8aa1302ed820761f399c8337258eed4493a71fec.torrent","size":483393536,"pub":"2026-04-09T00:45:38.41977","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "1e68d70055cf",
+  "title": "最强王者的第二人生 第二季",
+  "year": "2026",
+  "tmdb": "274671",
+  "path": "动漫/2026年-春季番/最强王者的第二人生 (2026)",
+  "season": 2,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 最强王者的第二人生 第二季 / TBATE Season 2 - 02 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260409/8aa1302ed820761f399c8337258eed4493a71fec.torrent",
+      "size": 483393536,
+      "pub": "2026-04-09T00:45:38.41977",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[ANi] The Beginning After the End S02 / 終末起點 第二季 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:V55GZP25DT2K4G2WQS4UJJ7MKPTVWJQ2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 690801664,
+      "pub": "2026-04-08T16:47:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/716496_ANi_The_Beginning_After_the_End_S02_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[猎户压制部] 三岁开始做王者 第二季 / Saikyou no Ousama, Nidome no Jinsei wa Nani o Suru S2 [02] [1080p] [简日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:K7C2TPHEM3NW7NNKTNFYX5K3KCSRGNSQ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 697197568,
+      "pub": "2026-04-14T14:48:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/716952_Saikyou_no_Ousama_Nidome_no_Jinsei_wa_Nani_o_Suru_S2_02_1080p_2026_4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[猎户压制部] 终末起点 第二季 / Saikyou no Ousama, Nidome no Jinsei wa Nani o Suru S2 [02] [1080p] [繁日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:ZQ7SC2ZLPN4DQEFKILLPLEZNOHW6H53U",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 696883200,
+      "pub": "2026-04-14T14:49:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/716953_Saikyou_no_Ousama_Nidome_no_Jinsei_wa_Nani_o_Suru_S2_02_1080p_2026_4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anime_garden",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -10,6 +10,44 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Niwatori Fighter - S01E10 [1080p][HEVC x265 10bit][Multi-Audio][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:c88be7e36cca2969e72fc96ef6670486ab99b24e&dn=%5BDKB%5D%20Niwatori%20Fighter%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Audio%5D%5BMulti-Subs",
+      "infohash": "c88be7e36cca2969e72fc96ef6670486ab99b24e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 17 May 2026 17:21:06 -0000",
+      "page_url": "https://nyaa.si/download/2111167.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Niwatori Fighter - 10 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:3b9a6de79ec2f98f2d2764753669186782d8d449&dn=%5BASW%5D%20Niwatori%20Fighter%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "3b9a6de79ec2f98f2d2764753669186782d8d449",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 17 May 2026 09:13:11 -0000",
+      "page_url": "https://nyaa.si/download/2110971.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[绿茶字幕组] 公鸡斗士 / Niwatori Fighter [10][WebRip][1080p][简日内嵌]",
@@ -60,44 +98,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "绿茶字幕组"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[DKB] Niwatori Fighter - S01E10 [1080p][HEVC x265 10bit][Multi-Audio][Multi-Subs][weekly]",
-      "magnet": "magnet:?xt=urn:btih:c88be7e36cca2969e72fc96ef6670486ab99b24e&dn=%5BDKB%5D%20Niwatori%20Fighter%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Audio%5D%5BMulti-Subs",
-      "infohash": "c88be7e36cca2969e72fc96ef6670486ab99b24e",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 17 May 2026 17:21:06 -0000",
-      "page_url": "https://nyaa.si/download/2111167.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "DKB"
-      },
-      "episode": 10
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ASW] Niwatori Fighter - 10 [1080p HEVC x265 10Bit][AAC]",
-      "magnet": "magnet:?xt=urn:btih:3b9a6de79ec2f98f2d2764753669186782d8d449&dn=%5BASW%5D%20Niwatori%20Fighter%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
-      "infohash": "3b9a6de79ec2f98f2d2764753669186782d8d449",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 17 May 2026 09:13:11 -0000",
-      "page_url": "https://nyaa.si/download/2110971.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "ASW"
       },
       "episode": 10
     },
@@ -343,6 +343,137 @@
         "group": "Erai-raws"
       },
       "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 公鸡斗士 / Niwatori Fighter [10][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:06ab64e7156dce2e2cbbd374d38056c82c3d500e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 580932075,
+      "pub": "2026/05/24 18:38",
+      "page_url": "https://mikanani.me/Home/Episode/06ab64e7156dce2e2cbbd374d38056c82c3d500e",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 公鸡斗士 / Niwatori Fighter [10][WebRip][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:911d3830c34ce597816a646dc57e5345404a0aa3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 580648960,
+      "pub": "2026/05/24 18:39",
+      "page_url": "https://mikanani.me/Home/Episode/911d3830c34ce597816a646dc57e5345404a0aa3",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 公鸡斗士 / Niwatori Fighter [10][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:186c74ad3180208990d4569c65516c71066be7be&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 567436902,
+      "pub": "2026/05/24 18:38",
+      "page_url": "https://mikanani.me/Home/Episode/186c74ad3180208990d4569c65516c71066be7be",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 公鸡斗士 / Niwatori Fighter [10][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:A2VWJZYVNXHC4LF32N2NHACWZAWD2UAO",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 554066944,
+      "pub": "2026-05-24T10:38:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/719580_Niwatori_Fighter_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 公雞鬥士 / Niwatori Fighter [10][WebRip][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:SEOTQMGDJTSZPALKMRW4K7STIVAEUCVD",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 553752576,
+      "pub": "2026-05-24T10:39:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/719581_Niwatori_Fighter_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鸡斗士 / Niwatori Fighter - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fd7d544b073b38899ed28c1216445ef9545ce4ab",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 530673664,
+      "pub": "2026-05-17T08:00:48.166Z",
+      "page_url": "https://bangumi.moe/torrent/6a0975b0a9616b263906d161",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鸡斗士 / Niwatori Fighter - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:fd7d544b073b38899ed28c1216445ef9545ce4ab&dn=%5BDynamis%20One%5D%20Niwatori%20Fighter%20-%2010%20(B-Global%201920x1080%20HEVC%20AAC%20MKV)%20%5BB3AFFABA%5D.mkv&xl=506089993&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 506089993,
+      "pub": "1779004849080",
+      "page_url": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -350,6 +481,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

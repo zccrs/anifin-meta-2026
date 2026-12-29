@@ -50,24 +50,6 @@
       "episode": 3
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[离谱Sub] 勇者之屑 / 勇者のクズ / Yuusha no Kuzu [03][HEVC AAC][1080p][简繁日内封][招募翻校轴]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260207/5e46ec69b9b152652cfa70964e9d5f4593b58147.torrent",
-      "size": 352961152,
-      "pub": "2026-02-07T13:43:24.402",
-      "score": 615,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "subtitles": "中文",
-        "group": "离谱Sub"
-      },
-      "episode": 3
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
@@ -85,6 +67,24 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 勇者之屑 / 勇者のクズ / Yuusha no Kuzu [03][HEVC AAC][1080p][简繁日内封][招募翻校轴]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260207/5e46ec69b9b152652cfa70964e9d5f4593b58147.torrent",
+      "size": 352961152,
+      "pub": "2026-02-07T13:43:24.402",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
       },
       "episode": 3
     },
@@ -180,14 +180,153 @@
         "group": "猎户压制部"
       },
       "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
+      "magnet": "magnet:?xt=urn:btih:d8f6cb15e0b5728db015b14eb68afd8c5e1daa53&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 590453145,
+      "pub": "2026/01/27 12:28",
+      "page_url": "https://mikanani.me/Home/Episode/d8f6cb15e0b5728db015b14eb68afd8c5e1daa53",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
+      "magnet": "magnet:?xt=urn:btih:3D3MWFPAWVZI3MAVWFHLNCX5RRPB3KST",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 590452736,
+      "pub": "2026-01-27T04:28:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/712071_LoliHouse_Yuusha_no_Kuzu_-_03_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 勇者之渣 / Yuusha no Kuzu - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕](检索用：勇者之屑)",
+      "magnet": "magnet:?xt=urn:btih:d8f6cb15e0b5728db015b14eb68afd8c5e1daa53&dn=%5BLoliHouse%5D%20%E5%8B%87%E8%80%85%E4%B9%8B%E6%B8%A3%20/%20Yuusha%20no%20Kuzu%20-%2003%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D%28%E6%A3%80%E7%B4%A2%E7%94%A8",
+      "infohash": "d8f6cb15e0b5728db015b14eb68afd8c5e1daa53",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 27 Jan 2026 04:28:58 -0000",
+      "page_url": "https://nyaa.si/download/2069503.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 勇者之屑 / 勇者のクズ / Yuusha no Kuzu [03][HEVC AAC][1080p][简繁日内封][招募翻校轴]",
+      "magnet": "magnet:?xt=urn:btih:5e46ec69b9b152652cfa70964e9d5f4593b58147&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 352961167,
+      "pub": "2026/02/07 13:43",
+      "page_url": "https://mikanani.me/Home/Episode/5e46ec69b9b152652cfa70964e9d5f4593b58147",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Scum of the Brave / 勇者之渣 - 03 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ECSLZ7MTJCVK2T2XTAZ6KRHX5C6M5T4J",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 349908992,
+      "pub": "2026-01-24T16:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711883_ANi_Scum_of_the_Brave_-_03_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[猎户压制部] 勇者之屑 / Yuusha no Kuzu [03] [1080p] [简日内嵌] [2026年1月番]",
+      "magnet": "magnet:?xt=urn:btih:3ed33aae21aa76071510b71a8a2f434a188fe97c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 405274624,
+      "pub": "2026/01/31 21:58",
+      "page_url": "https://mikanani.me/Home/Episode/3ed33aae21aa76071510b71a8a2f434a188fe97c",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 勇者之渣 / Yuusha no Kuzu - 03 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:664035c98bde6f70ba6c687c87b91340293f1e7a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 755603456,
+      "pub": "2026-01-29T17:00:40.194Z",
+      "page_url": "https://bangumi.moe/torrent/697b923821e3ebbdf9c08987",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 14 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260716/17d3676f4883b0e7cf9bda5cae6d1008330ca3b3.torrent",
-      "size": 747215232,
-      "pub": "2026-07-16T02:31:02.665707",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 14
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[ANi] Kami no Shizuku /  神之雫 - 14 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -44,12 +27,86 @@
         "group": "ANi"
       },
       "episode": 14
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 14 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260716/17d3676f4883b0e7cf9bda5cae6d1008330ca3b3.torrent",
+      "size": 747215232,
+      "pub": "2026-07-16T02:31:02.665707",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 14
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Kami no Shizuku / 神之雫 - 14 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:N3BO4E3BXGJT7UJACWXBKA4VN4BZ3L3F",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 353684480,
+      "pub": "2026-07-10T15:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/722450_ANi_Kami_no_Shizuku_-_14_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 14
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 14 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:17d3676f4883b0e7cf9bda5cae6d1008330ca3b3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 783568896,
+      "pub": "2026-07-15T18:31:02.609Z",
+      "page_url": "https://bangumi.moe/torrent/6a57d1e6a9616b26393f63b4",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 14
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 14 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:17d3676f4883b0e7cf9bda5cae6d1008330ca3b3&dn=%5BDynamis%20One%5D%20Kami%20no%20Shizuku%20-%2014%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B9FCE8927%5D.mkv&xl=747266878&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 747266878,
+      "pub": "1784140263633",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 14
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

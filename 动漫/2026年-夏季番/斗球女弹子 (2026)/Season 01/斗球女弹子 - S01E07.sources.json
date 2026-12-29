@@ -28,6 +28,25 @@
       "episode": 7
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E07 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:88b03899e4b6e23c76e6bf8b475eac3e53e87782&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E07%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28H",
+      "infohash": "88b03899e4b6e23c76e6bf8b475eac3e53e87782",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 18 Aug 2026 22:45:41 -0000",
+      "page_url": "https://nyaa.si/download/2148228.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 7
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 07 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -62,21 +81,58 @@
       "episode": 7
     },
     {
-      "source": "nyaa",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E07 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:88b03899e4b6e23c76e6bf8b475eac3e53e87782&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E07%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28H",
-      "infohash": "88b03899e4b6e23c76e6bf8b475eac3e53e87782",
+      "release_title": "[ANi] Hono no Tokyujo Dodge Danko / 鬥球女彈子 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ILASXEEA6G2JF4COCOVJPBTOL7XI3F6O",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Tue, 18 Aug 2026 22:45:41 -0000",
-      "page_url": "https://nyaa.si/download/2148228.torrent",
-      "score": 550,
+      "size": 679161856,
+      "pub": "2026-08-17T15:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/725099_ANi_Hono_no_Tokyujo_Dodge_Danko_-_07_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
         "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  鬥球女彈子 - 07 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:42c12b9080f1b492f04e13aa97866e5fee8d97ce&dn=%5BANi%5D%20%E9%AC%A5%E7%90%83%E5%A5%B3%E5%BD%88%E5%AD%90%20-%2007%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=679127349&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 679127349,
+      "pub": "1786978859300",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0e4294505bd9e06399a1dfdf926b501f719f4aea",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 780685312,
+      "pub": "2026-08-21T15:00:55.418Z",
+      "page_url": "https://bangumi.moe/torrent/6a8868279605d5c69035514b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 7
     }
@@ -86,6 +142,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

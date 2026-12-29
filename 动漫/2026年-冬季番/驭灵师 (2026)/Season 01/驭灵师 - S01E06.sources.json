@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 06 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260321/218cc5f2a8030280c7d480e85dda24c01a38b342.torrent",
-      "size": 430650176,
-      "pub": "2026-03-21T11:00:36.539469",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 6
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ToonsHub] B King S01E06 1080p BILI WEB-DL AAC2.0 H.265 (Yu Ling Shi, Multi-Subs)",
@@ -80,6 +63,57 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 06 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260321/218cc5f2a8030280c7d480e85dda24c01a38b342.torrent",
+      "size": 430650176,
+      "pub": "2026-03-21T11:00:36.539469",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第6话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:7856cecd15f00bea0845a59a5da2d6ec57adeae6&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC6%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "7856cecd15f00bea0845a59a5da2d6ec57adeae6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 18:58:51 -0000",
+      "page_url": "https://nyaa.si/download/2115531.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第06话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:2d8054660741022b69c86585b6ef0661ff05e9a2&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC06%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "2d8054660741022b69c86585b6ef0661ff05e9a2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 19 Mar 2026 05:54:25 -0000",
+      "page_url": "https://nyaa.si/download/2087774.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 6
     }

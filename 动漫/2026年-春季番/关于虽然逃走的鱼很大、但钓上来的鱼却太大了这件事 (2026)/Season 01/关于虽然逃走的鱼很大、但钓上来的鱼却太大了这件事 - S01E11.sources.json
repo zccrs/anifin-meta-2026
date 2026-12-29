@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 11 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/356025.torrent",
-      "size": 296123392,
-      "pub": "Wed, 10 Jun 2026 08:30:42 -0700",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 11 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260610/3af9dcb2f741c6b815bfe13bed377a3d63210737.torrent",
-      "size": 296117856,
-      "pub": "2026-06-10T23:30:42.203487",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 11
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken - 11 [1080p CR WEBRip HEVC AAC][MultiSub][25054D25]",
@@ -137,6 +103,40 @@
       "episode": 11
     },
     {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/356025.torrent",
+      "size": 296123392,
+      "pub": "Wed, 10 Jun 2026 08:30:42 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260610/3af9dcb2f741c6b815bfe13bed377a3d63210737.torrent",
+      "size": 296117856,
+      "pub": "2026-06-10T23:30:42.203487",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken - 11 [720p CR WEB-DL AVC AAC][MultiSub][6C1CB1D7]",
@@ -173,6 +173,106 @@
         "group": "Erai-raws"
       },
       "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:7194dcb764d915fc4d204aaf569d388e74785ff0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 479587205,
+      "pub": "2026/06/11 09:49",
+      "page_url": "https://mikanani.me/Home/Episode/7194dcb764d915fc4d204aaf569d388e74785ff0",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:OGKNZN3E3EK7YTJAJKXVNHJYRZ2HQX7Q",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 457388032,
+      "pub": "2026-06-11T01:49:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/720695_LoliHouse_Nigetsuri_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:7194dcb764d915fc4d204aaf569d388e74785ff0&dn=%5BLoliHouse%5D%20Nigetsuri%20-%2011%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=457369839&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 457369839,
+      "pub": "1784223545482",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Always a Catch /  溜掉的大鱼比不上自己钓到的鱼 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:5fe10ea6ae950218cb41216b760abb9c367e1661&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 354942976,
+      "pub": "2026/06/10 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/5fe10ea6ae950218cb41216b760abb9c367e1661",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3af9dcb2f741c6b815bfe13bed377a3d63210737",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 310503424,
+      "pub": "2026-06-10T15:30:42.079Z",
+      "page_url": "https://bangumi.moe/torrent/6a298322a9616b263972b55c",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -180,6 +280,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

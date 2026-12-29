@@ -62,6 +62,25 @@
         "group": "黒ネズミたち"
       },
       "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[CicakRumah] PANDOROBO - S01E04 (パンどろぼう; Pan Dorobou) [AMZN.WEB-DL 1080P AVC, EAC3, M-SUB][BA847CE0]",
+      "magnet": "magnet:?xt=urn:btih:c1f07b0062b27209e1aceaaa6055fbd4b8f5cf34&dn=%5BCicakRumah%5D%20PANDOROBO%20-%20S01E04%20%28%E3%83%91%E3%83%B3%E3%81%A9%E3%82%8D%E3%81%BC%E3%81%86%3B%20Pan%20Dorobou%29%20%5BAMZN.WEB-DL%201080P%20AVC%2C%20EA",
+      "infohash": "c1f07b0062b27209e1aceaaa6055fbd4b8f5cf34",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 23 Nov 2026 05:06:33 -0000",
+      "page_url": "https://nyaa.si/download/2189542.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "CicakRumah"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -69,7 +88,8 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "anime_garden"
+      "anime_garden",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

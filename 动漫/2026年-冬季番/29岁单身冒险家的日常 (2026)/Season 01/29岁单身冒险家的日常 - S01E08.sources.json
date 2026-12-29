@@ -304,12 +304,52 @@
         "group": "SubsPlease"
       },
       "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 29岁单身中坚冒险家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:ENGU65XNDCIH23MBV4RKM2JL2WKOZK7I",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 498597888,
+      "pub": "2026-02-26T14:32:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/713980_LoliHouse_29_29-sai_Dokushin_Chuuken_Boukensha_no_Nichijou_-_08_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 29 歲單身中堅冒險家的日常 / 29-sai Dokushin Chuuken Boukensha no Nichijou - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e41c7b6e28dc9166d2da179faba36bb7c5bc7654",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1374389248,
+      "pub": "2026-02-25T13:07:58.095Z",
+      "page_url": "https://bangumi.moe/torrent/699ef42e38b31e03ee1702d9",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -59,6 +59,36 @@
         "group": "GM-Team"
       },
       "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[GM-Team][国漫][择天记][Way of Choices][2026][22][HEVC][GB][4K]",
+      "magnet": "magnet:?xt=urn:btih:ede07e31a3e624b6e9c70f03047742a40c723922&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E6%8B%A9%E5%A4%A9%E8%AE%B0%5D%5BWay%20of%20Choices%5D%5B2026%5D%5B22%5D%5BHEVC%5D%5BGB%5D%5B4K%5D",
+      "infohash": "ede07e31a3e624b6e9c70f03047742a40c723922",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 13 Jun 2026 02:43:07 -0000",
+      "page_url": "https://nyaa.si/download/2121041.torrent",
+      "score": 1025,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "group": "GM-Team"
+      },
+      "episode": 22
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

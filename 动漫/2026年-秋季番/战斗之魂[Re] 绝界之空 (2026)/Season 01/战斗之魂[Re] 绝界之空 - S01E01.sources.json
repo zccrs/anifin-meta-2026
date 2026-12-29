@@ -104,6 +104,25 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E01 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re]: Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][DBAAD22D]",
+      "magnet": "magnet:?xt=urn:btih:1c7ef8bd02805f9e683ebdc13187799047488c1a&dn=%5BGecko%5D%20Battle%20Spirits%20%5BRe%5D%20ZEKKAI%20NO%20KU%20-%20S01E01%20%28Battle%20Spirits%20%5BRe%5D%20%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA%3B%20Bat",
+      "infohash": "1c7ef8bd02805f9e683ebdc13187799047488c1a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 07 Oct 2026 03:41:40 -0000",
+      "page_url": "https://nyaa.si/download/2170729.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -111,7 +130,8 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "anime_garden"
+      "anime_garden",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

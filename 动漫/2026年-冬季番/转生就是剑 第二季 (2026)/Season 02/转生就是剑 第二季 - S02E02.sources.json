@@ -102,12 +102,32 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi] Tensei Shitara Ken Deshita S02 / 轉生就是劍 第二季 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:fa8c990de7751cd78e1791867263325e352b53d5&dn=%5BANi%5D%20%E8%BD%89%E7%94%9F%E5%B0%B1%E6%98%AF%E5%8A%8D%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2002%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=609925808&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 609925808,
+      "pub": "1791387055768",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
       "anime_garden",
       "dmhy",
       "mikan_cn"

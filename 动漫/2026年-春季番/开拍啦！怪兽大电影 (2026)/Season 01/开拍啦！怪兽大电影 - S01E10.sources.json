@@ -60,6 +60,34 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 开拍啦！怪兽大电影 - 第10话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:b30200352b4bae8da39424008e06e80768b54be0&dn=%5BDoomdos%5D%20-%20%E5%BC%80%E6%8B%8D%E5%95%A6%EF%BC%81%E6%80%AA%E5%85%BD%E5%A4%A7%E7%94%B5%E5%BD%B1%20-%20%E7%AC%AC10%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "b30200352b4bae8da39424008e06e80768b54be0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 19 Jun 2026 04:02:43 -0000",
+      "page_url": "https://nyaa.si/download/2123136.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 10
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

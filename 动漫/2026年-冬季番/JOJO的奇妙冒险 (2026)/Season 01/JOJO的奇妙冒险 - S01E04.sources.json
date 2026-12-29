@@ -46,23 +46,6 @@
       "episode": 4
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[桜都字幕组] 飙马野郎 JOJO的奇妙冒险 / Steel Ball Run： JoJo no Kimyou na Bouken [04][1080P][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261012/0327ac7116411c81f53636b41710246754a503b5.torrent",
-      "size": 1159641216,
-      "pub": "2026-10-12T12:22:33.607",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 4
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[沸班亚马制作组] 飙马野郎 JOJO的奇妙冒险 第二&第三赛段 - 04 [NF WebRip AI2160p H265 Veryslow AAC][简繁内封字幕]",
@@ -78,6 +61,23 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "沸班亚马制作组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 飙马野郎 JOJO的奇妙冒险 / Steel Ball Run： JoJo no Kimyou na Bouken [04][1080P][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261012/0327ac7116411c81f53636b41710246754a503b5.torrent",
+      "size": 1159641216,
+      "pub": "2026-10-12T12:22:33.607",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
       },
       "episode": 4
     },
@@ -227,6 +227,24 @@
         "group": "极影字幕社"
       },
       "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[桜都字幕组] 飙马野郎 JOJO的奇妙冒险 / Steel Ball Run： JoJo no Kimyou na Bouken [04][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:0327ac7116411c81f53636b41710246754a503b5&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E9%A3%99%E9%A9%AC%E9%87%8E%E9%83%8E%20JOJO%E7%9A%84%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9%20/%20Steel%20Ball%20Run%EF%BC%9A%20JoJo%20no%20Kimyou%20na%20Bouken%20%5B04%5D%5B1080P%5D%5B%E7%AE%80%E7%B9%81",
+      "infohash": "0327ac7116411c81f53636b41710246754a503b5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 12 Oct 2026 04:22:34 -0000",
+      "page_url": "https://nyaa.si/download/2173077.torrent",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -234,7 +252,8 @@
     "source": "public-rss",
     "sites": [
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

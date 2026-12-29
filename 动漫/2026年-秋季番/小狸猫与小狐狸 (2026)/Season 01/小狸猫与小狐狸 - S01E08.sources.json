@@ -64,6 +64,25 @@
         "group": "黒ネズミたち"
       },
       "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Tanuki and Kitsune (2026) - S01E08 (タヌキとキツネ; Tanuki to Kitsune (TV)) [YTB.WEB-DL 1080P AVC, Opus][AE5CC05F]",
+      "magnet": "magnet:?xt=urn:btih:9118ae32a08d97fcddf4205ea31068b472d94148&dn=%5BGecko%5D%20Tanuki%20and%20Kitsune%20%282026%29%20-%20S01E08%20%28%E3%82%BF%E3%83%8C%E3%82%AD%E3%81%A8%E3%82%AD%E3%83%84%E3%83%8D%3B%20Tanuki%20to%20Kitsune%20%28TV%29%29%20%5BYT",
+      "infohash": "9118ae32a08d97fcddf4205ea31068b472d94148",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Nov 2026 22:31:50 -0000",
+      "page_url": "https://nyaa.si/download/2188989.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -71,7 +90,8 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "anime_garden"
+      "anime_garden",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

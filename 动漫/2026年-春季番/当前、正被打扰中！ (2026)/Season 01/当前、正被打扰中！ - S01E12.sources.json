@@ -187,12 +187,70 @@
         "group": "SubsPlease"
       },
       "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Pardon the Intrusion Im Home - 我回來了，他又來打擾了！ - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:930b98cfeae1870e18af2177f90b7b73afe0ad71&dn=%5BANi%5D%20%E6%88%91%E5%9B%9E%E4%BE%86%E4%BA%86%EF%BC%8C%E4%BB%96%E5%8F%88%E4%BE%86%E6%89%93%E6%93%BE%E4%BA%86%EF%BC%81%20-%2012%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=279251254&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 279251254,
+      "pub": "1782237026037",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Pardon the Intrusion Im Home / 我回來了，他又來打擾了！ - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:SMFZRT7K4GDQ4GFPEF37SC33OOX6BLLR",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 279235584,
+      "pub": "2026-06-23T17:46:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/721464_ANi_Pardon_the_Intrusion_Im_Home_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 我回來了，他又來打擾了！ / Tadaima, Ojamasaremasu! - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:6a3d20f3d3727f631a253d9b53680efdf7fd11c9",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 753800192,
+      "pub": "2026-06-27T16:31:02.508Z",
+      "page_url": "https://bangumi.moe/torrent/6a3ffac6a9616b26393cde1c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

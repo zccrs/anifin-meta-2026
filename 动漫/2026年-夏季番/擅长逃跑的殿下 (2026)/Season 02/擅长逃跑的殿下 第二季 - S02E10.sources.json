@@ -10,25 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260919/9b85867df70bd5ec47b9e1b3843fd8f52eaa8e8d.torrent",
-      "size": 1825361152,
-      "pub": "2026-09-19T00:05:40.718168",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 10
-    },
-    {
       "source": "nyaa",
       "season": 2,
       "release_title": "[DKB] Nige Jouzu no Wakagimi - S02E10 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
@@ -44,6 +25,25 @@
         "bit_depth": 10,
         "video_codec": "HEVC",
         "group": "DKB"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260919/9b85867df70bd5ec47b9e1b3843fd8f52eaa8e8d.torrent",
+      "size": 1825361152,
+      "pub": "2026-09-19T00:05:40.718168",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
       },
       "episode": 10
     },
@@ -196,12 +196,73 @@
         "group": "Yameii"
       },
       "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9b85867df70bd5ec47b9e1b3843fd8f52eaa8e8d",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1825360896,
+      "pub": "2026-09-18T16:05:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/9b85867df70bd5ec47b9e1b3843fd8f52eaa8e8d",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:9b85867df70bd5ec47b9e1b3843fd8f52eaa8e8d&dn=%5BNix-Raws%5D%20Nige%20Jouzu%20no%20Wakagimi%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1817646409&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1817646409,
+      "pub": "1789747538852",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "【得宗字幕组×拾月出云】[擅长逃跑的少主（少主溜得快）Nige Jouzu no Wakagimi][22][x264 1080p][繁][CHT]",
+      "magnet": "magnet:?xt=urn:btih:ef771eeb49421198a75b3fbbb934d7b736ee82d0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 713933455,
+      "pub": "2026/09/20 19:37",
+      "page_url": "https://mikanani.me/Home/Episode/ef771eeb49421198a75b3fbbb934d7b736ee82d0",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "得宗字幕组×拾月出云"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

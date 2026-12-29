@@ -10,61 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[Nix-Raws] 骸骨骑士大人异世界冒险中 第二季 / Gaikotsu Kishi-sama Tadaima Isekai e Odekake-chuu S02E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260915/4521ef883231a6e91da15266eb8ac2ff5d38289e.torrent",
-      "size": 738407232,
-      "pub": "2026-09-15T18:10:59.253785",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 11
-    },
-    {
-      "source": "acg_rip",
-      "season": 2,
-      "release_title": "[ANi]  骸骨騎士大人異世界冒險中 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/363222.torrent",
-      "size": 414113792,
-      "pub": "Mon, 14 Sep 2026 06:00:50 -0700",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[ANi]  骸骨骑士大人异世界冒险中 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260914/c099c8b010e4f547765cf28bf3611d27e795021f.torrent",
-      "size": 414082656,
-      "pub": "2026-09-14T21:00:49.419942",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
       "source": "nyaa",
       "season": 2,
       "release_title": "[Judas] Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu (Skeleton Knight in Another World) - S02E11 [1080p][HEVC x265 10bit][Dual-Audio][Multi-Subs] (Weekly)",
@@ -126,6 +71,25 @@
       "source": "mikan_cn",
       "season": 2,
       "release_title": "[Nix-Raws] 骸骨骑士大人异世界冒险中 第二季 / Gaikotsu Kishi-sama Tadaima Isekai e Odekake-chuu S02E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260915/4521ef883231a6e91da15266eb8ac2ff5d38289e.torrent",
+      "size": 738407232,
+      "pub": "2026-09-15T18:10:59.253785",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Nix-Raws] 骸骨骑士大人异世界冒险中 第二季 / Gaikotsu Kishi-sama Tadaima Isekai e Odekake-chuu S02E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
       "magnet": "magnet:?xt=urn:btih:4521ef883231a6e91da15266eb8ac2ff5d38289e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -143,6 +107,24 @@
       "episode": 11
     },
     {
+      "source": "acg_rip",
+      "season": 2,
+      "release_title": "[ANi]  骸骨騎士大人異世界冒險中 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/363222.torrent",
+      "size": 414113792,
+      "pub": "Mon, 14 Sep 2026 06:00:50 -0700",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
       "source": "mikan_cn",
       "season": 2,
       "release_title": "[ANi]  骸骨骑士大人异世界冒险中 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -152,6 +134,24 @@
       "size": 414082662,
       "pub": "2026/09/14 21:00",
       "page_url": "https://mikanani.me/Home/Episode/c099c8b010e4f547765cf28bf3611d27e795021f",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[ANi]  骸骨骑士大人异世界冒险中 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260914/c099c8b010e4f547765cf28bf3611d27e795021f.torrent",
+      "size": 414082656,
+      "pub": "2026-09-14T21:00:49.419942",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -452,6 +452,126 @@
         "group": "Yameii"
       },
       "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[LoliHouse] 骸骨骑士大人异世界冒险中II / Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:f20a6c5c0f0c6c678797625f0ef2f29df560ce57&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 562980454,
+      "pub": "2026/09/14 23:41",
+      "page_url": "https://mikanani.me/Home/Episode/f20a6c5c0f0c6c678797625f0ef2f29df560ce57",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[LoliHouse] 骸骨骑士大人异世界冒险中II / Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6IFGYXAPBRWGPB4XMJPQ54XSTX2WBTSX",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 562979840,
+      "pub": "2026-09-14T15:41:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/727064_LoliHouse_II_Gaikotsu_Kishi-sama_Tadaima_Isekai_e_Odekakechuu_II_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[LoliHouse] 骸骨骑士大人异世界冒险中II / Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:f20a6c5c0f0c6c678797625f0ef2f29df560ce57&dn=%5BLoliHouse%5D%20%E9%AA%B8%E9%AA%A8%E9%AA%91%E5%A3%AB%E5%A4%A7%E4%BA%BA%E5%BC%82%E4%B8%96%E7%95%8C%E5%86%92%E9%99%A9%E4%B8%ADII%20/%20Gaikotsu%20Kishi-sama%2C%20Tadaima%20Isekai%20e%20Odekakechuu%20I",
+      "infohash": "f20a6c5c0f0c6c678797625f0ef2f29df560ce57",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 14 Sep 2026 15:41:09 -0000",
+      "page_url": "https://nyaa.si/download/2161528.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[Nix-Raws] 骸骨骑士大人异世界冒险中Ⅱ / Gaikotsu Kishi-sama Tadaima Isekai e Odekakechuu S02E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:1b98d8d2d03a4c349d74585bb9d435ce2bbab462&dn=%5BNix-Raws%5D%20Gaikotsu%20Kishi-sama%20Tadaima%20Isekai%20e%20Odekakechuu%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1481089522&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1481089522,
+      "pub": "1789391031868",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[ANi] 骸骨騎士大人異世界冒險中 第二季 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:c099c8b010e4f547765cf28bf3611d27e795021f&dn=%5BANi%5D%20%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD%20%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2011%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=414114551&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 414114551,
+      "pub": "1789390851661",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 骸骨骑士大人奇幻世界冒险中 第二季 / Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II - 11 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:540d2795703bc7258f1391c8a4bb227307acbedc",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 334348288,
+      "pub": "2026-09-14T13:00:52.982Z",
+      "page_url": "https://bangumi.moe/torrent/6aa7f0049605d5c6907eb380",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -459,6 +579,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -31,43 +31,6 @@
     {
       "source": "mikan_cn",
       "season": 1,
-      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungo Stray Dogs WAN S02E10 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260909/3b13cc42dbec81d4436c84a66023b84080e9cdca.torrent",
-      "size": 359976128,
-      "pub": "2026-09-09T21:10:19.37907",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260903/44a780c50379e17bee9e9c4430faa3c74fcf9d4c.torrent",
-      "size": 188324256,
-      "pub": "2026-09-03T20:40:45.152029",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 10
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
       "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungou Stray Dogs Wan S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
       "magnet": "magnet:?xt=urn:btih:619ee7c846ec42047b68041415265d2de2698571&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
@@ -102,6 +65,43 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungo Stray Dogs WAN S02E10 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260909/3b13cc42dbec81d4436c84a66023b84080e9cdca.torrent",
+      "size": 359976128,
+      "pub": "2026-09-09T21:10:19.37907",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260903/44a780c50379e17bee9e9c4430faa3c74fcf9d4c.torrent",
+      "size": 188324256,
+      "pub": "2026-09-03T20:40:45.152029",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 10
     },
@@ -235,12 +235,73 @@
         "media": "WEB-DL"
       },
       "episode": 10
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungou Stray Dogs Wan S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:619ee7c846ec42047b68041415265d2de2698571&dn=%5BNix-Raws%5D%20Bungou%20Stray%20Dogs%20Wan%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=718172635&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 718172635,
+      "pub": "1788441449463",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 文豪野犬 汪！第二季 / 文豪ストレイドッグス わん！２ / Bungou Stray Dogs Wan S02E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:619ee7c846ec42047b68041415265d2de2698571",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 718169088,
+      "pub": "2026-09-03T13:17:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/619ee7c846ec42047b68041415265d2de2698571",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ANi] Bungo Stray Dogs Wan S02 /  文豪野犬 汪！第二季 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:44a780c50379e17bee9e9c4430faa3c74fcf9d4c&dn=%5BANi%5D%20Bungo%20Stray%20Dogs%20Wan%20S02%20/%20%20%E6%96%87%E8%B1%AA%E9%87%8E%E7%8A%AC%20%E6%B1%AA%EF%BC%81%E7%AC%AC%E4%BA%8C%E5%AD%A3%20-%2010%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D",
+      "infohash": "44a780c50379e17bee9e9c4430faa3c74fcf9d4c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 03 Sep 2026 12:40:44 -0000",
+      "page_url": "https://nyaa.si/download/2155736.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"

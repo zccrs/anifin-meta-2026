@@ -44,13 +44,52 @@
         "group": "ToonsHub"
       },
       "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Mazenchu - S01E01 (マゼンチュ) [TVER.WEB-DL 1080P AVC, AAC][B0D9919B]",
+      "magnet": "magnet:?xt=urn:btih:263fdfad6d531e8d2eae1e7cf8745fdf06adb416&dn=%5BGecko%5D%20Mazenchu%20-%20S01E01%20%28%E3%83%9E%E3%82%BC%E3%83%B3%E3%83%81%E3%83%A5%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BB0D9919B%5D",
+      "infohash": "263fdfad6d531e8d2eae1e7cf8745fdf06adb416",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 23 Dec 2026 02:21:59 -0000",
+      "page_url": "https://nyaa.si/download/2200289.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Mazenchu - S01E01 (マゼンチュ) [TVER.WEB-DL 1080P AVC, AAC][D8C5B54C]",
+      "magnet": "magnet:?xt=urn:btih:52950560de2bc0c5c1517d32a364175d8842404b&dn=%5BGecko%5D%20Mazenchu%20-%20S01E01%20%28%E3%83%9E%E3%82%BC%E3%83%B3%E3%83%81%E3%83%A5%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BD8C5B54C%5D",
+      "infohash": "52950560de2bc0c5c1517d32a364175d8842404b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 21 Oct 2026 09:54:35 -0000",
+      "page_url": "https://nyaa.si/download/2176782.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt"
+      "anibt",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

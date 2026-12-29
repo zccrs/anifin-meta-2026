@@ -1,1 +1,214 @@
-{"schema":1,"work_id":"3567b2539d23","title":"摩绪","year":"2026","tmdb":"295999","path":"动漫/2026年-春季番/摩绪 (2026)","season":1,"episode":9,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] MAO摩绪 - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260602/d61d87f0ef73fc8984f2f61d9a29a5db3bc3e2eb.torrent","size":627834880,"pub":"2026-06-02T21:47:34.069","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":9},{"source":"mikan_cn","season":1,"release_title":"[ANi] MAO /  MAO 摩绪 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260601/9b5a75a14bb46b2dedfc63fe9d216385a9f4007e.torrent","size":442079648,"pub":"2026-06-01T12:01:46.99509","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":9},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 摩绪 / Mao - 09 (B-Global 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260530/ea8dade52ed8744905b393bc8d736c6ecc8b7931.torrent","size":291608992,"pub":"2026-05-30T23:45:37.582829","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":9}]}
+{
+  "schema": 1,
+  "work_id": "3567b2539d23",
+  "title": "摩绪",
+  "year": "2026",
+  "tmdb": "295999",
+  "path": "动漫/2026年-春季番/摩绪 (2026)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] MAO摩绪 - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260602/d61d87f0ef73fc8984f2f61d9a29a5db3bc3e2eb.torrent",
+      "size": 627834880,
+      "pub": "2026-06-02T21:47:34.069",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] MAO /  MAO 摩绪 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260601/9b5a75a14bb46b2dedfc63fe9d216385a9f4007e.torrent",
+      "size": 442079648,
+      "pub": "2026-06-01T12:01:46.99509",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 09 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260530/ea8dade52ed8744905b393bc8d736c6ecc8b7931.torrent",
+      "size": 291608992,
+      "pub": "2026-05-30T23:45:37.582829",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] MAO摩绪 - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:d61d87f0ef73fc8984f2f61d9a29a5db3bc3e2eb&dn=%5BLoliHouse%5D%20MAO%20-%2009%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=598751632&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 598751632,
+      "pub": "1784223829436",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] MAO摩绪 - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:2YOYP4HPOP6ITBHS6YOZUKNF3M54HYXL",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 598736896,
+      "pub": "2026-06-02T13:47:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/720164_LoliHouse_MAO_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[綠茶字幕組]「憑你也想討伐魔王？」被勇者小隊逐出隊伍，只好在王都自在過活 / Omae Gotoki ga Maou ni Kateru to Omou na [09][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:Y7ZYTAYWBW7OD6FM4VSXRXA6DS7GM73K",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 399192064,
+      "pub": "2026-03-23T13:36:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715525_Omae_Gotoki_ga_Maou_ni_Kateru_to_Omou_na_09_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[绿茶字幕组]「凭你也想讨伐魔王？」被勇者小队逐出队伍，只好在王都自在过活 / Omae Gotoki ga Maou ni Kateru to Omou na [09][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:Z5UTWMXDQUDZ4J3GGMY6QQV7VKJWXSCE",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 399192064,
+      "pub": "2026-03-23T13:35:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/715524_Omae_Gotoki_ga_Maou_ni_Kateru_to_Omou_na_09_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔王的女儿太温柔了！！ / Maou no Musume wa Yasashi Sugiru!! [09][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:BLOM664HV3B6U2LUESWK6IQTEWFMD76J",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 268329984,
+      "pub": "2026-03-02T13:10:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/714244_Maou_no_Musume_wa_Yasashi_Sugiru%21%21_09_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] MAO / MAO 摩緒 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:TNNHLIKLWRVS33P4MP7J2ILDQWU7IAD6",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 442079232,
+      "pub": "2026-06-01T04:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/720086_ANi_MAO_MAO_-_09_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 摩绪 / Mao - 09 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:ea8dade52ed8744905b393bc8d736c6ecc8b7931",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 305784832,
+      "pub": "2026-05-30T15:45:37.637Z",
+      "page_url": "https://bangumi.moe/torrent/6a1b0621a9616b263954aaea",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "anime_garden",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

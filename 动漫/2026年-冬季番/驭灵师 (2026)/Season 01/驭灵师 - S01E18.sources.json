@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 18 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260613/7b4dd3ba6084904a5702d50f5db4de313bb6863d.torrent",
-      "size": 432118176,
-      "pub": "2026-06-13T11:00:50.864417",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 18
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[ToonsHub] B King S01E18 1080p BILI WEB-DL AAC2.0 H.265 (Yu Ling Shi, Multi-Subs)",
@@ -80,6 +63,40 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ToonsHub"
+      },
+      "episode": 18
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 18 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260613/7b4dd3ba6084904a5702d50f5db4de313bb6863d.torrent",
+      "size": 432118176,
+      "pub": "2026-06-13T11:00:50.864417",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 18
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 驭灵师 - 第18话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:f1bba93a3a3eb661bf6a9787088e6fe2ac6c1a83&dn=%5BDoomdos%5D%20-%20%E9%A9%AD%E7%81%B5%E5%B8%88%20-%20%E7%AC%AC18%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "f1bba93a3a3eb661bf6a9787088e6fe2ac6c1a83",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 11 Jun 2026 03:06:19 -0000",
+      "page_url": "https://nyaa.si/download/2120411.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
       },
       "episode": 18
     }

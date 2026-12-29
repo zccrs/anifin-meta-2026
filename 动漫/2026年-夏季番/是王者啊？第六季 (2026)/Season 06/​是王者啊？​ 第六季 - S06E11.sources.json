@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "c6e945904978",
+  "title": "​是王者啊？​ 第六季",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-夏季番/是王者啊？第六季 (2026)",
+  "season": 6,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Doomdos] - 是王者啊？稷下篇 - 第11话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:7d4f8d28f352291974cb32528845b8a745222733&dn=%5BDoomdos%5D%20-%20%E6%98%AF%E7%8E%8B%E8%80%85%E5%95%8A%EF%BC%9F%E7%A8%B7%E4%B8%8B%E7%AF%87%20-%20%E7%AC%AC11%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "7d4f8d28f352291974cb32528845b8a745222733",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 24 Jul 2026 05:42:18 -0000",
+      "page_url": "https://nyaa.si/download/2136673.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Doomdos] - 是王者啊？ - 第38话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:b6ecc5b4b61a920936eff4516da03766dcf80807&dn=%5BDoomdos%5D%20-%20%E6%98%AF%E7%8E%8B%E8%80%85%E5%95%8A%EF%BC%9F%20-%20%E7%AC%AC38%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "b6ecc5b4b61a920936eff4516da03766dcf80807",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 15 Aug 2024 03:01:20 -0000",
+      "page_url": "https://nyaa.si/download/1859851.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

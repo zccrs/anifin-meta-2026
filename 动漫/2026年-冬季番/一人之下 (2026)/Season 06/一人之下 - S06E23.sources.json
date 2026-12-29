@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "work_id": "5c50a0293439",
+  "title": "一人之下",
+  "year": "2026",
+  "tmdb": "67063",
+  "path": "动漫/2026年-冬季番/一人之下 (2026)",
+  "season": 6,
+  "episode": 23,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E23 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, D-SUB][93479E3F]",
+      "magnet": "magnet:?xt=urn:btih:eacd134b066a6d9772083afa083576bf70c2a2e4&dn=%5BGecko%5D%20Hitori%20No%20Shita%20-%20The%20Outcast%20-%20S06E23%20%28%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%3B%20Yi%20Ren%20Zhi%20Xia%206%3B%20Hitori%20n",
+      "infohash": "eacd134b066a6d9772083afa083576bf70c2a2e4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 02:02:18 -0000",
+      "page_url": "https://nyaa.si/download/2115200.torrent",
+      "score": 50,
+      "quality": {
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 23
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

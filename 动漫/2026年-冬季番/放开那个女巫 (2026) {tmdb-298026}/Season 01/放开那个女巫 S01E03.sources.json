@@ -1,1 +1,74 @@
-{"schema":1,"work_id":"af63e8929f9a","title":"放开那个女巫","year":"2026","tmdb":"298026","path":"动漫/2026年-冬季番/放开那个女巫 (2026) {tmdb-298026}","season":1,"episode":3,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 放开那个女巫 / Release that Witch - 03 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260317/6d717857e8bac552001e5accb43b1877d460d819.torrent","size":1610612736,"pub":"2026-03-17T01:03:49.272137","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":3}]}
+{
+  "schema": 1,
+  "work_id": "af63e8929f9a",
+  "title": "放开那个女巫",
+  "year": "2026",
+  "tmdb": "298026",
+  "path": "动漫/2026年-冬季番/放开那个女巫 (2026) {tmdb-298026}",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 放开那个女巫 / Release that Witch - 03 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260317/6d717857e8bac552001e5accb43b1877d460d819.torrent",
+      "size": 1610612736,
+      "pub": "2026-03-17T01:03:49.272137",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 放开那个女巫 - 第3话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:aceb51cc0f032f7e36eaa62b3ed657c20adfed9a&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC3%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "aceb51cc0f032f7e36eaa62b3ed657c20adfed9a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 19:15:32 -0000",
+      "page_url": "https://nyaa.si/download/2115552.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 放开那个女巫 - 第03话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:6102ff79c2776bdf370bd2ac54c1ccda03d455c4&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC03%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "6102ff79c2776bdf370bd2ac54c1ccda03d455c4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 01 May 2026 05:08:36 -0000",
+      "page_url": "https://nyaa.si/download/2104861.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

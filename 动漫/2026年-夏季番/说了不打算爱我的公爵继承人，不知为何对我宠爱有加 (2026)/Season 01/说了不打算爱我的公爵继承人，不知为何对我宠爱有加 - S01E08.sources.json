@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Kimi wo Aisuru Ki wa nai to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu (The Duke’s Son Claims He Won't Love Me Yet Showers Me with Adoration) - S01E08 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:576b42b87ea70e738a509a6cfa4a085fcf868142&dn=%5BJudas%5D%20Kimi%20wo%20Aisuru%20Ki%20wa%20nai%20to%20Itta%20Jiki%20Koushaku-sama%20ga%20Naze%20ka%20Dekiai%20Sh",
+      "infohash": "576b42b87ea70e738a509a6cfa4a085fcf868142",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 22 Aug 2026 18:38:59 -0000",
+      "page_url": "https://nyaa.si/download/2150023.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 8
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[Nix-Raws] 说了不打算爱我的公爵继承人，不知为何对我宠爱有加 / Kimi wo Aisuru Ki wa nai to Itta Jiki Koushaku-sama S01E08 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -63,21 +82,60 @@
       "episode": 8
     },
     {
-      "source": "nyaa",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[Judas] Kimi wo Aisuru Ki wa nai to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu (The Duke’s Son Claims He Won't Love Me Yet Showers Me with Adoration) - S01E08 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
-      "magnet": "magnet:?xt=urn:btih:576b42b87ea70e738a509a6cfa4a085fcf868142&dn=%5BJudas%5D%20Kimi%20wo%20Aisuru%20Ki%20wa%20nai%20to%20Itta%20Jiki%20Koushaku-sama%20ga%20Naze%20ka%20Dekiai%20Sh",
-      "infohash": "576b42b87ea70e738a509a6cfa4a085fcf868142",
+      "release_title": "[Nix-Raws] 说了不打算爱我的公爵继承人，不知为何对我宠爱有加 / Kimi wo Aisuru Ki wa nai to Itta Jiki Koushaku-sama S01E08 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:a8d03c49505616ebe4871c96b449770198b0e27a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 22 Aug 2026 18:38:59 -0000",
-      "page_url": "https://nyaa.si/download/2150023.torrent",
-      "score": 685,
+      "size": 1395864371,
+      "pub": "2026/08/23 01:33",
+      "page_url": "https://mikanani.me/Home/Episode/a8d03c49505616ebe4871c96b449770198b0e27a",
+      "score": 640,
       "quality": {
         "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "Judas"
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 说了不打算爱我的公爵继承人，不知为何对我宠爱有加 / Kimi wo Aisuru Ki wa nai to Itta Jiki Koushaku-sama S01E08 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:a8d03c49505616ebe4871c96b449770198b0e27a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1395863552,
+      "pub": "2026-08-22T17:33:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/a8d03c49505616ebe4871c96b449770198b0e27a",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 說了不打算愛我的公爵繼承人，不知為何對我寵愛有加 / Kimiai - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:11bdf92f66da1c0249715c14ba7b86abec9978f5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 807906304,
+      "pub": "2026-08-22T17:31:02.446Z",
+      "page_url": "https://bangumi.moe/torrent/6a89dcd69605d5c6905c2bce",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 8
     }
@@ -87,6 +145,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

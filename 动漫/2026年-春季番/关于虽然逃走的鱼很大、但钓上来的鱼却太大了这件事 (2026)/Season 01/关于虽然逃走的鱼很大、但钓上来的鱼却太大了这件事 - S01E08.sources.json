@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 08 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260520/3323ae51a43bca6dbfd5b8e4540781b10e469afc.torrent",
-      "size": 301989888,
-      "pub": "2026-05-20T23:30:39.212087",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 8
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 08 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/354535.torrent",
-      "size": 301964288,
-      "pub": "Wed, 20 May 2026 08:30:39 -0700",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 8
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken - 08 [1080p CR WEBRip HEVC AAC][MultiSub][AFEA3177]",
@@ -137,6 +103,40 @@
       "episode": 8
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 08 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260520/3323ae51a43bca6dbfd5b8e4540781b10e469afc.torrent",
+      "size": 301989888,
+      "pub": "2026-05-20T23:30:39.212087",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 08 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/354535.torrent",
+      "size": 301964288,
+      "pub": "Wed, 20 May 2026 08:30:39 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken - 08 [720p CR WEB-DL AVC AAC][MultiSub][2AE1305C]",
@@ -173,6 +173,106 @@
         "group": "Erai-raws"
       },
       "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:0a5346989eadcb26f4a59a8740b7b42c80dab046&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 519936409,
+      "pub": "2026/05/21 21:19",
+      "page_url": "https://mikanani.me/Home/Episode/0a5346989eadcb26f4a59a8740b7b42c80dab046",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:BJJUNGE6VXFSN5FFTKDUBN5UFSANVMCG",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 495870976,
+      "pub": "2026-05-21T13:19:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/719380_LoliHouse_Nigetsuri_-_08_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 溜掉的大鱼比不上自己钓到的鱼 / Nigetsuri - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:0a5346989eadcb26f4a59a8740b7b42c80dab046&dn=%5BLoliHouse%5D%20Nigetsuri%20-%2008%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20SRTx2%5D.mkv&xl=495852889&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 495852889,
+      "pub": "1784224206395",
+      "page_url": "",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[ANi] Always a Catch - 溜掉的大魚比不上自己釣到的魚 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:33fac62e449893da32234730e56f82a47e43226b&dn=%5BANi%5D%20%E6%BA%9C%E6%8E%89%E7%9A%84%E5%A4%A7%E9%AD%9A%E6%AF%94%E4%B8%8D%E4%B8%8A%E8%87%AA%E5%B7%B1%E9%87%A3%E5%88%B0%E7%9A%84%E9%AD%9A%20-%2008%20%5B1080P%5D%5BBaha%5D%5BWEB-DL%5D%5BAAC%20AVC%5D%5BCHT%5D.mp4&xl=377296026&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=udp%3A%2F%2Futracker.ghostchu-services.top%3A6969",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 377296026,
+      "pub": "1779291385020",
+      "page_url": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 关于虽然逃走的鱼很大、但钓上来的鱼却太大了这件事 / Nigetsuri - 08 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3323ae51a43bca6dbfd5b8e4540781b10e469afc",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 316638208,
+      "pub": "2026-05-20T15:30:39.172Z",
+      "page_url": "https://bangumi.moe/torrent/6a0dd39fa9616b26395c70ee",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -180,6 +280,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

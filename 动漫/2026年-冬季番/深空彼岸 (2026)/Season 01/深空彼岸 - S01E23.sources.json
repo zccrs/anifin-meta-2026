@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Other Side of Deep Space S01E23 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:802afdc6493fa28ec5424bf6aa62b9d36183f54a&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E23%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
+      "infohash": "802afdc6493fa28ec5424bf6aa62b9d36183f54a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 07 Jun 2026 03:00:52 -0000",
+      "page_url": "https://nyaa.si/download/2118997.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 23
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 深空彼岸 / The Other Side of Deep Space - 23 (B-Global Donghua 1920x816 HEVC AAC MKV)",
@@ -44,19 +63,34 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] The Other Side of Deep Space S01E23 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:802afdc6493fa28ec5424bf6aa62b9d36183f54a&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E23%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
-      "infohash": "802afdc6493fa28ec5424bf6aa62b9d36183f54a",
+      "release_title": "[Doomdos] - 深空彼岸 - 第23话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:a38f7b05dc4f64b63f2066dd81ccd7e5c36e85bf&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC23%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "a38f7b05dc4f64b63f2066dd81ccd7e5c36e85bf",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sun, 07 Jun 2026 03:00:52 -0000",
-      "page_url": "https://nyaa.si/download/2118997.torrent",
-      "score": 575,
+      "pub": "Fri, 05 Jun 2026 03:17:15 -0000",
+      "page_url": "https://nyaa.si/download/2118063.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 23
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第23话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:433e0192d845ab6209c1eb4e61b540ca2cf4e9ed&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC23%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "433e0192d845ab6209c1eb4e61b540ca2cf4e9ed",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 05 Jun 2026 03:12:16 -0000",
+      "page_url": "https://nyaa.si/download/2118062.torrent",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "Doomdos"
       },
       "episode": 23
     }

@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Crowned in a Hundred Days - S01E13 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][402D0910]",
+      "magnet": "magnet:?xt=urn:btih:14ca96f42b26e88eacbb39277af8165e7cf4ff65&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E13%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
+      "infohash": "14ca96f42b26e88eacbb39277af8165e7cf4ff65",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 04 Aug 2026 04:01:42 -0000",
+      "page_url": "https://nyaa.si/download/2141612.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 13
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 13 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
@@ -46,19 +65,34 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Gecko] Crowned in a Hundred Days - S01E13 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][402D0910]",
-      "magnet": "magnet:?xt=urn:btih:14ca96f42b26e88eacbb39277af8165e7cf4ff65&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E13%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
-      "infohash": "14ca96f42b26e88eacbb39277af8165e7cf4ff65",
+      "release_title": "[Doomdos] - 百日成王 - 第13话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:4a4d91be74a09b135131a319ff9900a44eb4ec2e&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC13%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "4a4d91be74a09b135131a319ff9900a44eb4ec2e",
       "torrent_url": "",
       "size": 0,
-      "pub": "Tue, 04 Aug 2026 04:01:42 -0000",
-      "page_url": "https://nyaa.si/download/2141612.torrent",
-      "score": 575,
+      "pub": "Tue, 04 Aug 2026 04:18:09 -0000",
+      "page_url": "https://nyaa.si/download/2141619.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 百日成王 - 第13话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:d0a723f3d03b68c8167a265bc2f85f72fc6e1ad6&dn=%5BDoomdos%5D%20-%20%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%20-%20%E7%AC%AC13%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "d0a723f3d03b68c8167a265bc2f85f72fc6e1ad6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 04 Aug 2026 04:03:01 -0000",
+      "page_url": "https://nyaa.si/download/2141613.torrent",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
+        "group": "Doomdos"
       },
       "episode": 13
     }

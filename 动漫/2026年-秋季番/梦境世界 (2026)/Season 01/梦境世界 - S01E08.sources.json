@@ -96,13 +96,50 @@
         "group": "黒ネズミたち"
       },
       "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Dreamland - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:1957cc05b061f5bc5c30778f56833a68c0a8c514",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1481762816,
+      "pub": "2026-12-05T18:00:58.420Z",
+      "page_url": "https://bangumi.moe/torrent/6b14515a992853e4c9337c34",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Dreamland（日配版） / Dreamland (Japanese Dub) - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:5d5c951c02e9bc1ec8b1d48dd17f90a3a9e91dc1",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1438813184,
+      "pub": "2026-12-05T18:00:57.029Z",
+      "page_url": "https://bangumi.moe/torrent/6b145159992853e4c9337be1",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt"
+      "anibt",
+      "anime_garden"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -78,14 +78,97 @@
         "group": "猎户压制部"
       },
       "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[LoliHouse] 乡下大叔成为剑圣II / Katainaka no Ossan, Kensei ni Naru II - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:a6b9dbf9c5aa5ff10c46ed985a90a634dce09012&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 434634752,
+      "pub": "2026/07/16 09:48",
+      "page_url": "https://mikanani.me/Home/Episode/a6b9dbf9c5aa5ff10c46ed985a90a634dce09012",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[LoliHouse] 乡下大叔成为剑圣II / Katainaka no Ossan, Kensei ni Naru II - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:U245X6OFVJP7CDCG5WMFVEFGGTOOBEAS",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 414501888,
+      "pub": "2026-07-16T01:48:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/722867_LoliHouse_II_Katainaka_no_Ossan_Kensei_ni_Naru_II_-_02_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[LoliHouse] 乡下大叔成为剑圣II / Katainaka no Ossan, Kensei ni Naru II - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:a6b9dbf9c5aa5ff10c46ed985a90a634dce09012&dn=%5BLoliHouse%5D%20%E4%B9%A1%E4%B8%8B%E5%A4%A7%E5%8F%94%E6%88%90%E4%B8%BA%E5%89%91%E5%9C%A3II%20/%20Katainaka%20no%20Ossan%2C%20Kensei%20ni%20Naru%20II%20-%2002%20%5BWebRip%201080",
+      "infohash": "a6b9dbf9c5aa5ff10c46ed985a90a634dce09012",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 16 Jul 2026 01:48:01 -0000",
+      "page_url": "https://nyaa.si/download/2133163.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[猎户压制部] 乡下大叔成为剑圣 第二季 / Katainaka no Ossan, Kensei ni Naru II [02] [1080p] [简日内嵌] [2026年7月番]",
+      "magnet": "magnet:?xt=urn:btih:a3b0ca964bcf4d209fd55e058f46852296b6bd2c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 363782144,
+      "pub": "2026-07-23T14:43:05.095Z",
+      "page_url": "https://bangumi.moe/torrent/6a622879a9616b263933fc22",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

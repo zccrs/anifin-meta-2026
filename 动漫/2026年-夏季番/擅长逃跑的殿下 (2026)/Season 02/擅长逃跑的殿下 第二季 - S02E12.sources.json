@@ -10,44 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261003/fe6616062c766d92f79dbb0d3dd31885d2d2a165.torrent",
-      "size": 1503238528,
-      "pub": "2026-10-03T00:04:32.876009",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261003/9f43d49b7fadd1f060af7357c54f7996d2e42310.torrent",
-      "size": 741028672,
-      "pub": "2026-10-03T10:10:13.22378",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
       "source": "nyaa",
       "season": 2,
       "release_title": "[Doomdos] - Nige Jouzu no Wakagimi 2nd Season - S02E12 [2160p IQ WEB-DL] [The Elusive Samurai Season 2]",
@@ -94,6 +56,44 @@
       "size": 1503238553,
       "pub": "2026/10/03 00:04",
       "page_url": "https://mikanani.me/Home/Episode/fe6616062c766d92f79dbb0d3dd31885d2d2a165",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261003/fe6616062c766d92f79dbb0d3dd31885d2d2a165.torrent",
+      "size": 1503238528,
+      "pub": "2026-10-03T00:04:32.876009",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E12 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261003/9f43d49b7fadd1f060af7357c54f7996d2e42310.torrent",
+      "size": 741028672,
+      "pub": "2026-10-03T10:10:13.22378",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -253,12 +253,73 @@
         "group": "Yameii"
       },
       "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 擅长逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:fe6616062c766d92f79dbb0d3dd31885d2d2a165",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238144,
+      "pub": "2026-10-02T16:04:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/fe6616062c766d92f79dbb0d3dd31885d2d2a165",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 2,
+      "release_title": "[Nix-Raws] 擅长逃跑的殿下 第二季 / 擅長逃跑的殿下 第二季 / 逃げ上手の若君 第二期 / Nige Jouzu no Wakagimi S02E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:fe6616062c766d92f79dbb0d3dd31885d2d2a165&dn=%5BNix-Raws%5D%20Nige%20Jouzu%20no%20Wakagimi%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1468563199&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1468563199,
+      "pub": "1790957071449",
+      "page_url": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "【得宗字幕组×拾月出云】[擅长逃跑的少主（少主溜得快）Nige Jouzu no Wakagimi][24][x264 1080p][繁][CHT]",
+      "magnet": "magnet:?xt=urn:btih:57be6fd603232358a90e36bf18d6a3dbdd1008ff&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 708564746,
+      "pub": "2026/10/03 16:42",
+      "page_url": "https://mikanani.me/Home/Episode/57be6fd603232358a90e36bf18d6a3dbdd1008ff",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "得宗字幕组×拾月出云"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

@@ -48,24 +48,6 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[沸班亚马制作组] 飙马野郎 JOJO的奇妙冒险 第一赛段 - 01 [NF WebRip AI2160p H265 Veryslow AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260928/ccfb508f6c397b343bcb40c9905daf7c824d071d.torrent",
-      "size": 6657199104,
-      "pub": "2026-09-28T10:30:00",
-      "score": 1140,
-      "quality": {
-        "resolution": "2160p",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "沸班亚马制作组"
-      },
-      "episode": 1
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[沸班亚马制作组] 飙马野郎 JOJO的奇妙冒险 - 01 [NF WebRip AI2160p HEVC OPUS][简繁内封字幕]",
@@ -79,6 +61,24 @@
       "quality": {
         "resolution": "2160p",
         "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[沸班亚马制作组] 飙马野郎 JOJO的奇妙冒险 第一赛段 - 01 [NF WebRip AI2160p H265 Veryslow AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260928/ccfb508f6c397b343bcb40c9905daf7c824d071d.torrent",
+      "size": 6657199104,
+      "pub": "2026-09-28T10:30:00",
+      "score": 1140,
+      "quality": {
+        "resolution": "2160p",
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "沸班亚马制作组"
@@ -269,6 +269,25 @@
         "group": "极影字幕社"
       },
       "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[JOJO的奇妙冒险 飙马野郎/JoJo's Bizarre Adventure: Steel Ball Run][01][1080p HEVC][CHS_JP&CHT_JP][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:31f7c2b7d125f29939cbb33af559b160b70db423&dn=%E3%80%90%E6%82%A0%E5%93%88%E7%92%83%E7%BE%BD%E5%AD%97%E5%B9%95%E7%A4%BE%E3%80%91%5BJOJO%E7%9A%84%E5%A5%87%E5%A6%99%E5%86%92%E9%99%A9%20%E9%A3%99%E9%A9%AC%E9%87%8E%E9%83%8E/JoJo%27s%20Bizarre%20Adventure%3A%20Steel%20Ball%20Run%5D%5B01%5D%5B1080p%20HEV",
+      "infohash": "31f7c2b7d125f29939cbb33af559b160b70db423",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 23 Sep 2026 05:19:50 -0000",
+      "page_url": "https://nyaa.si/download/2165149.torrent",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -276,7 +295,8 @@
     "source": "public-rss",
     "sites": [
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

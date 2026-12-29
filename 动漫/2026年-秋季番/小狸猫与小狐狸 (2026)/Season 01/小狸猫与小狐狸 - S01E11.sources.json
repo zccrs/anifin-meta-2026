@@ -83,6 +83,25 @@
         "group": "黒ネズミたち"
       },
       "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Tanuki and Kitsune (2026) - S01E11 (タヌキとキツネ; Tanuki to Kitsune (TV)) [YTB.WEB-DL 1080P AVC, Opus][E30A94C1]",
+      "magnet": "magnet:?xt=urn:btih:ca102f265af5b34facfe27b0c9ccdbea0de7572d&dn=%5BGecko%5D%20Tanuki%20and%20Kitsune%20%282026%29%20-%20S01E11%20%28%E3%82%BF%E3%83%8C%E3%82%AD%E3%81%A8%E3%82%AD%E3%83%84%E3%83%8D%3B%20Tanuki%20to%20Kitsune%20%28TV%29%29%20%5BYT",
+      "infohash": "ca102f265af5b34facfe27b0c9ccdbea0de7572d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Dec 2026 22:31:29 -0000",
+      "page_url": "https://nyaa.si/download/2196775.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -90,7 +109,8 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "anime_garden"
+      "anime_garden",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

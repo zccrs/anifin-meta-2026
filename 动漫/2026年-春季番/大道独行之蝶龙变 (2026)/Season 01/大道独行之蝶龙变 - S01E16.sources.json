@@ -44,6 +44,49 @@
         "media": "WEB-DL"
       },
       "episode": 16
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 大道独行之蝶龙变 - 第16话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:0c65912c0de8215c6d9bf59281fe6736d58de564&dn=%5BDoomdos%5D%20-%20%E5%A4%A7%E9%81%93%E7%8B%AC%E8%A1%8C%E4%B9%8B%E8%9D%B6%E9%BE%99%E5%8F%98%20-%20%E7%AC%AC16%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "0c65912c0de8215c6d9bf59281fe6736d58de564",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 13 Jul 2026 03:09:39 -0000",
+      "page_url": "https://nyaa.si/download/2131912.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 16
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 大道独行之蝶龙变 - 第16话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:3c9182537aafe878245ffba95c2dd3ca224f1b91&dn=%5BDoomdos%5D%20-%20%E5%A4%A7%E9%81%93%E7%8B%AC%E8%A1%8C%E4%B9%8B%E8%9D%B6%E9%BE%99%E5%8F%98%20-%20%E7%AC%AC16%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "3c9182537aafe878245ffba95c2dd3ca224f1b91",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 13 Jul 2026 03:03:53 -0000",
+      "page_url": "https://nyaa.si/download/2131911.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 16
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

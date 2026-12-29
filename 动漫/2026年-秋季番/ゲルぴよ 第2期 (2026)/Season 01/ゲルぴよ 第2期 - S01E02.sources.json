@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "work_id": "052066196dbd",
+  "title": "ゲルぴよ 第2期",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-秋季番/ゲルぴよ 第2期 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] GelPiyo - S01E02 (ゲルぴよ; Gelpiyo) [TVER.WEB-DL 1080P AVC, AAC][213ED3EE]",
+      "magnet": "magnet:?xt=urn:btih:5e54587dda3ebedfa19023cd84a9f05e8f1bb829&dn=%5BGecko%5D%20GelPiyo%20-%20S01E02%20%28%E3%82%B2%E3%83%AB%E3%81%B4%E3%82%88%3B%20Gelpiyo%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5B213ED3EE%5D",
+      "infohash": "5e54587dda3ebedfa19023cd84a9f05e8f1bb829",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 28 Jan 2026 13:02:48 -0000",
+      "page_url": "https://nyaa.si/download/2069920.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

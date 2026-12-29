@@ -60,6 +60,34 @@
         "group": "黒ネズミたち"
       },
       "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 开拍啦！怪兽大电影 - 第7话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:d9335f77e3aa06c9cea77a823f368aa48542d110&dn=%5BDoomdos%5D%20-%20%E5%BC%80%E6%8B%8D%E5%95%A6%EF%BC%81%E6%80%AA%E5%85%BD%E5%A4%A7%E7%94%B5%E5%BD%B1%20-%20%E7%AC%AC7%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "d9335f77e3aa06c9cea77a823f368aa48542d110",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 07:11:22 -0000",
+      "page_url": "https://nyaa.si/download/2115253.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 7
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

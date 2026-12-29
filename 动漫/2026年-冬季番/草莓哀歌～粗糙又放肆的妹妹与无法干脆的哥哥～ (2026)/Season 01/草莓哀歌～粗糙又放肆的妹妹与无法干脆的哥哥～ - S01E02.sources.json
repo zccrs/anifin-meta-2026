@@ -118,12 +118,68 @@
         "group": "極彩花夢"
       },
       "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 草莓哀歌~散漫嚣张的妹妹与无法释怀的哥哥~ / Ichigo Aika： Zatsu de Namaiki na Imouto to Warikirenai Ani [02][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:d5ea96838927a229f0d77c47006997c98f3c8eb2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 90387251,
+      "pub": "2026/01/28 00:26",
+      "page_url": "https://mikanani.me/Home/Episode/d5ea96838927a229f0d77c47006997c98f3c8eb2",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 草莓哀歌~散漫嚣张的妹妹与无法释怀的哥哥~ / Ichigo Aika： Zatsu de Namaiki na Imouto to Warikirenai Ani [02][1080P][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:2XVJNA4JE6RCT4GXPRDQA2MXZGHTZDVS",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 90386432,
+      "pub": "2026-01-27T16:26:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/712118_Ichigo_Aika_Zatsu_de_Namaiki_na_Imouto_to_Warikirenai_Ani_02_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[極彩花夢] イチゴ哀歌～雑で生イキな妹と割り切れない兄～ / Ichigo Aika: Zatsu de Namaiki na Imouto to Warikirenai Ani [02][720P][WEB-DL][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:6NESA6CE6BG7DAA6CWTFPEDXB32O6XJZ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 263506944,
+      "pub": "2026-01-14T07:27:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711074_Ichigo_Aika_Zatsu_de_Namaiki_na_Imouto_to_Warikirenai_Ani_02_720P_WEB-DL_AVC_AAC.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "極彩花夢"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

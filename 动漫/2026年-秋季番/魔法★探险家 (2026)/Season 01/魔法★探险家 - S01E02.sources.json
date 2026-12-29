@@ -75,25 +75,6 @@
     {
       "source": "anime_garden",
       "season": 1,
-      "release_title": "[ANi] Magical Explorer / 魔法★探險家 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:HZZ7YBKYNCPUTUF7NJIQKAQY6HRKWRNF",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 361548800,
-      "pub": "2026-10-03T17:00:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/728203_ANi_Magical_Explorer_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 2
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
       "release_title": "[Nix-Raws] 魔法★探险家 / MagicalExplorer Eroge no Yuujin Chara ni Tensei Shitakedo S01E02 [CR WEB-DL 1080p AVC AAC][简繁内封]",
       "magnet": "magnet:?xt=urn:btih:fd2195593eae307c4f0aa9bf1f7f35e185743167",
       "infohash": "",
@@ -108,6 +89,25 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "Nix-Raws"
+      },
+      "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Magical Explorer / 魔法★探險家 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:HZZ7YBKYNCPUTUF7NJIQKAQY6HRKWRNF",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 361548800,
+      "pub": "2026-10-03T17:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/728203_ANi_Magical_Explorer_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
       },
       "episode": 2
     },
@@ -145,6 +145,87 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔法★探险家 / Magical Explorer - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:4af180bd6492dd64fddc616b2a7fb5593b3d4d35&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 472488345,
+      "pub": "2026/10/04 20:58",
+      "page_url": "https://mikanani.me/Home/Episode/4af180bd6492dd64fddc616b2a7fb5593b3d4d35",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔法★探险家 / Magical Explorer - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:4af180bd6492dd64fddc616b2a7fb5593b3d4d35&dn=%5BLoliHouse%5D%20%E9%AD%94%E6%B3%95%E2%98%85%E6%8E%A2%E9%99%A9%E5%AE%B6%20/%20Magical%20Explorer%20-%2002%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
+      "infohash": "4af180bd6492dd64fddc616b2a7fb5593b3d4d35",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 04 Oct 2026 12:58:57 -0000",
+      "page_url": "https://nyaa.si/download/2169563.torrent",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 魔法★探险家 / MagicalExplorer Eroge no Yuujin Chara ni Tensei Shitakedo S01E02 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:fd2195593eae307c4f0aa9bf1f7f35e185743167&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/10/04 22:15",
+      "page_url": "https://mikanani.me/Home/Episode/fd2195593eae307c4f0aa9bf1f7f35e185743167",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Magical Explorer /  魔法★探险家 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:3e73fc0558689f49d0bf6a51050218f1e2ab45a5&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 361549004,
+      "pub": "2026/10/04 01:00",
+      "page_url": "https://mikanani.me/Home/Episode/3e73fc0558689f49d0bf6a51050218f1e2ab45a5",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -153,7 +234,9 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "dmhy"
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

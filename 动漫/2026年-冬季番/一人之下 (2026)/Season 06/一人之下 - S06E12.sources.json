@@ -24,13 +24,32 @@
         "group": "7月新番"
       },
       "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E12 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, SUB][359F46B3]",
+      "magnet": "magnet:?xt=urn:btih:08decca1b4f2157f9bf2c39c7a4f7401316a770f&dn=%5BGecko%5D%20Hitori%20No%20Shita%20-%20The%20Outcast%20-%20S06E12%20%28%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%3B%20Yi%20Ren%20Zhi%20Xia%206%3B%20Hitori%20n",
+      "infohash": "08decca1b4f2157f9bf2c39c7a4f7401316a770f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 13 Mar 2026 02:03:09 -0000",
+      "page_url": "https://nyaa.si/download/2085572.torrent",
+      "score": 50,
+      "quality": {
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 12
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

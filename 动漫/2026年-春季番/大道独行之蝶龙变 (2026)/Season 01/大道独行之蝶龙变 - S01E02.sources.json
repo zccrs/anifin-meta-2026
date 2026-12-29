@@ -27,6 +27,66 @@
         "group": "ToonsHub"
       },
       "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 大道独行之蝶龙变 - 第2话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:3dcb7eb392d52845e4055a6487649be43b469c7a&dn=%5BDoomdos%5D%20-%20%E5%A4%A7%E9%81%93%E7%8B%AC%E8%A1%8C%E4%B9%8B%E8%9D%B6%E9%BE%99%E5%8F%98%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "3dcb7eb392d52845e4055a6487649be43b469c7a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 08:40:43 -0000",
+      "page_url": "https://nyaa.si/download/2115261.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 大道独行之蝶龙变 - 第2话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:f0e9e3013ea9dcd193bb9869bf277921c2afd869&dn=%5BDoomdos%5D%20-%20%E5%A4%A7%E9%81%93%E7%8B%AC%E8%A1%8C%E4%B9%8B%E8%9D%B6%E9%BE%99%E5%8F%98%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "f0e9e3013ea9dcd193bb9869bf277921c2afd869",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 08:21:16 -0000",
+      "page_url": "https://nyaa.si/download/2115260.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 大道独行之蝶龙变 - 第02话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:147006f0111ade34a3a63f6c9225dbb85a75f1a6&dn=%5BDoomdos%5D%20-%20%E5%A4%A7%E9%81%93%E7%8B%AC%E8%A1%8C%E4%B9%8B%E8%9D%B6%E9%BE%99%E5%8F%98%20-%20%E7%AC%AC02%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "147006f0111ade34a3a63f6c9225dbb85a75f1a6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 06 Apr 2026 03:27:22 -0000",
+      "page_url": "https://nyaa.si/download/2094645.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 2
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

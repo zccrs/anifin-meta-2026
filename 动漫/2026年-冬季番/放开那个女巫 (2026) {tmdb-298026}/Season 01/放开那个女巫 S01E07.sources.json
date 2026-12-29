@@ -1,1 +1,57 @@
-{"schema":1,"work_id":"af63e8929f9a","title":"放开那个女巫","year":"2026","tmdb":"298026","path":"动漫/2026年-冬季番/放开那个女巫 (2026) {tmdb-298026}","season":1,"episode":7,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 放开那个女巫 / Release that Witch - 07 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260414/f4ece385b80e7d4b7148a083d55cadd65d924584.torrent","size":889611904,"pub":"2026-04-14T01:01:49.518087","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":7}]}
+{
+  "schema": 1,
+  "work_id": "af63e8929f9a",
+  "title": "放开那个女巫",
+  "year": "2026",
+  "tmdb": "298026",
+  "path": "动漫/2026年-冬季番/放开那个女巫 (2026) {tmdb-298026}",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 放开那个女巫 / Release that Witch - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260414/f4ece385b80e7d4b7148a083d55cadd65d924584.torrent",
+      "size": 889611904,
+      "pub": "2026-04-14T01:01:49.518087",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 放开那个女巫 - 第7话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:277c9148070e5d08ea6eb6a41f54449904bbac45&dn=%5BDoomdos%5D%20-%20%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%AA%E5%A5%B3%E5%B7%AB%20-%20%E7%AC%AC7%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "277c9148070e5d08ea6eb6a41f54449904bbac45",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 29 May 2026 13:07:47 -0000",
+      "page_url": "https://nyaa.si/download/2115320.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 7
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

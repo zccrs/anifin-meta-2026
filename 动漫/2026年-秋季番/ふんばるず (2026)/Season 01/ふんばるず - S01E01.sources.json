@@ -27,13 +27,33 @@
         "group": "Gecko"
       },
       "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Funbarus - S01E01 (ふんばるず) [TVER.WEB-DL 1080P AVC, AAC][054C3DAA]",
+      "magnet": "magnet:?xt=urn:btih:cf41105dbf9076235b18440f02af0c7a2fb98c35&dn=%5BGecko%5D%20Funbarus%20-%20S01E01%20%28%E3%81%B5%E3%82%93%E3%81%B0%E3%82%8B%E3%81%9A%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AAC%5D%5B054C3DAA%5D",
+      "infohash": "cf41105dbf9076235b18440f02af0c7a2fb98c35",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 11 Oct 2026 04:14:12 -0000",
+      "page_url": "https://nyaa.si/download/2172441.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt"
+      "anibt",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

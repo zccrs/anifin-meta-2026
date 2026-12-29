@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Other Side of Deep Space S01E24 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f8a81e4d9657b1b605bb6d12afbcaa64d6f9a1e2&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E24%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
+      "infohash": "f8a81e4d9657b1b605bb6d12afbcaa64d6f9a1e2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 03:00:48 -0000",
+      "page_url": "https://nyaa.si/download/2121490.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] 深空彼岸 / The Other Side of Deep Space - 24 (B-Global Donghua 1920x816 HEVC AAC MKV)",
@@ -44,19 +63,34 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[ToonsHub] The Other Side of Deep Space S01E24 1080p BILI WEB-DL AAC2.0 H.265 (Shen Kong Bian, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:f8a81e4d9657b1b605bb6d12afbcaa64d6f9a1e2&dn=%5BToonsHub%5D%20The%20Other%20Side%20of%20Deep%20Space%20S01E24%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28S",
-      "infohash": "f8a81e4d9657b1b605bb6d12afbcaa64d6f9a1e2",
+      "release_title": "[Doomdos] - 深空彼岸 - 第24话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:a0f1fdab5b19829adf2a5f89218226b6fbaa9b82&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC24%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "a0f1fdab5b19829adf2a5f89218226b6fbaa9b82",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sun, 14 Jun 2026 03:00:48 -0000",
-      "page_url": "https://nyaa.si/download/2121490.torrent",
-      "score": 575,
+      "pub": "Fri, 12 Jun 2026 03:07:59 -0000",
+      "page_url": "https://nyaa.si/download/2120751.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 深空彼岸 - 第24话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:e781f0bd1fcf46821f30715fec758ce6d70560ef&dn=%5BDoomdos%5D%20-%20%E6%B7%B1%E7%A9%BA%E5%BD%BC%E5%B2%B8%20-%20%E7%AC%AC24%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "e781f0bd1fcf46821f30715fec758ce6d70560ef",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 12 Jun 2026 03:02:56 -0000",
+      "page_url": "https://nyaa.si/download/2120750.torrent",
+      "score": 500,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
+        "group": "Doomdos"
       },
       "episode": 24
     }

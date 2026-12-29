@@ -48,25 +48,6 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[极彩花梦] 和机器人的性爱算在经验人数里吗？ / Android wa Keiken Ninzuu ni Hairimasu ka [01][1080P][WEBRip][HEVC 10bit AAC][CHS CHT JPN]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260110/eca273af388cb4ca447b3492553805282fefc627.torrent",
-      "size": 124465968,
-      "pub": "2026-01-10T08:03:00",
-      "score": 735,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "极彩花梦"
-      },
-      "episode": 1
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[沸班亚马制作组] 和机器人啪啪啪能算在经验次数里吗 - 01 [IQIYI WebRip 2160p HEVC OPUS][简繁内封字幕]",
@@ -83,6 +64,25 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "沸班亚马制作组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[极彩花梦] 和机器人的性爱算在经验人数里吗？ / Android wa Keiken Ninzuu ni Hairimasu ka [01][1080P][WEBRip][HEVC 10bit AAC][CHS CHT JPN]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260110/eca273af388cb4ca447b3492553805282fefc627.torrent",
+      "size": 124465968,
+      "pub": "2026-01-10T08:03:00",
+      "score": 735,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "极彩花梦"
       },
       "episode": 1
     },
@@ -121,12 +121,71 @@
         "group": "桜都字幕组"
       },
       "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[沸班亚马制作组] 和机器人啪啪啪能算在经验次数里吗 - 01 [IQIYI WebRip 2160p HEVC OPUS][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:UKGNS7LFAJMA6OPCI6FFQYJETYHSFWJ6",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 116496384,
+      "pub": "2026-01-10T03:19:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/710743_-_01_IQIYI_WebRip_2160p_HEVC_OPUS.html",
+      "score": 1165,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "沸班亚马制作组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[極彩花夢] 和机器人的性爱算在经验人数里吗？ / Android wa Keiken Ninzuu ni Hairimasu ka [01][1080P][WEBRip][HEVC 10bit AAC][CHS CHT JPN]",
+      "magnet": "magnet:?xt=urn:btih:5SRHHLZYRS2MURD3GSJFKOAFFAX67RRH",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 124465152,
+      "pub": "2026-01-10T00:03:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/710738_Android_wa_Keiken_Ninzuu_ni_Hairimasu_ka_01_1080P_WEBRip_HEVC_10bit_AAC_CHS_CHT_JPN.html",
+      "score": 735,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "極彩花夢"
+      },
+      "episode": 1
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[桜都字幕组] 和机器人啪啪啪能算在经验次数里吗？ / Android wa Keiken Ninzuu ni Hairimasu ka?? [01][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:CYN6H5RDZZX7SVL5M63GBPOBTVKQKEH5",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 123836416,
+      "pub": "2026-01-14T17:12:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/711128_Android_wa_Keiken_Ninzuu_ni_Hairimasu_ka_01_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

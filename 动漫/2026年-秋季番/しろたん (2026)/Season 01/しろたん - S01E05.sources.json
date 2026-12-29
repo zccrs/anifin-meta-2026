@@ -45,13 +45,33 @@
         "group": "黒ネズミたち"
       },
       "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Sirotan - S01E05 (しろたん; Shirotan) [ABEMA.WEB-DL 1080P AVC, AAC][A0065611]",
+      "magnet": "magnet:?xt=urn:btih:eb1c47cce495e3ed01229e8c6f157a37945ce06d&dn=%5BGecko%5D%20Sirotan%20-%20S01E05%20%28%E3%81%97%E3%82%8D%E3%81%9F%E3%82%93%3B%20Shirotan%29%20%5BABEMA.WEB-DL%201080P%20AVC%2C%20AAC%5D%5BA0065611",
+      "infohash": "eb1c47cce495e3ed01229e8c6f157a37945ce06d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 31 Oct 2026 07:31:15 -0000",
+      "page_url": "https://nyaa.si/download/2180674.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 5
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt"
+      "anibt",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

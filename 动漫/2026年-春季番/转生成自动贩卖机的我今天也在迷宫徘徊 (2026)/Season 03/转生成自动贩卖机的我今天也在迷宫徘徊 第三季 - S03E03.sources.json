@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 3,
-      "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 03 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260415/99e36e165d39bf0a38de70698db8c2f4be4bc578.torrent",
-      "size": 1021103296,
-      "pub": "2026-04-15T22:01:58.924483",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 3
-    },
-    {
       "source": "dmhy",
       "season": 3,
       "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 03 (CR 1920x1080 AVC AAC MKV) （外挂AI中字）",
@@ -48,6 +31,23 @@
     {
       "source": "mikan_cn",
       "season": 3,
+      "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 03 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260415/99e36e165d39bf0a38de70698db8c2f4be4bc578.torrent",
+      "size": 1021103296,
+      "pub": "2026-04-15T22:01:58.924483",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 3,
       "release_title": "[Skymoon-Raws] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 03 [CHS][1080p][AVC AAC]",
       "magnet": "magnet:?xt=urn:btih:e0544b14696d273830225b9418420fa08a0c558d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
@@ -62,12 +62,69 @@
         "group": "Skymoon-Raws"
       },
       "episode": 3
+    },
+    {
+      "source": "anime_garden",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 03 (CR 1920x1080 AVC AAC MKV) （外挂AI中字）",
+      "magnet": "magnet:?xt=urn:btih:THRW4FS5HG7QUOG6OBUY3OGC6S7EXRLY",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1021103104,
+      "pub": "2026-04-16T01:20:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/717056_Jihanki_3rd_Season_-_03_CR_1920x1080_AVC_AAC_MKV_AI.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 转生成自动贩卖机的我今天也在迷宫徘徊 第三季 / Jihanki 3rd Season - 03 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:99e36e165d39bf0a38de70698db8c2f4be4bc578&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1021103308,
+      "pub": "2026/04/15 22:01",
+      "page_url": "https://mikanani.me/Home/Episode/99e36e165d39bf0a38de70698db8c2f4be4bc578",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[黒ネズミたち] 轉生成自動販賣機的我今天也在迷宮徘徊 第三季 / Jihanki 3rd Season - 03 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:99e36e165d39bf0a38de70698db8c2f4be4bc578&dn=%5BDynamis%20One%5D%20Jihanki%203rd%20Season%20-%2003%20(CR%201920x1080%20AVC%20AAC%20MKV)%20%5BE788339F%5D.mkv&xl=1021091895&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ftracker1.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1021091895,
+      "pub": "1776261717757",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

@@ -59,6 +59,53 @@
         "group": "GM-Team"
       },
       "episode": 15
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[GM-Team][国漫][搜神记][In Search of Gods][2026][15][HEVC][GB][4K]",
+      "magnet": "magnet:?xt=urn:btih:822deccf0680f4b688c81b847b96fd8dd7a4667d&dn=%5BGM-Team%5D%5B%E5%9B%BD%E6%BC%AB%5D%5B%E6%90%9C%E7%A5%9E%E8%AE%B0%5D%5BIn%20Search%20of%20Gods%5D%5B2026%5D%5B15%5D%5BHEVC%5D%5BGB%5D%5B4K%5D",
+      "infohash": "822deccf0680f4b688c81b847b96fd8dd7a4667d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 00:39:30 -0000",
+      "page_url": "https://nyaa.si/download/2123461.torrent",
+      "score": 1025,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "group": "GM-Team"
+      },
+      "episode": 15
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 搜神记 - 第15话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:3fc9432330532354d173621df36aeb58e1a9375a&dn=%5BDoomdos%5D%20-%20%E6%90%9C%E7%A5%9E%E8%AE%B0%20-%20%E7%AC%AC15%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "3fc9432330532354d173621df36aeb58e1a9375a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 22 Jul 2026 12:55:31 -0000",
+      "page_url": "https://nyaa.si/download/2135950.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 15
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

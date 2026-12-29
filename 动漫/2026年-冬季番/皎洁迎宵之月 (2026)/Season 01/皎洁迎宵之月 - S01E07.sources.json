@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 07 (ABEMA 1920x1080 AVC AAC MP4)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20260222/a4cf0596d58458f594dfcff50b3e481493168480.torrent",
-      "size": 749522112,
-      "pub": "2026-02-22T22:02:44.637047",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 7
-    },
-    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Erai-raws] Uruwashi no Yoi no Tsuki - 07 [1080p CR WEBRip HEVC AAC][MultiSub][8E01D996]",
@@ -100,6 +83,23 @@
       "episode": 7
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 07 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260222/a4cf0596d58458f594dfcff50b3e481493168480.torrent",
+      "size": 749522112,
+      "pub": "2026-02-22T22:02:44.637047",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
       "source": "nyaa",
       "season": 1,
       "release_title": "[Yameii] In the Clear Moonlit Dusk - S01E07 [English Dub] [CR WEB-DL 720p H264 AAC] [2A7DD7BE] (Uruwashi no Yoi no Tsuki)",
@@ -116,12 +116,49 @@
         "group": "Yameii"
       },
       "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎潔深宵之月 / Uruwashi no Yoi no Tsuki - 07 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:a4cf0596d58458f594dfcff50b3e481493168480",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 785917952,
+      "pub": "2026-02-22T14:02:50.273Z",
+      "page_url": "https://bangumi.moe/torrent/699b0c8a38b31e03eec8007b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎潔深宵之月 / Uruwashi no Yoi no Tsuki - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:ba11c3384cdb19db199c83371088d430e628d1fc",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 750256128,
+      "pub": "2026-02-22T08:02:30.213Z",
+      "page_url": "https://bangumi.moe/torrent/699ab81638b31e03eec14a56",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

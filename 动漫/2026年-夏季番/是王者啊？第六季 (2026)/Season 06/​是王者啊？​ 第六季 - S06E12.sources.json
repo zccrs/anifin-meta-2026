@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "work_id": "c6e945904978",
+  "title": "​是王者啊？​ 第六季",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-夏季番/是王者啊？第六季 (2026)",
+  "season": 6,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Doomdos] - 是王者啊？稷下篇 - 第12话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:6dd050e713695c901a13ef5ae7abb0b6167416fb&dn=%5BDoomdos%5D%20-%20%E6%98%AF%E7%8E%8B%E8%80%85%E5%95%8A%EF%BC%9F%E7%A8%B7%E4%B8%8B%E7%AF%87%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "6dd050e713695c901a13ef5ae7abb0b6167416fb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 24 Jul 2026 05:43:40 -0000",
+      "page_url": "https://nyaa.si/download/2136674.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Doomdos] - 是王者啊？长安篇 - 第12话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:665361d6e6fe49a7f59ee82cbf835e275555a5fb&dn=%5BDoomdos%5D%20-%20%E6%98%AF%E7%8E%8B%E8%80%85%E5%95%8A%EF%BC%9F%E9%95%BF%E5%AE%89%E7%AF%87%20-%20%E7%AC%AC12%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "665361d6e6fe49a7f59ee82cbf835e275555a5fb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 02 Oct 2025 11:47:08 -0000",
+      "page_url": "https://nyaa.si/download/2026118.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Doomdos] - 是王者啊？ - 第39话 - [1080P].mp4",
+      "magnet": "magnet:?xt=urn:btih:a630acd27300129f98f0de5c1c6f562a67389310&dn=%5BDoomdos%5D%20-%20%E6%98%AF%E7%8E%8B%E8%80%85%E5%95%8A%EF%BC%9F%20-%20%E7%AC%AC39%E8%AF%9D%20-%20%5B1080P%5D.mp4",
+      "infohash": "a630acd27300129f98f0de5c1c6f562a67389310",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 22 Aug 2024 03:01:00 -0000",
+      "page_url": "https://nyaa.si/download/1863016.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

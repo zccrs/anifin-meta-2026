@@ -27,13 +27,33 @@
         "group": "Gecko"
       },
       "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Yuusanchi! from Yuuhachi - S01E22 (ゆうさんち！from 遊ハち; YU-SANCHi! from YU-HACHi; Yuusanchi! from Yuu-hachi) [TVER.WEB-DL 1080P AVC, AAC][2165DBED]",
+      "magnet": "magnet:?xt=urn:btih:18755d99a73f11fb28eb79fc04e7eb2b629790d3&dn=%5BGecko%5D%20Yuusanchi%21%20from%20Yuuhachi%20-%20S01E22%20%28%E3%82%86%E3%81%86%E3%81%95%E3%82%93%E3%81%A1%EF%BC%81from%20%E9%81%8A%E3%83%8F%E3%81%A1%3B%20YU-SANCHi%21%20from%20YU-HA",
+      "infohash": "18755d99a73f11fb28eb79fc04e7eb2b629790d3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Dec 2026 07:12:29 -0000",
+      "page_url": "https://nyaa.si/download/2198532.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 22
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt"
+      "anibt",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -611,6 +611,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K超清】世界最强的魔女，就此开始 第7话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV15XsU6bETF",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 17778,
+        "duration_ms": 1848000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV15XsU6bETF",
+        "title": "【4K超清】世界最强的魔女，就此开始 第7话",
+        "long_title": "",
+        "duration_ms": 1848000,
+        "author": "晓月の诗",
+        "play": 17778
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -619,6 +653,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

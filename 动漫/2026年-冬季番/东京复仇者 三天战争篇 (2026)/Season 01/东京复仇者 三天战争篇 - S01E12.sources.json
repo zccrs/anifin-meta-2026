@@ -78,6 +78,39 @@
         "group": "ToonsHub"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【东京复仇者 三天战争篇】第12集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1qSUvziEaF",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "小柔追番",
+        "play": 51146,
+        "duration_ms": 1806000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1qSUvziEaF",
+        "title": "【东京复仇者 三天战争篇】第12集",
+        "long_title": "",
+        "duration_ms": 1806000,
+        "author": "小柔追番",
+        "play": 51146
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -85,6 +118,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

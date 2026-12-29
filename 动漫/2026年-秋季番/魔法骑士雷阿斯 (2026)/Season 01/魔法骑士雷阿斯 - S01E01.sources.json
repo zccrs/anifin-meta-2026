@@ -369,6 +369,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【新版 魔法骑士雷阿斯】第1集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV17fpM6LEJb",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "小鸟游六花_4K",
+        "play": 4674,
+        "duration_ms": 1771000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV17fpM6LEJb",
+        "title": "【新版 魔法骑士雷阿斯】第1集",
+        "long_title": "",
+        "duration_ms": 1771000,
+        "author": "小鸟游六花_4K",
+        "play": 4674
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

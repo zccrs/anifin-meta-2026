@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 23
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第23话 深藏不露，这次不藏了",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-04-30",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065312",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 427000
+      },
+      "episode": 23,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 23,
+        "ep_id": 3065312,
+        "cid": 37873977521,
+        "bvid": "BV1xNokBuEt2",
+        "season_id": 148433,
+        "title": "23",
+        "long_title": "深藏不露，这次不藏了",
+        "duration_ms": 427000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

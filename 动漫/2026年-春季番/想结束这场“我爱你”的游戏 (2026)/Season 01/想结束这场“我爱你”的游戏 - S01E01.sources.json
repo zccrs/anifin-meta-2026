@@ -336,6 +336,39 @@
         "group": "愛遊結同窓会"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【想结束这场“我爱你”的游戏】第1集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV16AQGB8Eqx",
+      "score": 0,
+      "quality": {
+        "group": "想结束这场“我爱你”的游戏",
+        "platform": "bilibili",
+        "up": "动漫花园MCE",
+        "play": 152824,
+        "duration_ms": 1948000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV16AQGB8Eqx",
+        "title": "【想结束这场“我爱你”的游戏】第1集",
+        "long_title": "",
+        "duration_ms": 1948000,
+        "author": "动漫花园MCE",
+        "play": 152824
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -344,6 +377,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

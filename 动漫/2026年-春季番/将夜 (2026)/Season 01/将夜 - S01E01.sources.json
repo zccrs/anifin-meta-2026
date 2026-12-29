@@ -44,12 +44,44 @@
         "group": "ToonsHub"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "将夜 第1话 渭城有雨",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-04-23",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3409878",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1435280
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 3409878,
+        "cid": 38035852855,
+        "bvid": "BV1PiopBjE33",
+        "season_id": 45962,
+        "title": "1",
+        "long_title": "渭城有雨",
+        "duration_ms": 1435280
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

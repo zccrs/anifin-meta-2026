@@ -25,12 +25,44 @@
         "group": "Doomdos"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "乐乐便利店 第8话 龙与虎（上）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-03-18",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2779740",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 490000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 2779740,
+        "cid": 36733321951,
+        "bvid": "BV14BwjzEErh",
+        "season_id": 127272,
+        "title": "8",
+        "long_title": "龙与虎（上）",
+        "duration_ms": 490000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

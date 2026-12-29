@@ -358,6 +358,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《阿尔涅的事件簿》第1集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1d1qKBiEUy",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "小鸟游六花_4K",
+        "play": 3385,
+        "duration_ms": 2148000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1d1qKBiEUy",
+        "title": "《阿尔涅的事件簿》第1集",
+        "long_title": "",
+        "duration_ms": 2148000,
+        "author": "小鸟游六花_4K",
+        "play": 3385
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -365,6 +397,7 @@
     "source": "public-rss",
     "sites": [
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

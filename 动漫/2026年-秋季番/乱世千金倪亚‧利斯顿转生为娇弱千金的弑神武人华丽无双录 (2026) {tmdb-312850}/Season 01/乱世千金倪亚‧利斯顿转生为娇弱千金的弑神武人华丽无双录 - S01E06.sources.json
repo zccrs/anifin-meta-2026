@@ -290,6 +290,38 @@
         "group": "ToonsHub"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『第6话 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录』",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1CjW36eEEi",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 109978,
+        "duration_ms": 1688000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1CjW36eEEi",
+        "title": "『第6话 乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录』",
+        "long_title": "",
+        "duration_ms": 1688000,
+        "author": "KAYGEZ",
+        "play": 109978
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -299,6 +331,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -163,6 +163,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『透明男与人类女』第2话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1pkkwBDEvG",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 24497,
+        "duration_ms": 1918000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1pkkwBDEvG",
+        "title": "『透明男与人类女』第2话",
+        "long_title": "",
+        "duration_ms": 1918000,
+        "author": "KAYGEZ",
+        "play": 24497
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -170,6 +202,7 @@
     "source": "public-rss",
     "sites": [
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

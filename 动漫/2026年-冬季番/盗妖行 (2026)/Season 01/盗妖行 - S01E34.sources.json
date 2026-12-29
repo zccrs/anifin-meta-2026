@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 34
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第34话 传说级人物",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065323",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 440000
+      },
+      "episode": 34,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 34,
+        "ep_id": 3065323,
+        "cid": 38949094380,
+        "bvid": "BV1CQEM6LEWf",
+        "season_id": 148433,
+        "title": "34",
+        "long_title": "传说级人物",
+        "duration_ms": 440000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

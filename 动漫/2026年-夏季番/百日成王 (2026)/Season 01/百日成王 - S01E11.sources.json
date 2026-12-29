@@ -95,6 +95,37 @@
         "group": "Doomdos"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第11话 快看！天上有金子！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-28",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368410",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 682000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 4368410,
+        "cid": 40193297193,
+        "bvid": "BV1cggC6QE1T",
+        "season_id": 118920,
+        "title": "11",
+        "long_title": "快看！天上有金子！",
+        "duration_ms": 682000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -102,6 +133,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

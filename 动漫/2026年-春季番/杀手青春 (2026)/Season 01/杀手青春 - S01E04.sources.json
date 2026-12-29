@@ -259,6 +259,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【杀手青春】第4话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1wT99BdEdF",
+      "score": 0,
+      "quality": {
+        "group": "杀手青春",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 13973,
+        "duration_ms": 1797000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1wT99BdEdF",
+        "title": "【杀手青春】第4话",
+        "long_title": "",
+        "duration_ms": 1797000,
+        "author": "晓月の诗",
+        "play": 13973
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -267,6 +300,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

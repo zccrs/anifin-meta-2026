@@ -251,6 +251,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『女友的朋友』第8话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ymyjznEBi",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 18879,
+        "duration_ms": 1794000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ymyjznEBi",
+        "title": "『女友的朋友』第8话",
+        "long_title": "",
+        "duration_ms": 1794000,
+        "author": "KAYGEZ",
+        "play": 18879
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -259,6 +291,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

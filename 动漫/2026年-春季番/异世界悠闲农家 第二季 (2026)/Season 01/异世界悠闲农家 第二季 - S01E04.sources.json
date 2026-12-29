@@ -25,6 +25,38 @@
         "media": "WEB-DL"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『异世界悠闲农家 第二季』第4话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1bpoCB1EVB",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 137790,
+        "duration_ms": 1916000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1bpoCB1EVB",
+        "title": "『异世界悠闲农家 第二季』第4话",
+        "long_title": "",
+        "duration_ms": 1916000,
+        "author": "KAYGEZ",
+        "play": 137790
+      }
     }
   ]
 }

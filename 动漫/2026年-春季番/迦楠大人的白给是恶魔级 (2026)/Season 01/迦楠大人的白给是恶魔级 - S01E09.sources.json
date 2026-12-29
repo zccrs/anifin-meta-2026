@@ -299,6 +299,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《迦楠大人的白给是恶魔级》第09集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1q6VJ69Eiu",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "智微补番姬",
+        "play": 504,
+        "duration_ms": 2235000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1q6VJ69Eiu",
+        "title": "《迦楠大人的白给是恶魔级》第09集",
+        "long_title": "",
+        "duration_ms": 2235000,
+        "author": "智微补番姬",
+        "play": 504
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -308,6 +340,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

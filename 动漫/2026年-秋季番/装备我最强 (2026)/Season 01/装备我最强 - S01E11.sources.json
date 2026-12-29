@@ -264,6 +264,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『装备我最强 装备仔』第11话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1uZCuzqEba",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 61114,
+        "duration_ms": 1663000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1uZCuzqEba",
+        "title": "『装备我最强 装备仔』第11话",
+        "long_title": "",
+        "duration_ms": 1663000,
+        "author": "KAYGEZ",
+        "play": 61114
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -273,6 +305,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

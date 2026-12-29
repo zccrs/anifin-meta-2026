@@ -205,6 +205,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "魔法骑士 第7话 舍身的菲力奥 沙漠之恋",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-08-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep53349",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1420640
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 53349,
+        "cid": 7736282,
+        "bvid": "BV1SF411h75H",
+        "season_id": 2325,
+        "title": "7",
+        "long_title": "舍身的菲力奥 沙漠之恋",
+        "duration_ms": 1420640
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -214,6 +245,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

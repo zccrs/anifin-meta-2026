@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "放开那个女巫 第7话 人终一死，轻于鸿毛亦或重于泰山",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3706693",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1504000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 3706693,
+        "cid": 38664474240,
+        "bvid": "BV1YJGQ6eEVz",
+        "season_id": 229649,
+        "title": "7",
+        "long_title": "人终一死，轻于鸿毛亦或重于泰山",
+        "duration_ms": 1504000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

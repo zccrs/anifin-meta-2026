@@ -432,6 +432,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "判处勇者刑 第5话 刑罚：缪里德要塞防卫污染1",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-02-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2771624",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1471000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 2771624,
+        "cid": 35808281664,
+        "bvid": "BV1RNf9BREaU",
+        "season_id": 127870,
+        "title": "5",
+        "long_title": "刑罚：缪里德要塞防卫污染1",
+        "duration_ms": 1471000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -440,6 +471,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 51
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第51话 彼此彼此，失敬失敬",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065340",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 432000
+      },
+      "episode": 51,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 51,
+        "ep_id": 3065340,
+        "cid": 40556364368,
+        "bvid": "BV1GhM96cEd7",
+        "season_id": 148433,
+        "title": "51",
+        "long_title": "彼此彼此，失敬失敬",
+        "duration_ms": 432000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

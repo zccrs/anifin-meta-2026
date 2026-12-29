@@ -159,6 +159,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 24
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『我家的弟弟们真是让您费心了』第24话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1LeUiziECb",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 8698,
+        "duration_ms": 1673000
+      },
+      "episode": 24,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 24,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1LeUiziECb",
+        "title": "『我家的弟弟们真是让您费心了』第24话",
+        "long_title": "",
+        "duration_ms": 1673000,
+        "author": "KAYGEZ",
+        "play": 8698
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -167,6 +199,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

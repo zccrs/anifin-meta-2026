@@ -79,12 +79,44 @@
         "group": "Up to 21°C"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "时光代理人 第二季 第4话 照片中的她们",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2024-07-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep828790",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1502000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 828790,
+        "cid": 1213983039,
+        "bvid": "BV1DP411z7pZ",
+        "season_id": 39666,
+        "title": "4",
+        "long_title": "照片中的她们",
+        "duration_ms": 1502000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

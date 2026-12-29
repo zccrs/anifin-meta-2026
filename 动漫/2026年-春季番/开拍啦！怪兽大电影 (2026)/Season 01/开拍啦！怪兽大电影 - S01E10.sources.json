@@ -77,6 +77,37 @@
         "group": "Doomdos"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "开拍啦！怪兽大电影 第10话 你的良心不会痛吗？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-19",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3562438",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1036787
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 3562438,
+        "cid": 39506086755,
+        "bvid": "BV162jc6mEB4",
+        "season_id": 45968,
+        "title": "10",
+        "long_title": "你的良心不会痛吗？",
+        "duration_ms": 1036787
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +115,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

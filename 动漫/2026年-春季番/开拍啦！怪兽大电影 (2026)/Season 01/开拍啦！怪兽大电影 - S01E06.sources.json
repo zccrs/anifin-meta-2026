@@ -77,6 +77,37 @@
         "group": "Doomdos"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "开拍啦！怪兽大电影 第6话 他的名字",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-22",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3562434",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1065000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 3562434,
+        "cid": 38491260049,
+        "bvid": "BV1CvLs6JEKV",
+        "season_id": 45968,
+        "title": "6",
+        "long_title": "他的名字",
+        "duration_ms": 1065000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +115,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

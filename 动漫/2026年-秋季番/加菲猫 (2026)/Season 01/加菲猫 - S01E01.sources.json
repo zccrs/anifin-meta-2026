@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "451c6ffc9d62",
+  "title": "加菲猫",
+  "year": "2026",
+  "tmdb": "255834",
+  "path": "动漫/2026年-秋季番/加菲猫 (2026)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《加菲猫的幸福生活》｜中英双字 外形狗大作战 THE GARFIELD SHOW Part 1",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1JtV8eVE5E",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "一份欧姆蛋",
+        "play": 4156,
+        "duration_ms": 335000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1JtV8eVE5E",
+        "title": "《加菲猫的幸福生活》｜中英双字 外形狗大作战 THE GARFIELD SHOW Part 1",
+        "long_title": "",
+        "duration_ms": 335000,
+        "author": "一份欧姆蛋",
+        "play": 4156
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

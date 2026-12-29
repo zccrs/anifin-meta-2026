@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第3话 最强魔法秘籍出现了！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-03",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368402",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 792416
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 4368402,
+        "cid": 40028080516,
+        "bvid": "BV1JTKZ6LE4Z",
+        "season_id": 118920,
+        "title": "3",
+        "long_title": "最强魔法秘籍出现了！",
+        "duration_ms": 792416
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

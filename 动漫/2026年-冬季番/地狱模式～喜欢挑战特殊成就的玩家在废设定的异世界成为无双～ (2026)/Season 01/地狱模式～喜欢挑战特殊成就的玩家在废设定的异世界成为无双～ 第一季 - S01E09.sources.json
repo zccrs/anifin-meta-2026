@@ -110,6 +110,38 @@
         "group": "LoliHouse"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『第9话 地狱模式 喜欢速通游戏的玩家在废设定异世界无双』",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1rMPbz5EH3",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 54382,
+        "duration_ms": 1920000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1rMPbz5EH3",
+        "title": "『第9话 地狱模式 喜欢速通游戏的玩家在废设定异世界无双』",
+        "long_title": "",
+        "duration_ms": 1920000,
+        "author": "KAYGEZ",
+        "play": 54382
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -118,6 +150,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

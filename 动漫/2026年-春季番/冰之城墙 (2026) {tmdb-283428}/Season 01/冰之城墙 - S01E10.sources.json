@@ -114,6 +114,41 @@
         "group": "桜都字幕组"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K简中】冰之城墙 第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1QKEA66E7S",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "4K简中",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 4814,
+        "duration_ms": 2428000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1QKEA66E7S",
+        "title": "【4K简中】冰之城墙 第10话",
+        "long_title": "",
+        "duration_ms": 2428000,
+        "author": "樱眠未醒",
+        "play": 4814
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -122,6 +157,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

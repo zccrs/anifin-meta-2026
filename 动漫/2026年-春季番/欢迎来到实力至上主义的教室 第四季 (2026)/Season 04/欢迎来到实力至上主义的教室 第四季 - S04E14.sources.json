@@ -341,6 +341,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 14
+    },
+    {
+      "source": "bilibili",
+      "season": 4,
+      "release_title": "『欢迎来到实力至上主义的教室 第四季』第14话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1RaEd6YEdH",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 42714,
+        "duration_ms": 1905000
+      },
+      "episode": 14,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 14,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1RaEd6YEdH",
+        "title": "『欢迎来到实力至上主义的教室 第四季』第14话",
+        "long_title": "",
+        "duration_ms": 1905000,
+        "author": "KAYGEZ",
+        "play": 42714
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -349,6 +381,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

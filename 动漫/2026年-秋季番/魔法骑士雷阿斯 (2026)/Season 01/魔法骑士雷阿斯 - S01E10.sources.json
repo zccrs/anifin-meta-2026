@@ -205,6 +205,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "魔法骑士 第10话 苏醒的传说中的魔神些列斯",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-08-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep53352",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1420679
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 53352,
+        "cid": 7736285,
+        "bvid": "BV1pg411N7hv",
+        "season_id": 2325,
+        "title": "10",
+        "long_title": "苏醒的传说中的魔神些列斯",
+        "duration_ms": 1420679
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -214,6 +245,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

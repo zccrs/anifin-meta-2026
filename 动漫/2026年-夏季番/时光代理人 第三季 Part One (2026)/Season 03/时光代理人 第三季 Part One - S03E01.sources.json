@@ -44,6 +44,37 @@
         "group": "Doomdos"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "时光代理人 第三季 第1话 遗忘的过去",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-14",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep5137671",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1353923
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 5137671,
+        "cid": 42561046255,
+        "bvid": "BV1hyuC6eEwm",
+        "season_id": 105212,
+        "title": "1",
+        "long_title": "遗忘的过去",
+        "duration_ms": 1353923
+      }
     }
   ]
 }

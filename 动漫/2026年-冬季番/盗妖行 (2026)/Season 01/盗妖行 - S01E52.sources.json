@@ -43,12 +43,44 @@
         "group": "Doomdos"
       },
       "episode": 52
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第52话 化神巅峰",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065341",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 443000
+      },
+      "episode": 52,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 52,
+        "ep_id": 3065341,
+        "cid": 40765949096,
+        "bvid": "BV1tsuQ6nEa3",
+        "season_id": 148433,
+        "title": "52",
+        "long_title": "化神巅峰",
+        "duration_ms": 443000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

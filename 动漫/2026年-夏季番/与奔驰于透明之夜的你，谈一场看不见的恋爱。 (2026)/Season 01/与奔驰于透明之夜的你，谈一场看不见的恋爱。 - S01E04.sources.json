@@ -301,6 +301,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第4话【与奔驰于透明之夜的你，谈一场看不见的恋爱】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV16D3w6KEPy",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "至臻动漫",
+        "play": 1794,
+        "duration_ms": 1908000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV16D3w6KEPy",
+        "title": "第4话【与奔驰于透明之夜的你，谈一场看不见的恋爱】",
+        "long_title": "",
+        "duration_ms": 1908000,
+        "author": "至臻动漫",
+        "play": 1794
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -309,6 +341,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

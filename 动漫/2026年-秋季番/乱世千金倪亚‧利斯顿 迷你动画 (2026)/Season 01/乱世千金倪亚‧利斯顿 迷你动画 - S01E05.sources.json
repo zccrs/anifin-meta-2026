@@ -25,12 +25,47 @@
         "group": "CenturyZeta"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【10月新番/迷你动画/中字】《乱世千金倪亚‧利斯顿》迷你动画 第5话『我家的狗跑得更快的备忘录』",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1V4CJzBEYw",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "10月新番/迷你动画/中字",
+        "platform": "bilibili",
+        "up": "染小莫xz",
+        "play": 5580,
+        "duration_ms": 83000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1V4CJzBEYw",
+        "title": "【10月新番/迷你动画/中字】《乱世千金倪亚‧利斯顿》迷你动画 第5话『我家的狗跑得更快的备忘录』",
+        "long_title": "",
+        "duration_ms": 83000,
+        "author": "染小莫xz",
+        "play": 5580
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

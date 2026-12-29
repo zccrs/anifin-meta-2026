@@ -304,6 +304,39 @@
         "group": "ToonsHub"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第7话『被放逐的作弊赋予魔术师享受随心所欲的第二人生。』【简中字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1d81fzdEAy",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "up": "番薯动漫酱",
+        "play": 6,
+        "duration_ms": 1965000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1d81fzdEAy",
+        "title": "第7话『被放逐的作弊赋予魔术师享受随心所欲的第二人生。』【简中字幕】",
+        "long_title": "",
+        "duration_ms": 1965000,
+        "author": "番薯动漫酱",
+        "play": 6
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -313,6 +346,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

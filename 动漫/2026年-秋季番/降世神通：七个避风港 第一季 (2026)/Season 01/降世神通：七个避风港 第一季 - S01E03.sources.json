@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "work_id": "b45c2230cb1b",
+  "title": "降世神通：七个避风港 第一季",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-秋季番/降世神通：七个避风港 第一季 (2026)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "降世神通 第一季 第3话 归乡",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-04-21",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep746462",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1340920
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 746462,
+        "cid": 25745821019,
+        "bvid": "BV1dh4y1H7mo",
+        "season_id": 41202,
+        "title": "3",
+        "long_title": "归乡",
+        "duration_ms": 1340920
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

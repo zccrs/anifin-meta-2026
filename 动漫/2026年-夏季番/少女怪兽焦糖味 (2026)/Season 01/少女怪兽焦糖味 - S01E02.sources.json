@@ -229,6 +229,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【少女怪兽焦糖味】 第2话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1TAMH6FEnR",
+      "score": 0,
+      "quality": {
+        "group": "少女怪兽焦糖味",
+        "platform": "bilibili",
+        "up": "至臻动漫",
+        "play": 8090,
+        "duration_ms": 2390000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1TAMH6FEnR",
+        "title": "【少女怪兽焦糖味】 第2话",
+        "long_title": "",
+        "duration_ms": 2390000,
+        "author": "至臻动漫",
+        "play": 8090
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -237,6 +270,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

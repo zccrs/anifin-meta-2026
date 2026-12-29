@@ -228,6 +228,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『用循环利息强制收回借出的魔力』第3话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1kRJq6fEw6",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 57483,
+        "duration_ms": 1910000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1kRJq6fEw6",
+        "title": "『用循环利息强制收回借出的魔力』第3话",
+        "long_title": "",
+        "duration_ms": 1910000,
+        "author": "KAYGEZ",
+        "play": 57483
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -236,6 +268,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

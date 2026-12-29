@@ -110,6 +110,37 @@
         "group": "Doomdos"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深空彼岸 第6话 钓鱼佬永不空军",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-02-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2714199",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1074000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 2714199,
+        "cid": 35829581376,
+        "bvid": "BV14kFPzgE5L",
+        "season_id": 73968,
+        "title": "6",
+        "long_title": "钓鱼佬永不空军",
+        "duration_ms": 1074000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -117,6 +148,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

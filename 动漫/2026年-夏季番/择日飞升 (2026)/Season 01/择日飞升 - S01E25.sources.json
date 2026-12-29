@@ -61,12 +61,46 @@
         "group": "GM-Team"
       },
       "episode": 25
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【择日飞升】第25集：周植伐槐树遇许应，凭周家继承人身份讨公道，许应点破周天斩妖剑法诀，这场争斗会揭开泥丸宫主什么算计？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1vzULzrEpZ",
+      "score": 0,
+      "quality": {
+        "group": "择日飞升",
+        "platform": "bilibili",
+        "up": "爱漫仙剑",
+        "play": 5291,
+        "duration_ms": 903000
+      },
+      "episode": 25,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 25,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1vzULzrEpZ",
+        "title": "【择日飞升】第25集：周植伐槐树遇许应，凭周家继承人身份讨公道，许应点破周天斩妖剑法诀，这场争斗会揭开泥丸宫主什么算计？",
+        "long_title": "",
+        "duration_ms": 903000,
+        "author": "爱漫仙剑",
+        "play": 5291
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

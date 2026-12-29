@@ -238,6 +238,38 @@
         "group": "Yameii"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "《我推的孩子第三季》第11集：兄妹相认后，露比坐进哥哥怀里！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1B2XTBUE1H",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "楠木动漫推荐",
+        "play": 154228,
+        "duration_ms": 375000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1B2XTBUE1H",
+        "title": "《我推的孩子第三季》第11集：兄妹相认后，露比坐进哥哥怀里！",
+        "long_title": "",
+        "duration_ms": 375000,
+        "author": "楠木动漫推荐",
+        "play": 154228
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -245,6 +277,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

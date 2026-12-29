@@ -309,6 +309,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "『第4话 地狱模式 喜欢速通游戏的玩家在废设定异世界无双 第二季』",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Dzgi6mEbH",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 41118,
+        "duration_ms": 1910000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Dzgi6mEbH",
+        "title": "『第4话 地狱模式 喜欢速通游戏的玩家在废设定异世界无双 第二季』",
+        "long_title": "",
+        "duration_ms": 1910000,
+        "author": "KAYGEZ",
+        "play": 41118
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -317,6 +349,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

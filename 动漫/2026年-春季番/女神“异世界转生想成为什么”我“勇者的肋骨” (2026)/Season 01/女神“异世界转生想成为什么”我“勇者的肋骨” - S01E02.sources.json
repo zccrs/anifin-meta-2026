@@ -224,6 +224,38 @@
         "group": "ANi"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第2话【女神：异世界转生想成为什么 我：勇者的肋骨】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1BuQ5BPEWN",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 62911,
+        "duration_ms": 1747000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1BuQ5BPEWN",
+        "title": "第2话【女神：异世界转生想成为什么 我：勇者的肋骨】",
+        "long_title": "",
+        "duration_ms": 1747000,
+        "author": "晓月の诗",
+        "play": 62911
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -231,6 +263,7 @@
     "source": "public-rss",
     "sites": [
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

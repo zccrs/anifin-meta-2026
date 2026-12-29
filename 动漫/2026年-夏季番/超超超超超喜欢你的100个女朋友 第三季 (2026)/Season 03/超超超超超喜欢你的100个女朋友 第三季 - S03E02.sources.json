@@ -143,6 +143,39 @@
         "group": "Skymoon-Raws"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "【超超超超超喜欢你的100个女朋友 第三季】第2集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1XmN36qEzv",
+      "score": 0,
+      "quality": {
+        "group": "超超超超超喜欢你的100个女朋友 第三季",
+        "platform": "bilibili",
+        "up": "动漫花园MCE",
+        "play": 110205,
+        "duration_ms": 1958000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1XmN36qEzv",
+        "title": "【超超超超超喜欢你的100个女朋友 第三季】第2集",
+        "long_title": "",
+        "duration_ms": 1958000,
+        "author": "动漫花园MCE",
+        "play": 110205
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -151,6 +184,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

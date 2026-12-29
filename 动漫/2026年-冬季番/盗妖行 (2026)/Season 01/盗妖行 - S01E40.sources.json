@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 40
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第40话 我们六人都是代表！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-30",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065329",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 440000
+      },
+      "episode": 40,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 40,
+        "ep_id": 3065329,
+        "cid": 39499271541,
+        "bvid": "BV1wMKD6aEV2",
+        "season_id": 148433,
+        "title": "40",
+        "long_title": "我们六人都是代表！",
+        "duration_ms": 440000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

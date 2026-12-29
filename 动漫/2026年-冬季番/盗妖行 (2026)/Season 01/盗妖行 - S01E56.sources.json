@@ -43,12 +43,44 @@
         "group": "Doomdos"
       },
       "episode": 56
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第56话 花，终于开了",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065345",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 436000
+      },
+      "episode": 56,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 56,
+        "ep_id": 3065345,
+        "cid": 41210940495,
+        "bvid": "BV1tk8v64Eqw",
+        "season_id": 148433,
+        "title": "56",
+        "long_title": "花，终于开了",
+        "duration_ms": 436000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

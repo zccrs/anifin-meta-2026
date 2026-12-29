@@ -317,6 +317,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『用循环利息强制收回借出的魔力』第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1pzCPz5EyV",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 41934,
+        "duration_ms": 1614000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1pzCPz5EyV",
+        "title": "『用循环利息强制收回借出的魔力』第10话",
+        "long_title": "",
+        "duration_ms": 1614000,
+        "author": "KAYGEZ",
+        "play": 41934
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -326,6 +358,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

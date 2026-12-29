@@ -149,6 +149,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【简中】第11话「转生后的大圣女 极力隐瞒圣女的身份」",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1W7CAz6EKc",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "简中",
+        "platform": "bilibili",
+        "up": "櫻花动漫",
+        "play": 7435,
+        "duration_ms": 1901000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1W7CAz6EKc",
+        "title": "【简中】第11话「转生后的大圣女 极力隐瞒圣女的身份」",
+        "long_title": "",
+        "duration_ms": 1901000,
+        "author": "櫻花动漫",
+        "play": 7435
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -157,6 +191,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

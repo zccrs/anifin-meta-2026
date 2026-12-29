@@ -116,12 +116,44 @@
         "group": "Doomdos"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "驭灵师 第2话 妥妥演技派",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-02-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2779781",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1157416
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 2779781,
+        "cid": 36300587262,
+        "bvid": "BV1saZ7BqEuK",
+        "season_id": 45979,
+        "title": "2",
+        "long_title": "妥妥演技派",
+        "duration_ms": 1157416
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

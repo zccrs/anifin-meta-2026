@@ -272,6 +272,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "『第9话 地狱模式 喜欢速通游戏的玩家在废设定异世界无双 第二季』",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1jhtP61EgJ",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 36386,
+        "duration_ms": 2152000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1jhtP61EgJ",
+        "title": "『第9话 地狱模式 喜欢速通游戏的玩家在废设定异世界无双 第二季』",
+        "long_title": "",
+        "duration_ms": 2152000,
+        "author": "KAYGEZ",
+        "play": 36386
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -280,6 +312,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

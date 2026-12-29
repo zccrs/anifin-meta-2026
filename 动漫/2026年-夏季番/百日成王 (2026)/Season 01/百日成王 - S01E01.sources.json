@@ -61,12 +61,44 @@
         "group": "Doomdos"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第1话 100天成王计划正式开启",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-03",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368400",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 737082
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 4368400,
+        "cid": 40028080504,
+        "bvid": "BV1JTKZ6LEuw",
+        "season_id": 118920,
+        "title": "1",
+        "long_title": "100天成王计划正式开启",
+        "duration_ms": 737082
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

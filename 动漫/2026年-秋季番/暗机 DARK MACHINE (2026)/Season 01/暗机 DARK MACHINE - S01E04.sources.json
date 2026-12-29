@@ -263,6 +263,41 @@
         "group": "LoliHouse"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K简中】暗机 DARK MACHINE 第4话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ACxm6zE5R",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "4K简中",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 238,
+        "duration_ms": 2278000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ACxm6zE5R",
+        "title": "【4K简中】暗机 DARK MACHINE 第4话",
+        "long_title": "",
+        "duration_ms": 2278000,
+        "author": "樱眠未醒",
+        "play": 238
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -272,6 +307,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

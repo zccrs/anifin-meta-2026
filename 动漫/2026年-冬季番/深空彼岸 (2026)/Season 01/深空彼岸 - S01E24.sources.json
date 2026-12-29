@@ -93,6 +93,37 @@
         "group": "Doomdos"
       },
       "episode": 24
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深空彼岸 第24话 覆灭",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2714217",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1137000
+      },
+      "episode": 24,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 24,
+        "ep_id": 2714217,
+        "cid": 38925894865,
+        "bvid": "BV1YnEs66E3Z",
+        "season_id": 73968,
+        "title": "24",
+        "long_title": "覆灭",
+        "duration_ms": 1137000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -100,6 +131,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

@@ -216,6 +216,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『第4话 感谢对战对局 大小姐才不会玩格斗游戏』",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1vr3q6FEPY",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 146104,
+        "duration_ms": 1920000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1vr3q6FEPY",
+        "title": "『第4话 感谢对战对局 大小姐才不会玩格斗游戏』",
+        "long_title": "",
+        "duration_ms": 1920000,
+        "author": "KAYGEZ",
+        "play": 146104
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -224,6 +256,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

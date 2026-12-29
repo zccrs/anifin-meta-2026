@@ -394,6 +394,37 @@
         "group": "桜都字幕组"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "弹珠汽水瓶里的千岁同学 第7话 日常与非日常",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-12-24",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2496312",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1406000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 2496312,
+        "cid": 34793130002,
+        "bvid": "BV1ZQqGBdEub",
+        "season_id": 112481,
+        "title": "7",
+        "long_title": "日常与非日常",
+        "duration_ms": 1406000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -402,6 +433,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

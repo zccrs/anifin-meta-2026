@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "work_id": "5ee192601f9d",
+  "title": "三体短篇集：平行之境",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-秋季番/三体短篇集：平行之境 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "三体短篇集：平行之境 第2话 火鸡科学家",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-12-23",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep8835754",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1558000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 8835754,
+        "cid": 44675827834,
+        "bvid": "BV1ZfUrz9EsW",
+        "season_id": 358613,
+        "title": "2",
+        "long_title": "火鸡科学家",
+        "duration_ms": 1558000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

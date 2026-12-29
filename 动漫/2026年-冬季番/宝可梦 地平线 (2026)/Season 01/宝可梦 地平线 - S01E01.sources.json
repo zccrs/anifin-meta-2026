@@ -25,6 +25,38 @@
         "group": "枫叶字幕组"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "宝可梦地平线 台配国语 第01集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1btgrzrEkb",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "國語動漫",
+        "play": 18348,
+        "duration_ms": 2075000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1btgrzrEkb",
+        "title": "宝可梦地平线 台配国语 第01集",
+        "long_title": "",
+        "duration_ms": 2075000,
+        "author": "國語動漫",
+        "play": 18348
+      }
     }
   ]
 }

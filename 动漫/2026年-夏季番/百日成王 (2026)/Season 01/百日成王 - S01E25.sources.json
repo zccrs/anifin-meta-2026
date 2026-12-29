@@ -242,6 +242,37 @@
         "group": "Doomdos"
       },
       "episode": 25
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第25话 现在我要夺回失去的一切！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-09-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368424",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 685000
+      },
+      "episode": 25,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 25,
+        "ep_id": 4368424,
+        "cid": 41459713644,
+        "bvid": "BV1iFth6QEyV",
+        "season_id": 118920,
+        "title": "25",
+        "long_title": "现在我要夺回失去的一切！",
+        "duration_ms": 685000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -249,6 +280,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

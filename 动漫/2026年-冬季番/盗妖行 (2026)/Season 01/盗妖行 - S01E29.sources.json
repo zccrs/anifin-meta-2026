@@ -1,1 +1,61 @@
-{"schema":1,"work_id":"d14543446488","title":"盗妖行","year":"2026","tmdb":"","path":"动漫/2026年-冬季番/盗妖行 (2026)","season":1,"episode":29,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 盗妖行 / Aliens Among Immortals - 29 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260526/67307cdb899ba42e127cbf83db9b30bb7b56bb0d.torrent","size":232783872,"pub":"2026-05-26T09:00:36.894014","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":29}]}
+{
+  "schema": 1,
+  "work_id": "d14543446488",
+  "title": "盗妖行",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-冬季番/盗妖行 (2026)",
+  "season": 1,
+  "episode": 29,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 盗妖行 / Aliens Among Immortals - 29 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260526/67307cdb899ba42e127cbf83db9b30bb7b56bb0d.torrent",
+      "size": 232783872,
+      "pub": "2026-05-26T09:00:36.894014",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 29
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第29话 千年厨魔",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-21",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065318",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 429000
+      },
+      "episode": 29,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 29,
+        "ep_id": 3065318,
+        "cid": 38415765387,
+        "bvid": "BV1w5Lc62EGc",
+        "season_id": 148433,
+        "title": "29",
+        "long_title": "千年厨魔",
+        "duration_ms": 429000
+      }
+    }
+  ]
+}

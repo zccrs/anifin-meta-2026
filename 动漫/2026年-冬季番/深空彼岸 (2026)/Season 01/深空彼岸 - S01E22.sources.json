@@ -93,6 +93,37 @@
         "group": "Doomdos"
       },
       "episode": 22
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深空彼岸 第22话 三年之约",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2714215",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1127960
+      },
+      "episode": 22,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 22,
+        "ep_id": 2714215,
+        "cid": 38688456751,
+        "bvid": "BV1cNG96XEjG",
+        "season_id": 73968,
+        "title": "22",
+        "long_title": "三年之约",
+        "duration_ms": 1127960
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -100,6 +131,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

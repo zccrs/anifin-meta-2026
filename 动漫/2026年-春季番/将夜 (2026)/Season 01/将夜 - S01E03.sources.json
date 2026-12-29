@@ -44,12 +44,44 @@
         "group": "ToonsHub"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "将夜 第3话 箭啸北山",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-04-30",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3409880",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1332920
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 3409880,
+        "cid": 38175310218,
+        "bvid": "BV1h29DBaEUA",
+        "season_id": 45962,
+        "title": "3",
+        "long_title": "箭啸北山",
+        "duration_ms": 1332920
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

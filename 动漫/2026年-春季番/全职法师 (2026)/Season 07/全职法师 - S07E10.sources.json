@@ -42,6 +42,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 7,
+      "release_title": "全职法师Q版小剧场 第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-01-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep100557",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 141333
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 100557,
+        "cid": 12958577,
+        "bvid": "BV1Ds41187D9",
+        "season_id": 5864,
+        "title": "10",
+        "long_title": "",
+        "duration_ms": 141333
+      }
     }
   ]
 }

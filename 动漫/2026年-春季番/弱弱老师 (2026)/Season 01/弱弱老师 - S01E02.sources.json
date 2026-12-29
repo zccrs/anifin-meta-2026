@@ -372,6 +372,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【弱弱老师】第2话 高清中字{周更}",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV158dsBKErF",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "弱弱老师",
+        "platform": "bilibili",
+        "up": "兰斯补番",
+        "play": 2106,
+        "duration_ms": 1921000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV158dsBKErF",
+        "title": "【弱弱老师】第2话 高清中字{周更}",
+        "long_title": "",
+        "duration_ms": 1921000,
+        "author": "兰斯补番",
+        "play": 2106
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -380,6 +414,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

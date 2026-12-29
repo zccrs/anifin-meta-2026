@@ -184,6 +184,39 @@
         "group": "ANi"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【转生为成人游戏魔法探险家】第3话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1QRp36yEos",
+      "score": 0,
+      "quality": {
+        "group": "转生为成人游戏魔法探险家",
+        "platform": "bilibili",
+        "up": "至臻动漫",
+        "play": 20168,
+        "duration_ms": 1888000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1QRp36yEos",
+        "title": "【转生为成人游戏魔法探险家】第3话",
+        "long_title": "",
+        "duration_ms": 1888000,
+        "author": "至臻动漫",
+        "play": 20168
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -192,6 +225,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

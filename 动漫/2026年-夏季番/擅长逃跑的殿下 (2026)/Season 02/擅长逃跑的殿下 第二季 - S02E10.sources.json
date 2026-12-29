@@ -255,6 +255,38 @@
         "group": "得宗字幕组×拾月出云"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "『擅长逃跑的殿下 第二季』第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1qweS69E39",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 21723,
+        "duration_ms": 1665000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1qweS69E39",
+        "title": "『擅长逃跑的殿下 第二季』第10话",
+        "long_title": "",
+        "duration_ms": 1665000,
+        "author": "KAYGEZ",
+        "play": 21723
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -263,6 +295,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

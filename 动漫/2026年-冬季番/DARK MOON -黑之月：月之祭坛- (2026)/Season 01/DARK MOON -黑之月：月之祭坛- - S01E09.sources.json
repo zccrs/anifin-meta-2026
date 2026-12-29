@@ -178,6 +178,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『DARK MOON 黑之月 月之祭坛』第9话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1UUPxzJEDb",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 9824,
+        "duration_ms": 1916000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1UUPxzJEDb",
+        "title": "『DARK MOON 黑之月 月之祭坛』第9话",
+        "long_title": "",
+        "duration_ms": 1916000,
+        "author": "KAYGEZ",
+        "play": 9824
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -186,6 +218,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

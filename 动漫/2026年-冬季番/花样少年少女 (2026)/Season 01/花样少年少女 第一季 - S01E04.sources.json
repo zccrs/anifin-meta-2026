@@ -136,6 +136,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【花样少年少女】第4话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1skk4BoEDK",
+      "score": 0,
+      "quality": {
+        "group": "花样少年少女",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 56424,
+        "duration_ms": 1932000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1skk4BoEDK",
+        "title": "【花样少年少女】第4话",
+        "long_title": "",
+        "duration_ms": 1932000,
+        "author": "晓月の诗",
+        "play": 56424
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -143,6 +176,7 @@
     "source": "public-rss",
     "sites": [
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

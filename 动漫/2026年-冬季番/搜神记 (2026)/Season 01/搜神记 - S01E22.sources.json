@@ -94,6 +94,37 @@
         "group": "Doomdos"
       },
       "episode": 22
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "搜神记 第22话 决战之殇",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4847977",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1122000
+      },
+      "episode": 22,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 22,
+        "ep_id": 4847977,
+        "cid": 40460291081,
+        "bvid": "BV1abGc6xEhg",
+        "season_id": 262354,
+        "title": "22",
+        "long_title": "决战之殇",
+        "duration_ms": 1122000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -101,6 +132,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

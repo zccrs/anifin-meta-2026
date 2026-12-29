@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "1999！神秘学对策部 英配版 第1话 做部长？我吗？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4703691",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 398000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 4703691,
+        "cid": 41065973904,
+        "bvid": "BV1H83t61ELp",
+        "season_id": 259875,
+        "title": "1",
+        "long_title": "做部长？我吗？",
+        "duration_ms": 398000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

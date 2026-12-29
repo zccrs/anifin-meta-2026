@@ -204,6 +204,37 @@
         "group": "Doomdos"
       },
       "episode": 23
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第23话 龙傲",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-09-08",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368422",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 841000
+      },
+      "episode": 23,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 23,
+        "ep_id": 4368422,
+        "cid": 41456570114,
+        "bvid": "BV1jVtt6LE7R",
+        "season_id": 118920,
+        "title": "23",
+        "long_title": "龙傲",
+        "duration_ms": 841000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -211,6 +242,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

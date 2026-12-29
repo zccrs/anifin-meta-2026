@@ -95,12 +95,44 @@
         "group": "Doomdos"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第12话 血海深仇，不得不报",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414803",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1148640
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 3414803,
+        "cid": 39139345833,
+        "bvid": "BV1orJw6DEKd",
+        "season_id": 43351,
+        "title": "12",
+        "long_title": "血海深仇，不得不报",
+        "duration_ms": 1148640
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

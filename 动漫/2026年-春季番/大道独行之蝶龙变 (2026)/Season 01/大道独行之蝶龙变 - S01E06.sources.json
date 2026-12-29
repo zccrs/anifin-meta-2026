@@ -95,12 +95,44 @@
         "group": "Doomdos"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第6话 绝境搏命，生死一线间！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414797",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1128000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 3414797,
+        "cid": 38058002735,
+        "bvid": "BV17C9oBZEVv",
+        "season_id": 43351,
+        "title": "6",
+        "long_title": "绝境搏命，生死一线间！",
+        "duration_ms": 1128000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

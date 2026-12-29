@@ -25,6 +25,38 @@
         "media": "WEB-DL"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『异世界悠闲农家 第二季』第6话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ph5t6dEdM",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 105433,
+        "duration_ms": 1916000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ph5t6dEdM",
+        "title": "『异世界悠闲农家 第二季』第6话",
+        "long_title": "",
+        "duration_ms": 1916000,
+        "author": "KAYGEZ",
+        "play": 105433
+      }
     }
   ]
 }

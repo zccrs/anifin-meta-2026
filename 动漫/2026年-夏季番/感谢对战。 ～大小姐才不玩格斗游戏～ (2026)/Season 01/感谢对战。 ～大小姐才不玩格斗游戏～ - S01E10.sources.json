@@ -252,6 +252,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『第10话 感谢对战对局 大小姐才不会玩格斗游戏』",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1D4bV6AE8p",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 111447,
+        "duration_ms": 2162000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1D4bV6AE8p",
+        "title": "『第10话 感谢对战对局 大小姐才不会玩格斗游戏』",
+        "long_title": "",
+        "duration_ms": 2162000,
+        "author": "KAYGEZ",
+        "play": 111447
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -261,6 +293,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

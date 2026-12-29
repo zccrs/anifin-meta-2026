@@ -94,6 +94,37 @@
         "group": "Doomdos"
       },
       "episode": 16
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "搜神记 第16话 剑鸣扶桑",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-19",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4822296",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1223000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 4822296,
+        "cid": 40015433319,
+        "bvid": "BV1hHKG6MEEF",
+        "season_id": 262354,
+        "title": "16",
+        "long_title": "剑鸣扶桑",
+        "duration_ms": 1223000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -101,6 +132,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

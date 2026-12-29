@@ -80,6 +80,37 @@
         "group": "Doomdos"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "时光代理人 第三季 第6话 试探",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-09-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep5137676",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1596000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 5137676,
+        "cid": 41692564937,
+        "bvid": "BV1t5b56cELB",
+        "season_id": 105212,
+        "title": "6",
+        "long_title": "试探",
+        "duration_ms": 1596000
+      }
     }
   ]
 }

@@ -489,6 +489,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "判处勇者刑 第8话 刑罚：索德里克街区潜入调查1",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-02-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3064693",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1471000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 3064693,
+        "cid": 36036611976,
+        "bvid": "BV1xdcEzDE9n",
+        "season_id": 127870,
+        "title": "8",
+        "long_title": "刑罚：索德里克街区潜入调查1",
+        "duration_ms": 1471000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -497,6 +528,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

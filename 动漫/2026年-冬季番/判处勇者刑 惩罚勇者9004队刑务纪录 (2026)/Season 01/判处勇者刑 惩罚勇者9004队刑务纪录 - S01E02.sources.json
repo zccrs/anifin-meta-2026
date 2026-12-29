@@ -432,6 +432,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "判处勇者刑 第2话 刑罚：泽万·冈矿道镇压先锋1",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-01-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2612917",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1515000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 2612917,
+        "cid": 35354313871,
+        "bvid": "BV17er6B2E1w",
+        "season_id": 127870,
+        "title": "2",
+        "long_title": "刑罚：泽万·冈矿道镇压先锋1",
+        "duration_ms": 1515000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -440,6 +471,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

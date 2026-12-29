@@ -76,12 +76,46 @@
         "group": "Billion Meta Lab"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【魔法姐妹露露特莉莉 第2部分】第12集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1u1UszbE8B",
+      "score": 0,
+      "quality": {
+        "group": "魔法姐妹露露特莉莉 第2部分",
+        "platform": "bilibili",
+        "up": "新番妙妙屋",
+        "play": 193,
+        "duration_ms": 2349000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1u1UszbE8B",
+        "title": "【魔法姐妹露露特莉莉 第2部分】第12集",
+        "long_title": "",
+        "duration_ms": 2349000,
+        "author": "新番妙妙屋",
+        "play": 193
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

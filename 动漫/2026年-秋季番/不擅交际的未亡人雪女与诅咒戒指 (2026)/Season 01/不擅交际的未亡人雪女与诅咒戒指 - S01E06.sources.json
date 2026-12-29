@@ -341,6 +341,38 @@
         "group": "桜都字幕组"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《不擅交际的未亡人雪女与诅咒戒指》第6话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1tJsc61Ezn",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "MYZRA",
+        "play": 5691,
+        "duration_ms": 818000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1tJsc61Ezn",
+        "title": "《不擅交际的未亡人雪女与诅咒戒指》第6话",
+        "long_title": "",
+        "duration_ms": 818000,
+        "author": "MYZRA",
+        "play": 5691
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -349,6 +381,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

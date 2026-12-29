@@ -44,12 +44,44 @@
         "group": "Doomdos"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第一序列 第二季 第2话 齐天大圣",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-12-17",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep8427845",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1156000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 8427845,
+        "cid": 44447498747,
+        "bvid": "BV1xNCdzbEz8",
+        "season_id": 118958,
+        "title": "2",
+        "long_title": "齐天大圣",
+        "duration_ms": 1156000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

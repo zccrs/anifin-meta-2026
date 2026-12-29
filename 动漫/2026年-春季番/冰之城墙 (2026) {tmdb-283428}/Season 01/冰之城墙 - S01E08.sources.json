@@ -97,6 +97,38 @@
         "group": "桜都字幕组"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『冰之城墙 正相反的正相反』第8话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1fVLh6ZEtk",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 64748,
+        "duration_ms": 1910000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1fVLh6ZEtk",
+        "title": "『冰之城墙 正相反的正相反』第8话",
+        "long_title": "",
+        "duration_ms": 1910000,
+        "author": "KAYGEZ",
+        "play": 64748
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -105,6 +137,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

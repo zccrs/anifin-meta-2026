@@ -527,6 +527,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "判处勇者刑 第11话 刑罚：约夫·切格港湾避难救助 2",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-04-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3473677",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1471000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 3473677,
+        "cid": 37354407335,
+        "bvid": "BV1vkDpBSEzF",
+        "season_id": 127870,
+        "title": "11",
+        "long_title": "刑罚：约夫·切格港湾避难救助 2",
+        "duration_ms": 1471000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -535,6 +566,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

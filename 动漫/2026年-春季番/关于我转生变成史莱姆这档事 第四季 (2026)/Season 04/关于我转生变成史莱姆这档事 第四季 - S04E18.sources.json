@@ -192,6 +192,38 @@
         "group": "豌豆字幕组&LoliHouse"
       },
       "episode": 18
+    },
+    {
+      "source": "bilibili",
+      "season": 4,
+      "release_title": "〖关于我转生变成史莱姆这档事 第四季〗第18话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1ttgN6REeq",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 60441,
+        "duration_ms": 1739000
+      },
+      "episode": 18,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 18,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1ttgN6REeq",
+        "title": "〖关于我转生变成史莱姆这档事 第四季〗第18话",
+        "long_title": "",
+        "duration_ms": 1739000,
+        "author": "晓月の诗",
+        "play": 60441
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -200,6 +232,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

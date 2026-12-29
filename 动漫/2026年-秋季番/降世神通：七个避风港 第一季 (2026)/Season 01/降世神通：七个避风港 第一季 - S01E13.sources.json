@@ -8,11 +8,45 @@
   "season": 1,
   "episode": 13,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "降世神通 第一季 第13话 是敌是友",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-04-21",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep746472",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1365560
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 746472,
+        "cid": 25745883149,
+        "bvid": "BV15s4y1A7an",
+        "season_id": 41202,
+        "title": "13",
+        "long_title": "是敌是友",
+        "duration_ms": 1365560
+      }
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "bilibili"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

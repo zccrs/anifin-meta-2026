@@ -278,12 +278,44 @@
         "group": "GM-Team"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "记忆管理局 第6话 空洞",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-23",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4791316",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 2105000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 4791316,
+        "cid": 41123187478,
+        "bvid": "BV1GT8F6YEKY",
+        "season_id": 73957,
+        "title": "6",
+        "long_title": "空洞",
+        "duration_ms": 2105000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

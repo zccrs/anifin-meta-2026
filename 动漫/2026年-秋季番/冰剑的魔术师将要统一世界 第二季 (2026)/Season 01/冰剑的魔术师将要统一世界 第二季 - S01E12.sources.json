@@ -110,6 +110,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『冰剑的魔术师将要统一世界 第二季』第12话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1KhS8zMEpa",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 12918,
+        "duration_ms": 1683000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1KhS8zMEpa",
+        "title": "『冰剑的魔术师将要统一世界 第二季』第12话",
+        "long_title": "",
+        "duration_ms": 1683000,
+        "author": "KAYGEZ",
+        "play": 12918
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -117,6 +149,7 @@
     "source": "public-rss",
     "sites": [
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

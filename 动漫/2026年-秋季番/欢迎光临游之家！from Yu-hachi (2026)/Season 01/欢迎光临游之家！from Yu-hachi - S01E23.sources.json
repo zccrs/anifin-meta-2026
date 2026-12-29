@@ -46,6 +46,38 @@
         "group": "Gecko"
       },
       "episode": 23
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『ゆうさんち！from 遊ハち』第23話「お野菜地雷」 地雷ちゃん 役   河田陽菜",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1PxU6ztE5W",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "LamitK",
+        "play": 100,
+        "duration_ms": 140000
+      },
+      "episode": 23,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 23,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1PxU6ztE5W",
+        "title": "『ゆうさんち！from 遊ハち』第23話「お野菜地雷」 地雷ちゃん 役   河田陽菜",
+        "long_title": "",
+        "duration_ms": 140000,
+        "author": "LamitK",
+        "play": 100
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -53,6 +85,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

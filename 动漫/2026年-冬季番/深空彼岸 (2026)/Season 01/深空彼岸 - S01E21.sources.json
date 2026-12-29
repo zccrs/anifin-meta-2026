@@ -93,6 +93,37 @@
         "group": "Doomdos"
       },
       "episode": 21
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深空彼岸 第21话 内景地水太深",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-22",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2714214",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1092000
+      },
+      "episode": 21,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 21,
+        "ep_id": 2714214,
+        "cid": 38398461384,
+        "bvid": "BV1ggLE6VEVB",
+        "season_id": 73968,
+        "title": "21",
+        "long_title": "内景地水太深",
+        "duration_ms": 1092000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -100,6 +131,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

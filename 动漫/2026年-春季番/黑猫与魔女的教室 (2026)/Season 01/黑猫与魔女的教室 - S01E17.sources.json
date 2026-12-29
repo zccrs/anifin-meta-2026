@@ -227,6 +227,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 17
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『黑猫与魔女的教室』第17话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1U23d6BEr9",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 17628,
+        "duration_ms": 1905000
+      },
+      "episode": 17,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 17,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1U23d6BEr9",
+        "title": "『黑猫与魔女的教室』第17话",
+        "long_title": "",
+        "duration_ms": 1905000,
+        "author": "KAYGEZ",
+        "play": 17628
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -235,6 +267,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

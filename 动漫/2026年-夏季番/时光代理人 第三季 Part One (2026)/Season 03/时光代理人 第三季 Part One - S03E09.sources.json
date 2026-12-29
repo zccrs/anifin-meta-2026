@@ -62,6 +62,37 @@
         "group": "Doomdos"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "时光代理人 第三季 第9话 坦白",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-10-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep5137679",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1645000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 5137679,
+        "cid": 42284613742,
+        "bvid": "BV11UaL6qEnA",
+        "season_id": 105212,
+        "title": "9",
+        "long_title": "坦白",
+        "duration_ms": 1645000
+      }
     }
   ]
 }

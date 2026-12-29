@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 42
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第42话 我不是妖王",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065331",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 438000
+      },
+      "episode": 42,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 42,
+        "ep_id": 3065331,
+        "cid": 39693519265,
+        "bvid": "BV1iKTD6dEvg",
+        "season_id": 148433,
+        "title": "42",
+        "long_title": "我不是妖王",
+        "duration_ms": 438000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

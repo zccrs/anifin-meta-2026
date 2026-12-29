@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 13
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "搜神记 第13话 汤谷历劫",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-19",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4822256",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1212000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 4822256,
+        "cid": 40015430619,
+        "bvid": "BV1hHKG6MEWV",
+        "season_id": 262354,
+        "title": "13",
+        "long_title": "汤谷历劫",
+        "duration_ms": 1212000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

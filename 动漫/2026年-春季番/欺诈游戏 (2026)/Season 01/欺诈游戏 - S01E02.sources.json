@@ -222,6 +222,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【欺诈游戏第一季】第02集_02",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1PRx2zpETi",
+      "score": 0,
+      "quality": {
+        "group": "欺诈游戏第一季",
+        "platform": "bilibili",
+        "up": "---Minse---",
+        "play": 3074,
+        "duration_ms": 181000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1PRx2zpETi",
+        "title": "【欺诈游戏第一季】第02集_02",
+        "long_title": "",
+        "duration_ms": 181000,
+        "author": "---Minse---",
+        "play": 3074
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -230,6 +263,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

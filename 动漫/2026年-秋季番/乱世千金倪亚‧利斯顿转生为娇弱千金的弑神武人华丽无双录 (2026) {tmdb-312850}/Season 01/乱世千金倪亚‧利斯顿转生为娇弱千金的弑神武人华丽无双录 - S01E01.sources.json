@@ -290,6 +290,39 @@
         "group": "ToonsHub"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第1话『乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录』【中文字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Yepc6EE7N",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "up": "夏日幻听MCE",
+        "play": 62077,
+        "duration_ms": 1793000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Yepc6EE7N",
+        "title": "第1话『乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录』【中文字幕】",
+        "long_title": "",
+        "duration_ms": 1793000,
+        "author": "夏日幻听MCE",
+        "play": 62077
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -299,6 +332,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

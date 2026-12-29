@@ -80,6 +80,37 @@
         "group": "Doomdos"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "时光代理人 第三季 第7话 唐人街探案",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-09-17",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep5137677",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1530000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 5137677,
+        "cid": 41918270664,
+        "bvid": "BV1f2eJ6GE79",
+        "season_id": 105212,
+        "title": "7",
+        "long_title": "唐人街探案",
+        "duration_ms": 1530000
+      }
     }
   ]
 }

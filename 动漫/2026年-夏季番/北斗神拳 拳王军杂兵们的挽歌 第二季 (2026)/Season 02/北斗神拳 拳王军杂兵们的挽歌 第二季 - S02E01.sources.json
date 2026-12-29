@@ -92,6 +92,39 @@
         "group": "LoliHouse"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "【北斗神拳 拳王军杂兵们的挽歌 第二季】第1集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1gPT96REfi",
+      "score": 0,
+      "quality": {
+        "group": "北斗神拳 拳王军杂兵们的挽歌 第二季",
+        "platform": "bilibili",
+        "up": "账号已注销",
+        "play": 312,
+        "duration_ms": 2596000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1gPT96REfi",
+        "title": "【北斗神拳 拳王军杂兵们的挽歌 第二季】第1集",
+        "long_title": "",
+        "duration_ms": 2596000,
+        "author": "账号已注销",
+        "play": 312
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -99,6 +132,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -8,11 +8,45 @@
   "season": 1,
   "episode": 10,
   "default_index": 0,
-  "sources": [],
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "降世神通 第一季 第10话 仇恨",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-04-21",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep746469",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1360160
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 746469,
+        "cid": 25745821381,
+        "bvid": "BV13k4y1Y7ZH",
+        "season_id": 41202,
+        "title": "10",
+        "long_title": "仇恨",
+        "duration_ms": 1360160
+      }
+    }
+  ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [],
+    "sites": [
+      "bilibili"
+    ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

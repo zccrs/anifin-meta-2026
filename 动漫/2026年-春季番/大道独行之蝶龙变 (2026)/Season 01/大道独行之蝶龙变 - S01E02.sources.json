@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第2话 血海余烬，负秘寻真",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-04-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414793",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1131560
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 3414793,
+        "cid": 37466999849,
+        "bvid": "BV1orSDBcE3Z",
+        "season_id": 43351,
+        "title": "2",
+        "long_title": "血海余烬，负秘寻真",
+        "duration_ms": 1131560
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

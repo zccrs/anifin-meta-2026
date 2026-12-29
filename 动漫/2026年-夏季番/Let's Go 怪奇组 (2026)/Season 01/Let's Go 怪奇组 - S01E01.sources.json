@@ -103,6 +103,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『Let's Go 怪奇组』第1话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1yBTC6DE7k",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 62277,
+        "duration_ms": 1912000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1yBTC6DE7k",
+        "title": "『Let's Go 怪奇组』第1话",
+        "long_title": "",
+        "duration_ms": 1912000,
+        "author": "KAYGEZ",
+        "play": 62277
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -111,6 +143,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

@@ -204,6 +204,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "魔法骑士 第1话 传说中的魔法骑士启动",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-08-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep53343",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1420646
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 53343,
+        "cid": 7736276,
+        "bvid": "BV1ts411i7mn",
+        "season_id": 2325,
+        "title": "1",
+        "long_title": "传说中的魔法骑士启动",
+        "duration_ms": 1420646
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -212,6 +243,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

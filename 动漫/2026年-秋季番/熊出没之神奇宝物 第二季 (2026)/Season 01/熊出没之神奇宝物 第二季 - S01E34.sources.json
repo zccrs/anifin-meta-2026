@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "33900d82b993",
+  "title": "熊出没之神奇宝物 第二季",
+  "year": "2026",
+  "tmdb": "301742",
+  "path": "动漫/2026年-秋季番/熊出没之神奇宝物 第二季 (2026)",
+  "season": 1,
+  "episode": 34,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "熊出没之神奇宝物第二季第34集侍者头盔",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1zGSwz2E8s",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "f与",
+        "play": 533,
+        "duration_ms": 159000
+      },
+      "episode": 34,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 34,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1zGSwz2E8s",
+        "title": "熊出没之神奇宝物第二季第34集侍者头盔",
+        "long_title": "",
+        "duration_ms": 159000,
+        "author": "f与",
+        "play": 533
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

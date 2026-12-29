@@ -43,12 +43,44 @@
         "group": "Doomdos"
       },
       "episode": 53
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第53话 远房表妹",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-13",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065342",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 444000
+      },
+      "episode": 53,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 53,
+        "ep_id": 3065342,
+        "cid": 40765948998,
+        "bvid": "BV1tsuQ6nEuK",
+        "season_id": 148433,
+        "title": "53",
+        "long_title": "远房表妹",
+        "duration_ms": 444000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

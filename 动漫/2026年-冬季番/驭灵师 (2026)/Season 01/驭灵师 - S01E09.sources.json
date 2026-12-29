@@ -116,12 +116,44 @@
         "group": "Doomdos"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "驭灵师 第9话 遇见最强的自己",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-04-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2779788",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1320000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 2779788,
+        "cid": 37338611760,
+        "bvid": "BV1WaDLB5EXs",
+        "season_id": 45979,
+        "title": "9",
+        "long_title": "遇见最强的自己",
+        "duration_ms": 1320000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

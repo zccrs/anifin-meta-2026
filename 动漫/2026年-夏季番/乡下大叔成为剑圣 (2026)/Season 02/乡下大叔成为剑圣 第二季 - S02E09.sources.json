@@ -343,6 +343,39 @@
         "group": "LoliHouse"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "【乡下大叔成为剑圣 第二季】第9集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV14itD6ZE2R",
+      "score": 0,
+      "quality": {
+        "group": "乡下大叔成为剑圣 第二季",
+        "platform": "bilibili",
+        "up": "动漫铥铥",
+        "play": 3885,
+        "duration_ms": 1985000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV14itD6ZE2R",
+        "title": "【乡下大叔成为剑圣 第二季】第9集",
+        "long_title": "",
+        "duration_ms": 1985000,
+        "author": "动漫铥铥",
+        "play": 3885
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -351,6 +384,7 @@
     "sites": [
       "acg_rip",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

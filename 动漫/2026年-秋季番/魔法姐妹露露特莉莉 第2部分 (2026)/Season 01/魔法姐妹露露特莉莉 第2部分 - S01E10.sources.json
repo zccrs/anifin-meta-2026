@@ -76,12 +76,45 @@
         "group": "Billion Meta Lab"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "魔法姐妹露露特莉莉 第2部分 第10话 镜子的对面",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1vxCgz7E4P",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "草莓大福不吐皮",
+        "play": 459,
+        "duration_ms": 1903000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1vxCgz7E4P",
+        "title": "魔法姐妹露露特莉莉 第2部分 第10话 镜子的对面",
+        "long_title": "",
+        "duration_ms": 1903000,
+        "author": "草莓大福不吐皮",
+        "play": 459
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

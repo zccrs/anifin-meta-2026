@@ -42,12 +42,44 @@
         "group": "Gecko"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 6,
+      "release_title": "一人之下 第12话 欲求无上道，大众念天尊",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-09-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep96006",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 2629077
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 96006,
+        "cid": 10417686,
+        "bvid": "BV1is411t7j6",
+        "season_id": 5050,
+        "title": "12",
+        "long_title": "欲求无上道，大众念天尊",
+        "duration_ms": 2629077
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

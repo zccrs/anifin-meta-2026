@@ -209,12 +209,46 @@
         "group": "Yameii"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 5,
+      "release_title": "【租借女友 第五季】第12集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1mRjo6SEXR",
+      "score": 0,
+      "quality": {
+        "group": "租借女友 第五季",
+        "platform": "bilibili",
+        "up": "动漫铥铥",
+        "play": 8221,
+        "duration_ms": 1896000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1mRjo6SEXR",
+        "title": "【租借女友 第五季】第12集",
+        "long_title": "",
+        "duration_ms": 1896000,
+        "author": "动漫铥铥",
+        "play": 8221
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

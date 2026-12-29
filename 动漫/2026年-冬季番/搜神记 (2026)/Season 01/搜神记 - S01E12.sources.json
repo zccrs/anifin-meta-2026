@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "搜神记 第12话 危途逢生",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-19",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4822229",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1248000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 4822229,
+        "cid": 40015431059,
+        "bvid": "BV1hHKG6MEWf",
+        "season_id": 262354,
+        "title": "12",
+        "long_title": "危途逢生",
+        "duration_ms": 1248000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

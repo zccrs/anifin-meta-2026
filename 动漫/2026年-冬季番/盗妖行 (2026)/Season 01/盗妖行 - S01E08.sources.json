@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第8话 不止杀人，还会玩人！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-03-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065297",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 441000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 3065297,
+        "cid": 36499099634,
+        "bvid": "BV1ejPszpEHu",
+        "season_id": 148433,
+        "title": "8",
+        "long_title": "不止杀人，还会玩人！",
+        "duration_ms": 441000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

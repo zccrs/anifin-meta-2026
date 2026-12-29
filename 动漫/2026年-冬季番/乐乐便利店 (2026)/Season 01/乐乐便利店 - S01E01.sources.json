@@ -25,12 +25,44 @@
         "group": "Doomdos"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "乐乐便利店 第1话 Deadline",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-02-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2756927",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 633000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 2756927,
+        "cid": 35707553684,
+        "bvid": "BV1AN6vBMEHw",
+        "season_id": 127272,
+        "title": "1",
+        "long_title": "Deadline",
+        "duration_ms": 633000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

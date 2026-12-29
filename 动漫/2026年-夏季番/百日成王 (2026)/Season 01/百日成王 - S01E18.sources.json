@@ -204,6 +204,37 @@
         "group": "Doomdos"
       },
       "episode": 18
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第18话 妙手回春",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-21",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368417",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 712000
+      },
+      "episode": 18,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 18,
+        "ep_id": 4368417,
+        "cid": 41024750057,
+        "bvid": "BV1j78g6iEjy",
+        "season_id": 118920,
+        "title": "18",
+        "long_title": "妙手回春",
+        "duration_ms": 712000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -211,6 +242,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

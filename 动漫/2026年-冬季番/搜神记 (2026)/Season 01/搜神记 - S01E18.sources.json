@@ -94,6 +94,37 @@
         "group": "Doomdos"
       },
       "episode": 18
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "搜神记 第18话 鲛人公主",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-19",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4822301",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1312000
+      },
+      "episode": 18,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 18,
+        "ep_id": 4822301,
+        "cid": 40015430382,
+        "bvid": "BV18HKG6ME9y",
+        "season_id": 262354,
+        "title": "18",
+        "long_title": "鲛人公主",
+        "duration_ms": 1312000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -101,6 +132,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

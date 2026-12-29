@@ -79,12 +79,44 @@
         "group": "Up to 21°C"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "时光代理人 第二季 第6话 李天希",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2024-07-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep828792",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1481000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 828792,
+        "cid": 1231866336,
+        "bvid": "BV1bu4y1R7WE",
+        "season_id": 39666,
+        "title": "6",
+        "long_title": "李天希",
+        "duration_ms": 1481000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

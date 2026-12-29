@@ -46,6 +46,38 @@
         "group": "Gecko"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "欢迎光临游之家！from Yu-hachi：第07集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1EvSAzSEfV",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "智微补番姬",
+        "play": 38,
+        "duration_ms": 1386000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1EvSAzSEfV",
+        "title": "欢迎光临游之家！from Yu-hachi：第07集",
+        "long_title": "",
+        "duration_ms": 1386000,
+        "author": "智微补番姬",
+        "play": 38
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -53,6 +85,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

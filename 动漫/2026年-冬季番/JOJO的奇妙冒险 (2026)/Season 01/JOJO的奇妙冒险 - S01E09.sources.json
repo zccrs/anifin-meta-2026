@@ -238,6 +238,38 @@
         "group": "悠哈璃羽字幕社&LoliHouse"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《无敌孤竹》第9集|无意穿越到斗罗大陆变成十年孤竹，称为唐三的第一魂环#斗罗大陆#jojo的奇妙冒险#搞笑#无厘头",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV15FSgzoETp",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "公瑾漫剧",
+        "play": 29905,
+        "duration_ms": 145000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV15FSgzoETp",
+        "title": "《无敌孤竹》第9集|无意穿越到斗罗大陆变成十年孤竹，称为唐三的第一魂环#斗罗大陆#jojo的奇妙冒险#搞笑#无厘头",
+        "long_title": "",
+        "duration_ms": 145000,
+        "author": "公瑾漫剧",
+        "play": 29905
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -245,6 +277,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -223,6 +223,37 @@
         "group": "悠哈璃羽字幕社"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "碧蓝航线 第6话 羁绊 紧系纽带，牢拴心灵",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2019-11-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep285756",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1431000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 285756,
+        "cid": 163010811,
+        "bvid": "BV1QE411i7Pp",
+        "season_id": 28516,
+        "title": "6",
+        "long_title": "羁绊 紧系纽带，牢拴心灵",
+        "duration_ms": 1431000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -232,6 +263,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

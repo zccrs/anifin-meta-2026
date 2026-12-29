@@ -43,12 +43,44 @@
         "group": "ToonsHub"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "将夜 第5话 老笔有斋",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-14",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3409882",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1260000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 3409882,
+        "cid": 38314577884,
+        "bvid": "BV1U5526JEVS",
+        "season_id": 45962,
+        "title": "5",
+        "long_title": "老笔有斋",
+        "duration_ms": 1260000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

@@ -306,6 +306,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "【花样少年少女 第二季】第9话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1aq8A6zEtV",
+      "score": 0,
+      "quality": {
+        "group": "花样少年少女 第二季",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 748,
+        "duration_ms": 2347000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1aq8A6zEtV",
+        "title": "【花样少年少女 第二季】第9话",
+        "long_title": "",
+        "duration_ms": 2347000,
+        "author": "樱眠未醒",
+        "play": 748
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -314,6 +347,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

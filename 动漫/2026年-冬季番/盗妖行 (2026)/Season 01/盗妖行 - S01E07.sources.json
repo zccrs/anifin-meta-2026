@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第7话 不闹大，怎么生事啊！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-03-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065296",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 427000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 3065296,
+        "cid": 36323591675,
+        "bvid": "BV1VvASzWETh",
+        "season_id": 148433,
+        "title": "7",
+        "long_title": "不闹大，怎么生事啊！",
+        "duration_ms": 427000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

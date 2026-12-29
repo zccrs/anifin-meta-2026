@@ -227,6 +227,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【最终回】『魔法少女育成计划 restart』第12话【中文字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1CmSwzQEam",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "最终回",
+        "platform": "bilibili",
+        "up": "夏日幻听MCE",
+        "play": 36634,
+        "duration_ms": 1431000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1CmSwzQEam",
+        "title": "【最终回】『魔法少女育成计划 restart』第12话【中文字幕】",
+        "long_title": "",
+        "duration_ms": 1431000,
+        "author": "夏日幻听MCE",
+        "play": 36634
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -236,6 +270,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

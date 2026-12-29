@@ -44,12 +44,44 @@
         "group": "Doomdos"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "1999！神秘学对策部 英配版 第4话 致露西、露西还有露西的辞职信",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4703694",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 390000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 4703694,
+        "cid": 40908099245,
+        "bvid": "BV1FEgw6NEWs",
+        "season_id": 259875,
+        "title": "4",
+        "long_title": "致露西、露西还有露西的辞职信",
+        "duration_ms": 390000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

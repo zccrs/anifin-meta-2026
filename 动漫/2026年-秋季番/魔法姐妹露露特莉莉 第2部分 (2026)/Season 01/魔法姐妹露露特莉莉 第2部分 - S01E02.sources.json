@@ -76,6 +76,38 @@
         "group": "Billion Meta Lab"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第2集 [魔法姐妹露露特莉莉 第2部分] 周更 全12~",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1hzpZ63EZk",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "补番蛙",
+        "play": 172,
+        "duration_ms": 2397000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1hzpZ63EZk",
+        "title": "第2集 [魔法姐妹露露特莉莉 第2部分] 周更 全12~",
+        "long_title": "",
+        "duration_ms": 2397000,
+        "author": "补番蛙",
+        "play": 172
+      }
     }
   ]
 }

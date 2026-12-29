@@ -25,12 +25,44 @@
         "group": "Doomdos"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "乐乐便利店 第3话 鼹鼠的烟花",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-02-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2779735",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 625000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 2779735,
+        "cid": 35840327736,
+        "bvid": "BV1p6FazLEEG",
+        "season_id": 127272,
+        "title": "3",
+        "long_title": "鼹鼠的烟花",
+        "duration_ms": 625000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

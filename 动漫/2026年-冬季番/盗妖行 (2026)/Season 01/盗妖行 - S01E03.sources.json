@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "盗妖行 第3话 郎才女貌，情投意合！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-03-03",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3065292",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 440000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 3065292,
+        "cid": 36323591244,
+        "bvid": "BV19vASzpEgX",
+        "season_id": 148433,
+        "title": "3",
+        "long_title": "郎才女貌，情投意合！",
+        "duration_ms": 440000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

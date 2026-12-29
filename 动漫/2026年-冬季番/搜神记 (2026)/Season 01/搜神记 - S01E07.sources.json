@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "搜神记 第7话 侠者 科汗淮！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-19",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4822139",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1115000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 4822139,
+        "cid": 40015367725,
+        "bvid": "BV1QHKG6MEtd",
+        "season_id": 262354,
+        "title": "7",
+        "long_title": "侠者 科汗淮！",
+        "duration_ms": 1115000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "8ea54c732578",
+  "title": "迷你幼女战记2",
+  "year": "2026",
+  "tmdb": "69346",
+  "path": "动漫/2026年-夏季番/迷你幼女战记2 (2026)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【正片更新】《迷你幼女战记2》第11话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1J3eA6wEoN",
+      "score": 0,
+      "quality": {
+        "group": "正片更新",
+        "platform": "bilibili",
+        "up": "Somnium_Limen梦阈限",
+        "play": 19170,
+        "duration_ms": 121000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1J3eA6wEoN",
+        "title": "【正片更新】《迷你幼女战记2》第11话",
+        "long_title": "",
+        "duration_ms": 121000,
+        "author": "Somnium_Limen梦阈限",
+        "play": 19170
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

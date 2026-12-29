@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第6话 这烈王的马甲掉得也太快了吧！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368405",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 752248
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 4368405,
+        "cid": 39809057593,
+        "bvid": "BV1gvMg6BEH1",
+        "season_id": 118920,
+        "title": "6",
+        "long_title": "这烈王的马甲掉得也太快了吧！",
+        "duration_ms": 752248
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

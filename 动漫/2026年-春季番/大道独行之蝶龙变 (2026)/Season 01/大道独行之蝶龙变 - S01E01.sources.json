@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第1话 天绝杀堂，替天行道",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-04-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414792",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1166600
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 3414792,
+        "cid": 37466999535,
+        "bvid": "BV1irSDBcECc",
+        "season_id": 43351,
+        "title": "1",
+        "long_title": "天绝杀堂，替天行道",
+        "duration_ms": 1166600
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

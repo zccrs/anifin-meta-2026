@@ -168,6 +168,40 @@
         "group": "桜都字幕组"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "【4K超清】冰之城墙 第二季 第9话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1u31JziEef",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "4K超清",
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 22717,
+        "duration_ms": 1810000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1u31JziEef",
+        "title": "【4K超清】冰之城墙 第二季 第9话",
+        "long_title": "",
+        "duration_ms": 1810000,
+        "author": "晓月の诗",
+        "play": 22717
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -176,6 +210,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

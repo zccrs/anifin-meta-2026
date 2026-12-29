@@ -240,6 +240,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第12集【暴怒千金发誓复仇。～凭借魔导书之力打垮祖国～】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV13Gh66LEho",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "小柔追番",
+        "play": 6020,
+        "duration_ms": 1792000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV13Gh66LEho",
+        "title": "第12集【暴怒千金发誓复仇。～凭借魔导书之力打垮祖国～】",
+        "long_title": "",
+        "duration_ms": 1792000,
+        "author": "小柔追番",
+        "play": 6020
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -248,6 +280,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

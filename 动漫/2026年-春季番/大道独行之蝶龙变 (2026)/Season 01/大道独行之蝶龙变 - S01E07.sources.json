@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第7话 误入险境，杀机再现",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414798",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1170000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 3414798,
+        "cid": 38235539009,
+        "bvid": "BV1fP5E6pEEQ",
+        "season_id": 43351,
+        "title": "7",
+        "long_title": "误入险境，杀机再现",
+        "duration_ms": 1170000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -230,6 +230,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『魔法少女育成计划 restart』第9话【中文字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1PX1izkErk",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "up": "夏日幻听MCE",
+        "play": 13725,
+        "duration_ms": 1783000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1PX1izkErk",
+        "title": "『魔法少女育成计划 restart』第9话【中文字幕】",
+        "long_title": "",
+        "duration_ms": 1783000,
+        "author": "夏日幻听MCE",
+        "play": 13725
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -238,6 +271,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

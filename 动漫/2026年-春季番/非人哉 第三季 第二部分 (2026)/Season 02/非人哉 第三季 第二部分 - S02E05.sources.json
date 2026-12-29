@@ -99,6 +99,37 @@
       "score": 0,
       "quality": {},
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "非人哉 第三季 第5话 狐朋狗友荒野求生记",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-08-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep1914192",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 388000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 1914192,
+        "cid": 31514230878,
+        "bvid": "BV18Gtcz3Eqm",
+        "season_id": 101854,
+        "title": "5",
+        "long_title": "狐朋狗友荒野求生记",
+        "duration_ms": 388000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -106,6 +137,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

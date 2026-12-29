@@ -90,6 +90,41 @@
         "resolution": "1080p"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K简中】七叶树王国的七名骑士 第12话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1vqSJzpEPf",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "4K简中",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 373,
+        "duration_ms": 2484000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1vqSJzpEPf",
+        "title": "【4K简中】七叶树王国的七名骑士 第12话",
+        "long_title": "",
+        "duration_ms": 2484000,
+        "author": "樱眠未醒",
+        "play": 373
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -99,6 +134,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

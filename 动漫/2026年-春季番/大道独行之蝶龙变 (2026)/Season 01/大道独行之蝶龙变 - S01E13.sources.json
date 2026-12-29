@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 13
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第13话 困局之下，生死未明",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-22",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414804",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1213000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 3414804,
+        "cid": 39298467201,
+        "bvid": "BV1Bq7c6mEDt",
+        "season_id": 43351,
+        "title": "13",
+        "long_title": "困局之下，生死未明",
+        "duration_ms": 1213000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

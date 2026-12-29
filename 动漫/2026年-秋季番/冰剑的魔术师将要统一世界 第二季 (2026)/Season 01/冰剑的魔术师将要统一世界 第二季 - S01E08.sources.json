@@ -231,6 +231,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『冰剑的魔术师将要统一世界 第二季』第8话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Vw1JzkEVK",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 20055,
+        "duration_ms": 1698000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Vw1JzkEVK",
+        "title": "『冰剑的魔术师将要统一世界 第二季』第8话",
+        "long_title": "",
+        "duration_ms": 1698000,
+        "author": "KAYGEZ",
+        "play": 20055
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -238,6 +270,7 @@
     "source": "public-rss",
     "sites": [
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

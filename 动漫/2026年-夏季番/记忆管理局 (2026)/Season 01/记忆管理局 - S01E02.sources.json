@@ -279,12 +279,44 @@
         "group": "Doomdos"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "记忆管理局 第2话 陀螺，记忆层，管理员们",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4791312",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1326000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 4791312,
+        "cid": 40805466408,
+        "bvid": "BV1M6GA6dEtM",
+        "season_id": 73957,
+        "title": "2",
+        "long_title": "陀螺，记忆层，管理员们",
+        "duration_ms": 1326000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

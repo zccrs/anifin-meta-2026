@@ -166,6 +166,41 @@
         "group": "SweetSub"
       },
       "episode": 13
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "【4K简中】冰之城墙 第二季 第13话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1nfS4zHErQ",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "4K简中",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 1419,
+        "duration_ms": 2454000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1nfS4zHErQ",
+        "title": "【4K简中】冰之城墙 第二季 第13话",
+        "long_title": "",
+        "duration_ms": 2454000,
+        "author": "樱眠未醒",
+        "play": 1419
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -174,6 +209,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

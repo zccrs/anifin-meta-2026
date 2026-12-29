@@ -134,6 +134,38 @@
         "group": "悠哈璃羽字幕社"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "一脸嫌弃表情的妹子给你看胖次 第02集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1GBsMzdEVo",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "xla03",
+        "play": 107751,
+        "duration_ms": 265000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1GBsMzdEVo",
+        "title": "一脸嫌弃表情的妹子给你看胖次 第02集",
+        "long_title": "",
+        "duration_ms": 265000,
+        "author": "xla03",
+        "play": 107751
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -141,6 +173,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

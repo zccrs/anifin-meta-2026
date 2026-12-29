@@ -143,6 +143,38 @@
         "group": "Skymoon-Raws"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "『第1话 超超超超超喜欢你的100个女朋友 女孩子 第三季』",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV11cT16REwA",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 96468,
+        "duration_ms": 1915000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV11cT16REwA",
+        "title": "『第1话 超超超超超喜欢你的100个女朋友 女孩子 第三季』",
+        "long_title": "",
+        "duration_ms": 1915000,
+        "author": "KAYGEZ",
+        "play": 96468
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -151,6 +183,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

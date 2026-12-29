@@ -77,6 +77,37 @@
         "group": "Doomdos"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "开拍啦！怪兽大电影 第11话 计划不是这样的呀",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3562439",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1157000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 3562439,
+        "cid": 39386742897,
+        "bvid": "BV1ia7b6RErc",
+        "season_id": 45968,
+        "title": "11",
+        "long_title": "计划不是这样的呀",
+        "duration_ms": 1157000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +115,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

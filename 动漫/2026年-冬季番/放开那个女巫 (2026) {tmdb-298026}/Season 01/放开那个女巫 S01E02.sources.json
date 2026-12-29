@@ -59,12 +59,44 @@
         "group": "Doomdos"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "放开那个女巫 第2话 运筹帷幄，未出茅庐而知天下三分",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3706688",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1719000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 3706688,
+        "cid": 37971692818,
+        "bvid": "BV1iW9YBWEYa",
+        "season_id": 229649,
+        "title": "2",
+        "long_title": "运筹帷幄，未出茅庐而知天下三分",
+        "duration_ms": 1719000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

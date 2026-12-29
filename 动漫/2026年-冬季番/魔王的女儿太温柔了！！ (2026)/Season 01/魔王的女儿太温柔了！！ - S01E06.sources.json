@@ -355,6 +355,38 @@
         "group": "ANi"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『魔王的女儿太温柔了』第6话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1jHFLzWEvr",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 29814,
+        "duration_ms": 1916000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1jHFLzWEvr",
+        "title": "『魔王的女儿太温柔了』第6话",
+        "long_title": "",
+        "duration_ms": 1916000,
+        "author": "KAYGEZ",
+        "play": 29814
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -363,6 +395,7 @@
     "sites": [
       "acg_rip",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -43,12 +43,44 @@
         "group": "ToonsHub"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "将夜 第9话 风雨入夜",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3409886",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1084200
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 3409886,
+        "cid": 40039222045,
+        "bvid": "BV13AEZ6wE7B",
+        "season_id": 45962,
+        "title": "9",
+        "long_title": "风雨入夜",
+        "duration_ms": 1084200
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

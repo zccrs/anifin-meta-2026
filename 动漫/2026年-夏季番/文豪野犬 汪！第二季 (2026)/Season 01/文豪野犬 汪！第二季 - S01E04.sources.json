@@ -200,6 +200,38 @@
         "group": "ANi"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『文豪野犬 汪』第二季 第4话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1HWgb61Ex8",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "花大叔Baymax",
+        "play": 12541,
+        "duration_ms": 990000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1HWgb61Ex8",
+        "title": "『文豪野犬 汪』第二季 第4话",
+        "long_title": "",
+        "duration_ms": 990000,
+        "author": "花大叔Baymax",
+        "play": 12541
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -208,6 +240,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

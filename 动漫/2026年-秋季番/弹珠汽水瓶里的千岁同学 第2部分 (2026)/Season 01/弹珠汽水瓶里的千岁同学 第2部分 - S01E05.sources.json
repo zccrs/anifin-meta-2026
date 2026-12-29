@@ -472,6 +472,37 @@
         "group": "桜都字幕组"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "弹珠汽水瓶里的千岁同学 第5话 虚设的起跑线",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-12-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2496310",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1401000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 2496310,
+        "cid": 34638135984,
+        "bvid": "BV14smbB1ERJ",
+        "season_id": 112481,
+        "title": "5",
+        "long_title": "虚设的起跑线",
+        "duration_ms": 1401000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -480,6 +511,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

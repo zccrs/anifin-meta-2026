@@ -472,6 +472,37 @@
         "group": "桜都字幕组"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "弹珠汽水瓶里的千岁同学 第4话 沉入弹珠汽水瓶里的玻璃珠月亮",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-11-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2309417",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1426000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 2309417,
+        "cid": 33708378042,
+        "bvid": "BV1r31iBDEfS",
+        "season_id": 112481,
+        "title": "4",
+        "long_title": "沉入弹珠汽水瓶里的玻璃珠月亮",
+        "duration_ms": 1426000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -480,6 +511,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

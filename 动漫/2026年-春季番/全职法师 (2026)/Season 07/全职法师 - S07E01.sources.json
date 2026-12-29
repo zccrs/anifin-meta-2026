@@ -42,6 +42,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 7,
+      "release_title": "全职法师Q版小剧场 第1话 01",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-01-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep100548",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 141333
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 100548,
+        "cid": 12958531,
+        "bvid": "BV1Ds41187DJ",
+        "season_id": 5864,
+        "title": "1",
+        "long_title": "01",
+        "duration_ms": 141333
+      }
     }
   ]
 }

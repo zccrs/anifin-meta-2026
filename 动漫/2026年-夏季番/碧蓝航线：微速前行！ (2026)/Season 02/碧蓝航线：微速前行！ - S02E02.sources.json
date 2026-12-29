@@ -234,6 +234,37 @@
         "group": "悠哈璃羽字幕社"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "碧蓝航线 第2话 激斗 心跳波动、钢铁双翼",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2019-10-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep285752",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1416000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 285752,
+        "cid": 162515810,
+        "bvid": "BV1sE411o785",
+        "season_id": 28516,
+        "title": "2",
+        "long_title": "激斗 心跳波动、钢铁双翼",
+        "duration_ms": 1416000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -242,6 +273,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

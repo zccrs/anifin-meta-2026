@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 15
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第15话 决战老祖",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414806",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1130000
+      },
+      "episode": 15,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 15,
+        "ep_id": 3414806,
+        "cid": 39685849856,
+        "bvid": "BV1MFTm6PEE7",
+        "season_id": 43351,
+        "title": "15",
+        "long_title": "决战老祖",
+        "duration_ms": 1130000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

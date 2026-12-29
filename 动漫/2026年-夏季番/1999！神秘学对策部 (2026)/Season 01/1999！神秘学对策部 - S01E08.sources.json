@@ -44,12 +44,44 @@
         "group": "Doomdos"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "1999！神秘学对策部 英配版 第8话 不靠谱的毕业日",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-09-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4703698",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 447000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 4703698,
+        "cid": 41802008128,
+        "bvid": "BV1s6Y76yE7W",
+        "season_id": 259875,
+        "title": "8",
+        "long_title": "不靠谱的毕业日",
+        "duration_ms": 447000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

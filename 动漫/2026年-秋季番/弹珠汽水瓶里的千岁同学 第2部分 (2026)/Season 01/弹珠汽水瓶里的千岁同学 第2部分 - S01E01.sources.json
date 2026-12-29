@@ -405,6 +405,37 @@
         "group": "桜都字幕组"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "弹珠汽水瓶里的千岁同学 第1话 春夜 仰望朦胧月",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-10-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2309414",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 2011000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 2309414,
+        "cid": 33468321133,
+        "bvid": "BV11yyrBzE4i",
+        "season_id": 112481,
+        "title": "1",
+        "long_title": "春夜 仰望朦胧月",
+        "duration_ms": 2011000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -413,6 +444,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

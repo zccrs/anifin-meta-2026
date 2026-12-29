@@ -287,6 +287,38 @@
         "group": "ToonsHub"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『冷淡的佐藤同学只对我撒娇』第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1U5C8z4E8R",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 18605,
+        "duration_ms": 1663000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1U5C8z4E8R",
+        "title": "『冷淡的佐藤同学只对我撒娇』第10话",
+        "long_title": "",
+        "duration_ms": 1663000,
+        "author": "KAYGEZ",
+        "play": 18605
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -295,6 +327,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

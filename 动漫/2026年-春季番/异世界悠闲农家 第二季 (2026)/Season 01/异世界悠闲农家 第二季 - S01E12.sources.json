@@ -112,6 +112,39 @@
         "media": "WEB-DL"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【异世界悠闲农家 第二季】第12集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1YP7M6WEGz",
+      "score": 0,
+      "quality": {
+        "group": "异世界悠闲农家 第二季",
+        "platform": "bilibili",
+        "up": "动漫花园MCE",
+        "play": 48326,
+        "duration_ms": 1960000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1YP7M6WEGz",
+        "title": "【异世界悠闲农家 第二季】第12集",
+        "long_title": "",
+        "duration_ms": 1960000,
+        "author": "动漫花园MCE",
+        "play": 48326
+      }
     }
   ]
 }

@@ -118,6 +118,37 @@
       "score": 0,
       "quality": {},
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "非人哉 第三季 第9话 流感季节非人小日常",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-09-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep1914196",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 354000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 1914196,
+        "cid": 35771844510,
+        "bvid": "BV1cLa6z7EzA",
+        "season_id": 101854,
+        "title": "9",
+        "long_title": "流感季节非人小日常",
+        "duration_ms": 354000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -125,6 +156,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

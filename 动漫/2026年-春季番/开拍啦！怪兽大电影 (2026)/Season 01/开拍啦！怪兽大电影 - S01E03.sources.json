@@ -94,6 +94,37 @@
         "group": "Doomdos"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "开拍啦！怪兽大电影 第3话 卧底首先要学习演技",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3562431",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1069954
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 3562431,
+        "cid": 39941312417,
+        "bvid": "BV1Pd9UBmEyv",
+        "season_id": 45968,
+        "title": "3",
+        "long_title": "卧底首先要学习演技",
+        "duration_ms": 1069954
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -101,6 +132,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

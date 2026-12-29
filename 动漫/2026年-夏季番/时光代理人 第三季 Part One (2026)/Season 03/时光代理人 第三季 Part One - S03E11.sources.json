@@ -44,6 +44,37 @@
         "group": "Doomdos"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "时光代理人 第三季 第11话 消失的出口",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-10-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep5137681",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1482000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 5137681,
+        "cid": 42592962622,
+        "bvid": "BV1Nep465Eao",
+        "season_id": 105212,
+        "title": "11",
+        "long_title": "消失的出口",
+        "duration_ms": 1482000
+      }
     }
   ]
 }

@@ -97,6 +97,37 @@
         "group": "Doomdos"
       },
       "episode": 15
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第15话 英雄救美！？好俗套的剧情",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368414",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 705354
+      },
+      "episode": 15,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 15,
+        "ep_id": 4368414,
+        "cid": 40903902884,
+        "bvid": "BV1gpu968Ekq",
+        "season_id": 118920,
+        "title": "15",
+        "long_title": "英雄救美！？好俗套的剧情",
+        "duration_ms": 705354
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -104,6 +135,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

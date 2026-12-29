@@ -99,6 +99,37 @@
       "score": 0,
       "quality": {},
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "非人哉 第三季 第3话 随心随意随变筋斗云",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-07-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep1914190",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 403200
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 1914190,
+        "cid": 35771844460,
+        "bvid": "BV1st8Lz5EjM",
+        "season_id": 101854,
+        "title": "3",
+        "long_title": "随心随意随变筋斗云",
+        "duration_ms": 403200
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -106,6 +137,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

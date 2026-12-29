@@ -126,6 +126,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『6 地狱模式 喜欢速通游戏的玩家在废设定异世界无双』第6话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1dfcJzqE3c",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "KAYGEZ",
+        "play": 67792,
+        "duration_ms": 1915000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1dfcJzqE3c",
+        "title": "『6 地狱模式 喜欢速通游戏的玩家在废设定异世界无双』第6话",
+        "long_title": "",
+        "duration_ms": 1915000,
+        "author": "KAYGEZ",
+        "play": 67792
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -133,6 +165,7 @@
     "source": "public-rss",
     "sites": [
       "anime_garden",
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

@@ -94,6 +94,37 @@
         "group": "Doomdos"
       },
       "episode": 21
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "搜神记 第21话 汤谷之战 开启！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4834251",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1354000
+      },
+      "episode": 21,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 21,
+        "ep_id": 4834251,
+        "cid": 40248609056,
+        "bvid": "BV1VmgY61E2y",
+        "season_id": 262354,
+        "title": "21",
+        "long_title": "汤谷之战 开启！",
+        "duration_ms": 1354000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -101,6 +132,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

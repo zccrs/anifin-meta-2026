@@ -99,12 +99,44 @@
         "group": "Doomdos"
       },
       "episode": 16
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "驭灵师 第16话 目标：中立之地",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-05-28",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2779795",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1126000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 2779795,
+        "cid": 38656475239,
+        "bvid": "BV1myGU6SEte",
+        "season_id": 45979,
+        "title": "16",
+        "long_title": "目标：中立之地",
+        "duration_ms": 1126000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

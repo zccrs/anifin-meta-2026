@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "work_id": "492509bb352f",
+  "title": "狐妖小红娘 黄风岭",
+  "year": "2026",
+  "tmdb": "336065",
+  "path": "动漫/2026年-夏季番/狐妖小红娘 黄风岭 (2026)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "狐妖小红娘 第4话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-08-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep64510",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 768687
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 64510,
+        "cid": 4209800,
+        "bvid": "BV1ps411m7ag",
+        "season_id": 2543,
+        "title": "4",
+        "long_title": "",
+        "duration_ms": 768687
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

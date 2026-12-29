@@ -42,12 +42,44 @@
         "group": "Doomdos"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "放开那个女巫 第8话 妙手回春，众人齐心共迎邪魔之月",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-06-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3706694",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1626000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 3706694,
+        "cid": 38848693558,
+        "bvid": "BV1sS7f6REyj",
+        "season_id": 229649,
+        "title": "8",
+        "long_title": "妙手回春，众人齐心共迎邪魔之月",
+        "duration_ms": 1626000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

@@ -204,6 +204,37 @@
         "group": "黒ネズミたち"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "魔法骑士 第3话 神秘美少年剑士菲力奥",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2014-08-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep53345",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1420658
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 53345,
+        "cid": 7736278,
+        "bvid": "BV1AY41147Ek",
+        "season_id": 2325,
+        "title": "3",
+        "long_title": "神秘美少年剑士菲力奥",
+        "duration_ms": 1420658
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -212,6 +243,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

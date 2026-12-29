@@ -377,6 +377,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【魔禁外传/精翻简中】某暗部的少女共栖 第6话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1gnWh6YEvq",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "魔禁外传/精翻简中",
+        "platform": "bilibili",
+        "up": "GOMACOMA",
+        "play": 35915,
+        "duration_ms": 2629000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1gnWh6YEvq",
+        "title": "【魔禁外传/精翻简中】某暗部的少女共栖 第6话",
+        "long_title": "",
+        "duration_ms": 2629000,
+        "author": "GOMACOMA",
+        "play": 35915
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -385,6 +419,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

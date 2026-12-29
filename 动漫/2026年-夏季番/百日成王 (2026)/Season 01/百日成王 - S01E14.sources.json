@@ -97,6 +97,37 @@
         "group": "Doomdos"
       },
       "episode": 14
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第14话 全民学魔法",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368413",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 746000
+      },
+      "episode": 14,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 14,
+        "ep_id": 4368413,
+        "cid": 40556169538,
+        "bvid": "BV1GaM968Euu",
+        "season_id": 118920,
+        "title": "14",
+        "long_title": "全民学魔法",
+        "duration_ms": 746000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -104,6 +135,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "615679b7ad53",
+  "title": "迪士尼 扭曲仙境 EPISODE of SAVANACLAW",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-秋季番/迪士尼 扭曲仙境 EPISODE of SAVANACLAW (2026)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "一月新番：【迪士尼 扭曲仙境 EPISODE of SAVANACLAW】第1话 高清中字（一补）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1A62wz2E9B",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "up": "無限の超電磁砲",
+        "play": 16,
+        "duration_ms": 1864000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1A62wz2E9B",
+        "title": "一月新番：【迪士尼 扭曲仙境 EPISODE of SAVANACLAW】第1话 高清中字（一补）",
+        "long_title": "",
+        "duration_ms": 1864000,
+        "author": "無限の超電磁砲",
+        "play": 16
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

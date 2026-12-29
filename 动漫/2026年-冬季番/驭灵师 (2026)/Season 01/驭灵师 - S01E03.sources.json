@@ -116,12 +116,44 @@
         "group": "Doomdos"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "驭灵师 第3话 好漂亮的一颗光头",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-02-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2779782",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1323000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 2779782,
+        "cid": 36300587333,
+        "bvid": "BV1NaZ7BBEKk",
+        "season_id": 45979,
+        "title": "3",
+        "long_title": "好漂亮的一颗光头",
+        "duration_ms": 1323000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

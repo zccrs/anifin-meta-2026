@@ -95,12 +95,44 @@
         "group": "Doomdos"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第5话 不公压顶，一语破局",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-04-27",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414796",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1168000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 3414796,
+        "cid": 37822990991,
+        "bvid": "BV15bo9BnE32",
+        "season_id": 43351,
+        "title": "5",
+        "long_title": "不公压顶，一语破局",
+        "duration_ms": 1168000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 16
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "大道独行之蝶龙变 第16话 大道苍茫，来日方长",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-13",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3414807",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1142000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 3414807,
+        "cid": 39889405553,
+        "bvid": "BV1HSNg67EiA",
+        "season_id": 43351,
+        "title": "16",
+        "long_title": "大道苍茫，来日方长",
+        "duration_ms": 1142000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

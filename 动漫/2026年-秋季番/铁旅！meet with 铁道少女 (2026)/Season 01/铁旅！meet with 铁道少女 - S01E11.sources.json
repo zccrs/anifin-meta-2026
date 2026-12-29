@@ -154,6 +154,38 @@
         "group": "ToonsHub"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第11话特别广播剧《铁旅！meet with 铁道少女》",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Cj2czVEi1",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "Somnium_Limen梦阈限",
+        "play": 0,
+        "duration_ms": 106000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Cj2czVEi1",
+        "title": "第11话特别广播剧《铁旅！meet with 铁道少女》",
+        "long_title": "",
+        "duration_ms": 106000,
+        "author": "Somnium_Limen梦阈限",
+        "play": 0
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -163,6 +195,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

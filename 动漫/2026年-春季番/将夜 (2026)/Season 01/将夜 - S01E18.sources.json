@@ -43,12 +43,44 @@
         "group": "ToonsHub"
       },
       "episode": 18
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "将夜 第18话 茶楼喋血",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-13",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep3409895",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1138720
+      },
+      "episode": 18,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 18,
+        "ep_id": 3409895,
+        "cid": 40905345992,
+        "bvid": "BV14SgL6nEn6",
+        "season_id": 45962,
+        "title": "18",
+        "long_title": "茶楼喋血",
+        "duration_ms": 1138720
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

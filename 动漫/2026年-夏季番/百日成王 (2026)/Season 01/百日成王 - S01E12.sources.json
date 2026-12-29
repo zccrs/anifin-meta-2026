@@ -95,6 +95,37 @@
         "group": "Doomdos"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第12话 小小区长，拿下！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-31",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368411",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 660000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 4368411,
+        "cid": 40193297314,
+        "bvid": "BV1rggC6DE32",
+        "season_id": 118920,
+        "title": "12",
+        "long_title": "小小区长，拿下！",
+        "duration_ms": 660000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -102,6 +133,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

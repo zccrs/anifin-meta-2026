@@ -601,6 +601,38 @@
         "group": "愛遊結同窓会"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "想结束这场“我爱你”的游戏第12集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1hSTc6VEtE",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "北方的一片海",
+        "play": 32354,
+        "duration_ms": 1811000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1hSTc6VEtE",
+        "title": "想结束这场“我爱你”的游戏第12集",
+        "long_title": "",
+        "duration_ms": 1811000,
+        "author": "北方的一片海",
+        "play": 32354
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -609,6 +641,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

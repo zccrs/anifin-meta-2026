@@ -110,6 +110,37 @@
         "group": "Doomdos"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "深空彼岸 第9话 你不要过来啊！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-02-27",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2714202",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1081000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 2714202,
+        "cid": 36050373914,
+        "bvid": "BV1XEcLzJEhw",
+        "season_id": 73968,
+        "title": "9",
+        "long_title": "你不要过来啊！",
+        "duration_ms": 1081000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -117,6 +148,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

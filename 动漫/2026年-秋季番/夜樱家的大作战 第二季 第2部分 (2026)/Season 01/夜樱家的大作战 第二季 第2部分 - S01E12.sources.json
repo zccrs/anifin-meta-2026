@@ -83,6 +83,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【夜樱家的大作战 第二季 第2部分】第12话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Wx2jzpELw",
+      "score": 0,
+      "quality": {
+        "group": "夜樱家的大作战 第二季 第2部分",
+        "platform": "bilibili",
+        "up": "小柔追番",
+        "play": 1481,
+        "duration_ms": 1804000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Wx2jzpELw",
+        "title": "【夜樱家的大作战 第二季 第2部分】第12话",
+        "long_title": "",
+        "duration_ms": 1804000,
+        "author": "小柔追番",
+        "play": 1481
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -91,6 +124,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

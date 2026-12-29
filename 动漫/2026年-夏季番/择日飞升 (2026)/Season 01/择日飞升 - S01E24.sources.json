@@ -61,12 +61,45 @@
         "group": "GM-Team"
       },
       "episode": 24
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "择日飞升 第24集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1cHW5ebEnQ",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "留逝_尚可儿",
+        "play": 3144,
+        "duration_ms": 1183000
+      },
+      "episode": 24,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 24,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1cHW5ebEnQ",
+        "title": "择日飞升 第24集",
+        "long_title": "",
+        "duration_ms": 1183000,
+        "author": "留逝_尚可儿",
+        "play": 3144
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

@@ -177,6 +177,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "十月新番：【黑暗召唤师在地下恋爱中】第12集（完结）高清中字",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV14TUozyECx",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "up": "無限の超電磁砲",
+        "play": 1895,
+        "duration_ms": 946000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV14TUozyECx",
+        "title": "十月新番：【黑暗召唤师在地下恋爱中】第12集（完结）高清中字",
+        "long_title": "",
+        "duration_ms": 946000,
+        "author": "無限の超電磁砲",
+        "play": 1895
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -186,6 +219,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

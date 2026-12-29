@@ -376,6 +376,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "「弱弱老师 骚0弱鸡」第6话 官中（周更）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV12MLG6JEMs",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "黑白Reitetsu",
+        "play": 1352,
+        "duration_ms": 1912000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV12MLG6JEMs",
+        "title": "「弱弱老师 骚0弱鸡」第6话 官中（周更）",
+        "long_title": "",
+        "duration_ms": 1912000,
+        "author": "黑白Reitetsu",
+        "play": 1352
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -385,6 +417,7 @@
       "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

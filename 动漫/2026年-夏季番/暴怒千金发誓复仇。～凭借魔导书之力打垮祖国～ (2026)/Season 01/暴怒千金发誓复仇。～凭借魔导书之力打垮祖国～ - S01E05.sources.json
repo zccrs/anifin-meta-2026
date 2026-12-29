@@ -202,6 +202,38 @@
         "group": "黒ネズミたち"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "（第5集）暴怒千金发誓复仇。～凭借魔导书之力打垮祖国～",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1mrM96pEAX",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "up": "鼠鼠十世",
+        "play": 825,
+        "duration_ms": 2026000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1mrM96pEAX",
+        "title": "（第5集）暴怒千金发誓复仇。～凭借魔导书之力打垮祖国～",
+        "long_title": "",
+        "duration_ms": 2026000,
+        "author": "鼠鼠十世",
+        "play": 825
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -210,6 +242,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

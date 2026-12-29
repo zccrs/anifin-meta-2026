@@ -78,12 +78,44 @@
         "group": "Doomdos"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百日成王 第9话 年轻人，喜欢就要大胆表白啊",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-07-21",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep4368408",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 678000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 4368408,
+        "cid": 40028146817,
+        "bvid": "BV18qKE6HEAE",
+        "season_id": 118920,
+        "title": "9",
+        "long_title": "年轻人，喜欢就要大胆表白啊",
+        "duration_ms": 678000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn",
       "nyaa"
     ],

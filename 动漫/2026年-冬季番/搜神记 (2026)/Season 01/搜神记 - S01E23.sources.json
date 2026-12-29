@@ -95,6 +95,37 @@
         "group": "GM-Team"
       },
       "episode": 23
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "搜神记 第23话 五德破邪",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2026-08-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep5054168",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "duration_ms": 1133000
+      },
+      "episode": 23,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 23,
+        "ep_id": 5054168,
+        "cid": 40676755584,
+        "bvid": "BV169ux6eEjm",
+        "season_id": 262354,
+        "title": "23",
+        "long_title": "五德破邪",
+        "duration_ms": 1133000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -102,6 +133,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K修复】某暗部的少女共栖 第10话（双语字幕）",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1RrUBzBELR",
-      "score": 1320,
-      "quality": {
-        "resolution": "2160p",
-        "group": "4K修复",
-        "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 747,
-        "duration_ms": 2327000
-      },
-      "episode": 10,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 10,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1RrUBzBELR",
-        "title": "【4K修复】某暗部的少女共栖 第10话（双语字幕）",
-        "long_title": "",
-        "duration_ms": 2327000,
-        "author": "樱眠未醒",
-        "play": 747
-      }
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -65,15 +31,15 @@
       "episode": 10
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:KZQ2T7TJU4JYSAX67ZQBP73D7O3EYM5Y",
+      "magnet": "magnet:?xt=urn:btih:5661a9fe69a7138902fefe6017ff63fbb64c33b8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 590872576,
-      "pub": "2026-12-18T19:52:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733002_LoliHouse_Toaru_Anbu_no_Item_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "pub": "2026/12/19 03:52",
+      "page_url": "https://mikanani.me/Home/Episode/5661a9fe69a7138902fefe6017ff63fbb64c33b8",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -86,15 +52,15 @@
       "episode": 10
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:5661a9fe69a7138902fefe6017ff63fbb64c33b8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:KZQ2T7TJU4JYSAX67ZQBP73D7O3EYM5Y",
       "infohash": "",
       "torrent_url": "",
       "size": 590872576,
-      "pub": "2026/12/19 03:52",
-      "page_url": "https://mikanani.me/Home/Episode/5661a9fe69a7138902fefe6017ff63fbb64c33b8",
+      "pub": "2026-12-18T19:52:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733002_LoliHouse_Toaru_Anbu_no_Item_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -568,6 +534,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【魔禁外传/精翻简中】某暗部的少女共栖 第10话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1TdU4z8Eht",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "GOMACOMA",
+        "play": 79263,
+        "duration_ms": 1691000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1TdU4z8Eht",
+        "title": "【魔禁外传/精翻简中】某暗部的少女共栖 第10话",
+        "long_title": "",
+        "duration_ms": 1691000,
+        "author": "GOMACOMA",
+        "play": 79263
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

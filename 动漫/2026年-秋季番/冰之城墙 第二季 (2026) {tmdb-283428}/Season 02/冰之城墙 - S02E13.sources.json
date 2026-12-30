@@ -10,41 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 2,
-      "release_title": "【4K简中】冰之城墙 第二季 第13话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1nfS4zHErQ",
-      "score": 1070,
-      "quality": {
-        "resolution": "2160p",
-        "subtitles": "中文",
-        "group": "4K简中",
-        "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 1419,
-        "duration_ms": 2454000
-      },
-      "episode": 13,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 13,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1nfS4zHErQ",
-        "title": "【4K简中】冰之城墙 第二季 第13话",
-        "long_title": "",
-        "duration_ms": 2454000,
-        "author": "樱眠未醒",
-        "play": 1419
-      }
-    },
-    {
       "source": "mikan_cn",
       "season": 2,
       "release_title": "[SweetSub&LoliHouse] 冰之城墙 / Koori no Jouheki - 27 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
@@ -368,24 +333,6 @@
     {
       "source": "dmhy",
       "season": 2,
-      "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [13][1080P][简体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:WBEQZ3I6A5Y7ICC6UDO6WGPR6FHC5U45&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Mon, 29 Jun 2026 21:33:44 +0800",
-      "page_url": "http://share.dmhy.org/topics/view/721768_Koori_no_Jouheki_13_1080P.html",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 13
-    },
-    {
-      "source": "dmhy",
-      "season": 2,
       "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [13][1080P][繁体内嵌]",
       "magnet": "magnet:?xt=urn:btih:JGLP7GAL5KL5EG4WWME6UQ7G63R3GVNP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
       "infohash": "",
@@ -402,15 +349,15 @@
       "episode": 13
     },
     {
-      "source": "nyaa",
+      "source": "dmhy",
       "season": 2,
       "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [13][1080P][简体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:b0490ced1e0771f4085ea0ddeb19f1f14e2ed39d&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E5%86%B0%E4%B9%8B%E5%9F%8E%E5%A2%99%20/%20Koori%20no%20Jouheki%20%5B13%5D%5B1080P%5D%5B%E7%AE%80%E4%BD%93%E5%86%85%E5%B5%8C%5D",
-      "infohash": "b0490ced1e0771f4085ea0ddeb19f1f14e2ed39d",
+      "magnet": "magnet:?xt=urn:btih:WBEQZ3I6A5Y7ICC6UDO6WGPR6FHC5U45&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.anm.li%3A17070%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fdmhy.org%2Fannonuce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce",
+      "infohash": "",
       "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 29 Jun 2026 13:33:42 -0000",
-      "page_url": "https://nyaa.si/download/2126509.torrent",
+      "size": 1,
+      "pub": "Mon, 29 Jun 2026 21:33:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/721768_Koori_no_Jouheki_13_1080P.html",
       "score": 620,
       "quality": {
         "resolution": "1080p",
@@ -429,6 +376,24 @@
       "size": 0,
       "pub": "Mon, 29 Jun 2026 13:34:02 -0000",
       "page_url": "https://nyaa.si/download/2126513.torrent",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [13][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:b0490ced1e0771f4085ea0ddeb19f1f14e2ed39d&dn=%5B%E6%A1%9C%E9%83%BD%E5%AD%97%E5%B9%95%E7%BB%84%5D%20%E5%86%B0%E4%B9%8B%E5%9F%8E%E5%A2%99%20/%20Koori%20no%20Jouheki%20%5B13%5D%5B1080P%5D%5B%E7%AE%80%E4%BD%93%E5%86%85%E5%B5%8C%5D",
+      "infohash": "b0490ced1e0771f4085ea0ddeb19f1f14e2ed39d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Jun 2026 13:33:42 -0000",
+      "page_url": "https://nyaa.si/download/2126509.torrent",
       "score": 620,
       "quality": {
         "resolution": "1080p",
@@ -484,6 +449,41 @@
         "resolution": "1080p"
       },
       "episode": 13
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "【4K简中】冰之城墙 第二季 第13话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1nfS4zHErQ",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 1494,
+        "duration_ms": 2454000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1nfS4zHErQ",
+        "title": "【4K简中】冰之城墙 第二季 第13话",
+        "long_title": "",
+        "duration_ms": 2454000,
+        "author": "樱眠未醒",
+        "play": 1494
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

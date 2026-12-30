@@ -171,6 +171,60 @@
     {
       "source": "anime_garden",
       "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:ee4b0810c32083ba44ddab22e76fc4ba20e906f2",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 792733696,
+      "pub": "2026-12-29T19:02:53.912Z",
+      "page_url": "https://bangumi.moe/torrent/6b3403dd992853e4c95389ab",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰剑的魔术师将要统一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:ee4b0810c32083ba44ddab22e76fc4ba20e906f2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 756023296,
+      "pub": "2026/12/30 03:02",
+      "page_url": "https://mikanani.me/Home/Episode/ee4b0810c32083ba44ddab22e76fc4ba20e906f2",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 12 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:ee4b0810c32083ba44ddab22e76fc4ba20e906f2&dn=%5BDynamis+One%5D+Hyouken+no+Majutsushi+ga+Sekai+wo+Suberu+II+-+12+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B2A43E121%5D.mkv&xl=756008001&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 756008001,
+      "pub": "1798570966990",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
       "release_title": "[黒ネズミたち] 冰劍的魔術師將要統一世界 2 / Hyouken no Majutsushi ga Sekai wo Suberu II - 12 (Baha 1920x1080 AVC AAC MP4)",
       "magnet": "magnet:?xt=urn:btih:6262e74935799c7e7bf3e30aec97abf6f22460bc",
       "infohash": "",
@@ -305,8 +359,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "KAYGEZ",
-        "play": 12918,
+        "play": 13256,
         "duration_ms": 1683000
       },
       "episode": 12,
@@ -321,7 +376,7 @@
         "long_title": "",
         "duration_ms": 1683000,
         "author": "KAYGEZ",
-        "play": 12918
+        "play": 13256
       }
     }
   ],

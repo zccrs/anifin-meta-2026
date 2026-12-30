@@ -10,50 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K超高清】「某暗部的少女共栖」第9话【简中】正式版",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1hYkpzMELN",
-      "score": 1070,
-      "quality": {
-        "resolution": "2160p",
-        "subtitles": "中文",
-        "group": "4K超高清",
-        "platform": "bilibili",
-        "up": "櫻花动漫",
-        "play": 54837,
-        "duration_ms": 1901000
-      },
-      "episode": 9,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 9,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1hYkpzMELN",
-        "title": "【4K超高清】「某暗部的少女共栖」第9话【简中】正式版",
-        "long_title": "",
-        "duration_ms": 1901000,
-        "author": "櫻花动漫",
-        "play": 54837
-      }
-    },
-    {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:A6MVTWRMHA4SFA6DC44NGXFV63DV5JD6",
+      "magnet": "magnet:?xt=urn:btih:079959da2c38392283c31738d35cb5f6c75ea47e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 554172416,
-      "pub": "2026-12-04T18:00:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/732125_LoliHouse_Toaru_Anbu_no_Item_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
+      "pub": "2026/12/05 02:00",
+      "page_url": "https://mikanani.me/Home/Episode/079959da2c38392283c31738d35cb5f6c75ea47e",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -66,15 +31,15 @@
       "episode": 9
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:079959da2c38392283c31738d35cb5f6c75ea47e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:A6MVTWRMHA4SFA6DC44NGXFV63DV5JD6",
       "infohash": "",
       "torrent_url": "",
       "size": 554172416,
-      "pub": "2026/12/05 02:00",
-      "page_url": "https://mikanani.me/Home/Episode/079959da2c38392283c31738d35cb5f6c75ea47e",
+      "pub": "2026-12-04T18:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732125_LoliHouse_Toaru_Anbu_no_Item_-_09_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -170,14 +135,14 @@
       "episode": 9
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[NEST] 某暗部的少女共栖 / とある暗部の少女共栖 / A Certain Dark Item - 09 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:c7d8c9db97af8e2c0c7f24f64dae645dd93c61a0",
+      "magnet": "magnet:?xt=urn:btih:c7d8c9db97af8e2c0c7f24f64dae645dd93c61a0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 883425280,
-      "pub": "2026-12-05T02:02:00.000Z",
+      "pub": "2026/12/05 10:02",
       "page_url": "https://mikanani.me/Home/Episode/c7d8c9db97af8e2c0c7f24f64dae645dd93c61a0",
       "score": 640,
       "quality": {
@@ -190,14 +155,14 @@
       "episode": 9
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[NEST] 某暗部的少女共栖 / とある暗部の少女共栖 / A Certain Dark Item - 09 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:c7d8c9db97af8e2c0c7f24f64dae645dd93c61a0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:c7d8c9db97af8e2c0c7f24f64dae645dd93c61a0",
       "infohash": "",
       "torrent_url": "",
       "size": 883425280,
-      "pub": "2026/12/05 10:02",
+      "pub": "2026-12-05T02:02:00.000Z",
       "page_url": "https://mikanani.me/Home/Episode/c7d8c9db97af8e2c0c7f24f64dae645dd93c61a0",
       "score": 640,
       "quality": {
@@ -272,6 +237,25 @@
     {
       "source": "mikan_cn",
       "season": 1,
+      "release_title": "[绿茶字幕组] 某暗部的少女共栖 / Toaru Anbu no Item [09][WebRip][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:f273736ee00021a3b137dc3942a9dc4d255b92fd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 560778444,
+      "pub": "2026/12/25 12:15",
+      "page_url": "https://mikanani.me/Home/Episode/f273736ee00021a3b137dc3942a9dc4d255b92fd",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
       "release_title": "[绿茶字幕组] 某暗部的少女共栖 / Toaru Anbu no Item [09][WebRip][1080p][简日内嵌]",
       "magnet": "magnet:?xt=urn:btih:c06051630baa361c2713310418784bd10c8f064f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
@@ -289,15 +273,15 @@
       "episode": 9
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "[绿茶字幕组] 某暗部的少女共栖 / Toaru Anbu no Item [09][WebRip][1080p][繁日内嵌]",
-      "magnet": "magnet:?xt=urn:btih:f273736ee00021a3b137dc3942a9dc4d255b92fd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "release_title": "[绿茶字幕组] 某暗部的少女共栖 / Toaru Anbu no Item [09][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:YBQFCYYLVI3BYJYTGECBQ6CL2EGI6BSP",
       "infohash": "",
       "torrent_url": "",
-      "size": 560778444,
-      "pub": "2026/12/25 12:15",
-      "page_url": "https://mikanani.me/Home/Episode/f273736ee00021a3b137dc3942a9dc4d255b92fd",
+      "size": 560778240,
+      "pub": "2026-12-25T04:15:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733370_Toaru_Anbu_no_Item_09_WebRip_1080p.html",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -323,25 +307,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "綠茶字幕組"
-      },
-      "episode": 9
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[绿茶字幕组] 某暗部的少女共栖 / Toaru Anbu no Item [09][WebRip][1080p][简日内嵌]",
-      "magnet": "magnet:?xt=urn:btih:YBQFCYYLVI3BYJYTGECBQ6CL2EGI6BSP",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 560778240,
-      "pub": "2026-12-25T04:15:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733370_Toaru_Anbu_no_Item_09_WebRip_1080p.html",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "绿茶字幕组"
       },
       "episode": 9
     },
@@ -826,6 +791,41 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K超高清】「某暗部的少女共栖」第9话【简中】正式版",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1hYkpzMELN",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "櫻花动漫",
+        "play": 54916,
+        "duration_ms": 1901000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1hYkpzMELN",
+        "title": "【4K超高清】「某暗部的少女共栖」第9话【简中】正式版",
+        "long_title": "",
+        "duration_ms": 1901000,
+        "author": "櫻花动漫",
+        "play": 54916
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

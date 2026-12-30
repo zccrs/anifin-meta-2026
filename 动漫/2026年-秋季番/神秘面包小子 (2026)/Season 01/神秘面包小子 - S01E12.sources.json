@@ -75,8 +75,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "失去的东西",
-        "play": 193,
+        "play": 242,
         "duration_ms": 1051000
       },
       "episode": 12,
@@ -91,7 +92,7 @@
         "long_title": "",
         "duration_ms": 1051000,
         "author": "失去的东西",
-        "play": 193
+        "play": 242
       }
     }
   ],

@@ -42,12 +42,46 @@
         "group": "Shridhuu"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【雪中悍刀行 EP1】徐凤年带回来的白衣女子，究竟是什么来头？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Ng1fz6Et7",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "精神股东小克",
+        "play": 1046,
+        "duration_ms": 124000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Ng1fz6Et7",
+        "title": "【雪中悍刀行 EP1】徐凤年带回来的白衣女子，究竟是什么来头？",
+        "long_title": "",
+        "duration_ms": 124000,
+        "author": "精神股东小克",
+        "play": 1046
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

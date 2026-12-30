@@ -420,8 +420,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "KAYGEZ",
-        "play": 24654,
+        "play": 24745,
         "duration_ms": 1668000
       },
       "episode": 9,
@@ -436,7 +437,7 @@
         "long_title": "",
         "duration_ms": 1668000,
         "author": "KAYGEZ",
-        "play": 24654
+        "play": 24745
       }
     }
   ],

@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K修复】某暗部的少女共栖 第11话（双语字幕）",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1yVS7zcEgV",
-      "score": 1320,
-      "quality": {
-        "resolution": "2160p",
-        "group": "4K修复",
-        "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 655,
-        "duration_ms": 2327000
-      },
-      "episode": 11,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 11,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1yVS7zcEgV",
-        "title": "【4K修复】某暗部的少女共栖 第11话（双语字幕）",
-        "long_title": "",
-        "duration_ms": 2327000,
-        "author": "樱眠未醒",
-        "play": 655
-      }
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -65,15 +31,15 @@
       "episode": 11
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:HUIGQKHAUTN2ZQZ757OFZYQPRXGJ3KEX",
+      "magnet": "magnet:?xt=urn:btih:3d106828e0a4dbacc33fefdc5ce20f8dcc9da897&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 559939584,
-      "pub": "2026-12-25T17:25:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733410_LoliHouse_Toaru_Anbu_no_Item_-_11_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "pub": "2026/12/26 01:25",
+      "page_url": "https://mikanani.me/Home/Episode/3d106828e0a4dbacc33fefdc5ce20f8dcc9da897",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -86,15 +52,15 @@
       "episode": 11
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 某暗部的少女共栖 / Toaru Anbu no Item - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:3d106828e0a4dbacc33fefdc5ce20f8dcc9da897&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:HUIGQKHAUTN2ZQZ757OFZYQPRXGJ3KEX",
       "infohash": "",
       "torrent_url": "",
       "size": 559939584,
-      "pub": "2026/12/26 01:25",
-      "page_url": "https://mikanani.me/Home/Episode/3d106828e0a4dbacc33fefdc5ce20f8dcc9da897",
+      "pub": "2026-12-25T17:25:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733410_LoliHouse_Toaru_Anbu_no_Item_-_11_WebRip_1080p_HEVC-10bit_AAC_END.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -149,14 +115,14 @@
       "episode": 11
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[NEST] 某暗部的少女共栖 / とある暗部の少女共栖 / A Certain Dark Item - 11 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:901e2ab7ceae6310ba8772753ab03a6f869f46f3",
+      "magnet": "magnet:?xt=urn:btih:901e2ab7ceae6310ba8772753ab03a6f869f46f3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 901775360,
-      "pub": "2026-12-26T12:27:00.000Z",
+      "pub": "2026/12/26 20:27",
       "page_url": "https://mikanani.me/Home/Episode/901e2ab7ceae6310ba8772753ab03a6f869f46f3",
       "score": 640,
       "quality": {
@@ -169,14 +135,14 @@
       "episode": 11
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[NEST] 某暗部的少女共栖 / とある暗部の少女共栖 / A Certain Dark Item - 11 [CR WEB-DL 1080p AVC AAC][简繁日内封]",
-      "magnet": "magnet:?xt=urn:btih:901e2ab7ceae6310ba8772753ab03a6f869f46f3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:901e2ab7ceae6310ba8772753ab03a6f869f46f3",
       "infohash": "",
       "torrent_url": "",
       "size": 901775360,
-      "pub": "2026/12/26 20:27",
+      "pub": "2026-12-26T12:27:00.000Z",
       "page_url": "https://mikanani.me/Home/Episode/901e2ab7ceae6310ba8772753ab03a6f869f46f3",
       "score": 640,
       "quality": {
@@ -619,6 +585,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K修复】某暗部的少女共栖 第11话（双语字幕）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1yVS7zcEgV",
+      "score": 1320,
+      "quality": {
+        "resolution": "2160p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 671,
+        "duration_ms": 2327000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1yVS7zcEgV",
+        "title": "【4K修复】某暗部的少女共栖 第11话（双语字幕）",
+        "long_title": "",
+        "duration_ms": 2327000,
+        "author": "樱眠未醒",
+        "play": 671
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

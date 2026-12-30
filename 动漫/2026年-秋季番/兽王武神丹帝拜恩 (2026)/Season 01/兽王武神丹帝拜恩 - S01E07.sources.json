@@ -31,15 +31,15 @@
       "episode": 7
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] 兽王武神丹帝拜恩 / Juuou Mujin Dandivine - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:ASUWFQQIQA3ZBAJHYYHWSLHKE6EUW6UK",
+      "magnet": "magnet:?xt=urn:btih:04a962c2088037908127c60f692cea27894b7a8a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 531103744,
-      "pub": "2026-11-19T06:05:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/731236_LoliHouse_Juuou_Mujin_Dandivine_-_07_WebRip_1080p_HEVC-10bit_AAC.html",
+      "pub": "2026/11/19 14:05",
+      "page_url": "https://mikanani.me/Home/Episode/04a962c2088037908127c60f692cea27894b7a8a",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -52,15 +52,15 @@
       "episode": 7
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 兽王武神丹帝拜恩 / Juuou Mujin Dandivine - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:04a962c2088037908127c60f692cea27894b7a8a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "magnet": "magnet:?xt=urn:btih:ASUWFQQIQA3ZBAJHYYHWSLHKE6EUW6UK",
       "infohash": "",
       "torrent_url": "",
       "size": 531103744,
-      "pub": "2026/11/19 14:05",
-      "page_url": "https://mikanani.me/Home/Episode/04a962c2088037908127c60f692cea27894b7a8a",
+      "pub": "2026-11-19T06:05:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731236_LoliHouse_Juuou_Mujin_Dandivine_-_07_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -420,8 +420,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "KAYGEZ",
-        "play": 49953,
+        "play": 50122,
         "duration_ms": 1663000
       },
       "episode": 7,
@@ -436,7 +437,7 @@
         "long_title": "",
         "duration_ms": 1663000,
         "author": "KAYGEZ",
-        "play": 49953
+        "play": 50122
       }
     }
   ],

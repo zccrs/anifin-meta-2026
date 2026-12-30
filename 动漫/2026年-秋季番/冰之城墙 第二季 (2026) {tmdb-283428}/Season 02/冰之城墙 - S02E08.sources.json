@@ -649,6 +649,39 @@
         "resolution": "1080p"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "〖冰之城墙 第二季〗第8话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV15FsY6UERh",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "晓月の诗",
+        "play": 14600,
+        "duration_ms": 1724000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV15FsY6UERh",
+        "title": "〖冰之城墙 第二季〗第8话",
+        "long_title": "",
+        "duration_ms": 1724000,
+        "author": "晓月の诗",
+        "play": 14600
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -657,6 +690,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

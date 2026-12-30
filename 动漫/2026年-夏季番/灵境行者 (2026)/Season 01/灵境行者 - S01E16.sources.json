@@ -44,12 +44,46 @@
         "group": "GM-Team"
       },
       "episode": 16
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【灵境行者】第16集：元始天尊已死？兵俑假死布局搅动多方博弈",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV19KSWzFEW2",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "爱漫仙剑",
+        "play": 274,
+        "duration_ms": 908000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV19KSWzFEW2",
+        "title": "【灵境行者】第16集：元始天尊已死？兵俑假死布局搅动多方博弈",
+        "long_title": "",
+        "duration_ms": 908000,
+        "author": "爱漫仙剑",
+        "play": 274
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

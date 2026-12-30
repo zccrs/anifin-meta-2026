@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "615679b7ad53",
+  "title": "迪士尼 扭曲仙境 EPISODE of SAVANACLAW",
+  "year": "2026",
+  "tmdb": "",
+  "path": "动漫/2026年-秋季番/迪士尼 扭曲仙境 EPISODE of SAVANACLAW (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《迪士尼 扭曲仙境 EPISODE of SAVANACLAW》第02集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV12Y21zgENp",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "萤河动画",
+        "play": 89,
+        "duration_ms": 2143000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV12Y21zgENp",
+        "title": "《迪士尼 扭曲仙境 EPISODE of SAVANACLAW》第02集",
+        "long_title": "",
+        "duration_ms": 2143000,
+        "author": "萤河动画",
+        "play": 89
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

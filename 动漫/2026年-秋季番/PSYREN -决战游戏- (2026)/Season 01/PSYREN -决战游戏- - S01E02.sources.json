@@ -13,26 +13,6 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261013/efc7c554fe8042d941f9352ca6742d59dba4bcda.torrent",
-      "size": 1026765632,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
       "magnet": "magnet:?xt=urn:btih:efc7c554fe8042d941f9352ca6742d59dba4bcda&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -93,26 +73,6 @@
       "episode": 2
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 02 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/365121.torrent",
-      "size": 0,
-      "pub": "Mon, 12 Oct 2026 16:43:30 -0700",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 2
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～決戰遊戲～ / PSYREN -サイレン / PSYREN S01E02 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -122,25 +82,6 @@
       "size": 1289507934,
       "pub": "1791815566976",
       "page_url": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～决战游戏～ / PSYREN -サイレン / PSYREN S01E02 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261012/d28ea1aef80a76300a0fc4a83965c7f6642920d4.torrent",
-      "size": 1288490240,
-      "pub": "",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -303,7 +244,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "mikan_cn"

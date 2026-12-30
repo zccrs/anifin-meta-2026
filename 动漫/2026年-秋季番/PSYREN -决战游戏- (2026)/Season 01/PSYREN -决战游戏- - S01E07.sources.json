@@ -10,47 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:Q7UJ7VXM6I2E6S62D5CS3H7EJZQBZREF",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 771751936,
-      "pub": "2026-12-09T01:18:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/732432_LoliHouse_PSYREN_-_-_PSY_EN_-_07_WebRip_1080p_HEVC-10bit_AAC.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261209/87e89fd6ecf2344f4bda1f452d9fe44e601cc485.torrent",
-      "size": 771751936,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 7
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -60,6 +19,27 @@
       "size": 771751936,
       "pub": "2026/12/09 09:18",
       "page_url": "https://mikanani.me/Home/Episode/87e89fd6ecf2344f4bda1f452d9fe44e601cc485",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:Q7UJ7VXM6I2E6S62D5CS3H7EJZQBZREF",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 771751936,
+      "pub": "2026-12-09T01:18:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732432_LoliHouse_PSYREN_-_-_PSY_EN_-_07_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -93,26 +73,6 @@
       "episode": 7
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 07 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/369563.torrent",
-      "size": 0,
-      "pub": "Tue, 08 Dec 2026 17:18:15 -0800",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 7
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～決戰遊戲～ / PSYREN -サイレン / PSYREN S01E07 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -122,25 +82,6 @@
       "size": 1012647427,
       "pub": "1796654061567",
       "page_url": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 7
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～决战游戏～ / PSYREN -サイレン / PSYREN S01E07 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261207/48e4f1392c4d9734e94a02dbea6fc3fb74077d59.torrent",
-      "size": 1012609856,
-      "pub": "",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -315,48 +256,14 @@
         "group": "黒ネズミたち"
       },
       "episode": 7
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "『PSYREN 决战游戏』第7话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1MSk9zoEZu",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "up": "KAYGEZ",
-        "play": 7674,
-        "duration_ms": 1663000
-      },
-      "episode": 7,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 7,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1MSk9zoEZu",
-        "title": "『PSYREN 决战游戏』第7话",
-        "long_title": "",
-        "duration_ms": 1663000,
-        "author": "KAYGEZ",
-        "play": 7674
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
-      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

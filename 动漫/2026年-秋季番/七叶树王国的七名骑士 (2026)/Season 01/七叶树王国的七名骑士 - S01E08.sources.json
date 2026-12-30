@@ -75,39 +75,24 @@
       "episode": 8
     },
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 七叶树王国的七名骑士 / The Seven Knights of the Marronnier Kingdom - 08 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/368198.torrent",
-      "size": 0,
-      "pub": "Sat, 21 Nov 2026 15:02:51 +0000",
-      "page_url": "https://acg.rip/t/368198",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 8
-    },
-    {
       "source": "bilibili",
       "season": 1,
-      "release_title": "『七叶树王国的七名骑士』第8话",
+      "release_title": "【4K简中】七叶树王国的七名骑士 第8话",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1EuyYzHEP2",
-      "score": 0,
+      "page_url": "https://www.bilibili.com/video/BV1DxyYzzEzm",
+      "score": 1070,
       "quality": {
-        "platform": "bilibili",
+        "resolution": "2160p",
+        "subtitles": "中文",
         "group": "B站",
-        "up": "KAYGEZ",
-        "play": 6666,
-        "duration_ms": 1819000
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 315,
+        "duration_ms": 2484000
       },
       "episode": 8,
       "direct": true,
@@ -116,12 +101,12 @@
         "ep": 8,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV1EuyYzHEP2",
-        "title": "『七叶树王国的七名骑士』第8话",
+        "bvid": "BV1DxyYzzEzm",
+        "title": "【4K简中】七叶树王国的七名骑士 第8话",
         "long_title": "",
-        "duration_ms": 1819000,
-        "author": "KAYGEZ",
-        "play": 6666
+        "duration_ms": 2484000,
+        "author": "樱眠未醒",
+        "play": 315
       }
     }
   ],
@@ -129,7 +114,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "bilibili",

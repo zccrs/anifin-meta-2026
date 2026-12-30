@@ -75,30 +75,48 @@
       "episode": 6
     },
     {
-      "source": "acg_rip",
+      "source": "bilibili",
       "season": 1,
-      "release_title": "[ToonsHub] 七叶树王国的七名骑士 / The Seven Knights of the Marronnier Kingdom - 06 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
+      "release_title": "【4K简中】七叶树王国的七名骑士 第6话",
       "magnet": "",
       "infohash": "",
-      "torrent_url": "https://acg.rip/t/367135.torrent",
+      "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 07 Nov 2026 15:02:06 +0000",
-      "page_url": "https://acg.rip/t/367135",
-      "score": 500,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV14f4p6LEaG",
+      "score": 1070,
       "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "樱眠未醒",
+        "play": 206,
+        "duration_ms": 2486000
       },
-      "episode": 6
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV14f4p6LEaG",
+        "title": "【4K简中】七叶树王国的七名骑士 第6话",
+        "long_title": "",
+        "duration_ms": 2486000,
+        "author": "樱眠未醒",
+        "play": 206
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

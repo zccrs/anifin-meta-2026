@@ -73,30 +73,12 @@
         "resolution": "1080p"
       },
       "episode": 3
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 七叶树王国的七名骑士 / The Seven Knights of the Marronnier Kingdom - 03 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/365453.torrent",
-      "size": 0,
-      "pub": "Sat, 17 Oct 2026 15:02:20 +0000",
-      "page_url": "https://acg.rip/t/365453",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 3
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "dmhy",

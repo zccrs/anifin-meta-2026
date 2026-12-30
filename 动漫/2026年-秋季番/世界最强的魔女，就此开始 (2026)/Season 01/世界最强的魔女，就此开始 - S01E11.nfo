@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version='1.0' encoding='utf-8'?>
 <episodedetails>
-  <plot>Lorna travels to the royal capital of Webenheim and meets a traveling merchant on the way.</plot>
+  <plot>洛娜前往王都韦本海姆，途中遇到了一名行商。</plot>
   <title>尝试在王都观光了！</title>
   <rating>6.5</rating>
   <year>2026</year>
@@ -8,5 +8,7 @@
   <episode>11</episode>
   <season>1</season>
   <aired>2026-12-16</aired>
-  <fileinfo><streamdetails /></fileinfo>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
 </episodedetails>

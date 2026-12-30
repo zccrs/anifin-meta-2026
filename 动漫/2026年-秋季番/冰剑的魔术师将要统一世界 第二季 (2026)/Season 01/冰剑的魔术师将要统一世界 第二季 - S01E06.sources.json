@@ -39,7 +39,7 @@
       "torrent_url": "",
       "size": 416704102,
       "pub": "2026/11/13 17:12",
-      "page_url": "https://mikanime.tv/Home/Episode/20fdf34fb16bba28511bc6d44f6fd779c5f7c9ee",
+      "page_url": "https://mikanani.me/Home/Episode/20fdf34fb16bba28511bc6d44f6fd779c5f7c9ee",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -159,7 +159,7 @@
       "torrent_url": "",
       "size": 261934284,
       "pub": "2026/11/13 00:58",
-      "page_url": "https://mikanime.tv/Home/Episode/ebf14476a5daaa2e4297f2a1ebb96c053db5925f",
+      "page_url": "https://mikanani.me/Home/Episode/ebf14476a5daaa2e4297f2a1ebb96c053db5925f",
       "score": 525,
       "quality": {
         "resolution": "1080p",
@@ -213,7 +213,7 @@
       "torrent_url": "",
       "size": 979789414,
       "pub": "2026/11/13 01:00",
-      "page_url": "https://mikanime.tv/Home/Episode/dcefc25b22ca5f905a1b926fd7a6ac1490595292",
+      "page_url": "https://mikanani.me/Home/Episode/dcefc25b22ca5f905a1b926fd7a6ac1490595292",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -267,7 +267,7 @@
       "torrent_url": "",
       "size": 763677900,
       "pub": "2026/11/18 01:30",
-      "page_url": "https://mikanime.tv/Home/Episode/431e9f571c6843a7a4a9d41e5665aebc54c3a627",
+      "page_url": "https://mikanani.me/Home/Episode/431e9f571c6843a7a4a9d41e5665aebc54c3a627",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -321,7 +321,7 @@
       "torrent_url": "",
       "size": 351377817,
       "pub": "2026/11/13 00:58",
-      "page_url": "https://mikanime.tv/Home/Episode/13b0f934ad43777fe612dc2be2e45e3c30cf2f7b",
+      "page_url": "https://mikanani.me/Home/Episode/13b0f934ad43777fe612dc2be2e45e3c30cf2f7b",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -399,6 +399,39 @@
         "group": "神樂坂 まひろ"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "『冰剑的魔术师将要统一世界 第二季』第6话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1nCWd69EjP",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "KAYGEZ",
+        "play": 20130,
+        "duration_ms": 1698000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1nCWd69EjP",
+        "title": "『冰剑的魔术师将要统一世界 第二季』第6话",
+        "long_title": "",
+        "duration_ms": 1698000,
+        "author": "KAYGEZ",
+        "play": 20130
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -407,6 +440,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -73,40 +73,6 @@
         "resolution": "1080p"
       },
       "episode": 2
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "十月新番：【七叶树王国的七名骑士】第2集 高清中字",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV16wpL6iE71",
-      "score": 70,
-      "quality": {
-        "subtitles": "中文",
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "無限の超電磁砲",
-        "play": 439,
-        "duration_ms": 2096000
-      },
-      "episode": 2,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 2,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV16wpL6iE71",
-        "title": "十月新番：【七叶树王国的七名骑士】第2集 高清中字",
-        "long_title": "",
-        "duration_ms": 2096000,
-        "author": "無限の超電磁砲",
-        "play": 439
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -115,7 +81,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

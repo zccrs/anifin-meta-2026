@@ -18,7 +18,7 @@
       "torrent_url": "",
       "size": 473641779,
       "pub": "2026/10/16 12:56",
-      "page_url": "https://mikanani.me/Home/Episode/81e307066a219e1420e85cd250ccdb036aabe11d",
+      "page_url": "https://mikanime.tv/Home/Episode/81e307066a219e1420e85cd250ccdb036aabe11d",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -141,7 +141,7 @@
       "torrent_url": "",
       "size": 284268953,
       "pub": "2026/10/16 00:58",
-      "page_url": "https://mikanani.me/Home/Episode/4d1c7b52114da25a6c0410ab8f03832964f25961",
+      "page_url": "https://mikanime.tv/Home/Episode/4d1c7b52114da25a6c0410ab8f03832964f25961",
       "score": 525,
       "quality": {
         "resolution": "1080p",
@@ -213,7 +213,7 @@
       "torrent_url": "",
       "size": 987444019,
       "pub": "2026/10/16 01:00",
-      "page_url": "https://mikanani.me/Home/Episode/c7cc443328492be1759220718c319f66251466de",
+      "page_url": "https://mikanime.tv/Home/Episode/c7cc443328492be1759220718c319f66251466de",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -249,7 +249,7 @@
       "torrent_url": "",
       "size": 763782758,
       "pub": "2026/10/21 01:31",
-      "page_url": "https://mikanani.me/Home/Episode/282d3334f0b247cd213e071f75807c5333cc90ce",
+      "page_url": "https://mikanime.tv/Home/Episode/282d3334f0b247cd213e071f75807c5333cc90ce",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -285,7 +285,7 @@
       "torrent_url": "",
       "size": 394684006,
       "pub": "2026/10/16 00:59",
-      "page_url": "https://mikanani.me/Home/Episode/e01aefb93481b6947ac4d62f780325a94afd4ee0",
+      "page_url": "https://mikanime.tv/Home/Episode/e01aefb93481b6947ac4d62f780325a94afd4ee0",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -329,39 +329,6 @@
         "group": "NC-Raws"
       },
       "episode": 2
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "如今黏着哥哥的史黛拉，三年前为什么只敢躲着看他？｜《冰剑的魔术师将要统一世界 第二季》第2集",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1L42MzSEid",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "今日摸鱼大队长",
-        "play": 1,
-        "duration_ms": 287000
-      },
-      "episode": 2,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 2,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1L42MzSEid",
-        "title": "如今黏着哥哥的史黛拉，三年前为什么只敢躲着看他？｜《冰剑的魔术师将要统一世界 第二季》第2集",
-        "long_title": "",
-        "duration_ms": 287000,
-        "author": "今日摸鱼大队长",
-        "play": 1
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -370,7 +337,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

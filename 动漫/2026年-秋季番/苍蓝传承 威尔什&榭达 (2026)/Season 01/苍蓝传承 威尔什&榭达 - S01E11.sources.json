@@ -52,26 +52,6 @@
       "episode": 11
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[奶²&LoliHouse] 苍蓝传承 威尔什&榭达 / Aoki Denshou Welsh & Shedar - 11 [WebRip 1080p HEVC-10bit AAC][简日内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261220/1ee739d3be741f2425b41e28781746a2903f9f01.torrent",
-      "size": 463994880,
-      "pub": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "奶²&LoliHouse"
-      },
-      "episode": 11
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[奶²&LoliHouse] 苍蓝传承 威尔什&榭达 / Aoki Denshou Welsh & Shedar - 11 [WebRip 1080p HEVC-10bit AAC][简日内封字幕]",
@@ -80,26 +60,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Sun, 20 Dec 2026 00:06:04 +0800",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "奶²&LoliHouse"
-      },
-      "episode": 11
-    },
-    {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[奶²&LoliHouse] 苍蓝传承 威尔什&榭达 / Aoki Denshou Welsh & Shedar - 11 [WebRip 1080p HEVC-10bit AAC][简日内封字幕]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/370370.torrent",
-      "size": 0,
-      "pub": "Sat, 19 Dec 2026 08:06:04 -0800",
+      "page_url": "http://share.dmhy.org/topics/view/733042_LoliHouse_Aoki_Denshou_Welsh_Shedar_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
       "score": 875,
       "quality": {
         "resolution": "1080p",
@@ -230,11 +191,9 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "acg_rip",
       "anibt",
       "anime_garden",
       "dmhy",
-      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

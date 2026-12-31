@@ -147,24 +147,6 @@
       "episode": 1
     },
     {
-      "source": "dmhy",
-      "season": 1,
-      "release_title": "[ANi] Sorry About My Little Brothers /  我家的弟弟們真是讓您費心了 - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:ILGVJLXIMCH3RI7QZCS3XQHOTTBCC5S4&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce",
-      "infohash": "42cd54aee8608fb8a3f0c8a5bbc0ee9cc221765c",
-      "torrent_url": "",
-      "size": 1,
-      "pub": "Sat, 04 Jul 2026 00:30:57 +0800",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 1
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 我家的弟弟們真是讓您費心了 / Uchi no Otouto-domo ga Sumimasen - 01 (CR 1920x1080 AVC AAC MKV)",
@@ -269,39 +251,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【我家的弟弟们真是让您费心了】第1集",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1NGTb6VEKW",
-      "score": 0,
-      "quality": {
-        "group": "我家的弟弟们真是让您费心了",
-        "platform": "bilibili",
-        "up": "动漫花园MCE",
-        "play": 43519,
-        "duration_ms": 1958000
-      },
-      "episode": 1,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 1,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1NGTb6VEKW",
-        "title": "【我家的弟弟们真是让您费心了】第1集",
-        "long_title": "",
-        "duration_ms": 1958000,
-        "author": "动漫花园MCE",
-        "play": 43519
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -310,8 +259,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
-      "dmhy",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

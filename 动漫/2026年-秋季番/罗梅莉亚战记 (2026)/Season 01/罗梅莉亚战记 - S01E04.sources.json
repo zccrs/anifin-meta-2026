@@ -446,20 +446,21 @@
     {
       "source": "bilibili",
       "season": 1,
-      "release_title": "『罗梅莉亚战记』第4话",
+      "release_title": "第4集 [罗梅莉亚战记]简中，周更 全24~",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV18dHN6dEBa",
-      "score": 0,
+      "page_url": "https://www.bilibili.com/video/BV1X9n96tEGR",
+      "score": 70,
       "quality": {
+        "subtitles": "中文",
         "platform": "bilibili",
         "group": "B站",
-        "up": "KAYGEZ",
-        "play": 68994,
-        "duration_ms": 1665000
+        "up": "补番蛙",
+        "play": 805,
+        "duration_ms": 2460000
       },
       "episode": 4,
       "direct": true,
@@ -468,12 +469,12 @@
         "ep": 4,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV18dHN6dEBa",
-        "title": "『罗梅莉亚战记』第4话",
+        "bvid": "BV1X9n96tEGR",
+        "title": "第4集 [罗梅莉亚战记]简中，周更 全24~",
         "long_title": "",
-        "duration_ms": 1665000,
-        "author": "KAYGEZ",
-        "play": 68994
+        "duration_ms": 2460000,
+        "author": "补番蛙",
+        "play": 805
       }
     }
   ],

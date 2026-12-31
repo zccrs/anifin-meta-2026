@@ -269,6 +269,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "彼方から丨《来自远方》有声漫画 第1部 01",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV123tDe1Exq",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "望月林Yuuka",
+        "play": 2612,
+        "duration_ms": 494000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV123tDe1Exq",
+        "title": "彼方から丨《来自远方》有声漫画 第1部 01",
+        "long_title": "",
+        "duration_ms": 494000,
+        "author": "望月林Yuuka",
+        "play": 2612
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -277,6 +310,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

@@ -463,6 +463,39 @@
         "group": "黒ネズミたち"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "老外你【你好，我是受心上人所托来做恋爱药的魔女】EP12 早生贵子，完结撒花",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1txSTzGEE6",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "Reborn火焰",
+        "play": 239,
+        "duration_ms": 206000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1txSTzGEE6",
+        "title": "老外你【你好，我是受心上人所托来做恋爱药的魔女】EP12 早生贵子，完结撒花",
+        "long_title": "",
+        "duration_ms": 206000,
+        "author": "Reborn火焰",
+        "play": 239
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -471,6 +504,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -402,6 +402,39 @@
         "group": "Doomdos"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "『野生的大魔王出现了！第二季』第9集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV12S1mzVEEr",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "_匪菜",
+        "play": 83,
+        "duration_ms": 2109000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV12S1mzVEEr",
+        "title": "『野生的大魔王出现了！第二季』第9集",
+        "long_title": "",
+        "duration_ms": 2109000,
+        "author": "_匪菜",
+        "play": 83
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -410,6 +443,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

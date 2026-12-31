@@ -50,25 +50,6 @@
       "episode": 19
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E19 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261114/f773276a6d783e41cfda6972120dedd4194c5292.torrent",
-      "size": 963746176,
-      "pub": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 19
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 我家的弟弟们真是让您费心了 / うちの弟どもがすみません / Uchi no Otouto-domo ga Sumimasen S01E19 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -117,24 +98,6 @@
       "size": 375285350,
       "pub": "2026/11/14 00:30",
       "page_url": "https://mikanani.me/Home/Episode/826f76ef95da0bd1d04f11b01cfec0a344b4b122",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 19
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Uchi no Otōtodomo ga Sumimasen /  我家的弟弟们真是让您费心了 - 19 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261114/826f76ef95da0bd1d04f11b01cfec0a344b4b122.torrent",
-      "size": 375285344,
-      "pub": "",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -210,23 +173,6 @@
       "size": 963746201,
       "pub": "2026/11/14 00:30",
       "page_url": "https://mikanani.me/Home/Episode/fe8a9284233c3981dd741caa3af6ab6a4e9d3335",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 19
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 我家的弟弟们真是让您费心了 / Uchi no Otouto-domo ga Sumimasen - 19 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261114/fe8a9284233c3981dd741caa3af6ab6a4e9d3335.torrent",
-      "size": 963746176,
-      "pub": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -373,7 +319,7 @@
         "platform": "bilibili",
         "group": "B站",
         "up": "KAYGEZ",
-        "play": 10800,
+        "play": 10827,
         "duration_ms": 1673000
       },
       "episode": 19,
@@ -388,7 +334,7 @@
         "long_title": "",
         "duration_ms": 1673000,
         "author": "KAYGEZ",
-        "play": 10800
+        "play": 10827
       }
     }
   ],

@@ -98,12 +98,47 @@
         "group": "追新番字幕组"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【4K超清】黑色五叶草S2 8",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1BQygzWEi8",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "杰森机甲J",
+        "play": 9737,
+        "duration_ms": 2132000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1BQygzWEi8",
+        "title": "【4K超清】黑色五叶草S2 8",
+        "long_title": "",
+        "duration_ms": 2132000,
+        "author": "杰森机甲J",
+        "play": 9737
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

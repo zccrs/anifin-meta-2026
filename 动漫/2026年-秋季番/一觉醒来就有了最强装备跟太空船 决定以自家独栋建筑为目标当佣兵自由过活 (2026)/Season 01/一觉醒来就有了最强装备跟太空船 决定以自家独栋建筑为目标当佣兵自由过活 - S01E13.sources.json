@@ -301,39 +301,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 13
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "第13集【一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活】",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1eS2EzyEjy",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "小柔追番",
-        "play": 2378,
-        "duration_ms": 1787000
-      },
-      "episode": 13,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 13,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1eS2EzyEjy",
-        "title": "第13集【一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活】",
-        "long_title": "",
-        "duration_ms": 1787000,
-        "author": "小柔追番",
-        "play": 2378
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -342,7 +309,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

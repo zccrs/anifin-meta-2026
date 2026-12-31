@@ -595,39 +595,6 @@
         "group": "黒ネズミたち"
       },
       "episode": 3
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "《朱色假面》（漫画）第3集：终于不再被亡影纠缠",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1xX2czUE1R",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "橙光漫馆",
-        "play": 122,
-        "duration_ms": 303000
-      },
-      "episode": 3,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 3,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1xX2czUE1R",
-        "title": "《朱色假面》（漫画）第3集：终于不再被亡影纠缠",
-        "long_title": "",
-        "duration_ms": 303000,
-        "author": "橙光漫馆",
-        "play": 122
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -636,7 +603,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

@@ -10,40 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【4K超清】世界最强的魔女，就此开始 第11话",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1nnmDzmE4o",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "group": "4K超清",
-        "platform": "bilibili",
-        "up": "晓月の诗",
-        "play": 16628,
-        "duration_ms": 1848000
-      },
-      "episode": 11,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 11,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1nnmDzmE4o",
-        "title": "【4K超清】世界最强的魔女，就此开始 第11话",
-        "long_title": "",
-        "duration_ms": 1848000,
-        "author": "晓月の诗",
-        "play": 16628
-      }
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Nix-Raws] 世界最强的魔女，就此开始 / 世界最強の魔女、始めました / Sekai Saikyou no Majo Hajimemashita S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -198,24 +164,6 @@
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[ANi]  世界最强的魔女，就此开始 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261216/611e93f688c80769076a948883648c4a9bca8acf.torrent",
-      "size": 428448160,
-      "pub": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi]  世界最强的魔女，就此开始 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
       "magnet": "magnet:?xt=urn:btih:611e93f688c80769076a948883648c4a9bca8acf&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
@@ -247,24 +195,6 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "ANi"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Skymoon-Raws] 世界最强的魔女，就此开始 / Sekai Saikyou no Majo, Hajimemashita - 11 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261217/4b061a88bd9ff6967e2cf1682c92c020fa2f0327.torrent",
-      "size": 421737280,
-      "pub": "",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Skymoon-Raws"
       },
       "episode": 11
     },
@@ -334,23 +264,6 @@
       "size": 356006179,
       "pub": "1797426038407",
       "page_url": "",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 11
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 世界最强的魔女，就此开始 / Sekai Saikyou no Majo, Hajimemashita - 11 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261216/5d0e2d14bcb9ab98d9e39331c16f2cf52a1e8fab.torrent",
-      "size": 355991552,
-      "pub": "",
       "score": 525,
       "quality": {
         "resolution": "1080p",
@@ -451,20 +364,21 @@
     {
       "source": "bilibili",
       "season": 1,
-      "release_title": "『世界最强的魔女 就此开始动』第11话",
+      "release_title": "【4K超清】世界最强的魔女，就此开始 第11话",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1jbmDzGEDp",
-      "score": 0,
+      "page_url": "https://www.bilibili.com/video/BV1nnmDzmE4o",
+      "score": 1000,
       "quality": {
-        "platform": "bilibili",
+        "resolution": "2160p",
         "group": "B站",
-        "up": "KAYGEZ",
-        "play": 57089,
-        "duration_ms": 1663000
+        "platform": "bilibili",
+        "up": "晓月の诗",
+        "play": 16788,
+        "duration_ms": 1848000
       },
       "episode": 11,
       "direct": true,
@@ -473,12 +387,12 @@
         "ep": 11,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV1jbmDzGEDp",
-        "title": "『世界最强的魔女 就此开始动』第11话",
+        "bvid": "BV1nnmDzmE4o",
+        "title": "【4K超清】世界最强的魔女，就此开始 第11话",
         "long_title": "",
-        "duration_ms": 1663000,
-        "author": "KAYGEZ",
-        "play": 57089
+        "duration_ms": 1848000,
+        "author": "晓月の诗",
+        "play": 16788
       }
     }
   ],

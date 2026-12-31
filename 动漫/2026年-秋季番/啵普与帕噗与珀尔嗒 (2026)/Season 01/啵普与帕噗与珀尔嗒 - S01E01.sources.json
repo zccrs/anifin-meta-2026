@@ -27,46 +27,12 @@
         "group": "Gecko"
       },
       "episode": 1
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "[奶²双语]Pop Pap Polters 啵普与帕噗与珀尔嗒 01",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1igHr6AEks",
-      "score": 20,
-      "quality": {
-        "group": "B站",
-        "platform": "bilibili",
-        "up": "国王布丁集团",
-        "play": 820,
-        "duration_ms": 216000
-      },
-      "episode": 1,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 1,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1igHr6AEks",
-        "title": "[奶²双语]Pop Pap Polters 啵普与帕噗与珀尔嗒 01",
-        "long_title": "",
-        "duration_ms": 216000,
-        "author": "国王布丁集团",
-        "play": 820
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

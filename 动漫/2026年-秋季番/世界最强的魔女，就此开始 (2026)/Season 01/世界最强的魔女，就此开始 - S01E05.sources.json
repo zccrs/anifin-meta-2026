@@ -286,15 +286,15 @@
       "episode": 5
     },
     {
-      "source": "anime_garden",
+      "source": "mikan_cn",
       "season": 1,
-      "release_title": "[Skymoon-Raws] 世界最強的魔女，就此開始 / Sekai Saikyou no Majo, Hajimemashita - 05 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
-      "magnet": "magnet:?xt=urn:btih:MGMLHGNO2QYOH2X6DRBYNJQHJ3QYXPB2",
+      "release_title": "[Skymoon-Raws] 世界最强的魔女，就此开始 / Sekai Saikyou no Majo, Hajimemashita - 05 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:6198b399aed430e3eafe1c4386a6074ee18bbc3a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
       "infohash": "",
       "torrent_url": "",
       "size": 416808960,
-      "pub": "2026-11-04T17:52:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/730307_Skymoon-Raws_Sekai_Saikyou_no_Majo_Hajimemashita_-_05_ViuTV_WEB-DL_CHT_1080p_AVC_AAC.html",
+      "pub": "2026/11/05 01:52",
+      "page_url": "https://mikanani.me/Home/Episode/6198b399aed430e3eafe1c4386a6074ee18bbc3a",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -305,15 +305,15 @@
       "episode": 5
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 1,
-      "release_title": "[Skymoon-Raws] 世界最强的魔女，就此开始 / Sekai Saikyou no Majo, Hajimemashita - 05 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
-      "magnet": "magnet:?xt=urn:btih:6198b399aed430e3eafe1c4386a6074ee18bbc3a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "release_title": "[Skymoon-Raws] 世界最強的魔女，就此開始 / Sekai Saikyou no Majo, Hajimemashita - 05 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:MGMLHGNO2QYOH2X6DRBYNJQHJ3QYXPB2",
       "infohash": "",
       "torrent_url": "",
       "size": 416808960,
-      "pub": "2026/11/05 01:52",
-      "page_url": "https://mikanani.me/Home/Episode/6198b399aed430e3eafe1c4386a6074ee18bbc3a",
+      "pub": "2026-11-04T17:52:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/730307_Skymoon-Raws_Sekai_Saikyou_no_Majo_Hajimemashita_-_05_ViuTV_WEB-DL_CHT_1080p_AVC_AAC.html",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -569,8 +569,9 @@
       "score": 0,
       "quality": {
         "platform": "bilibili",
+        "group": "B站",
         "up": "KAYGEZ",
-        "play": 77307,
+        "play": 77499,
         "duration_ms": 1663000
       },
       "episode": 5,
@@ -585,7 +586,7 @@
         "long_title": "",
         "duration_ms": 1663000,
         "author": "KAYGEZ",
-        "play": 77307
+        "play": 77499
       }
     }
   ],

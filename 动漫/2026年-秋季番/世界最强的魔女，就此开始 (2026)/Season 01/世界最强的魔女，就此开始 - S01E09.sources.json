@@ -175,24 +175,6 @@
       "episode": 9
     },
     {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "【喵萌奶茶屋】★10月新番★[世界最強魔女，始動 / 我獨自看攻略 / Sekai Saikyou no Majo, Hajimemashita][09][1080p][繁日雙語]",
-      "magnet": "magnet:?xt=urn:btih:IXKIKOF44FI47MQUKIAG73VHDDEEUK2G",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 487063552,
-      "pub": "2026-12-05T15:09:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/732188_10_Sekai_Saikyou_no_Majo_Hajimemashita_09_1080p.html",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "喵萌奶茶屋"
-      },
-      "episode": 9
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "【喵萌奶茶屋】★10月新番★[世界最强魔女，始动 / 我独自看攻略 / Sekai Saikyou no Majo, Hajimemashita][09][1080p][繁日双语]",
@@ -202,6 +184,24 @@
       "size": 487063552,
       "pub": "2026/12/05 23:09",
       "page_url": "https://mikanani.me/Home/Episode/45d48538bce151cfb21452006feea718c84a2b46",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★10月新番★[世界最強魔女，始動 / 我獨自看攻略 / Sekai Saikyou no Majo, Hajimemashita][09][1080p][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:IXKIKOF44FI47MQUKIAG73VHDDEEUK2G",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 487063552,
+      "pub": "2026-12-05T15:09:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732188_10_Sekai_Saikyou_no_Majo_Hajimemashita_09_1080p.html",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -577,19 +577,21 @@
     {
       "source": "bilibili",
       "season": 1,
-      "release_title": "『世界最强的魔女 就此开始动』第9话",
+      "release_title": "【4K超清】世界最强的魔女，就此开始 第9话",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1c8kvzZEhQ",
-      "score": 0,
+      "page_url": "https://www.bilibili.com/video/BV1HbkvzbEYm",
+      "score": 1000,
       "quality": {
+        "resolution": "2160p",
+        "group": "B站",
         "platform": "bilibili",
-        "up": "KAYGEZ",
-        "play": 84676,
-        "duration_ms": 1663000
+        "up": "晓月の诗",
+        "play": 16894,
+        "duration_ms": 1719000
       },
       "episode": 9,
       "direct": true,
@@ -598,12 +600,12 @@
         "ep": 9,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV1c8kvzZEhQ",
-        "title": "『世界最强的魔女 就此开始动』第9话",
+        "bvid": "BV1HbkvzbEYm",
+        "title": "【4K超清】世界最强的魔女，就此开始 第9话",
         "long_title": "",
-        "duration_ms": 1663000,
-        "author": "KAYGEZ",
-        "play": 84676
+        "duration_ms": 1719000,
+        "author": "晓月の诗",
+        "play": 16894
       }
     }
   ],

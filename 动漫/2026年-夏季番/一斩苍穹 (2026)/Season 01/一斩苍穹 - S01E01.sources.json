@@ -65,46 +65,12 @@
         "group": "Shridhuu"
       },
       "episode": 1
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "《一斩苍穹》第1集__断臂残废被扔落悬崖，意外被古神选中",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1eUCXzaENG",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "小尤动漫",
-        "play": 1679,
-        "duration_ms": 151000
-      },
-      "episode": 1,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 1,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1eUCXzaENG",
-        "title": "《一斩苍穹》第1集__断臂残废被扔落悬崖，意外被古神选中",
-        "long_title": "",
-        "duration_ms": 151000,
-        "author": "小尤动漫",
-        "play": 1679
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "work_id": "a696a6a94652",
+  "title": "大夏守墓人",
+  "year": "2026",
+  "tmdb": "297924",
+  "path": "动漫/2026年-夏季番/大夏守墓人 (2026)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] The Guardian of Daxia - S01E11 (大夏守墓人; Daxia Shou Mu Ren) [WETV.WEB-DL 1080P AVC, AAC, M-SUB][02853AC0]",
+      "magnet": "magnet:?xt=urn:btih:8310ed2502e00c1654e11542780970c92dcdaf2a&dn=%5BGecko%5D%20The%20Guardian%20of%20Daxia%20-%20S01E11%20%28%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA%3B%20Daxia%20Shou%20Mu%20Ren%29%20%5BWETV.WEB-DL%201",
+      "infohash": "8310ed2502e00c1654e11542780970c92dcdaf2a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 28 Oct 2026 02:04:02 -0000",
+      "page_url": "https://nyaa.si/download/2179579.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

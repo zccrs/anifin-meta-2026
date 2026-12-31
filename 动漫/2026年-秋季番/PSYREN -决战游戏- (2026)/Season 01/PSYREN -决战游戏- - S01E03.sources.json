@@ -10,27 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:d13ad6564b91f1e85d0a5d6e233927e233f5e113&dn=%5BLoliHouse%5D%20PSYREN%20-%2003%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20ASSx2%5D.mkv&xl=688730704&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 688730704,
-      "pub": "1792906022514",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 3
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[LoliHouse] PSYREN -决战游戏- / PSYЯEN - 03 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -69,26 +48,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "LoliHouse"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[Nix-Raws] PSYREN -决战游戏- / PSYREN ～決戰遊戲～ / PSYREN -サイレン / PSYREN S01E03 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:dc87c6964a9b5121e92aa364858465b59d45f7a7&dn=%5BNix-Raws%5D%20PSYREN%20S01%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=1004141727&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1004141727,
-      "pub": "1792420513504",
-      "page_url": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
       },
       "episode": 3
     },
@@ -133,23 +92,6 @@
       "episode": 3
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ToonsHub] PSYREN -决战游戏- / PSYREN - 03 [CR][1080P][CHS&CHT&EN][MKV]",
-      "magnet": "magnet:?xt=urn:btih:cc760f2dd504907b04a12b2f4d8b90db775dc40f&dn=PSYREN.S01E03.PSI.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mkv&xl=1453215894&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2F24C4F9CF_17924202790.mkv",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1453215894,
-      "pub": "1792420292172",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 3
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] PSYREN ～決戰遊戲～ / Psyren - 03 (CR 1920x1080 AVC AAC MKV)",
@@ -159,24 +101,6 @@
       "size": 1073741824,
       "pub": "2026-10-19T14:30:57.390Z",
       "page_url": "https://bangumi.moe/torrent/6ad629a1992853e4c9d1c9da",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 3
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] PSYREN ～決戰遊戲～ / Psyren - 03 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:5c339fa8e3d1a7311d33f8bbc4ca5ee32a203043&dn=%5BDynamis+One%5D+Psyren+-+03+%28CR+1920x1080+AVC+AAC+MKV%29+%5B110AC6EF%5D.mkv&xl=1004137551&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1004137551,
-      "pub": "1792420258595",
-      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -222,24 +146,6 @@
       "episode": 3
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] PSYREN ～決戰遊戲～ / Psyren - 03 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:0b6f9a5b8b2a51d4e09137437c6f2c7f843616a2&dn=%5BDynamis+One%5D+Psyren+-+03+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B35C86F36%5D.mkv&xl=745871974&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 745871974,
-      "pub": "1792422524356",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 3
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[黒ネズミたち] PSYREN ～决战游戏～ / Psyren - 03 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -262,7 +168,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt",
       "anime_garden",
       "mikan_cn"
     ],

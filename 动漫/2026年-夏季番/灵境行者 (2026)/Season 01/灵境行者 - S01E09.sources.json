@@ -44,47 +44,12 @@
         "group": "GM-Team"
       },
       "episode": 9
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "灵境行者 第9集  4K臻享版---wkeufw",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1R5nv6GEQd",
-      "score": 1000,
-      "quality": {
-        "resolution": "2160p",
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "bili_29226414604",
-        "play": 5073,
-        "duration_ms": 1361000
-      },
-      "episode": 9,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 9,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1R5nv6GEQd",
-        "title": "灵境行者 第9集  4K臻享版---wkeufw",
-        "long_title": "",
-        "duration_ms": 1361000,
-        "author": "bili_29226414604",
-        "play": 5073
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili",
       "dmhy",
       "nyaa"
     ],

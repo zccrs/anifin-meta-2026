@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "work_id": "500f8b45666e",
+  "title": "我爱地球！基昆",
+  "year": "2026",
+  "tmdb": "326697",
+  "path": "动漫/2026年-夏季番/地球大好き！きっくん (2026)",
+  "season": 1,
+  "episode": 22,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Chikyuu Daisuki! Kikkun - S01E22 (地球大好き！きっくん) [TVER.WEB-DL 1080P AVC, AAC][55222DB3]",
+      "magnet": "magnet:?xt=urn:btih:3743f6387142a0dd5bdf209f252322716a665133&dn=%5BGecko%5D%20Chikyuu%20Daisuki%21%20Kikkun%20-%20S01E22%20%28%E5%9C%B0%E7%90%83%E5%A4%A7%E5%A5%BD%E3%81%8D%EF%BC%81%E3%81%8D%E3%81%A3%E3%81%8F%E3%82%93%29%20%5BTVER.WEB-DL%201080P%20AVC%2C%20AA",
+      "infohash": "3743f6387142a0dd5bdf209f252322716a665133",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 27 Nov 2026 02:00:25 -0000",
+      "page_url": "https://nyaa.si/download/2190771.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 22
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 12 [AMZN][1080P][JP][MKV]",
-      "magnet": "magnet:?xt=urn:btih:d34f7df6959f980f437c16ee66a51765772841aa&dn=Pandorobo.S01E12.1080p.AMZN.WEB-DL.JPN.DDP2.0.H.264-ToonsHub.mkv&xl=453891315&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2F2F1A75C5_17978221541.mkv",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 453891315,
-      "pub": "1797822161782",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 12
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 麵包小偷 / Pan Dorobou - 12 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -36,24 +19,6 @@
       "size": 297438208,
       "pub": "2026-12-21T03:38:49.537Z",
       "page_url": "https://bangumi.moe/torrent/6b289f49992853e4c9d0516f",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 12
-    },
-    {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 麵包小偷 / Pan Dorobou - 12 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:64c9efe1cc659b19afff12b69c831c90c9e4f422&dn=%5BDynamis+One%5D+Pan+Dorobou+-+12+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B7FF10021%5D.mkv&xl=283664648&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 283664648,
-      "pub": "1797824326503",
-      "page_url": "",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -77,7 +42,7 @@
         "platform": "bilibili",
         "group": "B站",
         "up": "失去的东西",
-        "play": 282,
+        "play": 363,
         "duration_ms": 1051000
       },
       "episode": 12,
@@ -92,7 +57,7 @@
         "long_title": "",
         "duration_ms": 1051000,
         "author": "失去的东西",
-        "play": 282
+        "play": 363
       }
     }
   ],
@@ -100,7 +65,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt",
       "anime_garden",
       "bilibili"
     ],

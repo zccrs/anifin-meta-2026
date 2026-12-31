@@ -46,22 +46,39 @@
       "episode": 26
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Shridhuu][1080p] A Good Day to Ascend - 择日飞升 - Zeri Feisheng - S01E26",
+      "magnet": "magnet:?xt=urn:btih:575beae8179f0b4c137911e192df65ffc5f85692&dn=%5BShridhuu%5D%5B1080p%5D%20A%20Good%20Day%20to%20Ascend%20-%20%E6%8B%A9%E6%97%A5%E9%A3%9E%E5%8D%87%20-%20Zeri%20Feisheng%20-%20S01E26",
+      "infohash": "575beae8179f0b4c137911e192df65ffc5f85692",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 31 Dec 2026 06:52:32 -0000",
+      "page_url": "https://nyaa.si/download/2202685.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Shridhuu"
+      },
+      "episode": 26
+    },
+    {
       "source": "bilibili",
       "season": 1,
-      "release_title": "择日飞升 第26集",
+      "release_title": "【择日飞升】第26集：许应遭万神审判，天神竟无权降下天罚？",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1vhW5eHE9u",
+      "page_url": "https://www.bilibili.com/video/BV1vq2AzqEeV",
       "score": 0,
       "quality": {
-        "platform": "bilibili",
         "group": "B站",
-        "up": "留逝_尚可儿",
-        "play": 236,
-        "duration_ms": 1164000
+        "platform": "bilibili",
+        "up": "爱漫仙剑",
+        "play": 262,
+        "duration_ms": 766000
       },
       "episode": 26,
       "direct": true,
@@ -70,12 +87,12 @@
         "ep": 26,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV1vhW5eHE9u",
-        "title": "择日飞升 第26集",
+        "bvid": "BV1vq2AzqEeV",
+        "title": "【择日飞升】第26集：许应遭万神审判，天神竟无权降下天罚？",
         "long_title": "",
-        "duration_ms": 1164000,
-        "author": "留逝_尚可儿",
-        "play": 236
+        "duration_ms": 766000,
+        "author": "爱漫仙剑",
+        "play": 262
       }
     }
   ],

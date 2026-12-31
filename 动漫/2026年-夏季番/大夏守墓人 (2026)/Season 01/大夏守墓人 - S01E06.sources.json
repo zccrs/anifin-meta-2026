@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "work_id": "a696a6a94652",
+  "title": "大夏守墓人",
+  "year": "2026",
+  "tmdb": "297924",
+  "path": "动漫/2026年-夏季番/大夏守墓人 (2026)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Shridhuu][1080p] The Guardians of Daxia / 大夏守墓人 / Daxia Shou Mu Ren - S01E06",
+      "magnet": "magnet:?xt=urn:btih:be2c8e243dc9e843b83c8b6cd7e962bce99358f4&dn=%5BShridhuu%5D%5B1080p%5D%20The%20Guardians%20of%20Daxia%20/%20%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA%20/%20Daxia%20Shou%20Mu%20Ren%20-%20S01E06",
+      "infohash": "be2c8e243dc9e843b83c8b6cd7e962bce99358f4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Oct 2026 16:52:16 -0000",
+      "page_url": "https://nyaa.si/download/2175887.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Shridhuu"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] The Guardian of Daxia - S01E06 (大夏守墓人; Daxia Shou Mu Ren) [WETV.WEB-DL 1080P AVC, AAC, M-SUB][9BB5A377]",
+      "magnet": "magnet:?xt=urn:btih:389d6bcefb65ccc07cea2efd59ae9f14a9ff2c5d&dn=%5BGecko%5D%20The%20Guardian%20of%20Daxia%20-%20S01E06%20%28%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA%3B%20Daxia%20Shou%20Mu%20Ren%29%20%5BWETV.WEB-DL%201",
+      "infohash": "389d6bcefb65ccc07cea2efd59ae9f14a9ff2c5d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 08 Oct 2026 02:01:56 -0000",
+      "page_url": "https://nyaa.si/download/2171078.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

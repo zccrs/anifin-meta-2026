@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "work_id": "a696a6a94652",
+  "title": "大夏守墓人",
+  "year": "2026",
+  "tmdb": "297924",
+  "path": "动漫/2026年-夏季番/大夏守墓人 (2026)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Shridhuu][1080p] The Guardians of Daxia / 大夏守墓人 / Daxia Shou Mu Ren - S01E10",
+      "magnet": "magnet:?xt=urn:btih:9c058e36861e150d237f56d3d0780e667f5997a9&dn=%5BShridhuu%5D%5B1080p%5D%20The%20Guardians%20of%20Daxia%20/%20%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA%20/%20Daxia%20Shou%20Mu%20Ren%20-%20S01E10",
+      "infohash": "9c058e36861e150d237f56d3d0780e667f5997a9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 14 Nov 2026 16:35:24 -0000",
+      "page_url": "https://nyaa.si/download/2186143.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Shridhuu"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] The Guardian of Daxia - S01E10 (大夏守墓人; Daxia Shou Mu Ren) [WETV.WEB-DL 1080P AVC, AAC, M-SUB][174A5382]",
+      "magnet": "magnet:?xt=urn:btih:e864f04b62880e6bb1a50d340751890b2ade3248&dn=%5BGecko%5D%20The%20Guardian%20of%20Daxia%20-%20S01E10%20%28%E5%A4%A7%E5%A4%8F%E5%AE%88%E5%A2%93%E4%BA%BA%3B%20Daxia%20Shou%20Mu%20Ren%29%20%5BWETV.WEB-DL%201",
+      "infohash": "e864f04b62880e6bb1a50d340751890b2ade3248",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 22 Oct 2026 06:50:33 -0000",
+      "page_url": "https://nyaa.si/download/2177177.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

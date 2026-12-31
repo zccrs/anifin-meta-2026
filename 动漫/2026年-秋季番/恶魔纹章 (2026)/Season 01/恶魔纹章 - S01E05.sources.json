@@ -52,27 +52,6 @@
       "episode": 5
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[LoliHouse] 恶魔纹章 / Demons' Crest - 05 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:e856a470528faa14dcce16de7348e3285fbd0a75&dn=%5BLoliHouse%5D%20Demons'%20Crest%20-%2005%20%5BWebRip%201080p%20HEVC-10bit%20AAC%20ASSx2%5D.mkv&xl=543430457&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 543430457,
-      "pub": "1795867469815",
-      "page_url": "",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 5
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[LoliHouse] 恶魔纹章 / Demons' Crest - 05 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -131,23 +110,6 @@
       "episode": 5
     },
     {
-      "source": "anibt",
-      "season": 1,
-      "release_title": "[ToonsHub] 恶魔纹章 / Devils' Crest - 05 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
-      "magnet": "magnet:?xt=urn:btih:942087a53b6954ffda94d3e3d2e9629bd286e502&dn=Devils.Crest.S01E05.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264.MSubs-ToonsHub.mkv&xl=703010963&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2F42F296B1_17957809200.mkv",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 703010963,
-      "pub": "1795780927602",
-      "page_url": "",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 5
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "惡魔紋章「デモンズ・クレスト」Devils Crest S01E05 1080p 日英雙語-多國字幕",
@@ -184,7 +146,6 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt",
       "anime_garden",
       "dmhy",
       "mikan_cn",

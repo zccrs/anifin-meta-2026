@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "0aa6e3adeb1b",
+  "title": "小3阿贝 QQ小芝麻",
+  "year": "2026",
+  "tmdb": "319455",
+  "path": "动漫/2026年-春季番/小3阿贝 QQ小芝麻 (2026)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第1集 我上三年级了《小3阿贝 QQ小芝麻》（日文：小3アシベ QQゴマちゃん）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Sb5p6QEYf",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "小水泡泡7",
+        "play": 328,
+        "duration_ms": 159000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Sb5p6QEYf",
+        "title": "第1集 我上三年级了《小3阿贝 QQ小芝麻》（日文：小3アシベ QQゴマちゃん）",
+        "long_title": "",
+        "duration_ms": 159000,
+        "page": 0,
+        "author": "小水泡泡7",
+        "play": 328
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

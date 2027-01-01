@@ -182,39 +182,6 @@
         "group": "喵萌奶茶屋"
       },
       "episode": 4
-    },
-    {
-      "source": "bilibili",
-      "season": 2,
-      "release_title": "侦探已经死了。 第二季：第04集 活着的我们所能做的事",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1mp2uz3Edf",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "智微补番姬",
-        "play": 0,
-        "duration_ms": 1910000
-      },
-      "episode": 4,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 4,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1mp2uz3Edf",
-        "title": "侦探已经死了。 第二季：第04集 活着的我们所能做的事",
-        "long_title": "",
-        "duration_ms": 1910000,
-        "author": "智微补番姬",
-        "play": 0
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -223,7 +190,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

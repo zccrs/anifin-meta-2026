@@ -1,0 +1,585 @@
+{
+  "schema": 1,
+  "work_id": "1b18073238ed",
+  "title": "名侦探光之美少女！",
+  "year": "2026",
+  "tmdb": "306721",
+  "path": "动漫/2026年-冬季番/名侦探光之美少女！ (2026)",
+  "season": 1,
+  "episode": 42,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[LoliHouse] 名侦探光之美少女♪ / Star Detective Precure! - 42 [WebRip 1080p HEVC-10bit AAC][无字幕](检索用：Q娃)",
+      "magnet": "magnet:?xt=urn:btih:eada2e4a87348c7ed914109661c21b44119b4254&dn=%5BLoliHouse%5D%20Star%20Detective%20Precure!%20-%2042%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D.mkv&xl=897267206&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 897267206,
+      "pub": "1795363985234",
+      "page_url": "",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 42
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 名侦探光之美少女♪ / Star Detective Precure! - 42 [WebRip 1080p HEVC-10bit AAC][无字幕](检索用：Q娃)",
+      "magnet": "magnet:?xt=urn:btih:eada2e4a87348c7ed914109661c21b44119b4254&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 897266483,
+      "pub": "2026/11/23 00:11",
+      "page_url": "https://mikanani.me/Home/Episode/eada2e4a87348c7ed914109661c21b44119b4254",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 名侦探光之美少女♪ / Star Detective Precure! - 42 [WebRip 1080p HEVC-10bit AAC][无字幕](检索用：Q娃)",
+      "magnet": "magnet:?xt=urn:btih:5LNC4SUHGSGH5WIUCCLGDQQ3IQIZWQSU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 897265664,
+      "pub": "2026-11-22T16:11:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731435_LoliHouse_Star_Detective_Precure%21_-_42_WebRip_1080p_HEVC-10bit_AAC_Q.html",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 42
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 名侦探光之美少女♪ / Star Detective Precure! - 42 [WebRip 1080p HEVC-10bit AAC][无字幕](检索用：Q娃)",
+      "magnet": "magnet:?xt=urn:btih:5LNC4SUHGSGH5WIUCCLGDQQ3IQIZWQSU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 23 Nov 2026 00:11:31 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731435_LoliHouse_Star_Detective_Precure%21_-_42_WebRip_1080p_HEVC-10bit_AAC_Q.html",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 42
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[LoliHouse] 名侦探光之美少女♪ / Star Detective Precure! - 42 [WebRip 1080p HEVC-10bit AAC][无字幕](检索用：Q娃)",
+      "magnet": "magnet:?xt=urn:btih:eada2e4a87348c7ed914109661c21b44119b4254&dn=%5BLoliHouse%5D%20%E5%90%8D%E4%BE%A6%E6%8E%A2%E5%85%89%E4%B9%8B%E7%BE%8E%E5%B0%91%E5%A5%B3%E2%99%AA%20/%20Star%20Detective%20Precure%21%20-%2042%20%5BWebRip%201080p%20HEVC-10bit%20AA",
+      "infohash": "eada2e4a87348c7ed914109661c21b44119b4254",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 22 Nov 2026 16:11:31 -0000",
+      "page_url": "https://nyaa.si/download/2189415.torrent",
+      "score": 785,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "LoliHouse"
+      },
+      "episode": 42
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[雪飘工作室][名探侦プリキュア！/Star Detective Precure！/名侦探光之美少女！][1080p][42][简繁日外挂](检索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:b5f4bf66a8a322007fa4089ec27396e092972429&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 623378432,
+      "pub": "2026/11/22 11:11",
+      "page_url": "https://mikanani.me/Home/Episode/b5f4bf66a8a322007fa4089ec27396e092972429",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[雪飘工作室][名探偵プリキュア！/Star Detective Precure！/名侦探光之美少女！][1080p][42][简繁日外挂](检索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:WX2L6ZVIUMRAA75EBCPME44W4CJJOJBJ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 623378432,
+      "pub": "2026-11-22T03:11:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731362_Star_Detective_Precure_1080p_42_Q.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪飘工作室][名探偵プリキュア！/Star Detective Precure！/名侦探光之美少女！][1080p][42][简繁日外挂](检索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:WX2L6ZVIUMRAA75EBCPME44W4CJJOJBJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F121.14.98.151%3A9090%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Fbt.dmhy.net%2Fannonuce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%3A80%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.me%2Fannonuce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 22 Nov 2026 11:11:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731362_Star_Detective_Precure_1080p_42_Q.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "名侦探光之美少女！ - EP42 [简／繁] (1080p H.264 AAC SRTx2) {名侦探光之美少女！ | Meitantei Precure! | 名探侦プリキュア！}",
+      "magnet": "magnet:?xt=urn:btih:e94d78b50f64ad62315dce190de29b8f45f32212&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1385126952,
+      "pub": "2026/11/22 14:28",
+      "page_url": "https://mikanani.me/Home/Episode/e94d78b50f64ad62315dce190de29b8f45f32212",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "名侦探光之美少女！ - EP42 [简／繁] (1080p H.264 AAC SRTx2) {名偵探光之美少女！ | Meitantei Precure! | 名探偵プリキュア！}",
+      "magnet": "magnet:?xt=urn:btih:e94d78b50f64ad62315dce190de29b8f45f32212",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1385126912,
+      "pub": "2026-11-22T06:28:22.367Z",
+      "page_url": "https://bangumi.moe/torrent/6b028b86992853e4c9fcefad",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文"
+      },
+      "episode": 42
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【FSD粉羽社】名侦探光之美少女\\Star Detective Precure\\名探侦プリキュア [42][光芒四射的闪亮星环胸针！][1080P][中日双语]",
+      "magnet": "magnet:?xt=urn:btih:1f265c82c26161579cba2b6808792ca401ae8ac2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 805516083,
+      "pub": "2026/11/23 00:24",
+      "page_url": "https://mikanani.me/Home/Episode/1f265c82c26161579cba2b6808792ca401ae8ac2",
+      "score": 520,
+      "quality": {
+        "resolution": "1080p",
+        "group": "FSD粉羽社"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "【FSD粉羽社】名侦探光之美少女\\Star Detective Precure\\名探侦プリキュア [42][光芒四射的闪亮星环胸针！][1080P][中日双语]",
+      "magnet": "magnet:?xt=urn:btih:D4TFZAWCMFQVPHF2FNUAQ6JMUQA25CWC",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 805515264,
+      "pub": "2026-11-22T16:21:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731440_FSD_Star_Detective_Precure_42_1080P.html",
+      "score": 520,
+      "quality": {
+        "resolution": "1080p",
+        "group": "FSD粉羽社"
+      },
+      "episode": 42
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【FSD粉羽社】名侦探光之美少女\\Star Detective Precure\\名探侦プリキュア [42][光芒四射的闪亮星环胸针！][1080P][中日双语]",
+      "magnet": "magnet:?xt=urn:btih:D4TFZAWCMFQVPHF2FNUAQ6JMUQA25CWC&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 23 Nov 2026 00:21:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731440_FSD_Star_Detective_Precure_42_1080P.html",
+      "score": 520,
+      "quality": {
+        "resolution": "1080p",
+        "group": "FSD粉羽社"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 名偵探光之美少女！ / Meitantei Precure! - 42 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:bb4361918b72e0228e2f9cd40d7c1d8e8f43c464",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1374389248,
+      "pub": "2026-11-22T01:32:14.576Z",
+      "page_url": "https://bangumi.moe/torrent/6b02461e992853e4c9f3eb84",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 42
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 名侦探光之美少女！ / Meitantei Precure! - 42 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:bb4361918b72e0228e2f9cd40d7c1d8e8f43c464&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1288490188,
+      "pub": "2026/11/22 09:32",
+      "page_url": "https://mikanani.me/Home/Episode/bb4361918b72e0228e2f9cd40d7c1d8e8f43c464",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 名偵探光之美少女！ / Meitantei Precure! - 42 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:bb4361918b72e0228e2f9cd40d7c1d8e8f43c464&dn=%5BDynamis+One%5D+Meitantei+Precure%21+-+42+%28CR+1920x1080+AVC+AAC+MKV%29+%5BC6214B51%5D.mkv&xl=1275410717&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1275410717,
+      "pub": "1795311134172",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 名偵探光之美少女！ / Meitantei Precure! - 42 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7b996a41944294815cf91d040dd47e50b39912bf",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 797882368,
+      "pub": "2026-11-29T13:00:44.119Z",
+      "page_url": "https://bangumi.moe/torrent/6b0c21fc992853e4c92f7756",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 42
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 名侦探光之美少女！ / Meitantei Precure! - 42 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7b996a41944294815cf91d040dd47e50b39912bf&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 760951603,
+      "pub": "2026/11/29 21:00",
+      "page_url": "https://mikanani.me/Home/Episode/7b996a41944294815cf91d040dd47e50b39912bf",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 名偵探光之美少女！ / Meitantei Precure! - 42 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7b996a41944294815cf91d040dd47e50b39912bf&dn=%5BDynamis+One%5D+Meitantei+Precure%21+-+42+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5B97CF9F60%5D.mkv&xl=760918657&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 760918657,
+      "pub": "1795957244256",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 42
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[FLsnow][名探偵プリキュア！/Star Detective Precure！][1080p][42][CHS/CHT&JPN]",
+      "magnet": "magnet:?xt=urn:btih:b5f4bf66a8a322007fa4089ec27396e092972429&dn=%5BFLsnow%5D%5B%E5%90%8D%E6%8E%A2%E5%81%B5%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%EF%BC%81/Star%20Detective%20Precure%EF%BC%81%5D%5B1080p%5D%5B42%5D%5BCHS/CHT%26JPN%5D",
+      "infohash": "b5f4bf66a8a322007fa4089ec27396e092972429",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 22 Nov 2026 03:12:04 -0000",
+      "page_url": "https://nyaa.si/download/2189043.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "FLsnow"
+      },
+      "episode": 42
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "名探偵プリキュア！ 第42話 輝きのスターキラリングブローチ！ (TVer 1080p) <Star Detective Precure!>",
+      "magnet": "magnet:?xt=urn:btih:56ec60e1c6843ad9aca23f84abc4fb934ab2b5b5&dn=%E5%90%8D%E6%8E%A2%E5%81%B5%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%EF%BC%81%20%E7%AC%AC42%E8%A9%B1%20%E8%BC%9D%E3%81%8D%E3%81%AE%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%96%E3%83%AD%E3%83%BC%E3%83%81%EF%BC%81%20%28TVer%201080p%29%20%3CStar%20Detective%20Precure%21%3E",
+      "infohash": "56ec60e1c6843ad9aca23f84abc4fb934ab2b5b5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 22 Nov 2026 00:02:33 -0000",
+      "page_url": "https://nyaa.si/download/2188996.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p"
+      },
+      "episode": 42
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[雪飘工作室][名探侦プリキュア！/Star Detective Precure！/名侦探光之美少女！][720p][42][简日内嵌](检索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:61ffbcd4748a439ee3ec78dca96b4afaa54d94f6&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 263087718,
+      "pub": "2026/11/22 10:26",
+      "page_url": "https://mikanani.me/Home/Episode/61ffbcd4748a439ee3ec78dca96b4afaa54d94f6",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[雪飘工作室][名探偵プリキュア！/Star Detective Precure！/名侦探光之美少女！][720p][42][简日内嵌](检索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:MH73ZVDURJBZ5Y7MPDOKS22K7KSU3FHW",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 263087104,
+      "pub": "2026-11-22T02:26:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731359_Star_Detective_Precure_720p_42_Q.html",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[雪飘工作室][名探侦プリキュア！/Star Detective Precure！/名侦探光之美少女！][720p][42][繁日内嵌](检索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:e8044435ffeb4e9d58ae4915bbc012e56e9dcd47&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 262982860,
+      "pub": "2026/11/22 11:10",
+      "page_url": "https://mikanani.me/Home/Episode/e8044435ffeb4e9d58ae4915bbc012e56e9dcd47",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪飘工作室][名探偵プリキュア！/Star Detective Precure！/名侦探光之美少女！][720p][42][简日内嵌](检索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:MH73ZVDURJBZ5Y7MPDOKS22K7KSU3FHW&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F121.14.98.151%3A9090%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Fbt.dmhy.net%2Fannonuce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%3A80%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.me%2Fannonuce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 22 Nov 2026 10:26:32 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731359_Star_Detective_Precure_720p_42_Q.html",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪飘工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[雪飄工作室][名探偵プリキュア！/Star Detective Precure！/名侦探光之美少女！][720p][42][繁日內嵌](檢索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:5ACEINP75NHJ2WFOJEK3XQAS4VXJ3TKH",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 262982656,
+      "pub": "2026-11-22T03:10:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731361_Star_Detective_Precure_720p_42_Q.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪飄工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[雪飄工作室][名探偵プリキュア！/Star Detective Precure！/名侦探光之美少女！][720p][42][繁日內嵌](檢索:Q娃)",
+      "magnet": "magnet:?xt=urn:btih:5ACEINP75NHJ2WFOJEK3XQAS4VXJ3TKH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F121.14.98.151%3A9090%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Fbt.dmhy.net%2Fannonuce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%3A80%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.dmhy.me%2Fannonuce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 22 Nov 2026 11:10:51 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/731361_Star_Detective_Precure_720p_42_Q.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "雪飄工作室"
+      },
+      "episode": 42
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[FLsnow][名探偵プリキュア！/Star Detective Precure！][720p][42][CHS&JPN]",
+      "magnet": "magnet:?xt=urn:btih:61ffbcd4748a439ee3ec78dca96b4afaa54d94f6&dn=%5BFLsnow%5D%5B%E5%90%8D%E6%8E%A2%E5%81%B5%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%EF%BC%81/Star%20Detective%20Precure%EF%BC%81%5D%5B720p%5D%5B42%5D%5BCHS%26JPN%5D",
+      "infohash": "61ffbcd4748a439ee3ec78dca96b4afaa54d94f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 22 Nov 2026 03:11:51 -0000",
+      "page_url": "https://nyaa.si/download/2189042.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "FLsnow"
+      },
+      "episode": 42
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[FLsnow][名探偵プリキュア！/Star Detective Precure！][720p][42][CHT&JPN]",
+      "magnet": "magnet:?xt=urn:btih:e8044435ffeb4e9d58ae4915bbc012e56e9dcd47&dn=%5BFLsnow%5D%5B%E5%90%8D%E6%8E%A2%E5%81%B5%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%EF%BC%81/Star%20Detective%20Precure%EF%BC%81%5D%5B720p%5D%5B42%5D%5BCHT%26JPN%5D",
+      "infohash": "e8044435ffeb4e9d58ae4915bbc012e56e9dcd47",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 22 Nov 2026 03:11:38 -0000",
+      "page_url": "https://nyaa.si/download/2189041.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "FLsnow"
+      },
+      "episode": 42
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "名侦探光之美少女！ 第42话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Jty3zfEQy",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "失去的东西",
+        "play": 754,
+        "duration_ms": 1907000
+      },
+      "episode": 42,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 42,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Jty3zfEQy",
+        "title": "名侦探光之美少女！ 第42话",
+        "long_title": "",
+        "duration_ms": 1907000,
+        "page": 0,
+        "author": "失去的东西",
+        "play": 754
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "anime_garden",
+      "bilibili",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

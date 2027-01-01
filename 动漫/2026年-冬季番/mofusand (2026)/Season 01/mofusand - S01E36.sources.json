@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "work_id": "19afeaecffb3",
+  "title": "莫夫沙",
+  "year": "2026",
+  "tmdb": "308934",
+  "path": "动漫/2026年-冬季番/mofusand (2026)",
+  "season": 1,
+  "episode": 36,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Gecko] mofusand the animation - S01E36 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][6E25575F]",
+      "magnet": "magnet:?xt=urn:btih:ff8349b84989e6a1a082008776f82164512114f9&dn=%5BGecko%5D+mofusand+the+animation+-+S01E36+%5BABEMA.WEB-DL+1080P+AVC%2C+AAC%5D%5B6E25575F%5D.mkv&xl=27802631&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=https%3A%2F%2Ftracker.anirena.com%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.anirena.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.publictracker.xyz%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.wildkat.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=wss%3A%2F%2Ftracker.btorrent.xyz%3A443&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fd%2FR_x_7b_Fjm-4O9Irup3G17XNNNRorCTc8DWtsY_QP8obzLig&ws=https%3A%2F%2Ftmpfiles.org%2Fdl%2Fwnws4PDKgpRs%2Fgeckomofusandtheanimation-s01e36abema.web-dl1080pavcaac6e25575f.mkv&ws=http%3A%2F%2Ftmpfiles.org%2Fdl%2Fwnws4PDKgpRs%2Fgeckomofusandtheanimation-s01e36abema.web-dl1080pavcaac6e25575f.mkv&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fu%2F3nU8WakP25sdSUWJKsW5XxyMm2yaV-zrIpJAzjjKM4SaoQdJ",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 27802631,
+      "pub": "1788908570257",
+      "page_url": "",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 36
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] mofusand the animation - S01E36 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][6E25575F]",
+      "magnet": "magnet:?xt=urn:btih:ff8349b84989e6a1a082008776f82164512114f9&dn=%5BGecko%5D%20mofusand%20the%20animation%20-%20S01E36%20%28mofusand%20animation%3B%20Mofusand%29%20%5BABEMA.WE",
+      "infohash": "ff8349b84989e6a1a082008776f82164512114f9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 08 Sep 2026 23:02:49 -0000",
+      "page_url": "https://nyaa.si/download/2158456.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 36
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] mofusand animation S01E36 1080p AMZN WEB-DL DDP2.0 H.264",
+      "magnet": "magnet:?xt=urn:btih:f9a575cb77c901cedab1b896b12896c660a42c10&dn=%5BToonsHub%5D%20mofusand%20animation%20S01E36%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264",
+      "infohash": "f9a575cb77c901cedab1b896b12896c660a42c10",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 08 Sep 2026 23:01:41 -0000",
+      "page_url": "https://nyaa.si/download/2158455.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 36
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] mofusand / Mofusand - 36 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9abddb2d528901b73b9af39b266b4c5bba2b12f5&dn=%5BDynamis+One%5D+Mofusand+-+36+%28ABEMA+1920x1080+AVC+AAC+MKV%29+%5BE4E8F9E7%5D.mkv&xl=27801920&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 27801920,
+      "pub": "1788973230789",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 36
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

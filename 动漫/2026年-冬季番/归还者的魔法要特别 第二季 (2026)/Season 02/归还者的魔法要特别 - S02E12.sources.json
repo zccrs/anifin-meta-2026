@@ -52,26 +52,6 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[Nix-Raws] 重生者的魔法一定要特别 第二季 / 帰还者の魔法は特别です 第2期 / Kikansha no Mahou wa Tokubetsu desu S02E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:0999ba203a5574c4e85dd21872ce79c57d6f6844&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 918238003,
-      "pub": "2026/12/24 01:18",
-      "page_url": "https://mikanani.me/Home/Episode/0999ba203a5574c4e85dd21872ce79c57d6f6844",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
       "source": "anime_garden",
       "season": 2,
       "release_title": "[Nix-Raws] 重生者的魔法一定要特别 第二季 / 帰还者の魔法は特别です 第2期 / Kikansha no Mahou wa Tokubetsu desu S02E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -114,22 +94,20 @@
     {
       "source": "bilibili",
       "season": 2,
-      "release_title": "【4K简中】归还者的魔法要特别 第二季 第12话",
+      "release_title": "【归还者的魔法要特别 第二季】第12话",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV16tSHzTE8v",
-      "score": 1070,
+      "page_url": "https://www.bilibili.com/video/BV1YUUQz3EAH",
+      "score": 0,
       "quality": {
-        "resolution": "2160p",
-        "subtitles": "中文",
         "group": "B站",
         "platform": "bilibili",
-        "up": "樱眠未醒",
-        "play": 724,
-        "duration_ms": 2327000
+        "up": "小柔追番",
+        "play": 3882,
+        "duration_ms": 1787000
       },
       "episode": 12,
       "direct": true,
@@ -138,12 +116,13 @@
         "ep": 12,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV16tSHzTE8v",
-        "title": "【4K简中】归还者的魔法要特别 第二季 第12话",
+        "bvid": "BV1YUUQz3EAH",
+        "title": "【归还者的魔法要特别 第二季】第12话",
         "long_title": "",
-        "duration_ms": 2327000,
-        "author": "樱眠未醒",
-        "play": 724
+        "duration_ms": 1787000,
+        "page": 0,
+        "author": "小柔追番",
+        "play": 3882
       }
     }
   ],
@@ -155,7 +134,6 @@
       "anime_garden",
       "bilibili",
       "dmhy",
-      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

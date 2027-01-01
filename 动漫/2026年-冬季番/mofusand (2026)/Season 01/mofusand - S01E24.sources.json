@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "work_id": "19afeaecffb3",
+  "title": "莫夫沙",
+  "year": "2026",
+  "tmdb": "308934",
+  "path": "动漫/2026年-冬季番/mofusand (2026)",
+  "season": 1,
+  "episode": 24,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] mofusand the animation - S01E24 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][4820AA87]",
+      "magnet": "magnet:?xt=urn:btih:e9ba0f9552c668f7221e8993dd12af62c3d6e187&dn=%5BGecko%5D%20mofusand%20the%20animation%20-%20S01E24%20%28mofusand%20animation%3B%20Mofusand%29%20%5BABEMA.WE",
+      "infohash": "e9ba0f9552c668f7221e8993dd12af62c3d6e187",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 16 Jun 2026 23:02:44 -0000",
+      "page_url": "https://nyaa.si/download/2122389.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] mofusand animation S01E24 1080p AMZN WEB-DL DDP2.0 H.264",
+      "magnet": "magnet:?xt=urn:btih:e4344a64ee5a3e0e7925249752778041b638d2f7&dn=%5BToonsHub%5D%20mofusand%20animation%20S01E24%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264",
+      "infohash": "e4344a64ee5a3e0e7925249752778041b638d2f7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 16 Jun 2026 23:02:09 -0000",
+      "page_url": "https://nyaa.si/download/2122388.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] mofusand / Mofusand - 24 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cb447addb7af46f2a777b30146f41f5d796b9e55&dn=%5BDynamis%20One%5D%20Mofusand%20-%2024%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B0BFB28DF%5D.mkv&xl=27835207&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 27835207,
+      "pub": "1781715693857",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

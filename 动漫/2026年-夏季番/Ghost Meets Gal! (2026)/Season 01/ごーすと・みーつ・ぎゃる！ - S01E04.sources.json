@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "work_id": "8433be07944c",
+  "title": "鬼魂遇见加尔！",
+  "year": "2026",
+  "tmdb": "334103",
+  "path": "动漫/2026年-夏季番/Ghost Meets Gal! (2026)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Ghost Meets Gal! - S01E04 (ごーすと・みーつ・ぎゃる！) [YTB.WEB-DL 1080P AVC, Opus, M-SUB][3388E9A0]",
+      "magnet": "magnet:?xt=urn:btih:8ac1022dcbd190ba8e802a9d304be33bf563770f&dn=%5BGecko%5D%20Ghost%20Meets%20Gal%21%20-%20S01E04%20%28%E3%81%94%E3%83%BC%E3%81%99%E3%81%A8%E3%83%BB%E3%81%BF%E3%83%BC%E3%81%A4%E3%83%BB%E3%81%8E%E3%82%83%E3%82%8B%EF%BC%81%29%20%5BYTB.WEB-DL%201080P%20AVC%2C%20Opus%2C%20M",
+      "infohash": "8ac1022dcbd190ba8e802a9d304be33bf563770f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Sep 2026 23:38:51 -0000",
+      "page_url": "https://nyaa.si/download/2166204.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

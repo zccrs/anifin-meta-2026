@@ -10,27 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[SweetSub&LoliHouse] 冰之城墙 / Koori no Jouheki - 20 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:ccfa966701dd5f1720c0bb7667183f8fda234594&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 557758545,
-      "pub": "2026/11/07 02:16",
-      "page_url": "https://mikanani.me/Home/Episode/ccfa966701dd5f1720c0bb7667183f8fda234594",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "SweetSub&LoliHouse"
-      },
-      "episode": 6
-    },
-    {
       "source": "anime_garden",
       "season": 2,
       "release_title": "[SweetSub&LoliHouse] 冰之城墙 / Koori no Jouheki - 20 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -111,48 +90,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "SweetSub&LoliHouse"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[SweetSub][冰之城墙][Koori no Jouheki][20][WebRip][1080P][AVC 8bit][简日双语]",
-      "magnet": "magnet:?xt=urn:btih:4ff400210710ca814ae86ad86cc4e8d38427c1d5&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 333447168,
-      "pub": "2026/11/07 02:15",
-      "page_url": "https://mikanani.me/Home/Episode/4ff400210710ca814ae86ad86cc4e8d38427c1d5",
-      "score": 690,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 8,
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "SweetSub"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[SweetSub][冰之城墙][Koori no Jouheki][20][WebRip][1080P][AVC 8bit][繁日双语]",
-      "magnet": "magnet:?xt=urn:btih:168dd5d170785cd11cf2b2d2f6f3d48051680952&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 333447168,
-      "pub": "2026/11/07 02:15",
-      "page_url": "https://mikanani.me/Home/Episode/168dd5d170785cd11cf2b2d2f6f3d48051680952",
-      "score": 690,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 8,
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "SweetSub"
       },
       "episode": 6
     },
@@ -241,24 +178,6 @@
       "episode": 6
     },
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [20][1080P][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:3ed5437ffbe6b5009f8d6deb9e9f4f7e973b2040&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 355572121,
-      "pub": "2026/11/11 19:05",
-      "page_url": "https://mikanani.me/Home/Episode/3ed5437ffbe6b5009f8d6deb9e9f4f7e973b2040",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 6
-    },
-    {
       "source": "anime_garden",
       "season": 2,
       "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [20][1080P][简繁内封]",
@@ -286,24 +205,6 @@
       "size": 355536422,
       "pub": "1794395247416",
       "page_url": "",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [06][1080P][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:4f2640ae676ce89a9c9435fa2e8fa8d3175dfcfe&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 325142446,
-      "pub": "2026/05/10 23:20",
-      "page_url": "https://mikanani.me/Home/Episode/4f2640ae676ce89a9c9435fa2e8fa8d3175dfcfe",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -359,42 +260,6 @@
       "pub": "Wed, 11 Nov 2026 11:05:23 -0000",
       "page_url": "https://nyaa.si/download/2184845.torrent",
       "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [20][1080P][简体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:1ef78d30f4b5a35cffe579329334e2fd1478f211&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 418706882,
-      "pub": "2026/11/11 19:04",
-      "page_url": "https://mikanani.me/Home/Episode/1ef78d30f4b5a35cffe579329334e2fd1478f211",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [20][1080P][繁体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:e0c04670ccb313b5f76f5e39338947ad86e1f4db&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 418434252,
-      "pub": "2026/11/11 19:05",
-      "page_url": "https://mikanani.me/Home/Episode/e0c04670ccb313b5f76f5e39338947ad86e1f4db",
-      "score": 620,
       "quality": {
         "resolution": "1080p",
         "subtitles": "中文",
@@ -466,42 +331,6 @@
       "size": 399047948,
       "pub": "1794395250206",
       "page_url": "",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [06][1080P][繁体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:3b3d86b917a2edba6dc4c459a1c350d4eaf2f371&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 345956679,
-      "pub": "2026/05/10 23:20",
-      "page_url": "https://mikanani.me/Home/Episode/3b3d86b917a2edba6dc4c459a1c350d4eaf2f371",
-      "score": 620,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 6
-    },
-    {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "[桜都字幕组] 冰之城墙 / Koori no Jouheki [06][1080P][简体内嵌]",
-      "magnet": "magnet:?xt=urn:btih:88def71c9e594e3d0659179aa98f73d69e5941d7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 345830850,
-      "pub": "2026/05/10 23:18",
-      "page_url": "https://mikanani.me/Home/Episode/88def71c9e594e3d0659179aa98f73d69e5941d7",
       "score": 620,
       "quality": {
         "resolution": "1080p",
@@ -619,22 +448,6 @@
       "episode": 6
     },
     {
-      "source": "mikan_cn",
-      "season": 2,
-      "release_title": "冰之城墙「氷の城壁」The Ramparts of Ice S02E06 1080p 日英双语-多国字幕",
-      "magnet": "magnet:?xt=urn:btih:e0c79067c3a5288c2d1eb9d906d2b8d66b298834&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 950114713,
-      "pub": "2026/11/05 23:38",
-      "page_url": "https://mikanani.me/Home/Episode/e0c79067c3a5288c2d1eb9d906d2b8d66b298834",
-      "score": 520,
-      "quality": {
-        "resolution": "1080p"
-      },
-      "episode": 6
-    },
-    {
       "source": "dmhy",
       "season": 2,
       "release_title": "冰之城牆「氷の城壁」The Ramparts of Ice S02E06 1080p 日英雙語-多國字幕",
@@ -658,7 +471,6 @@
       "anibt",
       "anime_garden",
       "dmhy",
-      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

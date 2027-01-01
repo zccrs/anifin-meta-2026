@@ -80,12 +80,47 @@
         "group": "Shridhuu"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《一斩苍穹》第10集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV17nC9z6EWH",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "小尤动漫",
+        "play": 5394,
+        "duration_ms": 155000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV17nC9z6EWH",
+        "title": "《一斩苍穹》第10集",
+        "long_title": "",
+        "duration_ms": 155000,
+        "page": 0,
+        "author": "小尤动漫",
+        "play": 5394
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

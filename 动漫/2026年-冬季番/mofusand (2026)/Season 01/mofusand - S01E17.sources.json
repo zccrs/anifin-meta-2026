@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "work_id": "19afeaecffb3",
+  "title": "莫夫沙",
+  "year": "2026",
+  "tmdb": "308934",
+  "path": "动漫/2026年-冬季番/mofusand (2026)",
+  "season": 1,
+  "episode": 17,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] mofusand animation S01E17 1080p AMZN WEB-DL DDP2.0 H.264",
+      "magnet": "magnet:?xt=urn:btih:6974cedb08f2c893bfce737abae1fc81df813f3f&dn=%5BToonsHub%5D%20mofusand%20animation%20S01E17%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264",
+      "infohash": "6974cedb08f2c893bfce737abae1fc81df813f3f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 29 Apr 2026 04:55:38 -0000",
+      "page_url": "https://nyaa.si/download/2104033.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 17
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] mofusand the animation - S01E17 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][4891A831]",
+      "magnet": "magnet:?xt=urn:btih:f061b1caee62760ba4e87b47ebcf5fadfc003910&dn=%5BGecko%5D%20mofusand%20the%20animation%20-%20S01E17%20%28mofusand%20animation%3B%20Mofusand%29%20%5BABEMA.WE",
+      "infohash": "f061b1caee62760ba4e87b47ebcf5fadfc003910",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 28 Apr 2026 23:03:01 -0000",
+      "page_url": "https://nyaa.si/download/2103977.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 17
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

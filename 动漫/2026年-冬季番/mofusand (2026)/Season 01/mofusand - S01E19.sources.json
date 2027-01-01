@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "work_id": "19afeaecffb3",
+  "title": "莫夫沙",
+  "year": "2026",
+  "tmdb": "308934",
+  "path": "动漫/2026年-冬季番/mofusand (2026)",
+  "season": 1,
+  "episode": 19,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] mofusand the animation - S01E19 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][795F6939]",
+      "magnet": "magnet:?xt=urn:btih:9d50ae0549c9175125e3bc9e97ffe6df2d8f2cee&dn=%5BGecko%5D%20mofusand%20the%20animation%20-%20S01E19%20%28mofusand%20animation%3B%20Mofusand%29%20%5BABEMA.WE",
+      "infohash": "9d50ae0549c9175125e3bc9e97ffe6df2d8f2cee",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 12 May 2026 23:04:38 -0000",
+      "page_url": "https://nyaa.si/download/2109220.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 19
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] mofusand animation S01E19 1080p AMZN WEB-DL DDP2.0 H.264",
+      "magnet": "magnet:?xt=urn:btih:9b41da88161a6018b42c8ebf1df268f79a0bdd0b&dn=%5BToonsHub%5D%20mofusand%20animation%20S01E19%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264",
+      "infohash": "9b41da88161a6018b42c8ebf1df268f79a0bdd0b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 12 May 2026 23:01:43 -0000",
+      "page_url": "https://nyaa.si/download/2109219.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 19
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

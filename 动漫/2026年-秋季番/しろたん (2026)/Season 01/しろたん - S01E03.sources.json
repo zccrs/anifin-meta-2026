@@ -64,6 +64,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【治愈泡面番/双语字幕】しろたん海豹小白 第03集｜冒险",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1vtJq67Epx",
+      "score": 20,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "宵晖_Aniyah",
+        "play": 46,
+        "duration_ms": 60000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1vtJq67Epx",
+        "title": "【治愈泡面番/双语字幕】しろたん海豹小白 第03集｜冒险",
+        "long_title": "",
+        "duration_ms": 60000,
+        "page": 0,
+        "author": "宵晖_Aniyah",
+        "play": 46
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -71,6 +105,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

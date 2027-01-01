@@ -57,41 +57,6 @@
         "resolution": "1080p"
       },
       "episode": 1
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "十月新番：【七叶树王国的七名骑士】第1集 高清中字",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1ToHv6qEeN",
-      "score": 70,
-      "quality": {
-        "subtitles": "中文",
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "無限の超電磁砲",
-        "play": 217,
-        "duration_ms": 2161000
-      },
-      "episode": 1,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 1,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1ToHv6qEeN",
-        "title": "十月新番：【七叶树王国的七名骑士】第1集 高清中字",
-        "long_title": "",
-        "duration_ms": 2161000,
-        "page": 0,
-        "author": "無限の超電磁砲",
-        "play": 217
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -100,7 +65,6 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "bilibili",
       "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

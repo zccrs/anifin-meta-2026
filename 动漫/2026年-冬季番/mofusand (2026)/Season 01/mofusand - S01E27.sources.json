@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "work_id": "19afeaecffb3",
+  "title": "莫夫沙",
+  "year": "2026",
+  "tmdb": "308934",
+  "path": "动漫/2026年-冬季番/mofusand (2026)",
+  "season": 1,
+  "episode": 27,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[Gecko] mofusand the animation - S01E27 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][1C93B777]",
+      "magnet": "magnet:?xt=urn:btih:ca406b722f1b4dd81fd20264867dee6f306133f5&dn=%5BGecko%5D%20mofusand%20the%20animation%20-%20S01E27%20%5BABEMA.WEB-DL%201080P%20AVC%2C%20AAC%5D%5B1C93B777%5D.mkv&xl=27794879&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker-udp.anirena.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Ff%2F-fVfocI1ZovKd3v_HZ5YE3Bmxibqv77gbELFdBT2AXhHWf4ZS26MvRHJ0c8RJLU7V_awlax96eGdMegMZBH4er2lBszPfvRP2iK30cUpnvxk-PzzNqBdpSmaXrl4kK9YJSr9arCdHuBCNV2MN8ZgTbizpl9474pGyJPVWE2Gr0EDGXAxT1VrZjU0Qzo5Ue2mSQ&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fd%2F-qvu-aXwkLE-zoYo0Li0Q4VXm3t59Dp1OTVnlrojfqZQRg&ws=https%3A%2F%2Ftmpfiles.org%2Fdl%2FwrwEvVEFjfgg%2Fgeckomofusandtheanimation-s01e27abema.web-dl1080pavcaac1c93b777.mkv&ws=http%3A%2F%2Ftmpfiles.org%2Fdl%2FwrwEvVEFjfgg%2Fgeckomofusandtheanimation-s01e27abema.web-dl1080pavcaac1c93b777.mkv&ws=https%3A%2F%2Fdl.geckyzz.my.id%2Fu%2FUaiqoBm-hEAZZq1VcbFnwadV0JKZ_4h0nkETd5Yv-jI8m83c",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 27794879,
+      "pub": "1783465403084",
+      "page_url": "",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 27
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] mofusand the animation - S01E27 (mofusand animation; Mofusand) [ABEMA.WEB-DL 1080P AVC, AAC][1C93B777]",
+      "magnet": "magnet:?xt=urn:btih:ca406b722f1b4dd81fd20264867dee6f306133f5&dn=%5BGecko%5D%20mofusand%20the%20animation%20-%20S01E27%20%28mofusand%20animation%3B%20Mofusand%29%20%5BABEMA.WE",
+      "infohash": "ca406b722f1b4dd81fd20264867dee6f306133f5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jul 2026 23:03:23 -0000",
+      "page_url": "https://nyaa.si/download/2129604.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 27
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] mofusand animation S01E27 1080p AMZN WEB-DL DDP2.0 H.264",
+      "magnet": "magnet:?xt=urn:btih:ead12d06e408a30f6671c3f8bd9fceb70bbe7519&dn=%5BToonsHub%5D%20mofusand%20animation%20S01E27%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264",
+      "infohash": "ead12d06e408a30f6671c3f8bd9fceb70bbe7519",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jul 2026 23:02:58 -0000",
+      "page_url": "https://nyaa.si/download/2129603.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 27
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] mofusand / Mofusand - 27 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:50374eb711d3a3eae469976706e56f25b0fbcea1&dn=%5BDynamis%20One%5D%20Mofusand%20-%2027%20(ABEMA%201920x1080%20AVC%20AAC%20MKV)%20%5B324439C8%5D.mkv&xl=27794097&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 27794097,
+      "pub": "1783553436046",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 27
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "mofusand 27",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1jKMe61Eny",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "比波奇还紧张",
+        "play": 84,
+        "duration_ms": 54000
+      },
+      "episode": 27,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 27,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1jKMe61Eny",
+        "title": "mofusand 27",
+        "long_title": "",
+        "duration_ms": 54000,
+        "page": 0,
+        "author": "比波奇还紧张",
+        "play": 84
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt",
+      "bilibili",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -10,24 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 恐怖收集者 / Kyoufu Collector - 08 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:cc73c682131618bd547e0f4fd78fe07c1d353815&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1047946854,
-      "pub": "2026/11/29 01:15",
-      "page_url": "https://mikanani.me/Home/Episode/cc73c682131618bd547e0f4fd78fe07c1d353815",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 8
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[黒ネズミたち] 恐怖收集者 / Kyoufu Collector - 08 (CR 1920x1080 AVC AAC MKV)【大肥鱼翻译】",
@@ -96,7 +78,7 @@
         "platform": "bilibili",
         "group": "B站",
         "up": "KAYGEZ",
-        "play": 6921,
+        "play": 6957,
         "duration_ms": 1746000
       },
       "episode": 8,
@@ -110,8 +92,9 @@
         "title": "『恐怖收集者』第8话",
         "long_title": "",
         "duration_ms": 1746000,
+        "page": 0,
         "author": "KAYGEZ",
-        "play": 6921
+        "play": 6957
       }
     }
   ],
@@ -122,8 +105,7 @@
       "anibt",
       "anime_garden",
       "bilibili",
-      "dmhy",
-      "mikan_cn"
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

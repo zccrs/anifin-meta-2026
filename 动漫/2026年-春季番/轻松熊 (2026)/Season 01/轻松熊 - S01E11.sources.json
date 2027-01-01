@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "work_id": "0206736c87dc",
+  "title": "轻松熊",
+  "year": "2026",
+  "tmdb": "299144",
+  "path": "动漫/2026年-春季番/轻松熊 (2026)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Adventures of the Little Koala / 拉拉熊 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:BZOR5IA54QIJOAV4ON3BZ3CVLUCVZHC7",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 35546112,
+      "pub": "2026-06-13T01:01:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/720812_ANi_Adventures_of_the_Little_Koala_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Rilakkuma - S01E11 (リラックマ) [CTHP.WEB-DL 1080P AVC, AAC, D-SUB][555B9CAF]",
+      "magnet": "magnet:?xt=urn:btih:0f15bdafc7383d99b66c2f335c51372305b85e7a&dn=%5BGecko%5D%20Rilakkuma%20-%20S01E11%20%28%E3%83%AA%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9E%29%20%5BCTHP.WEB-DL%201080P%20AVC%2C%20AAC%2C%20D-SUB%5D%5B555B9CAF%5D",
+      "infohash": "0f15bdafc7383d99b66c2f335c51372305b85e7a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 16 Jun 2026 11:11:45 -0000",
+      "page_url": "https://nyaa.si/download/2122164.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 拉拉熊 / Rilakkuma - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:2c94bc162f0aba2b0ce5fe6b9eb43ea1c49ce315",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 92127232,
+      "pub": "2026-06-13T01:00:42.258Z",
+      "page_url": "https://bangumi.moe/torrent/6a2cabbaa9616b2639b171a3",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 拉拉熊 / Rilakkuma - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:9d1d24d91942a73dc09bca379195521cb020741b",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 49439744,
+      "pub": "2026-06-13T23:35:38.417Z",
+      "page_url": "https://bangumi.moe/torrent/6a2de94aa9616b2639ca927c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 拉拉熊 / Rilakkuma - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:bc19e8b84e06d5f5e0029ff6ffc962c4f35ad869",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 36752384,
+      "pub": "2026-06-13T01:00:21.156Z",
+      "page_url": "https://bangumi.moe/torrent/6a2caba5a9616b2639b16f24",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anime_garden",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "work_id": "8433be07944c",
+  "title": "鬼魂遇见加尔！",
+  "year": "2026",
+  "tmdb": "334103",
+  "path": "动漫/2026年-夏季番/Ghost Meets Gal! (2026)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Ghost Meets Gal! - S01E03 (ごーすと・みーつ・ぎゃる！) [YTB.WEB-DL 1080P AVC, Opus, M-SUB][F326F53A]",
+      "magnet": "magnet:?xt=urn:btih:f9c4b7c45091a9eb7092e4c71d757fb409362abb&dn=%5BGecko%5D%20Ghost%20Meets%20Gal%21%20-%20S01E03%20%28%E3%81%94%E3%83%BC%E3%81%99%E3%81%A8%E3%83%BB%E3%81%BF%E3%83%BC%E3%81%A4%E3%83%BB%E3%81%8E%E3%82%83%E3%82%8B%EF%BC%81%29%20%5BYTB.WEB-DL%201080P%20AVC%2C%20Opus%2C%20M",
+      "infohash": "f9c4b7c45091a9eb7092e4c71d757fb409362abb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 01:42:16 -0000",
+      "page_url": "https://nyaa.si/download/2163260.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Ghost Meets Gal! - S01E03 (ごーすと・みーつ・ぎゃる！) [YTB.WEB-DL 1080P AVC, Opus, SUB][E171FCD4]",
+      "magnet": "magnet:?xt=urn:btih:ab72a8ea27ce29f084311951c051eee7be72911d&dn=%5BGecko%5D%20Ghost%20Meets%20Gal%21%20-%20S01E03%20%28%E3%81%94%E3%83%BC%E3%81%99%E3%81%A8%E3%83%BB%E3%81%BF%E3%83%BC%E3%81%A4%E3%83%BB%E3%81%8E%E3%82%83%E3%82%8B%EF%BC%81%29%20%5BYTB.WEB-DL%201080P%20AVC%2C%20Opus%2C%20S",
+      "infohash": "ab72a8ea27ce29f084311951c051eee7be72911d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 01:36:21 -0000",
+      "page_url": "https://nyaa.si/download/2163257.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

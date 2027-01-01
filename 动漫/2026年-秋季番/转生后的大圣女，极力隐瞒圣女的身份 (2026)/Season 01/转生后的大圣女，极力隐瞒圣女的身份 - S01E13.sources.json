@@ -206,6 +206,41 @@
         "group": "黒ネズミたち"
       },
       "episode": 13
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【完结】【简中】第13话「转生后的大圣女 极力隐瞒圣女的身份」",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV11pU7zcESw",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "櫻花动漫",
+        "play": 4480,
+        "duration_ms": 1900000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV11pU7zcESw",
+        "title": "【完结】【简中】第13话「转生后的大圣女 极力隐瞒圣女的身份」",
+        "long_title": "",
+        "duration_ms": 1900000,
+        "page": 0,
+        "author": "櫻花动漫",
+        "play": 4480
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -214,6 +249,7 @@
     "sites": [
       "anibt",
       "anime_garden",
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

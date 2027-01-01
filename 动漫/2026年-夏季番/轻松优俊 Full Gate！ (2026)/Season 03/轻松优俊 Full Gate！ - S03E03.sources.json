@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "d56bc5a4d3e1",
+  "title": "轻松优俊 Full Gate！",
+  "year": "2026",
+  "tmdb": "212385",
+  "path": "动漫/2026年-夏季番/轻松优俊 Full Gate！ (2026)",
+  "season": 3,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "anibt",
+      "season": 3,
+      "release_title": "[ToonsHub] うまゆる ふるげ～と！ / Umayuru: Full Gate! - 03 [YT][1080P][CHS&CHT&EN&KO][MKV]",
+      "magnet": "magnet:?xt=urn:btih:edf12b1fd0c5e409778fef0695de12e530baabff&dn=Umayuru.S03E03.Let.Your.Passion.Take.Form.1080p.YT.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mkv&xl=48905182&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.nekobt.to%2Fapi%2Ftracker%2Fpublic%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftr.anitracker.org%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.anitracker.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&ws=https%3A%2F%2Fcdn.toonshub.xyz%2Fzoro%2FE3846D12_17917204370.mkv",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 48905182,
+      "pub": "1791720444694",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anibt"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

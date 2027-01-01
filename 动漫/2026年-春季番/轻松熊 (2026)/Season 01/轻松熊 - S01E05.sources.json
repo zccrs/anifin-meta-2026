@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "work_id": "0206736c87dc",
+  "title": "轻松熊",
+  "year": "2026",
+  "tmdb": "299144",
+  "path": "动漫/2026年-春季番/轻松熊 (2026)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Adventures of the Little Koala / 拉拉熊 - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:S2T2TBJ25OSZEH7DRIM6IK4IGTOUGZAI",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 35441664,
+      "pub": "2026-05-02T01:00:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/718142_ANi_Adventures_of_the_Little_Koala_-_05_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Rilakkuma - S01E05 (リラックマ) [CTHP.WEB-DL 1080P AVC, AAC, D-SUB][CB1CE988]",
+      "magnet": "magnet:?xt=urn:btih:e17fb21ab6750f9503ed12d06da91bf8a57e80f6&dn=%5BGecko%5D%20Rilakkuma%20-%20S01E05%20%28%E3%83%AA%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9E%29%20%5BCTHP.WEB-DL%201080P%20AVC%2C%20AAC%2C%20D-SUB%5D%5BCB1CE988%5D",
+      "infohash": "e17fb21ab6750f9503ed12d06da91bf8a57e80f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 05 May 2026 11:12:29 -0000",
+      "page_url": "https://nyaa.si/download/2106355.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 拉拉熊 / Rilakkuma - 05 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:94be16cf8bc4a9a0383d8d1520fef7b1e6379194",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 96783360,
+      "pub": "2026-05-02T01:01:25.191Z",
+      "page_url": "https://bangumi.moe/torrent/69f54ce584f11a93b5c0b994",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 拉拉熊 / Rilakkuma - 05 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:1cdb748aca42936cd6106cfb8bb3c163c91a9f98",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 49503232,
+      "pub": "2026-05-02T23:35:46.563Z",
+      "page_url": "https://bangumi.moe/torrent/69f68a5284f11a93b5d7ce8b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 拉拉熊 / Rilakkuma - 05 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:42548b3d0328d556f0c6e4f91bd9fe1c47d57498",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 36668416,
+      "pub": "2026-05-02T03:08:22.090Z",
+      "page_url": "https://bangumi.moe/torrent/69f56aa684f11a93b5c2dc7b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 輕鬆小熊 / Rilakkuma - 05 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:cbabe3f8d143fa2cc1c3971d03ee1676f3a197dd",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 36658176,
+      "pub": "2026-05-02T02:56:51.967Z",
+      "page_url": "https://bangumi.moe/torrent/69f567f384f11a93b5c2a947",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "anime_garden",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

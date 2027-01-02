@@ -31,27 +31,6 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:dfcc4d25944cbf82d08da3e09a00cab568b25878&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 765145907,
-      "pub": "2026/12/22 00:21",
-      "page_url": "https://mikanani.me/Home/Episode/dfcc4d25944cbf82d08da3e09a00cab568b25878",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
@@ -94,27 +73,6 @@
       "episode": 12
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
-      "magnet": "magnet:?xt=urn:btih:dfcc4d25944cbf82d08da3e09a00cab568b25878&dn=%5BLoliHouse%5D%20%E6%88%98%E8%BD%A6%E6%A4%85%E5%AD%90-TANK%20CHAIR-%20-%2012%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D%5BEND%5D",
-      "infohash": "dfcc4d25944cbf82d08da3e09a00cab568b25878",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 21 Dec 2026 16:21:35 -0000",
-      "page_url": "https://nyaa.si/download/2199821.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 战车椅子 / TANK CHAIR - 12 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
@@ -134,21 +92,20 @@
     {
       "source": "bilibili",
       "season": 1,
-      "release_title": "第12话『战车椅子』【简中字幕】",
+      "release_title": "战车椅子 第12话",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1XVSjzGELf",
-      "score": 70,
+      "page_url": "https://www.bilibili.com/video/BV1AfUszSEFR",
+      "score": 0,
       "quality": {
-        "subtitles": "中文",
         "platform": "bilibili",
         "group": "B站",
-        "up": "番薯动漫酱",
-        "play": 8,
-        "duration_ms": 2043000
+        "up": "草莓大福不吐皮",
+        "play": 61,
+        "duration_ms": 1912000
       },
       "episode": 12,
       "direct": true,
@@ -157,12 +114,13 @@
         "ep": 12,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV1XVSjzGELf",
-        "title": "第12话『战车椅子』【简中字幕】",
+        "bvid": "BV1AfUszSEFR",
+        "title": "战车椅子 第12话",
         "long_title": "",
-        "duration_ms": 2043000,
-        "author": "番薯动漫酱",
-        "play": 8
+        "duration_ms": 1912000,
+        "page": 0,
+        "author": "草莓大福不吐皮",
+        "play": 61
       }
     }
   ],
@@ -173,9 +131,7 @@
       "anibt",
       "anime_garden",
       "bilibili",
-      "dmhy",
-      "mikan_cn",
-      "nyaa"
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

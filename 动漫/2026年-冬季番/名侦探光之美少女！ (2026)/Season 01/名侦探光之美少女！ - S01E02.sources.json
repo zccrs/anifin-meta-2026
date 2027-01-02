@@ -85,60 +85,6 @@
       "episode": 2
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 名侦探光之美少女！ / Meitantei Precure! - 02 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:54259f8930c92aee137f6f87e24223a31b5ff50c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 897895628,
-      "pub": "2026/02/08 09:32",
-      "page_url": "https://mikanani.me/Home/Episode/54259f8930c92aee137f6f87e24223a31b5ff50c",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[jibaketa合成&音频压制][ViuTV粤语]名侦探光之美少女！ / Meitantei Precure! - 02 [粤语+无字幕] (WEB 1920x1080 AVC AAC YUE)",
-      "magnet": "magnet:?xt=urn:btih:f18c54c7cba7f473852ce4635e2aee0aae62948e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 809699901,
-      "pub": "2026/04/11 20:30",
-      "page_url": "https://mikanani.me/Home/Episode/f18c54c7cba7f473852ce4635e2aee0aae62948e",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "jibaketa合成&音频压制"
-      },
-      "episode": 2
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 名侦探光之美少女！ / Meitantei Precure! - 02 (ABEMA 1920x1080 AVC AAC MP4)",
-      "magnet": "magnet:?xt=urn:btih:0a7194fe5c121b25c10ee6c794e48461eacc3d2e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 762105036,
-      "pub": "2026/02/15 08:30",
-      "page_url": "https://mikanani.me/Home/Episode/0a7194fe5c121b25c10ee6c794e48461eacc3d2e",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 2
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[雪飘工作室][名探偵プリキュア！/Star Detective Precure！/名侦探光之美少女♪][720p][02][简体内嵌](检索:Q娃)",
@@ -180,7 +126,6 @@
     "source": "public-rss",
     "sites": [
       "dmhy",
-      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

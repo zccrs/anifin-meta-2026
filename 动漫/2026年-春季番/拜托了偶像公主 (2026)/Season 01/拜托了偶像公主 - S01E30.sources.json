@@ -10,26 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 拜托了美妙公主 / Onegai Aipri - 30 [WebRip 1080p HEVC-10bit AAC][无字幕]",
-      "magnet": "magnet:?xt=urn:btih:15b055407f17e8b52cd86b6bbc08ea0ef312f6e3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1181116006,
-      "pub": "2026/10/25 22:41",
-      "page_url": "https://mikanani.me/Home/Episode/15b055407f17e8b52cd86b6bbc08ea0ef312f6e3",
-      "score": 785,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "group": "LoliHouse"
-      },
-      "episode": 30
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 拜托了美妙公主 / Onegai Aipri - 30 [WebRip 1080p HEVC-10bit AAC][无字幕]",
@@ -79,24 +59,6 @@
       "size": 803628032,
       "pub": "2026-10-27T08:00:57.856Z",
       "page_url": "https://bangumi.moe/torrent/6ae05a39992853e4c9f95f58",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 30
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 拜托了偶像公主 / Onegai AiPri - 30 (ABEMA 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:1df08d4a69beb65230d66cf1299e83a41c570a0e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 766404198,
-      "pub": "2026/10/27 16:01",
-      "page_url": "https://mikanani.me/Home/Episode/1df08d4a69beb65230d66cf1299e83a41c570a0e",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -233,7 +195,6 @@
       "anibt",
       "anime_garden",
       "dmhy",
-      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

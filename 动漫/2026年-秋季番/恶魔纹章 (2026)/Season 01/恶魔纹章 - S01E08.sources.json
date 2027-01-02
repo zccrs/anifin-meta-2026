@@ -31,27 +31,6 @@
       "episode": 8
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 恶魔纹章 / Demons' Crest - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:39fdeb6a8a0d97726bd63577522970aec7ec1905&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 560359014,
-      "pub": "2026/12/19 20:17",
-      "page_url": "https://mikanani.me/Home/Episode/39fdeb6a8a0d97726bd63577522970aec7ec1905",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 8
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 恶魔纹章 / Demons' Crest - 08 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -115,22 +94,6 @@
       "episode": 8
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "恶魔纹章「デモンズ・クレスト」Devils Crest S01E08 1080p 日英双语-多国字幕",
-      "magnet": "magnet:?xt=urn:btih:db003cab9bd774b88c94f3f7e549fd0dea4a1a14&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 810758963,
-      "pub": "2026/12/18 20:06",
-      "page_url": "https://mikanani.me/Home/Episode/db003cab9bd774b88c94f3f7e549fd0dea4a1a14",
-      "score": 520,
-      "quality": {
-        "resolution": "1080p"
-      },
-      "episode": 8
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "惡魔紋章「デモンズ・クレスト」Devils Crest S01E08 1080p 日英雙語-多國字幕",
@@ -182,19 +145,19 @@
     {
       "source": "bilibili",
       "season": 1,
-      "release_title": "『恶魔纹章』第1~9话 周更 P8 (8)",
+      "release_title": "『恶魔纹章』第8话",
       "magnet": "",
       "infohash": "",
       "torrent_url": "",
       "size": 0,
       "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV11m4z6oEVX",
+      "page_url": "https://www.bilibili.com/video/BV1VXUYzdENN",
       "score": 0,
       "quality": {
         "platform": "bilibili",
         "group": "B站",
         "up": "KAYGEZ",
-        "play": 151614,
+        "play": 15312,
         "duration_ms": 1963000
       },
       "episode": 8,
@@ -204,13 +167,13 @@
         "ep": 8,
         "ep_id": 0,
         "cid": 0,
-        "bvid": "BV11m4z6oEVX",
-        "title": "『恶魔纹章』第1~9话 周更 P8 (8)",
+        "bvid": "BV1VXUYzdENN",
+        "title": "『恶魔纹章』第8话",
         "long_title": "",
         "duration_ms": 1963000,
-        "page": 8,
+        "page": 0,
         "author": "KAYGEZ",
-        "play": 151614
+        "play": 15312
       }
     }
   ],
@@ -222,7 +185,6 @@
       "anime_garden",
       "bilibili",
       "dmhy",
-      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

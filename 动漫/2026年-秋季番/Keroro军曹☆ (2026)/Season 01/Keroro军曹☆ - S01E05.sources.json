@@ -30,26 +30,6 @@
       "episode": 5
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] Keroro军曹☆ / KERORO☆ / ケロロ军曹☆ / Keroro Gunsou S01E05 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:c71ee45cea4ebe8f5dfba124988d5a4863ce0715&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 938056089,
-      "pub": "2026/11/03 02:31",
-      "page_url": "https://mikanani.me/Home/Episode/c71ee45cea4ebe8f5dfba124988d5a4863ce0715",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 5
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] Keroro军曹☆ / KERORO☆ / ケロロ军曹☆ / Keroro Gunsou S01E05 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -79,25 +59,6 @@
       "size": 441891447,
       "pub": "1793408470862",
       "page_url": "",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 5
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Keroro /  KERORO 军曹☆ - 05 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:ca6b6f67e32d50c3bb193bc19f7e597d2c743b95&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 441869926,
-      "pub": "2026/10/31 09:01",
-      "page_url": "https://mikanani.me/Home/Episode/ca6b6f67e32d50c3bb193bc19f7e597d2c743b95",
       "score": 600,
       "quality": {
         "resolution": "1080p",
@@ -274,8 +235,7 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "dmhy",
-      "mikan_cn"
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

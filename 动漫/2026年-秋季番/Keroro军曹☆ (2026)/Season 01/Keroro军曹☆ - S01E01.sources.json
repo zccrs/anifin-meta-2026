@@ -10,26 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] Keroro军曹☆ / KERORO☆ / ケロロ军曹☆ / Keroro Gunsou S01E01 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:8ca15f0a286f1afce35c2f0669636cd8a2974dde&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 810968678,
-      "pub": "2026/10/08 20:56",
-      "page_url": "https://mikanani.me/Home/Episode/8ca15f0a286f1afce35c2f0669636cd8a2974dde",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 1
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] Keroro军曹☆ / KERORO☆ / ケロロ军曹☆ / Keroro Gunsou S01E01 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -66,25 +46,6 @@
         "media": "WEB-DL",
         "subtitles": "中文",
         "group": "Nix-Raws"
-      },
-      "episode": 1
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[ANi] Keroro /  KERORO 军曹☆ - 01 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:32aed3a9098bf99c6d2bcdf914da7ce8c3e8ad97&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 429077299,
-      "pub": "2026/10/03 10:05",
-      "page_url": "https://mikanani.me/Home/Episode/32aed3a9098bf99c6d2bcdf914da7ce8c3e8ad97",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
       },
       "episode": 1
     },
@@ -246,7 +207,7 @@
         "platform": "bilibili",
         "group": "B站",
         "up": "番薯动漫酱",
-        "play": 176,
+        "play": 230,
         "duration_ms": 1970000
       },
       "episode": 1,
@@ -260,8 +221,9 @@
         "title": "第1话『Keroro军曹☆』【简中字幕】",
         "long_title": "",
         "duration_ms": 1970000,
+        "page": 0,
         "author": "番薯动漫酱",
-        "play": 176
+        "play": 230
       }
     }
   ],
@@ -272,8 +234,7 @@
       "anibt",
       "anime_garden",
       "bilibili",
-      "dmhy",
-      "mikan_cn"
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

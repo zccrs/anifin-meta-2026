@@ -31,27 +31,6 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:bd8792dd187690355c5c3437c343fe9c17ff7516&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 897161625,
-      "pub": "2026/10/08 23:22",
-      "page_url": "https://mikanani.me/Home/Episode/bd8792dd187690355c5c3437c343fe9c17ff7516",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 1
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -94,27 +73,6 @@
       "episode": 1
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 01 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:bd8792dd187690355c5c3437c343fe9c17ff7516&dn=%5BLoliHouse%5D%20%E6%88%98%E8%BD%A6%E6%A4%85%E5%AD%90-TANK%20CHAIR-%20-%2001%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
-      "infohash": "bd8792dd187690355c5c3437c343fe9c17ff7516",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Thu, 08 Oct 2026 15:21:59 -0000",
-      "page_url": "https://nyaa.si/download/2171257.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 1
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 战车椅子 / TANK CHAIR - 01 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
@@ -130,6 +88,40 @@
         "group": "ToonsHub"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "十月新番黑马《战车椅子》第1集， 顶级杀手瘫痪坐轮椅，靠杀意才能唤醒身体",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV16eHx6hEzX",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "张三动漫",
+        "play": 202519,
+        "duration_ms": 366000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV16eHx6hEzX",
+        "title": "十月新番黑马《战车椅子》第1集， 顶级杀手瘫痪坐轮椅，靠杀意才能唤醒身体",
+        "long_title": "",
+        "duration_ms": 366000,
+        "page": 0,
+        "author": "张三动漫",
+        "play": 202519
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -138,9 +130,8 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "dmhy",
-      "mikan_cn",
-      "nyaa"
+      "bilibili",
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

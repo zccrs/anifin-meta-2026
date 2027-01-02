@@ -27,47 +27,12 @@
         "group": "Gecko"
       },
       "episode": 25
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "【大夏守墓人】第25集：苏白选择闭关，五行相克招式为何直接失效？",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1EmU2zqETC",
-      "score": 0,
-      "quality": {
-        "group": "B站",
-        "platform": "bilibili",
-        "up": "爱漫仙剑",
-        "play": 62,
-        "duration_ms": 728000
-      },
-      "episode": 25,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 25,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1EmU2zqETC",
-        "title": "【大夏守墓人】第25集：苏白选择闭关，五行相克招式为何直接失效？",
-        "long_title": "",
-        "duration_ms": 728000,
-        "page": 0,
-        "author": "爱漫仙剑",
-        "play": 62
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "523bede378be",
+  "title": "东大高武学院",
+  "year": "2026",
+  "tmdb": "323839",
+  "path": "动漫/2026年-夏季番/东大高武学院 (2026)",
+  "season": 1,
+  "episode": 16,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "（投稿加更）东大高武学院8K壁纸-第16集量减版-金夏允、白晓晓、张知梦、李雅知、源赖雪子-72张（30天有效）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1es4G6ZEHJ",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "小绘动漫",
+        "play": 369,
+        "duration_ms": 78000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1es4G6ZEHJ",
+        "title": "（投稿加更）东大高武学院8K壁纸-第16集量减版-金夏允、白晓晓、张知梦、李雅知、源赖雪子-72张（30天有效）",
+        "long_title": "",
+        "duration_ms": 78000,
+        "page": 0,
+        "author": "小绘动漫",
+        "play": 369
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

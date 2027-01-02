@@ -10,27 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:b972a83101dfc68e6534dcf333086104bf4bf562&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 822607872,
-      "pub": "2026/11/09 21:34",
-      "page_url": "https://mikanani.me/Home/Episode/b972a83101dfc68e6534dcf333086104bf4bf562",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 6
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -94,27 +73,6 @@
       "episode": 6
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[LoliHouse] 战车椅子-TANK CHAIR- - 06 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:b972a83101dfc68e6534dcf333086104bf4bf562&dn=%5BLoliHouse%5D%20%E6%88%98%E8%BD%A6%E6%A4%85%E5%AD%90-TANK%20CHAIR-%20-%2006%20%5BWebRip%201080p%20HEVC-10bit%20AAC%5D%5B%E7%AE%80%E7%B9%81%E5%86%85%E5%B0%81%E5%AD%97%E5%B9%95%5D",
-      "infohash": "b972a83101dfc68e6534dcf333086104bf4bf562",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Mon, 09 Nov 2026 13:34:39 -0000",
-      "page_url": "https://nyaa.si/download/2184315.torrent",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 6
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 战车椅子 / TANK CHAIR - 06 [AMZN][1080P][DUAL][CHS&CHT&JP&EN&KO][MKV]",
@@ -138,9 +96,7 @@
     "sites": [
       "anibt",
       "anime_garden",
-      "dmhy",
-      "mikan_cn",
-      "nyaa"
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

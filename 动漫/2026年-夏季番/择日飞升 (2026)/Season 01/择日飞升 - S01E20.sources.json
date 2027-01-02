@@ -25,47 +25,12 @@
         "group": "Shridhuu"
       },
       "episode": 20
-    },
-    {
-      "source": "bilibili",
-      "season": 1,
-      "release_title": "择日飞升 第20集",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1YUWnePEGY",
-      "score": 0,
-      "quality": {
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "留逝_尚可儿",
-        "play": 4334,
-        "duration_ms": 1143000
-      },
-      "episode": 20,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 20,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1YUWnePEGY",
-        "title": "择日飞升 第20集",
-        "long_title": "",
-        "duration_ms": 1143000,
-        "page": 0,
-        "author": "留逝_尚可儿",
-        "play": 4334
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "bilibili",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

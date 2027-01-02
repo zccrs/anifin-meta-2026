@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "work_id": "9f4992d3544a",
+  "title": "乐乐饭店",
+  "year": "2026",
+  "tmdb": "336685",
+  "path": "动漫/2026年-夏季番/乐乐饭店 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【中字·乐乐饭店】💥第2话｜强大与觉悟🔥｜RAKURAKU HANTEN ep.02",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1n2nA6cEtW",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "柚子胡椒沙律酱",
+        "play": 4062,
+        "duration_ms": 1444000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1n2nA6cEtW",
+        "title": "【中字·乐乐饭店】💥第2话｜强大与觉悟🔥｜RAKURAKU HANTEN ep.02",
+        "long_title": "",
+        "duration_ms": 1444000,
+        "page": 0,
+        "author": "柚子胡椒沙律酱",
+        "play": 4062
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "9f4992d3544a",
+  "title": "乐乐饭店",
+  "year": "2026",
+  "tmdb": "336685",
+  "path": "动漫/2026年-夏季番/乐乐饭店 (2026)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【乐乐饭店】第3话｜想要守护之物｜RAKURAKU HANTEN ep.03",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1bAy8zZEb6",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "柚子胡椒沙律酱",
+        "play": 1964,
+        "duration_ms": 1403000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1bAy8zZEb6",
+        "title": "【乐乐饭店】第3话｜想要守护之物｜RAKURAKU HANTEN ep.03",
+        "long_title": "",
+        "duration_ms": 1403000,
+        "page": 0,
+        "author": "柚子胡椒沙律酱",
+        "play": 1964
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

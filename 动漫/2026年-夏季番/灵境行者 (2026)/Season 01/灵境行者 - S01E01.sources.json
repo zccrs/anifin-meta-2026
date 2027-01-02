@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "e3aae26d111f",
+  "title": "灵境行者",
+  "year": "2026",
+  "tmdb": "297923",
+  "path": "动漫/2026年-夏季番/灵境行者 (2026)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "灵境行者原著说书，第1集！灵境开启！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1oQvaB6EE1",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "飘扬说书",
+        "play": 9915,
+        "duration_ms": 827000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1oQvaB6EE1",
+        "title": "灵境行者原著说书，第1集！灵境开启！",
+        "long_title": "",
+        "duration_ms": 827000,
+        "page": 0,
+        "author": "飘扬说书",
+        "play": 9915
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

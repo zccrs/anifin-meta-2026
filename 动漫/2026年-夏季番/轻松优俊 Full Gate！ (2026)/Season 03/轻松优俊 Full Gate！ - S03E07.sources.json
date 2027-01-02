@@ -25,48 +25,13 @@
         "group": "ToonsHub"
       },
       "episode": 7
-    },
-    {
-      "source": "bilibili",
-      "season": 3,
-      "release_title": "【官中】《轻松优俊 Full Gate！》第7话“致祖母”【CC字幕】",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1bHWJ6AE4s",
-      "score": 0,
-      "quality": {
-        "group": "B站",
-        "platform": "bilibili",
-        "up": "指鹿ZIIU",
-        "play": 3544,
-        "duration_ms": 184000
-      },
-      "episode": 7,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 7,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1bHWJ6AE4s",
-        "title": "【官中】《轻松优俊 Full Gate！》第7话“致祖母”【CC字幕】",
-        "long_title": "",
-        "duration_ms": 184000,
-        "page": 0,
-        "author": "指鹿ZIIU",
-        "play": 3544
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt",
-      "bilibili"
+      "anibt"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

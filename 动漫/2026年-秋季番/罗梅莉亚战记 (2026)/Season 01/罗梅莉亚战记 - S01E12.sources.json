@@ -10,27 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[LoliHouse] 罗梅莉亚战记 / Romelia Senki - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
-      "magnet": "magnet:?xt=urn:btih:e911841b819864e4e60a8be6547393098afc8a72&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 515689676,
-      "pub": "2026/12/20 01:52",
-      "page_url": "https://mikanani.me/Home/Episode/e911841b819864e4e60a8be6547393098afc8a72",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 12
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[LoliHouse] 罗梅莉亚战记 / Romelia Senki - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
@@ -115,26 +94,6 @@
       "episode": 12
     },
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[Nix-Raws] 罗梅莉亚战记 / 罗梅莉亚战记 / ロメリア戦记 / Romelia Senki S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:96d107f88ff0306752a33da4b0687dae05eef77a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 974022246,
-      "pub": "2026/12/19 21:02",
-      "page_url": "https://mikanani.me/Home/Episode/96d107f88ff0306752a33da4b0687dae05eef77a",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 12
-    },
-    {
       "source": "anime_garden",
       "season": 1,
       "release_title": "[Nix-Raws] 罗梅莉亚战记 / 罗梅莉亚战记 / ロメリア戦记 / Romelia Senki S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -208,7 +167,7 @@
         "group": "B站",
         "platform": "bilibili",
         "up": "樱眠未醒",
-        "play": 1851,
+        "play": 1858,
         "duration_ms": 2327000
       },
       "episode": 12,
@@ -222,8 +181,9 @@
         "title": "【4K简中】罗梅莉亚战记 第12话",
         "long_title": "",
         "duration_ms": 2327000,
+        "page": 0,
         "author": "樱眠未醒",
-        "play": 1851
+        "play": 1858
       }
     }
   ],
@@ -235,7 +195,6 @@
       "anime_garden",
       "bilibili",
       "dmhy",
-      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

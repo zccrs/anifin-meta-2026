@@ -25,49 +25,13 @@
         "group": "ToonsHub"
       },
       "episode": 6
-    },
-    {
-      "source": "bilibili",
-      "season": 3,
-      "release_title": "アニメ『うまゆる ふるげ～と！』第6話「オグリの減量大作戦！」_1080p",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "",
-      "page_url": "https://www.bilibili.com/video/BV1Mdxt6fEZS",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "platform": "bilibili",
-        "group": "B站",
-        "up": "高野麻里佳",
-        "play": 119,
-        "duration_ms": 184000
-      },
-      "episode": 6,
-      "direct": true,
-      "remaster": false,
-      "bili_ep": {
-        "ep": 6,
-        "ep_id": 0,
-        "cid": 0,
-        "bvid": "BV1Mdxt6fEZS",
-        "title": "アニメ『うまゆる ふるげ～と！』第6話「オグリの減量大作戦！」_1080p",
-        "long_title": "",
-        "duration_ms": 184000,
-        "page": 0,
-        "author": "高野麻里佳",
-        "play": 119
-      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt",
-      "bilibili"
+      "anibt"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
